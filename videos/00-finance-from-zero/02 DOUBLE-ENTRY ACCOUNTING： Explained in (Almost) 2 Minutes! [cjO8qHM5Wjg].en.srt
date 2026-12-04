@@ -1,0 +1,150 @@
+1
+00:00:00,120 --> 00:00:06,280
+In this video, I'll attempt to explain Double-Entry
+Accounting in less than two minutes. Start\h\h
+
+2
+00:00:06,280 --> 00:00:13,880
+the clock. What is Double-Entry Accounting? Double-Entry\h
+Accounting is a bookkeeping system. It says\h\h
+
+3
+00:00:13,880 --> 00:00:21,240
+that every accounting entry must have an opposite\h
+corresponding entry in a different account. Debits\h\h
+
+4
+00:00:21,240 --> 00:00:29,200
+and credits are the words we use to reflect each\h
+side. This idea is more than 500 years old. It was\h\h
+
+5
+00:00:29,200 --> 00:00:35,160
+first documented by an Italian mathematician\h
+called Luca Pacioli in his book Summa de
+
+6
+00:00:35,160 --> 00:00:41,680
+Arithmetica. The concepts in this book helped spark\h
+the rise of modern capitalism and earned Luca a\h\h
+
+7
+00:00:41,680 --> 00:00:49,120
+new name: the father of accounting. You see up to\h
+this point, most businesses had been Single-Entry\h\h
+
+8
+00:00:49,120 --> 00:00:56,280
+Accounting. In Single Entry Accounting every entry\h
+is recorded once in a cash account. When a business\h\h
+
+9
+00:00:56,280 --> 00:01:02,680
+receives cash it records revenue, and when it pays\h
+cash out it records an expense. The difference\h\h
+
+10
+00:01:02,680 --> 00:01:09,440
+is a profit or a loss. This can be summarized on\h
+a financial statement called the Income Statement.\h\h
+
+11
+00:01:09,440 --> 00:01:15,840
+I tell you this to highlight a problem. Large\h
+companies often buy and sell things on credit.\h\h
+
+12
+00:01:15,840 --> 00:01:22,480
+They also own stuff like equipment, and they owe\h
+stuff like loans. It's hard to capture all of\h\h
+
+13
+00:01:22,480 --> 00:01:29,440
+this information using only the one cash account.\h
+What these businesses need is a Balance Sheet. A\h\h
+
+14
+00:01:29,440 --> 00:01:36,160
+separate financial statement that gives a snapshot\h
+of their assets and liabilities at a point in time.\h\h
+
+15
+00:01:36,160 --> 00:01:42,520
+Luca came to the rescue and solved this with one\h
+simple formula. He said that assets are equal to\h\h
+
+16
+00:01:42,520 --> 00:01:50,920
+liabilities plus equity. A business owns assets and\h
+it owes liabilities to third parties and equity to\h\h
+
+17
+00:01:50,920 --> 00:01:58,600
+its owners. This is the Accounting Equation and\h
+it always has to balance. Allow me to demonstrate...\h\h
+
+18
+00:01:58,600 --> 00:02:06,440
+Let's say a business takes out a $500 loan from a\h
+bank. What happens? Well, the business received cash\h\h
+
+19
+00:02:06,440 --> 00:02:13,400
+which it owns so it's assets go up and at the\h
+same time it records loan payable to the bank.\h\h
+
+20
+00:02:13,400 --> 00:02:20,520
+It owes this to a third party, so it's liabilities\h
+go up too. The Accounting Equation stays perfectly\h\h
+
+21
+00:02:20,520 --> 00:02:26,560
+balanced. How do Debits and Credits come into\h
+this? In Double-Entry Sccounting we don't only\h\h
+
+22
+00:02:26,560 --> 00:02:33,520
+think about cash in and cash out. We think in\h
+Debits and Credits. These terms reflect the\h\h
+
+23
+00:02:33,520 --> 00:02:40,080
+double-sided nature of transactions. Debits always\h
+go on the left side of an account and Credits\h\h
+
+24
+00:02:40,080 --> 00:02:46,960
+go on the right. So if a business borrowed $500\h
+from a bank, we debit its cash account to reflect\h\h
+
+25
+00:02:46,960 --> 00:02:53,600
+the increase in assets, and at the same time we\h
+credit loans payable to record a liability on\h\h
+
+26
+00:02:53,600 --> 00:03:00,280
+the other side. What does this mean? By Double Entry\h
+Accounting, a business can record its assets,\h\h
+
+27
+00:03:00,280 --> 00:03:06,320
+liabilities and equity in different accounts.\h
+Now it can measure its revenue and expenses\h\h
+
+28
+00:03:06,320 --> 00:03:14,200
+in an Income Statement. And its assets, liabilities\h
+and equity on a Balance Sheet. Which is effectively\h\h
+
+29
+00:03:14,200 --> 00:03:22,080
+a snapshot of the Accounting Equation at a point\h
+in time. Not even close to 2 minutes, but we'll get\h\h
+
+30
+00:03:22,080 --> 00:03:29,760
+there! If you'd like to learn more about Debits and\h
+Credits then I recommend watching this video next...
+

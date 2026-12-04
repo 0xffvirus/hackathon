@@ -1,0 +1,804 @@
+1
+00:00:00,280 --> 00:00:04,279
+in this episode we're going to take a
+
+2
+00:00:02,040 --> 00:00:06,919
+deep dive into the three-way match in
+
+3
+00:00:04,279 --> 00:00:09,480
+accounts payable this is the foundation
+
+4
+00:00:06,919 --> 00:00:11,719
+of the accounts payable function stick
+
+5
+00:00:09,480 --> 00:00:13,480
+around until the end when we discuss
+
+6
+00:00:11,719 --> 00:00:16,359
+what goes wrong when the match doesn't
+
+7
+00:00:13,480 --> 00:00:19,199
+work hey guys I'm Mary schaa founder of
+
+8
+00:00:16,359 --> 00:00:21,240
+AP now back to discuss another issue
+
+9
+00:00:19,199 --> 00:00:23,359
+that is near and dear to the hearts of
+
+10
+00:00:21,240 --> 00:00:25,840
+those who work in manage or have
+
+11
+00:00:23,359 --> 00:00:29,080
+responsibility for the accounts payable
+
+12
+00:00:25,840 --> 00:00:32,000
+function Al righty so let's get started
+
+13
+00:00:29,080 --> 00:00:33,879
+what is the three-way match this is the
+
+14
+00:00:32,000 --> 00:00:36,600
+process every accounts payable
+
+15
+00:00:33,879 --> 00:00:38,920
+department should use to ensure that
+
+16
+00:00:36,600 --> 00:00:40,879
+invoices that they are paying are
+
+17
+00:00:38,920 --> 00:00:43,320
+accurate legitimate and have not been
+
+18
+00:00:40,879 --> 00:00:45,559
+already paid as you know duplicate
+
+19
+00:00:43,320 --> 00:00:47,960
+payment of invoices can be a problem and
+
+20
+00:00:45,559 --> 00:00:49,399
+it's an even bigger problem now because
+
+21
+00:00:47,960 --> 00:00:52,399
+we have so many suppliers who are
+
+22
+00:00:49,399 --> 00:00:55,199
+sending duplicate copies of invoices but
+
+23
+00:00:52,399 --> 00:00:58,480
+I digress back to the three-way match
+
+24
+00:00:55,199 --> 00:01:00,039
+okay the three-way match involves three
+
+25
+00:00:58,480 --> 00:01:01,760
+documents
+
+26
+00:01:00,039 --> 00:01:05,119
+the purchase order the receiving
+
+27
+00:01:01,760 --> 00:01:06,799
+document and the invoice let's discuss
+
+28
+00:01:05,119 --> 00:01:09,040
+each of them in a little bit of detail
+
+29
+00:01:06,799 --> 00:01:12,119
+so you can understand what they are and
+
+30
+00:01:09,040 --> 00:01:15,200
+what their role is in this much vaulted
+
+31
+00:01:12,119 --> 00:01:17,040
+much talked about three-way match okay
+
+32
+00:01:15,200 --> 00:01:18,960
+so the three documents the first
+
+33
+00:01:17,040 --> 00:01:21,280
+document that starts the whole
+
+34
+00:01:18,960 --> 00:01:23,040
+transaction if you will is the purchase
+
+35
+00:01:21,280 --> 00:01:26,680
+order you'll sometimes see it
+
+36
+00:01:23,040 --> 00:01:28,759
+abbreviated as po or PO number because
+
+37
+00:01:26,680 --> 00:01:30,479
+they all have numbers and basically this
+
+38
+00:01:28,759 --> 00:01:33,920
+is the document that you're purchasing
+
+39
+00:01:30,479 --> 00:01:36,960
+department will prepare and send over to
+
+40
+00:01:33,920 --> 00:01:39,079
+the supplier placing the order okay the
+
+41
+00:01:36,960 --> 00:01:40,680
+purchase order okay and it will
+
+42
+00:01:39,079 --> 00:01:43,200
+delineate you know what they want to
+
+43
+00:01:40,680 --> 00:01:45,240
+order should have price on it many times
+
+44
+00:01:43,200 --> 00:01:48,280
+they'll have terms and conditions and it
+
+45
+00:01:45,240 --> 00:01:50,640
+sets forth if you will the terms for the
+
+46
+00:01:48,280 --> 00:01:52,479
+transaction or at least the terms for
+
+47
+00:01:50,640 --> 00:01:54,040
+the transaction as far as your
+
+48
+00:01:52,479 --> 00:01:56,719
+organization is
+
+49
+00:01:54,040 --> 00:01:58,399
+concerned if the supplier doesn't agree
+
+50
+00:01:56,719 --> 00:02:00,159
+with anything on it like let's say the
+
+51
+00:01:58,399 --> 00:02:02,600
+price they should go back and forth with
+
+52
+00:02:00,159 --> 00:02:04,439
+the purchasing department and the
+
+53
+00:02:02,600 --> 00:02:06,840
+purchase order should be changed to
+
+54
+00:02:04,439 --> 00:02:08,479
+reflect it so if your guy says the price
+
+55
+00:02:06,840 --> 00:02:11,360
+is a dollar and the venders says know
+
+56
+00:02:08,479 --> 00:02:13,239
+the price is $2 the price on the
+
+57
+00:02:11,360 --> 00:02:15,440
+purchase order should be changed to
+
+58
+00:02:13,239 --> 00:02:18,120
+whatever they agree the price is okay
+
+59
+00:02:15,440 --> 00:02:20,160
+that's purchase order receiving document
+
+60
+00:02:18,120 --> 00:02:21,680
+sometimes also called packing slip
+
+61
+00:02:20,160 --> 00:02:24,040
+you've all seen them when you've ordered
+
+62
+00:02:21,680 --> 00:02:25,760
+things online and the stuff comes and
+
+63
+00:02:24,040 --> 00:02:28,040
+there's a little piece of paper in the
+
+64
+00:02:25,760 --> 00:02:29,920
+inside telling you what's in the box
+
+65
+00:02:28,040 --> 00:02:31,599
+that you wanted I'm sure you've all
+
+66
+00:02:29,920 --> 00:02:34,480
+noticed like if you've ordered from
+
+67
+00:02:31,599 --> 00:02:36,200
+Amazon that little tiny piece of paper
+
+68
+00:02:34,480 --> 00:02:38,800
+well in the business World it should be
+
+69
+00:02:36,200 --> 00:02:41,200
+a bigger piece of paper when the goods
+
+70
+00:02:38,800 --> 00:02:43,280
+come in what the folks on your receiving
+
+71
+00:02:41,200 --> 00:02:45,360
+doc should do I'm not saying they
+
+72
+00:02:43,280 --> 00:02:47,080
+necessarily do do it but they should
+
+73
+00:02:45,360 --> 00:02:49,760
+make sure that what is on the packing
+
+74
+00:02:47,080 --> 00:02:52,440
+slip or the receiving document is what
+
+75
+00:02:49,760 --> 00:02:54,840
+they receive so if it says 15 widgets
+
+76
+00:02:52,440 --> 00:02:57,040
+there should be 15 widgets in there if
+
+77
+00:02:54,840 --> 00:02:59,560
+they are broken or there's any other
+
+78
+00:02:57,040 --> 00:03:01,159
+problem with it it should be noted and
+
+79
+00:02:59,560 --> 00:03:03,799
+of course course then there's the good
+
+80
+00:03:01,159 --> 00:03:06,280
+old invoice the invoice is basically the
+
+81
+00:03:03,799 --> 00:03:08,280
+bill that the vendor sends asking for
+
+82
+00:03:06,280 --> 00:03:10,680
+payment and it should match what was on
+
+83
+00:03:08,280 --> 00:03:13,480
+the purchase order and match what was on
+
+84
+00:03:10,680 --> 00:03:16,760
+the receiving document so simple example
+
+85
+00:03:13,480 --> 00:03:19,760
+if there were 100 widgets ordered and
+
+86
+00:03:16,760 --> 00:03:23,360
+supplier only had 75 the receiving
+
+87
+00:03:19,760 --> 00:03:25,400
+document should show 75 but let's just
+
+88
+00:03:23,360 --> 00:03:28,680
+assume for our first example that
+
+89
+00:03:25,400 --> 00:03:30,360
+everything matches so when the invoice
+
+90
+00:03:28,680 --> 00:03:33,040
+shows up in a accounts p pable the
+
+91
+00:03:30,360 --> 00:03:35,599
+cancel payable department then looks in
+
+92
+00:03:33,040 --> 00:03:38,000
+the system for the purchasing order that
+
+93
+00:03:35,599 --> 00:03:39,920
+goes along with it and hopefully the
+
+94
+00:03:38,000 --> 00:03:41,959
+invoice had the purchase order number on
+
+95
+00:03:39,920 --> 00:03:44,200
+it so that will make that a little bit
+
+96
+00:03:41,959 --> 00:03:46,040
+easier and the receiving document they
+
+97
+00:03:44,200 --> 00:03:47,959
+should match all three of them and when
+
+98
+00:03:46,040 --> 00:03:50,840
+they all three match they set it up for
+
+99
+00:03:47,959 --> 00:03:52,840
+a payment now in most organizations
+
+100
+00:03:50,840 --> 00:03:55,959
+before the three-way match is done that
+
+101
+00:03:52,840 --> 00:03:57,879
+invoice is sent to purchasing for
+
+102
+00:03:55,959 --> 00:04:00,400
+approval or to whoever who placed the
+
+103
+00:03:57,879 --> 00:04:02,079
+order for approval
+
+104
+00:04:00,400 --> 00:04:04,400
+you would think that that person would
+
+105
+00:04:02,079 --> 00:04:06,000
+do the checking and make sure that it
+
+106
+00:04:04,400 --> 00:04:07,879
+matched what was on the purchase order
+
+107
+00:04:06,000 --> 00:04:09,879
+but that rarely happens or it doesn't
+
+108
+00:04:07,879 --> 00:04:11,480
+happen that often and that's why the
+
+109
+00:04:09,879 --> 00:04:13,799
+accounts payable department does the
+
+110
+00:04:11,480 --> 00:04:16,160
+three-way match okay so you've got your
+
+111
+00:04:13,799 --> 00:04:18,079
+three documents you've got your approval
+
+112
+00:04:16,160 --> 00:04:20,160
+and hopefully if everything matches you
+
+113
+00:04:18,079 --> 00:04:22,600
+can then set it up for payment and the
+
+114
+00:04:20,160 --> 00:04:25,280
+vendor can be paid and everybody will be
+
+115
+00:04:22,600 --> 00:04:28,160
+happy but what happens when those three
+
+116
+00:04:25,280 --> 00:04:29,520
+documents don't agree okay before we
+
+117
+00:04:28,160 --> 00:04:31,039
+discuss what happens when they don't
+
+118
+00:04:29,520 --> 00:04:33,360
+matter I'd like to invite you to
+
+119
+00:04:31,039 --> 00:04:35,520
+subscribe it's free completely private
+
+120
+00:04:33,360 --> 00:04:37,720
+and you can unsubscribe at any time if
+
+121
+00:04:35,520 --> 00:04:39,800
+you're watching on YouTube you can hit
+
+122
+00:04:37,720 --> 00:04:41,639
+the Bell next to the Subscribe button
+
+123
+00:04:39,800 --> 00:04:44,080
+and you'll be notified when we post new
+
+124
+00:04:41,639 --> 00:04:46,759
+content which we do on Tuesdays and
+
+125
+00:04:44,080 --> 00:04:49,440
+Thursdays for accounts payable related
+
+126
+00:04:46,759 --> 00:04:51,240
+issues and on Saturdays we're now
+
+127
+00:04:49,440 --> 00:04:53,800
+posting worldle videos so if you happen
+
+128
+00:04:51,240 --> 00:04:56,280
+to be a whle lover we invite you to
+
+129
+00:04:53,800 --> 00:04:58,720
+check out our worldle videos okay back
+
+130
+00:04:56,280 --> 00:05:01,800
+to the matter at hand what happens when
+
+131
+00:04:58,720 --> 00:05:03,720
+they don't match this is what I refer to
+
+132
+00:05:01,800 --> 00:05:06,360
+not everybody does but I refer to as
+
+133
+00:05:03,720 --> 00:05:08,479
+having a discrepant invoice it means
+
+134
+00:05:06,360 --> 00:05:11,400
+there's a discrepancy it means somebody
+
+135
+00:05:08,479 --> 00:05:14,080
+has to figure out what happened contact
+
+136
+00:05:11,400 --> 00:05:16,400
+the purchaser contact purchasing figure
+
+137
+00:05:14,080 --> 00:05:19,880
+out what's the correct amount and then
+
+138
+00:05:16,400 --> 00:05:22,280
+pay it or have the documents altered now
+
+139
+00:05:19,880 --> 00:05:25,080
+what happens in the real world is that
+
+140
+00:05:22,280 --> 00:05:27,440
+typically resolving discrepant invoices
+
+141
+00:05:25,080 --> 00:05:30,120
+falls on the head if you will of the
+
+142
+00:05:27,440 --> 00:05:32,199
+accounts payable processor person I
+
+143
+00:05:30,120 --> 00:05:33,919
+think this is a little unfair everybody
+
+144
+00:05:32,199 --> 00:05:35,560
+involved in the transaction they're the
+
+145
+00:05:33,919 --> 00:05:37,759
+ones with the least knowledge they don't
+
+146
+00:05:35,560 --> 00:05:41,039
+you know understand always what was
+
+147
+00:05:37,759 --> 00:05:43,479
+ordered any nuances but they're the ones
+
+148
+00:05:41,039 --> 00:05:45,800
+who are typically tasked with resolving
+
+149
+00:05:43,479 --> 00:05:49,000
+these discrepancies so it'll often mean
+
+150
+00:05:45,800 --> 00:05:51,039
+phone calls or emails to determine what
+
+151
+00:05:49,000 --> 00:05:53,440
+should be paid now some people take the
+
+152
+00:05:51,039 --> 00:05:55,000
+opinion they just pay the lower of
+
+153
+00:05:53,440 --> 00:05:57,400
+what's on the invoice or the purchase
+
+154
+00:05:55,000 --> 00:05:59,080
+order but I don't really recommend that
+
+155
+00:05:57,400 --> 00:06:00,280
+yeah it gets your company the lowest
+
+156
+00:05:59,080 --> 00:06:02,600
+price but but there's going to be a
+
+157
+00:06:00,280 --> 00:06:04,199
+discrepancy then especially if the price
+
+158
+00:06:02,600 --> 00:06:06,440
+was lower on the purchase order and you
+
+159
+00:06:04,199 --> 00:06:08,759
+pay less than the vendor build you for
+
+160
+00:06:06,440 --> 00:06:11,039
+so I really do recommend getting the
+
+161
+00:06:08,759 --> 00:06:13,960
+discrepancies resolved rather than you
+
+162
+00:06:11,039 --> 00:06:16,759
+know taking this Hardline approach okay
+
+163
+00:06:13,960 --> 00:06:19,199
+ideally and I'm underlining ideally with
+
+164
+00:06:16,759 --> 00:06:20,880
+you know 14 lines you'll get these
+
+165
+00:06:19,199 --> 00:06:23,000
+discrepancies resolved before the
+
+166
+00:06:20,880 --> 00:06:24,880
+payment due date and this way the vendor
+
+167
+00:06:23,000 --> 00:06:27,520
+will have no excuse if you will for
+
+168
+00:06:24,880 --> 00:06:29,960
+sending a second copy of that invoice so
+
+169
+00:06:27,520 --> 00:06:31,759
+anyway it falls on usually the accounts
+
+170
+00:06:29,960 --> 00:06:34,080
+payable processor to get the matter
+
+171
+00:06:31,759 --> 00:06:36,800
+resolved now a lot of the automated
+
+172
+00:06:34,080 --> 00:06:39,120
+Solutions will have a discrepancy
+
+173
+00:06:36,800 --> 00:06:41,759
+resolution module built in so when
+
+174
+00:06:39,120 --> 00:06:43,960
+there's a discrepancy through the module
+
+175
+00:06:41,759 --> 00:06:46,199
+the accounts payable person can send a
+
+176
+00:06:43,960 --> 00:06:48,720
+message to either the vendor or somebody
+
+177
+00:06:46,199 --> 00:06:51,280
+in purchasing to get this resolved in
+
+178
+00:06:48,720 --> 00:06:52,880
+theory this should work really well by
+
+179
+00:06:51,280 --> 00:06:55,199
+like everything else that you know in
+
+180
+00:06:52,880 --> 00:06:58,240
+theory works really well in reality it
+
+181
+00:06:55,199 --> 00:07:00,280
+doesn't always work that well I've had
+
+182
+00:06:58,240 --> 00:07:02,759
+several people on the vend side on the
+
+183
+00:07:00,280 --> 00:07:04,440
+supplier side complain to me that oh
+
+184
+00:07:02,759 --> 00:07:06,120
+when the accounts payable person doesn't
+
+185
+00:07:04,440 --> 00:07:08,000
+want to deal with it anymore they just
+
+186
+00:07:06,120 --> 00:07:10,440
+market closed likewise I've heard
+
+187
+00:07:08,000 --> 00:07:12,520
+accounts payable folks say that the
+
+188
+00:07:10,440 --> 00:07:15,560
+vendor Community does the same thing so
+
+189
+00:07:12,520 --> 00:07:18,199
+you know it goes both ways but anyway
+
+190
+00:07:15,560 --> 00:07:21,120
+the discrepancies should be resolved and
+
+191
+00:07:18,199 --> 00:07:23,199
+ideally before the duty invoice
+
+192
+00:07:21,120 --> 00:07:25,160
+practices are critical by the way to the
+
+193
+00:07:23,199 --> 00:07:27,199
+success of any accounts payable
+
+194
+00:07:25,160 --> 00:07:29,639
+department you probably realize that
+
+195
+00:07:27,199 --> 00:07:32,240
+that's why we created a series focused
+
+196
+00:07:29,639 --> 00:07:33,840
+on changing invoice best practices
+
+197
+00:07:32,240 --> 00:07:36,120
+there's a link to it by the way in the
+
+198
+00:07:33,840 --> 00:07:39,120
+show notes and on YouTube a link will
+
+199
+00:07:36,120 --> 00:07:41,440
+appear momentarily as always I greatly
+
+200
+00:07:39,120 --> 00:07:44,919
+appreciate those thumbs up those shares
+
+201
+00:07:41,440 --> 00:07:44,919
+and of course those comments
+

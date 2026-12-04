@@ -1,0 +1,525 @@
+1
+00:00:02,619 --> 00:00:04,710
+
+[music]
+
+2
+00:00:04,710 --> 00:00:04,720
+
+ 
+
+3
+00:00:04,720 --> 00:00:06,430
+ 
+>> Zava launched a new product line
+
+4
+00:00:06,430 --> 00:00:06,440
+>> Zava launched a new product line
+ 
+
+5
+00:00:06,440 --> 00:00:08,630
+>> Zava launched a new product line
+requiring a major investment, and
+
+6
+00:00:08,630 --> 00:00:08,640
+requiring a major investment, and
+ 
+
+7
+00:00:08,640 --> 00:00:10,510
+requiring a major investment, and
+leadership needs to know quickly whether
+
+8
+00:00:10,510 --> 00:00:10,520
+leadership needs to know quickly whether
+ 
+
+9
+00:00:10,520 --> 00:00:12,510
+leadership needs to know quickly whether
+it is profitable for the quarter. But,
+
+10
+00:00:12,510 --> 00:00:12,520
+it is profitable for the quarter. But,
+ 
+
+11
+00:00:12,520 --> 00:00:14,350
+it is profitable for the quarter. But,
+closing the books can take weeks of
+
+12
+00:00:14,350 --> 00:00:14,360
+closing the books can take weeks of
+ 
+
+13
+00:00:14,360 --> 00:00:16,710
+closing the books can take weeks of
+manual work and late nights for finance
+
+14
+00:00:16,710 --> 00:00:16,720
+manual work and late nights for finance
+ 
+
+15
+00:00:16,720 --> 00:00:17,990
+manual work and late nights for finance
+teams.
+
+16
+00:00:17,990 --> 00:00:18,000
+teams.
+ 
+
+17
+00:00:18,000 --> 00:00:19,870
+teams.
+Instead of spending days manually
+
+18
+00:00:19,870 --> 00:00:19,880
+Instead of spending days manually
+ 
+
+19
+00:00:19,880 --> 00:00:22,750
+Instead of spending days manually
+reconciling data in Excel, Zava uses the
+
+20
+00:00:22,750 --> 00:00:22,760
+reconciling data in Excel, Zava uses the
+ 
+
+21
+00:00:22,760 --> 00:00:24,950
+reconciling data in Excel, Zava uses the
+financial reconciliation capability in
+
+22
+00:00:24,950 --> 00:00:24,960
+financial reconciliation capability in
+ 
+
+23
+00:00:24,960 --> 00:00:27,950
+financial reconciliation capability in
+Finance Agent to get to insight faster.
+
+24
+00:00:27,950 --> 00:00:27,960
+Finance Agent to get to insight faster.
+ 
+
+25
+00:00:27,960 --> 00:00:30,030
+Finance Agent to get to insight faster.
+With sample intercompany invoice data
+
+26
+00:00:30,030 --> 00:00:30,040
+With sample intercompany invoice data
+ 
+
+27
+00:00:30,040 --> 00:00:32,030
+With sample intercompany invoice data
+loaded into the worksheet, the agent
+
+28
+00:00:32,030 --> 00:00:32,040
+loaded into the worksheet, the agent
+ 
+
+29
+00:00:32,040 --> 00:00:34,230
+loaded into the worksheet, the agent
+quickly analyzes the accounts using deep
+
+30
+00:00:34,230 --> 00:00:34,240
+quickly analyzes the accounts using deep
+ 
+
+31
+00:00:34,240 --> 00:00:36,630
+quickly analyzes the accounts using deep
+finance domain skills.
+
+32
+00:00:36,630 --> 00:00:36,640
+finance domain skills.
+ 
+
+33
+00:00:36,640 --> 00:00:39,310
+finance domain skills.
+Zava's accountant, Katri, reviews the
+
+34
+00:00:39,310 --> 00:00:39,320
+Zava's accountant, Katri, reviews the
+ 
+
+35
+00:00:39,320 --> 00:00:41,830
+Zava's accountant, Katri, reviews the
+agent's suggested mappings, adds a few
+
+36
+00:00:41,830 --> 00:00:41,840
+agent's suggested mappings, adds a few
+ 
+
+37
+00:00:41,840 --> 00:00:44,830
+agent's suggested mappings, adds a few
+rules, and starts the process. The agent
+
+38
+00:00:44,830 --> 00:00:44,840
+rules, and starts the process. The agent
+ 
+
+39
+00:00:44,840 --> 00:00:47,270
+rules, and starts the process. The agent
+immediately compares transactions, finds
+
+40
+00:00:47,270 --> 00:00:47,280
+immediately compares transactions, finds
+ 
+
+41
+00:00:47,280 --> 00:00:50,230
+immediately compares transactions, finds
+matches, and flags discrepancies.
+
+42
+00:00:50,230 --> 00:00:50,240
+matches, and flags discrepancies.
+ 
+
+43
+00:00:50,240 --> 00:00:52,270
+matches, and flags discrepancies.
+In under a minute, Finance Agent
+
+44
+00:00:52,270 --> 00:00:52,280
+In under a minute, Finance Agent
+ 
+
+45
+00:00:52,280 --> 00:00:54,830
+In under a minute, Finance Agent
+produces a reconciliation report that is
+
+46
+00:00:54,830 --> 00:00:54,840
+produces a reconciliation report that is
+ 
+
+47
+00:00:54,840 --> 00:00:57,030
+produces a reconciliation report that is
+accurate and delivered faster than
+
+48
+00:00:57,030 --> 00:00:57,040
+accurate and delivered faster than
+ 
+
+49
+00:00:57,040 --> 00:00:59,630
+accurate and delivered faster than
+manual work. It groups transactions into
+
+50
+00:00:59,630 --> 00:00:59,640
+manual work. It groups transactions into
+ 
+
+51
+00:00:59,640 --> 00:01:02,270
+manual work. It groups transactions into
+unmatched, potential matches, and full
+
+52
+00:01:02,270 --> 00:01:02,280
+unmatched, potential matches, and full
+ 
+
+53
+00:01:02,280 --> 00:01:04,549
+unmatched, potential matches, and full
+matches across both sets of account
+
+54
+00:01:04,549 --> 00:01:04,559
+matches across both sets of account
+ 
+
+55
+00:01:04,559 --> 00:01:05,950
+matches across both sets of account
+detail.
+
+56
+00:01:05,950 --> 00:01:05,960
+detail.
+ 
+
+57
+00:01:05,960 --> 00:01:08,230
+detail.
+Once validated, the setup becomes a
+
+58
+00:01:08,230 --> 00:01:08,240
+Once validated, the setup becomes a
+ 
+
+59
+00:01:08,240 --> 00:01:09,710
+Once validated, the setup becomes a
+reusable template for other
+
+60
+00:01:09,710 --> 00:01:09,720
+reusable template for other
+ 
+
+61
+00:01:09,720 --> 00:01:12,030
+reusable template for other
+reconciliation use cases, including
+
+62
+00:01:12,030 --> 00:01:12,040
+reconciliation use cases, including
+ 
+
+63
+00:01:12,040 --> 00:01:15,430
+reconciliation use cases, including
+intercompany, bank, vendor, and more.
+
+64
+00:01:15,430 --> 00:01:15,440
+intercompany, bank, vendor, and more.
+ 
+
+65
+00:01:15,440 --> 00:01:17,750
+intercompany, bank, vendor, and more.
+Teams can even run Finance Agent
+
+66
+00:01:17,750 --> 00:01:17,760
+Teams can even run Finance Agent
+ 
+
+67
+00:01:17,760 --> 00:01:20,070
+Teams can even run Finance Agent
+autonomously during close.
+
+68
+00:01:20,070 --> 00:01:20,080
+autonomously during close.
+ 
+
+69
+00:01:20,080 --> 00:01:22,190
+autonomously during close.
+Finance Agent works in the background
+
+70
+00:01:22,190 --> 00:01:22,200
+Finance Agent works in the background
+ 
+
+71
+00:01:22,200 --> 00:01:24,590
+Finance Agent works in the background
+and only brings people in when needed.
+
+72
+00:01:24,590 --> 00:01:24,600
+and only brings people in when needed.
+ 
+
+73
+00:01:24,600 --> 00:01:26,590
+and only brings people in when needed.
+Katri gets an email when the latest
+
+74
+00:01:26,590 --> 00:01:26,600
+Katri gets an email when the latest
+ 
+
+75
+00:01:26,600 --> 00:01:29,350
+Katri gets an email when the latest
+reconciliation is ready to review.
+
+76
+00:01:29,350 --> 00:01:29,360
+reconciliation is ready to review.
+ 
+
+77
+00:01:29,360 --> 00:01:32,070
+reconciliation is ready to review.
+Microsoft Purview detects sensitive data
+
+78
+00:01:32,070 --> 00:01:32,080
+Microsoft Purview detects sensitive data
+ 
+
+79
+00:01:32,080 --> 00:01:34,190
+Microsoft Purview detects sensitive data
+in the report and automatically applies
+
+80
+00:01:34,190 --> 00:01:34,200
+in the report and automatically applies
+ 
+
+81
+00:01:34,200 --> 00:01:36,230
+in the report and automatically applies
+the right sensitivity label, keeping
+
+82
+00:01:36,230 --> 00:01:36,240
+the right sensitivity label, keeping
+ 
+
+83
+00:01:36,240 --> 00:01:38,830
+the right sensitivity label, keeping
+access limited to approved audiences.
+
+84
+00:01:38,830 --> 00:01:38,840
+access limited to approved audiences.
+ 
+
+85
+00:01:38,840 --> 00:01:41,070
+access limited to approved audiences.
+The report also shows the agent has
+
+86
+00:01:41,070 --> 00:01:41,080
+The report also shows the agent has
+ 
+
+87
+00:01:41,080 --> 00:01:42,750
+The report also shows the agent has
+already reconciled hundreds of
+
+88
+00:01:42,750 --> 00:01:42,760
+already reconciled hundreds of
+ 
+
+89
+00:01:42,760 --> 00:01:44,350
+already reconciled hundreds of
+transactions.
+
+90
+00:01:44,350 --> 00:01:44,360
+transactions.
+ 
+
+91
+00:01:44,360 --> 00:01:45,870
+transactions.
+That leaves only a small number of
+
+92
+00:01:45,870 --> 00:01:45,880
+That leaves only a small number of
+ 
+
+93
+00:01:45,880 --> 00:01:48,110
+That leaves only a small number of
+exceptions for Katri to resolve, such as
+
+94
+00:01:48,110 --> 00:01:48,120
+exceptions for Katri to resolve, such as
+ 
+
+95
+00:01:48,120 --> 00:01:50,710
+exceptions for Katri to resolve, such as
+transactions showing in one account but
+
+96
+00:01:50,710 --> 00:01:50,720
+transactions showing in one account but
+ 
+
+97
+00:01:50,720 --> 00:01:52,270
+transactions showing in one account but
+missing in the other.
+
+98
+00:01:52,270 --> 00:01:52,280
+missing in the other.
+ 
+
+99
+00:01:52,280 --> 00:01:55,310
+missing in the other.
+Using Finance Agent in Microsoft 365
+
+100
+00:01:55,310 --> 00:01:55,320
+Using Finance Agent in Microsoft 365
+ 
+
+101
+00:01:55,320 --> 00:01:58,230
+Using Finance Agent in Microsoft 365
+Copilot, Zava's finance can use AI to
+
+102
+00:01:58,230 --> 00:01:58,240
+Copilot, Zava's finance can use AI to
+ 
+
+103
+00:01:58,240 --> 00:02:00,430
+Copilot, Zava's finance can use AI to
+close faster, scale, and deliver
+
+104
+00:02:00,430 --> 00:02:00,440
+close faster, scale, and deliver
+ 
+
+105
+00:02:00,440 --> 00:02:03,160
+close faster, scale, and deliver
+insights.
+

@@ -1,0 +1,1345 @@
+1
+00:00:00,080 --> 00:00:01,550
+ 
+in this video I'm going to explain to
+
+2
+00:00:01,550 --> 00:00:01,560
+in this video I'm going to explain to
+ 
+
+3
+00:00:01,560 --> 00:00:03,909
+in this video I'm going to explain to
+you what debits and credits aren't
+
+4
+00:00:03,909 --> 00:00:03,919
+you what debits and credits aren't
+ 
+
+5
+00:00:03,919 --> 00:00:06,869
+you what debits and credits aren't
+Define them and show you why this is
+
+6
+00:00:06,869 --> 00:00:06,879
+Define them and show you why this is
+ 
+
+7
+00:00:06,879 --> 00:00:11,910
+Define them and show you why this is
+going to help you
+
+8
+00:00:11,910 --> 00:00:11,920
+
+ 
+
+9
+00:00:11,920 --> 00:00:14,629
+ 
+out hey guys my name is James and
+
+10
+00:00:14,629 --> 00:00:14,639
+out hey guys my name is James and
+ 
+
+11
+00:00:14,639 --> 00:00:16,310
+out hey guys my name is James and
+welcome back to another episode of
+
+12
+00:00:16,310 --> 00:00:16,320
+welcome back to another episode of
+ 
+
+13
+00:00:16,320 --> 00:00:18,550
+welcome back to another episode of
+accounting stuff this video is the
+
+14
+00:00:18,550 --> 00:00:18,560
+accounting stuff this video is the
+ 
+
+15
+00:00:18,560 --> 00:00:20,509
+accounting stuff this video is the
+second in a series that I'm creating on
+
+16
+00:00:20,509 --> 00:00:20,519
+second in a series that I'm creating on
+ 
+
+17
+00:00:20,519 --> 00:00:22,670
+second in a series that I'm creating on
+accounting Basics if you missed the
+
+18
+00:00:22,670 --> 00:00:22,680
+accounting Basics if you missed the
+ 
+
+19
+00:00:22,680 --> 00:00:24,269
+accounting Basics if you missed the
+first check out the link that I'm
+
+20
+00:00:24,269 --> 00:00:24,279
+first check out the link that I'm
+ 
+
+21
+00:00:24,279 --> 00:00:26,509
+first check out the link that I'm
+putting in the description below this
+
+22
+00:00:26,509 --> 00:00:26,519
+putting in the description below this
+ 
+
+23
+00:00:26,519 --> 00:00:28,029
+putting in the description below this
+video is going to be all about the
+
+24
+00:00:28,029 --> 00:00:28,039
+video is going to be all about the
+ 
+
+25
+00:00:28,039 --> 00:00:29,950
+video is going to be all about the
+differences between debits and credit
+
+26
+00:00:29,950 --> 00:00:29,960
+differences between debits and credit
+ 
+
+27
+00:00:29,960 --> 00:00:31,790
+differences between debits and credit
+credits make sure you stick around to
+
+28
+00:00:31,790 --> 00:00:31,800
+credits make sure you stick around to
+ 
+
+29
+00:00:31,800 --> 00:00:33,590
+credits make sure you stick around to
+the end because I've got a tip that I
+
+30
+00:00:33,590 --> 00:00:33,600
+the end because I've got a tip that I
+ 
+
+31
+00:00:33,600 --> 00:00:36,350
+the end because I've got a tip that I
+think is going to help you loads oh
+
+32
+00:00:36,350 --> 00:00:36,360
+think is going to help you loads oh
+ 
+
+33
+00:00:36,360 --> 00:00:38,950
+think is going to help you loads oh
+exciting stuff are you ready let's do
+
+34
+00:00:38,950 --> 00:00:38,960
+exciting stuff are you ready let's do
+ 
+
+35
+00:00:38,960 --> 00:00:41,670
+exciting stuff are you ready let's do
+this to properly understand debits and
+
+36
+00:00:41,670 --> 00:00:41,680
+this to properly understand debits and
+ 
+
+37
+00:00:41,680 --> 00:00:43,830
+this to properly understand debits and
+credits I think it's important to make a
+
+38
+00:00:43,830 --> 00:00:43,840
+credits I think it's important to make a
+ 
+
+39
+00:00:43,840 --> 00:00:45,670
+credits I think it's important to make a
+couple of points clear so we can remove
+
+40
+00:00:45,670 --> 00:00:45,680
+couple of points clear so we can remove
+ 
+
+41
+00:00:45,680 --> 00:00:46,950
+couple of points clear so we can remove
+any
+
+42
+00:00:46,950 --> 00:00:46,960
+any
+ 
+
+43
+00:00:46,960 --> 00:00:49,069
+any
+misconceptions debits and credits are
+
+44
+00:00:49,069 --> 00:00:49,079
+misconceptions debits and credits are
+ 
+
+45
+00:00:49,079 --> 00:00:52,189
+misconceptions debits and credits are
+neither good nor bad debits and credits
+
+46
+00:00:52,189 --> 00:00:52,199
+neither good nor bad debits and credits
+ 
+
+47
+00:00:52,199 --> 00:00:54,389
+neither good nor bad debits and credits
+are not the same as adding or
+
+48
+00:00:54,389 --> 00:00:54,399
+are not the same as adding or
+ 
+
+49
+00:00:54,399 --> 00:00:57,069
+are not the same as adding or
+subtracting debits and credits are words
+
+50
+00:00:57,069 --> 00:00:57,079
+subtracting debits and credits are words
+ 
+
+51
+00:00:57,079 --> 00:00:59,069
+subtracting debits and credits are words
+used to reflect the Duality or
+
+52
+00:00:59,069 --> 00:00:59,079
+used to reflect the Duality or
+ 
+
+53
+00:00:59,079 --> 00:01:02,270
+used to reflect the Duality or
+double-sided nature of all Financial
+
+54
+00:01:02,270 --> 00:01:02,280
+double-sided nature of all Financial
+ 
+
+55
+00:01:02,280 --> 00:01:04,509
+double-sided nature of all Financial
+transactions if you need an analogy to
+
+56
+00:01:04,509 --> 00:01:04,519
+transactions if you need an analogy to
+ 
+
+57
+00:01:04,519 --> 00:01:06,469
+transactions if you need an analogy to
+help you visualize this then you can
+
+58
+00:01:06,469 --> 00:01:06,479
+help you visualize this then you can
+ 
+
+59
+00:01:06,479 --> 00:01:08,950
+help you visualize this then you can
+think of debits and credits as heads and
+
+60
+00:01:08,950 --> 00:01:08,960
+think of debits and credits as heads and
+ 
+
+61
+00:01:08,960 --> 00:01:11,670
+think of debits and credits as heads and
+tails on a coin since there are equal
+
+62
+00:01:11,670 --> 00:01:11,680
+tails on a coin since there are equal
+ 
+
+63
+00:01:11,680 --> 00:01:14,469
+tails on a coin since there are equal
+and opposite sides to every transaction
+
+64
+00:01:14,469 --> 00:01:14,479
+and opposite sides to every transaction
+ 
+
+65
+00:01:14,479 --> 00:01:16,390
+and opposite sides to every transaction
+in the world of Finance money doesn't
+
+66
+00:01:16,390 --> 00:01:16,400
+in the world of Finance money doesn't
+ 
+
+67
+00:01:16,400 --> 00:01:19,030
+in the world of Finance money doesn't
+magically appear or disappear for money
+
+68
+00:01:19,030 --> 00:01:19,040
+magically appear or disappear for money
+ 
+
+69
+00:01:19,040 --> 00:01:20,830
+magically appear or disappear for money
+to go to One account it has to come out
+
+70
+00:01:20,830 --> 00:01:20,840
+to go to One account it has to come out
+ 
+
+71
+00:01:20,840 --> 00:01:23,429
+to go to One account it has to come out
+from another accountants consider every
+
+72
+00:01:23,429 --> 00:01:23,439
+from another accountants consider every
+ 
+
+73
+00:01:23,439 --> 00:01:25,190
+from another accountants consider every
+transaction to involve a flow of
+
+74
+00:01:25,190 --> 00:01:25,200
+transaction to involve a flow of
+ 
+
+75
+00:01:25,200 --> 00:01:28,550
+transaction to involve a flow of
+economic benefit from a source to a
+
+76
+00:01:28,550 --> 00:01:28,560
+economic benefit from a source to a
+ 
+
+77
+00:01:28,560 --> 00:01:32,149
+economic benefit from a source to a
+destination uh what is economic benefit
+
+78
+00:01:32,149 --> 00:01:32,159
+destination uh what is economic benefit
+ 
+
+79
+00:01:32,159 --> 00:01:34,789
+destination uh what is economic benefit
+economic benefit is the potential for an
+
+80
+00:01:34,789 --> 00:01:34,799
+economic benefit is the potential for an
+ 
+
+81
+00:01:34,799 --> 00:01:37,789
+economic benefit is the potential for an
+asset to contribute either directly or
+
+82
+00:01:37,789 --> 00:01:37,799
+asset to contribute either directly or
+ 
+
+83
+00:01:37,799 --> 00:01:40,510
+asset to contribute either directly or
+indirectly to the flow of an entity's
+
+84
+00:01:40,510 --> 00:01:40,520
+indirectly to the flow of an entity's
+ 
+
+85
+00:01:40,520 --> 00:01:42,510
+indirectly to the flow of an entity's
+cash I was saying that accountants
+
+86
+00:01:42,510 --> 00:01:42,520
+cash I was saying that accountants
+ 
+
+87
+00:01:42,520 --> 00:01:44,550
+cash I was saying that accountants
+consider every transaction to involve a
+
+88
+00:01:44,550 --> 00:01:44,560
+consider every transaction to involve a
+ 
+
+89
+00:01:44,560 --> 00:01:46,709
+consider every transaction to involve a
+flow of economic benefit from a source
+
+90
+00:01:46,709 --> 00:01:46,719
+flow of economic benefit from a source
+ 
+
+91
+00:01:46,719 --> 00:01:49,789
+flow of economic benefit from a source
+to a destination well credits represent
+
+92
+00:01:49,789 --> 00:01:49,799
+to a destination well credits represent
+ 
+
+93
+00:01:49,799 --> 00:01:51,709
+to a destination well credits represent
+the source and debits represent the
+
+94
+00:01:51,709 --> 00:01:51,719
+the source and debits represent the
+ 
+
+95
+00:01:51,719 --> 00:01:54,069
+the source and debits represent the
+destination destinations that economic
+
+96
+00:01:54,069 --> 00:01:54,079
+destination destinations that economic
+ 
+
+97
+00:01:54,079 --> 00:01:56,670
+destination destinations that economic
+benefit can flow to include assets like
+
+98
+00:01:56,670 --> 00:01:56,680
+benefit can flow to include assets like
+ 
+
+99
+00:01:56,680 --> 00:01:58,830
+benefit can flow to include assets like
+cash buildings and amounts owed to you
+
+100
+00:01:58,830 --> 00:01:58,840
+cash buildings and amounts owed to you
+ 
+
+101
+00:01:58,840 --> 00:02:01,310
+cash buildings and amounts owed to you
+by others but also expenses where a
+
+102
+00:02:01,310 --> 00:02:01,320
+by others but also expenses where a
+ 
+
+103
+00:02:01,320 --> 00:02:03,709
+by others but also expenses where a
+business pays a third party for a good
+
+104
+00:02:03,709 --> 00:02:03,719
+business pays a third party for a good
+ 
+
+105
+00:02:03,719 --> 00:02:05,870
+business pays a third party for a good
+or service they have provided and
+
+106
+00:02:05,870 --> 00:02:05,880
+or service they have provided and
+ 
+
+107
+00:02:05,880 --> 00:02:07,709
+or service they have provided and
+dividends where a business distributes
+
+108
+00:02:07,709 --> 00:02:07,719
+dividends where a business distributes
+ 
+
+109
+00:02:07,719 --> 00:02:10,270
+dividends where a business distributes
+some of its cash to its owners on the
+
+110
+00:02:10,270 --> 00:02:10,280
+some of its cash to its owners on the
+ 
+
+111
+00:02:10,280 --> 00:02:12,790
+some of its cash to its owners on the
+other hand sources that economic benefit
+
+112
+00:02:12,790 --> 00:02:12,800
+other hand sources that economic benefit
+ 
+
+113
+00:02:12,800 --> 00:02:16,229
+other hand sources that economic benefit
+can flow from include owner Equity where
+
+114
+00:02:16,229 --> 00:02:16,239
+can flow from include owner Equity where
+ 
+
+115
+00:02:16,239 --> 00:02:18,350
+can flow from include owner Equity where
+business's owners give their cash to the
+
+116
+00:02:18,350 --> 00:02:18,360
+business's owners give their cash to the
+ 
+
+117
+00:02:18,360 --> 00:02:20,830
+business's owners give their cash to the
+business liabilities such as amounts
+
+118
+00:02:20,830 --> 00:02:20,840
+business liabilities such as amounts
+ 
+
+119
+00:02:20,840 --> 00:02:23,270
+business liabilities such as amounts
+owed to a bank in exchange for a loan or
+
+120
+00:02:23,270 --> 00:02:23,280
+owed to a bank in exchange for a loan or
+ 
+
+121
+00:02:23,280 --> 00:02:25,229
+owed to a bank in exchange for a loan or
+to suppliers for providing a good or
+
+122
+00:02:25,229 --> 00:02:25,239
+to suppliers for providing a good or
+ 
+
+123
+00:02:25,239 --> 00:02:27,910
+to suppliers for providing a good or
+service and revenue so let's bring back
+
+124
+00:02:27,910 --> 00:02:27,920
+service and revenue so let's bring back
+ 
+
+125
+00:02:27,920 --> 00:02:29,430
+service and revenue so let's bring back
+up that accounting equation that we
+
+126
+00:02:29,430 --> 00:02:29,440
+up that accounting equation that we
+ 
+
+127
+00:02:29,440 --> 00:02:31,350
+up that accounting equation that we
+discussed in the previous video and I'll
+
+128
+00:02:31,350 --> 00:02:31,360
+discussed in the previous video and I'll
+ 
+
+129
+00:02:31,360 --> 00:02:33,589
+discussed in the previous video and I'll
+prove this to you assets equal
+
+130
+00:02:33,589 --> 00:02:33,599
+prove this to you assets equal
+ 
+
+131
+00:02:33,599 --> 00:02:36,229
+prove this to you assets equal
+liabilities plus Equity now we know that
+
+132
+00:02:36,229 --> 00:02:36,239
+liabilities plus Equity now we know that
+ 
+
+133
+00:02:36,239 --> 00:02:38,350
+liabilities plus Equity now we know that
+assets are represented by debits and
+
+134
+00:02:38,350 --> 00:02:38,360
+assets are represented by debits and
+ 
+
+135
+00:02:38,360 --> 00:02:41,670
+assets are represented by debits and
+liabilities by credits however Equity is
+
+136
+00:02:41,670 --> 00:02:41,680
+liabilities by credits however Equity is
+ 
+
+137
+00:02:41,680 --> 00:02:43,589
+liabilities by credits however Equity is
+a tricky one to understand it properly
+
+138
+00:02:43,589 --> 00:02:43,599
+a tricky one to understand it properly
+ 
+
+139
+00:02:43,599 --> 00:02:45,550
+a tricky one to understand it properly
+we have to expand it into the components
+
+140
+00:02:45,550 --> 00:02:45,560
+we have to expand it into the components
+ 
+
+141
+00:02:45,560 --> 00:02:49,149
+we have to expand it into the components
+that make it up now full disclosure here
+
+142
+00:02:49,149 --> 00:02:49,159
+that make it up now full disclosure here
+ 
+
+143
+00:02:49,159 --> 00:02:51,229
+that make it up now full disclosure here
+we're about to do some maths don't be
+
+144
+00:02:51,229 --> 00:02:51,239
+we're about to do some maths don't be
+ 
+
+145
+00:02:51,239 --> 00:02:52,630
+we're about to do some maths don't be
+afraid we're just going to do some
+
+146
+00:02:52,630 --> 00:02:52,640
+afraid we're just going to do some
+ 
+
+147
+00:02:52,640 --> 00:02:54,750
+afraid we're just going to do some
+simple rearrangement here if Mass isn't
+
+148
+00:02:54,750 --> 00:02:54,760
+simple rearrangement here if Mass isn't
+ 
+
+149
+00:02:54,760 --> 00:02:56,350
+simple rearrangement here if Mass isn't
+your thing maybe watch this next section
+
+150
+00:02:56,350 --> 00:02:56,360
+your thing maybe watch this next section
+ 
+
+151
+00:02:56,360 --> 00:02:57,509
+your thing maybe watch this next section
+through a couple of times so you can
+
+152
+00:02:57,509 --> 00:02:57,519
+through a couple of times so you can
+ 
+
+153
+00:02:57,519 --> 00:03:00,630
+through a couple of times so you can
+wrap your head around it you'll be okay
+
+154
+00:03:00,630 --> 00:03:00,640
+wrap your head around it you'll be okay
+ 
+
+155
+00:03:00,640 --> 00:03:03,789
+wrap your head around it you'll be okay
+Equity equals owner's equity paid in
+
+156
+00:03:03,789 --> 00:03:03,799
+Equity equals owner's equity paid in
+ 
+
+157
+00:03:03,799 --> 00:03:06,949
+Equity equals owner's equity paid in
+less dividends paid out plus retained
+
+158
+00:03:06,949 --> 00:03:06,959
+less dividends paid out plus retained
+ 
+
+159
+00:03:06,959 --> 00:03:09,270
+less dividends paid out plus retained
+earnings I said in the previous video
+
+160
+00:03:09,270 --> 00:03:09,280
+earnings I said in the previous video
+ 
+
+161
+00:03:09,280 --> 00:03:11,110
+earnings I said in the previous video
+that we can think of retained earnings
+
+162
+00:03:11,110 --> 00:03:11,120
+that we can think of retained earnings
+ 
+
+163
+00:03:11,120 --> 00:03:14,550
+that we can think of retained earnings
+as profit held for future use well
+
+164
+00:03:14,550 --> 00:03:14,560
+as profit held for future use well
+ 
+
+165
+00:03:14,560 --> 00:03:16,830
+as profit held for future use well
+profit is made up of Revenue less
+
+166
+00:03:16,830 --> 00:03:16,840
+profit is made up of Revenue less
+ 
+
+167
+00:03:16,840 --> 00:03:19,110
+profit is made up of Revenue less
+expenses so let's replace retained
+
+168
+00:03:19,110 --> 00:03:19,120
+expenses so let's replace retained
+ 
+
+169
+00:03:19,120 --> 00:03:20,990
+expenses so let's replace retained
+earnings in our accounting equation with
+
+170
+00:03:20,990 --> 00:03:21,000
+earnings in our accounting equation with
+ 
+
+171
+00:03:21,000 --> 00:03:24,550
+earnings in our accounting equation with
+Revenue less expenses we have Equity
+
+172
+00:03:24,550 --> 00:03:24,560
+Revenue less expenses we have Equity
+ 
+
+173
+00:03:24,560 --> 00:03:27,630
+Revenue less expenses we have Equity
+equals owner Equity paid in less
+
+174
+00:03:27,630 --> 00:03:27,640
+equals owner Equity paid in less
+ 
+
+175
+00:03:27,640 --> 00:03:31,670
+equals owner Equity paid in less
+dividends plus Revenue less expenses and
+
+176
+00:03:31,670 --> 00:03:31,680
+dividends plus Revenue less expenses and
+ 
+
+177
+00:03:31,680 --> 00:03:33,710
+dividends plus Revenue less expenses and
+now let's take this definition of equity
+
+178
+00:03:33,710 --> 00:03:33,720
+now let's take this definition of equity
+ 
+
+179
+00:03:33,720 --> 00:03:35,630
+now let's take this definition of equity
+and break it out in our accounting
+
+180
+00:03:35,630 --> 00:03:35,640
+and break it out in our accounting
+ 
+
+181
+00:03:35,640 --> 00:03:39,110
+and break it out in our accounting
+equation assets equal liabilities plus
+
+182
+00:03:39,110 --> 00:03:39,120
+equation assets equal liabilities plus
+ 
+
+183
+00:03:39,120 --> 00:03:42,710
+equation assets equal liabilities plus
+owner Equity paid in less dividends plus
+
+184
+00:03:42,710 --> 00:03:42,720
+owner Equity paid in less dividends plus
+ 
+
+185
+00:03:42,720 --> 00:03:44,589
+owner Equity paid in less dividends plus
+Revenue less
+
+186
+00:03:44,589 --> 00:03:44,599
+Revenue less
+ 
+
+187
+00:03:44,599 --> 00:03:46,869
+Revenue less
+expenses and finally let's do a little
+
+188
+00:03:46,869 --> 00:03:46,879
+expenses and finally let's do a little
+ 
+
+189
+00:03:46,879 --> 00:03:49,990
+expenses and finally let's do a little
+rearrangement so we have dividends plus
+
+190
+00:03:49,990 --> 00:03:50,000
+rearrangement so we have dividends plus
+ 
+
+191
+00:03:50,000 --> 00:03:53,750
+rearrangement so we have dividends plus
+expenses plus assets equal liabilities
+
+192
+00:03:53,750 --> 00:03:53,760
+expenses plus assets equal liabilities
+ 
+
+193
+00:03:53,760 --> 00:03:56,630
+expenses plus assets equal liabilities
+plus owner's equity paid in plus Revenue
+
+194
+00:03:56,630 --> 00:03:56,640
+plus owner's equity paid in plus Revenue
+ 
+
+195
+00:03:56,640 --> 00:03:59,110
+plus owner's equity paid in plus Revenue
+the left hand side represents debits
+
+196
+00:03:59,110 --> 00:03:59,120
+the left hand side represents debits
+ 
+
+197
+00:03:59,120 --> 00:04:00,949
+the left hand side represents debits
+these incre inrease when debited and
+
+198
+00:04:00,949 --> 00:04:00,959
+these incre inrease when debited and
+ 
+
+199
+00:04:00,959 --> 00:04:03,550
+these incre inrease when debited and
+decrease when credited the right hand
+
+200
+00:04:03,550 --> 00:04:03,560
+decrease when credited the right hand
+ 
+
+201
+00:04:03,560 --> 00:04:06,309
+decrease when credited the right hand
+side is the opposite these are credits
+
+202
+00:04:06,309 --> 00:04:06,319
+side is the opposite these are credits
+ 
+
+203
+00:04:06,319 --> 00:04:08,149
+side is the opposite these are credits
+these increase when credited and
+
+204
+00:04:08,149 --> 00:04:08,159
+these increase when credited and
+ 
+
+205
+00:04:08,159 --> 00:04:10,949
+these increase when credited and
+decrease when debited now I mentioned at
+
+206
+00:04:10,949 --> 00:04:10,959
+decrease when debited now I mentioned at
+ 
+
+207
+00:04:10,959 --> 00:04:12,550
+decrease when debited now I mentioned at
+the start of the video that I have a tip
+
+208
+00:04:12,550 --> 00:04:12,560
+the start of the video that I have a tip
+ 
+
+209
+00:04:12,560 --> 00:04:15,429
+the start of the video that I have a tip
+for you to remember all this this is
+
+210
+00:04:15,429 --> 00:04:15,439
+for you to remember all this this is
+ 
+
+211
+00:04:15,439 --> 00:04:19,509
+for you to remember all this this is
+going to help you out well here it is
+
+212
+00:04:19,509 --> 00:04:19,519
+going to help you out well here it is
+ 
+
+213
+00:04:19,519 --> 00:04:25,150
+going to help you out well here it is
+dealer d e a l e r dealer if you are
+
+214
+00:04:25,150 --> 00:04:25,160
+dealer d e a l e r dealer if you are
+ 
+
+215
+00:04:25,160 --> 00:04:26,590
+dealer d e a l e r dealer if you are
+ever in doubt which side of the
+
+216
+00:04:26,590 --> 00:04:26,600
+ever in doubt which side of the
+ 
+
+217
+00:04:26,600 --> 00:04:28,510
+ever in doubt which side of the
+accounting equation these terms sit on
+
+218
+00:04:28,510 --> 00:04:28,520
+accounting equation these terms sit on
+ 
+
+219
+00:04:28,520 --> 00:04:30,270
+accounting equation these terms sit on
+then you only have to remember this one
+
+220
+00:04:30,270 --> 00:04:30,280
+then you only have to remember this one
+ 
+
+221
+00:04:30,280 --> 00:04:32,510
+then you only have to remember this one
+word
+
+222
+00:04:32,510 --> 00:04:32,520
+word
+ 
+
+223
+00:04:32,520 --> 00:04:34,790
+word
+dealer right I think we covered a lot
+
+224
+00:04:34,790 --> 00:04:34,800
+dealer right I think we covered a lot
+ 
+
+225
+00:04:34,800 --> 00:04:36,430
+dealer right I think we covered a lot
+there so let's recap some of those main
+
+226
+00:04:36,430 --> 00:04:36,440
+there so let's recap some of those main
+ 
+
+227
+00:04:36,440 --> 00:04:38,710
+there so let's recap some of those main
+points debits and credits are words used
+
+228
+00:04:38,710 --> 00:04:38,720
+points debits and credits are words used
+ 
+
+229
+00:04:38,720 --> 00:04:40,909
+points debits and credits are words used
+to reflect the Duality or double-sided
+
+230
+00:04:40,909 --> 00:04:40,919
+to reflect the Duality or double-sided
+ 
+
+231
+00:04:40,919 --> 00:04:43,469
+to reflect the Duality or double-sided
+nature of all Financial transactions
+
+232
+00:04:43,469 --> 00:04:43,479
+nature of all Financial transactions
+ 
+
+233
+00:04:43,479 --> 00:04:45,469
+nature of all Financial transactions
+debits represent the flow of economic
+
+234
+00:04:45,469 --> 00:04:45,479
+debits represent the flow of economic
+ 
+
+235
+00:04:45,479 --> 00:04:48,110
+debits represent the flow of economic
+benefit to the destination credits
+
+236
+00:04:48,110 --> 00:04:48,120
+benefit to the destination credits
+ 
+
+237
+00:04:48,120 --> 00:04:50,150
+benefit to the destination credits
+represent the flow of economic benefit
+
+238
+00:04:50,150 --> 00:04:50,160
+represent the flow of economic benefit
+ 
+
+239
+00:04:50,160 --> 00:04:53,029
+represent the flow of economic benefit
+from The Source debits include dividends
+
+240
+00:04:53,029 --> 00:04:53,039
+from The Source debits include dividends
+ 
+
+241
+00:04:53,039 --> 00:04:55,790
+from The Source debits include dividends
+expenses and assets credits include
+
+242
+00:04:55,790 --> 00:04:55,800
+expenses and assets credits include
+ 
+
+243
+00:04:55,800 --> 00:04:58,710
+expenses and assets credits include
+liabilities owner's equity paid in and
+
+244
+00:04:58,710 --> 00:04:58,720
+liabilities owner's equity paid in and
+ 
+
+245
+00:04:58,720 --> 00:05:00,590
+liabilities owner's equity paid in and
+revenue this is reflected through the
+
+246
+00:05:00,590 --> 00:05:00,600
+revenue this is reflected through the
+ 
+
+247
+00:05:00,600 --> 00:05:02,029
+revenue this is reflected through the
+accounting equation which can be
+
+248
+00:05:02,029 --> 00:05:02,039
+accounting equation which can be
+ 
+
+249
+00:05:02,039 --> 00:05:04,710
+accounting equation which can be
+expanded and rearranged to show as
+
+250
+00:05:04,710 --> 00:05:04,720
+expanded and rearranged to show as
+ 
+
+251
+00:05:04,720 --> 00:05:07,870
+expanded and rearranged to show as
+dividends plus expenses plus assets are
+
+252
+00:05:07,870 --> 00:05:07,880
+dividends plus expenses plus assets are
+ 
+
+253
+00:05:07,880 --> 00:05:10,430
+dividends plus expenses plus assets are
+equal to liabilities plus owner's equity
+
+254
+00:05:10,430 --> 00:05:10,440
+equal to liabilities plus owner's equity
+ 
+
+255
+00:05:10,440 --> 00:05:12,950
+equal to liabilities plus owner's equity
+paid in plus Revenue an easy way to
+
+256
+00:05:12,950 --> 00:05:12,960
+paid in plus Revenue an easy way to
+ 
+
+257
+00:05:12,960 --> 00:05:15,150
+paid in plus Revenue an easy way to
+remember this is dealer thank you for
+
+258
+00:05:15,150 --> 00:05:15,160
+remember this is dealer thank you for
+ 
+
+259
+00:05:15,160 --> 00:05:16,590
+remember this is dealer thank you for
+watching today's video if you found it
+
+260
+00:05:16,590 --> 00:05:16,600
+watching today's video if you found it
+ 
+
+261
+00:05:16,600 --> 00:05:18,270
+watching today's video if you found it
+useful give it a like if you're
+
+262
+00:05:18,270 --> 00:05:18,280
+useful give it a like if you're
+ 
+
+263
+00:05:18,280 --> 00:05:19,749
+useful give it a like if you're
+interested in watching more don't forget
+
+264
+00:05:19,749 --> 00:05:19,759
+interested in watching more don't forget
+ 
+
+265
+00:05:19,759 --> 00:05:21,710
+interested in watching more don't forget
+to hit that subscribe button that's all
+
+266
+00:05:21,710 --> 00:05:21,720
+to hit that subscribe button that's all
+ 
+
+267
+00:05:21,720 --> 00:05:31,480
+to hit that subscribe button that's all
+for today see you next time
+
+268
+00:05:31,480 --> 00:05:31,490
+
+ 
+
+269
+00:05:31,490 --> 00:05:34,610
+
+[Applause]
+

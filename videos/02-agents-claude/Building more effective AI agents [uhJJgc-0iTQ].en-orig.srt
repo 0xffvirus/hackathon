@@ -1,0 +1,2232 @@
+1
+00:00:00,080 --> 00:00:03,520
+I think there's also a lot of
+
+2
+00:00:01,360 --> 00:00:05,359
+interesting things to explore of uh
+
+3
+00:00:03,520 --> 00:00:08,400
+multi- aent as a form of test time
+
+4
+00:00:05,359 --> 00:00:11,200
+compute uh basically letting claw many
+
+5
+00:00:08,400 --> 00:00:12,960
+clouds work on a problem uh can be you
+
+6
+00:00:11,200 --> 00:00:16,120
+know get you a better final answer than
+
+7
+00:00:12,960 --> 00:00:16,120
+just one.
+
+8
+00:00:18,320 --> 00:00:21,920
+Hey, I'm Alex. I lead cloud relations
+
+9
+00:00:20,080 --> 00:00:23,680
+here at Anthropic. Today we're going to
+
+10
+00:00:21,920 --> 00:00:25,680
+be talking about building more effective
+
+11
+00:00:23,680 --> 00:00:27,599
+agents and I'm joined by my colleague.
+
+12
+00:00:25,680 --> 00:00:29,439
+>> I'm Eric. I work on multi-agent research
+
+13
+00:00:27,599 --> 00:00:31,599
+here at Enthropic. Eric, to kick us off
+
+14
+00:00:29,439 --> 00:00:33,520
+here, can you just explain why Claude is
+
+15
+00:00:31,599 --> 00:00:36,000
+so good at agent tasks?
+
+16
+00:00:33,520 --> 00:00:38,480
+>> Yeah, sure. So, during our training, we
+
+17
+00:00:36,000 --> 00:00:40,480
+let Claude practice being an agent. We
+
+18
+00:00:38,480 --> 00:00:43,440
+give it open-ended problems for it to
+
+19
+00:00:40,480 --> 00:00:46,480
+work on where it can take many steps and
+
+20
+00:00:43,440 --> 00:00:48,719
+use tools, explore where it is and what
+
+21
+00:00:46,480 --> 00:00:50,879
+it's working on before giving a final
+
+22
+00:00:48,719 --> 00:00:52,719
+answer. And by getting lots of practice
+
+23
+00:00:50,879 --> 00:00:53,360
+in being an agent, Claude becomes really
+
+24
+00:00:52,719 --> 00:00:55,440
+good at this.
+
+25
+00:00:53,360 --> 00:00:58,079
+>> Okay, so it's these longrunning tasks in
+
+26
+00:00:55,440 --> 00:01:00,239
+a variety of domains basically. And
+
+27
+00:00:58,079 --> 00:01:02,239
+through the process of RL and other
+
+28
+00:01:00,239 --> 00:01:04,640
+training mechanisms, Claude is learning
+
+29
+00:01:02,239 --> 00:01:06,799
+an objective of how to do these things
+
+30
+00:01:04,640 --> 00:01:07,600
+with basically limited guidance or or
+
+31
+00:01:06,799 --> 00:01:09,680
+feedback.
+
+32
+00:01:07,600 --> 00:01:12,400
+>> Exactly. Yeah. We do lots of RL on
+
+33
+00:01:09,680 --> 00:01:13,920
+coding tasks on search task lots of
+
+34
+00:01:12,400 --> 00:01:15,200
+things for claude to practice being an
+
+35
+00:01:13,920 --> 00:01:16,640
+agent in different environments.
+
+36
+00:01:15,200 --> 00:01:18,560
+>> There's kind of this conception I think
+
+37
+00:01:16,640 --> 00:01:20,720
+of cloud models that they're really
+
+38
+00:01:18,560 --> 00:01:22,320
+really strong in code, but that doesn't
+
+39
+00:01:20,720 --> 00:01:23,920
+always maybe transfer into other domains
+
+40
+00:01:22,320 --> 00:01:25,520
+or that coding is its own separate
+
+41
+00:01:23,920 --> 00:01:28,000
+thing. What are your kind of views on
+
+42
+00:01:25,520 --> 00:01:30,320
+that generally? So coding has been the
+
+43
+00:01:28,000 --> 00:01:32,000
+first task that we've really focused on.
+
+44
+00:01:30,320 --> 00:01:34,079
+But once you have an amazing coding
+
+45
+00:01:32,000 --> 00:01:36,000
+agent, a coding agent can do any other
+
+46
+00:01:34,079 --> 00:01:38,479
+kind of work. Uh if you need to do
+
+47
+00:01:36,000 --> 00:01:42,000
+search, you can do web search, you know,
+
+48
+00:01:38,479 --> 00:01:45,280
+via APIs. Uh you can uh plan a weekend
+
+49
+00:01:42,000 --> 00:01:47,600
+by, you know, creating a schedule. So we
+
+50
+00:01:45,280 --> 00:01:49,520
+really see coding as a very fundamental
+
+51
+00:01:47,600 --> 00:01:51,439
+skill for an agent that's going to have
+
+52
+00:01:49,520 --> 00:01:53,439
+a lot of spillover effect to be able to
+
+53
+00:01:51,439 --> 00:01:55,280
+make Claude great at all sorts of things
+
+54
+00:01:53,439 --> 00:01:56,960
+and sort of like train on the hardest
+
+55
+00:01:55,280 --> 00:01:58,560
+thing first and then everything else
+
+56
+00:01:56,960 --> 00:02:01,119
+will become easy. One interesting thing
+
+57
+00:01:58,560 --> 00:02:04,399
+I I've seen here recently with a feature
+
+58
+00:02:01,119 --> 00:02:06,880
+that we released in in claude.aii on on
+
+59
+00:02:04,399 --> 00:02:09,280
+the web was the ability for Claude to
+
+60
+00:02:06,880 --> 00:02:11,280
+create actual files through writing
+
+61
+00:02:09,280 --> 00:02:13,520
+code. So it was like writing a Python
+
+62
+00:02:11,280 --> 00:02:15,280
+script and then the Python script got
+
+63
+00:02:13,520 --> 00:02:17,360
+ran and all of a sudden you have like a
+
+64
+00:02:15,280 --> 00:02:18,560
+Excel sheet that popped out of that. Is
+
+65
+00:02:17,360 --> 00:02:20,160
+that kind of the future direction that
+
+66
+00:02:18,560 --> 00:02:22,640
+we're headed is like Claude's writing
+
+67
+00:02:20,160 --> 00:02:24,720
+scripts and taking actions on computers
+
+68
+00:02:22,640 --> 00:02:26,720
+to create files or do things that are
+
+69
+00:02:24,720 --> 00:02:28,400
+traditionally not code related? I think
+
+70
+00:02:26,720 --> 00:02:30,000
+that's one of the really effective ways
+
+71
+00:02:28,400 --> 00:02:31,920
+Claude will be able to do these things.
+
+72
+00:02:30,000 --> 00:02:33,680
+Um actually just a few days ago Claude
+
+73
+00:02:31,920 --> 00:02:35,599
+was helping me make some diagrams for a
+
+74
+00:02:33,680 --> 00:02:38,640
+presentation and it was able to create
+
+75
+00:02:35,599 --> 00:02:40,560
+files just by writing out the SVGs. Um,
+
+76
+00:02:38,640 --> 00:02:42,239
+but then I wanted it to make a much more
+
+77
+00:02:40,560 --> 00:02:44,560
+detailed diagram that would need a lot
+
+78
+00:02:42,239 --> 00:02:46,480
+of repetition. Uh, and so Claude was
+
+79
+00:02:44,560 --> 00:02:49,120
+actually able to do this by writing some
+
+80
+00:02:46,480 --> 00:02:50,959
+code to generate the SVG which ran much
+
+81
+00:02:49,120 --> 00:02:52,959
+much faster than Claude itself needing
+
+82
+00:02:50,959 --> 00:02:55,599
+to write you know this very very
+
+83
+00:02:52,959 --> 00:02:57,440
+repetitive uh image file with lots and
+
+84
+00:02:55,599 --> 00:02:59,599
+lots of sort of detailed patterns in it.
+
+85
+00:02:57,440 --> 00:03:01,760
+So yeah, I think that for a lot of cases
+
+86
+00:02:59,599 --> 00:03:03,840
+writing code to produce some artifact
+
+87
+00:03:01,760 --> 00:03:05,440
+will be much better than just trying to
+
+88
+00:03:03,840 --> 00:03:07,519
+create that artifact directly. So it's
+
+89
+00:03:05,440 --> 00:03:08,080
+it's one way to do it uh for harder
+
+90
+00:03:07,519 --> 00:03:09,840
+cases.
+
+91
+00:03:08,080 --> 00:03:11,840
+>> Okay. Right. Yeah. Code allows for kind
+
+92
+00:03:09,840 --> 00:03:13,360
+of this speed up that's not even
+
+93
+00:03:11,840 --> 00:03:15,440
+possible with like a human like clicking
+
+94
+00:03:13,360 --> 00:03:17,519
+and dragging and using their mouse on a
+
+95
+00:03:15,440 --> 00:03:19,120
+computer like repeated actions.
+
+96
+00:03:17,519 --> 00:03:21,200
+>> Exactly. Claude gets a for loop.
+
+97
+00:03:19,120 --> 00:03:23,360
+>> Yeah. If if you're a developer and
+
+98
+00:03:21,200 --> 00:03:24,319
+you're building an agent with Claude,
+
+99
+00:03:23,360 --> 00:03:26,000
+one thing that we've started to see
+
+100
+00:03:24,319 --> 00:03:27,840
+become really popular is this Cloud Code
+
+101
+00:03:26,000 --> 00:03:29,599
+SDK. Can you walk me through what that
+
+102
+00:03:27,840 --> 00:03:30,879
+is and how you're seeing developers
+
+103
+00:03:29,599 --> 00:03:32,400
+starting to use that?
+
+104
+00:03:30,879 --> 00:03:34,480
+>> Yeah, so we're really excited about
+
+105
+00:03:32,400 --> 00:03:37,120
+developers using the Cloud Code SDK.
+
+106
+00:03:34,480 --> 00:03:39,200
+This is something where uh previously if
+
+107
+00:03:37,120 --> 00:03:41,840
+you wanted to build a coding agent uh or
+
+108
+00:03:39,200 --> 00:03:44,560
+sort of any agent uh you had to really
+
+109
+00:03:41,840 --> 00:03:46,640
+go from nothing but hitting an API
+
+110
+00:03:44,560 --> 00:03:49,360
+endpoint, build the loops yourself,
+
+111
+00:03:46,640 --> 00:03:52,239
+build all the tools, build executing
+
+112
+00:03:49,360 --> 00:03:54,319
+these tools, interacting with files, uh
+
+113
+00:03:52,239 --> 00:03:56,319
+interacting with MCP. We basically have
+
+114
+00:03:54,319 --> 00:03:58,400
+already built all of that into cloud
+
+115
+00:03:56,319 --> 00:04:00,080
+code. And even though its name is cloud
+
+116
+00:03:58,400 --> 00:04:02,319
+code, really cloud code is just a
+
+117
+00:04:00,080 --> 00:04:04,080
+general purpose agent that is most often
+
+118
+00:04:02,319 --> 00:04:06,799
+used for code. Yeah, we are encouraging
+
+119
+00:04:04,080 --> 00:04:09,040
+a lot of developers to use this SDK as
+
+120
+00:04:06,799 --> 00:04:10,640
+the core of their agent loop. Um, and
+
+121
+00:04:09,040 --> 00:04:13,120
+that way they don't have to spend a lot
+
+122
+00:04:10,640 --> 00:04:15,200
+of time reinventing the wheel that we've
+
+123
+00:04:13,120 --> 00:04:17,199
+already put a lot of time into polishing
+
+124
+00:04:15,200 --> 00:04:19,600
+and perfecting of that core agent loop
+
+125
+00:04:17,199 --> 00:04:21,919
+and instead they can use that and then
+
+126
+00:04:19,600 --> 00:04:24,400
+just add their tools for their own
+
+127
+00:04:21,919 --> 00:04:25,759
+custom business logic or affordances
+
+128
+00:04:24,400 --> 00:04:27,040
+into that via MCP.
+
+129
+00:04:25,759 --> 00:04:29,120
+>> Right? So it offers that sort of
+
+130
+00:04:27,040 --> 00:04:31,120
+customizability to where you can remove
+
+131
+00:04:29,120 --> 00:04:33,199
+the coding specific bits and put in
+
+132
+00:04:31,120 --> 00:04:35,600
+whatever sort of prompt or tools that
+
+133
+00:04:33,199 --> 00:04:36,160
+you need just like slots nicely into the
+
+134
+00:04:35,600 --> 00:04:38,000
+scaffold.
+
+135
+00:04:36,160 --> 00:04:39,840
+>> Yeah, I think also the people have been
+
+136
+00:04:38,000 --> 00:04:42,240
+using cla code for all sorts of things.
+
+137
+00:04:39,840 --> 00:04:44,240
+I think the my strangest use of claude
+
+138
+00:04:42,240 --> 00:04:46,240
+code is I once had it plan a date for me
+
+139
+00:04:44,240 --> 00:04:47,600
+uh where I did a bunch of web searches,
+
+140
+00:04:46,240 --> 00:04:49,680
+found interesting activities and
+
+141
+00:04:47,600 --> 00:04:51,199
+restaurants in the area and so not not
+
+142
+00:04:49,680 --> 00:04:51,759
+uh code related at all but it has all
+
+143
+00:04:51,199 --> 00:04:53,360
+the tools.
+
+144
+00:04:51,759 --> 00:04:55,120
+>> How was the date? It was pretty good.
+
+145
+00:04:53,360 --> 00:04:57,040
+Yeah, it was great. Did a good job.
+
+146
+00:04:55,120 --> 00:04:57,919
+Yeah, Fly Gardens and then a Chinese
+
+147
+00:04:57,040 --> 00:04:59,280
+restaurant nearby.
+
+148
+00:04:57,919 --> 00:05:01,199
+>> Wow, Claude did a good job.
+
+149
+00:04:59,280 --> 00:05:04,720
+>> I'm impressed. One other thing on Cloud
+
+150
+00:05:01,199 --> 00:05:06,320
+Code that has been another popular
+
+151
+00:05:04,720 --> 00:05:08,880
+feature I've seen a lot of uh software
+
+152
+00:05:06,320 --> 00:05:11,120
+engineers use lately is cloud MD files.
+
+153
+00:05:08,880 --> 00:05:12,960
+So these are are files that you you know
+
+154
+00:05:11,120 --> 00:05:14,880
+define within a project and gives cloud
+
+155
+00:05:12,960 --> 00:05:17,280
+relevant information about what your
+
+156
+00:05:14,880 --> 00:05:18,800
+programming style is or like what the
+
+157
+00:05:17,280 --> 00:05:20,639
+layout of the directories are, things
+
+158
+00:05:18,800 --> 00:05:22,400
+like that. We've now launched a similar
+
+159
+00:05:20,639 --> 00:05:24,560
+concept that maybe takes a step further
+
+160
+00:05:22,400 --> 00:05:26,639
+called skills. Uh can you explain what
+
+161
+00:05:24,560 --> 00:05:28,720
+skills are and how we're starting to see
+
+162
+00:05:26,639 --> 00:05:29,759
+developers use them and what they mean
+
+163
+00:05:28,720 --> 00:05:31,600
+for agents?
+
+164
+00:05:29,759 --> 00:05:33,680
+>> Yeah, so Claude skills are a very
+
+165
+00:05:31,600 --> 00:05:36,720
+exciting extension of Claude MD files
+
+166
+00:05:33,680 --> 00:05:38,800
+where instead of just giving it uh notes
+
+167
+00:05:36,720 --> 00:05:41,039
+files, you can give it any sort of file.
+
+168
+00:05:38,800 --> 00:05:43,919
+Uh that can be PowerPoint template
+
+169
+00:05:41,039 --> 00:05:46,000
+files, it can be uh code uh and like
+
+170
+00:05:43,919 --> 00:05:49,280
+helper scripts uh that you want it to
+
+171
+00:05:46,000 --> 00:05:50,960
+use, it can be images or assets. Um, and
+
+172
+00:05:49,280 --> 00:05:53,360
+I think this extension of not just
+
+173
+00:05:50,960 --> 00:05:55,520
+instructions but resources for the agent
+
+174
+00:05:53,360 --> 00:05:57,280
+to use, uh, is a really, really powerful
+
+175
+00:05:55,520 --> 00:05:59,280
+tool where you might say,
+
+176
+00:05:57,280 --> 00:06:01,600
+>> uh, not just these in or my instructions
+
+177
+00:05:59,280 --> 00:06:03,199
+for making PowerPoint presentations, but
+
+178
+00:06:01,600 --> 00:06:04,639
+here's, you know, the head shot of all
+
+179
+00:06:03,199 --> 00:06:06,720
+of our company leadership that you might
+
+180
+00:06:04,639 --> 00:06:08,240
+need to reuse in many presentations and
+
+181
+00:06:06,720 --> 00:06:09,759
+just giving it all to Claude in a
+
+182
+00:06:08,240 --> 00:06:11,440
+reusable way. So, it has everything it
+
+183
+00:06:09,759 --> 00:06:13,520
+needs right there. One analogy I've
+
+184
+00:06:11,440 --> 00:06:15,680
+heard um used internally that I really
+
+185
+00:06:13,520 --> 00:06:18,960
+really liked is it's kind of like in the
+
+186
+00:06:15,680 --> 00:06:20,560
+Matrix when Neo is learning kung fu for
+
+187
+00:06:18,960 --> 00:06:22,880
+the first time and they like inject him
+
+188
+00:06:20,560 --> 00:06:24,560
+with the kung fu information and all of
+
+189
+00:06:22,880 --> 00:06:26,080
+a sudden he's like a kung fu master.
+
+190
+00:06:24,560 --> 00:06:28,160
+That feels like very similar to when I
+
+191
+00:06:26,080 --> 00:06:29,600
+give Claude a skill of some type like
+
+192
+00:06:28,160 --> 00:06:30,960
+here's how you create spreadsheets and
+
+193
+00:06:29,600 --> 00:06:33,039
+it's like oh all of a sudden Claude's
+
+194
+00:06:30,960 --> 00:06:34,960
+like a banker now and it can create a
+
+195
+00:06:33,039 --> 00:06:36,960
+financial model for me. That end where
+
+196
+00:06:34,960 --> 00:06:39,039
+they load in all the racks of equipment
+
+197
+00:06:36,960 --> 00:06:40,400
+and tools and stuff for them to grab.
+
+198
+00:06:39,039 --> 00:06:42,000
+you can start with these things, not
+
+199
+00:06:40,400 --> 00:06:43,440
+just uh not just instructions.
+
+200
+00:06:42,000 --> 00:06:45,039
+>> Yeah, I love that. Switching gears a
+
+201
+00:06:43,440 --> 00:06:48,319
+little bit. So, the last time we chatted
+
+202
+00:06:45,039 --> 00:06:49,919
+on on camera here few months back uh and
+
+203
+00:06:48,319 --> 00:06:52,720
+we were talking about agents and at the
+
+204
+00:06:49,919 --> 00:06:54,880
+time we were in this transition from
+
+205
+00:06:52,720 --> 00:06:56,800
+maybe workflows which are like very
+
+206
+00:06:54,880 --> 00:06:59,840
+defined ways of how you chain together
+
+207
+00:06:56,800 --> 00:07:01,440
+prompts to what was just like a single
+
+208
+00:06:59,840 --> 00:07:03,680
+agent system where you're running a
+
+209
+00:07:01,440 --> 00:07:06,240
+model in a loop. Since then, what's been
+
+210
+00:07:03,680 --> 00:07:08,479
+the evolution in the space? Yeah. So,
+
+211
+00:07:06,240 --> 00:07:10,960
+we've really seen agents take over from
+
+212
+00:07:08,479 --> 00:07:13,039
+workflows where Claude has gotten so
+
+213
+00:07:10,960 --> 00:07:15,840
+good at responding to feedback and
+
+214
+00:07:13,039 --> 00:07:18,800
+correcting its own work that now agent
+
+215
+00:07:15,840 --> 00:07:20,639
+loops really dramatically outperform uh
+
+216
+00:07:18,800 --> 00:07:23,680
+workflows for most things where you care
+
+217
+00:07:20,639 --> 00:07:25,120
+most about um absolute quality. Uh
+
+218
+00:07:23,680 --> 00:07:26,880
+workflows are still great where you need
+
+219
+00:07:25,120 --> 00:07:28,960
+very low latency and you want claw to
+
+220
+00:07:26,880 --> 00:07:30,400
+just give a best answer single shot.
+
+221
+00:07:28,960 --> 00:07:33,039
+Agents are really really high
+
+222
+00:07:30,400 --> 00:07:34,560
+performance. Now, um I think one of the
+
+223
+00:07:33,039 --> 00:07:38,240
+things that I've seen developed since
+
+224
+00:07:34,560 --> 00:07:40,160
+then is what I call workflows of agents,
+
+225
+00:07:38,240 --> 00:07:42,560
+>> whereas previously an application might
+
+226
+00:07:40,160 --> 00:07:45,280
+have had a workflow that had Claude in
+
+227
+00:07:42,560 --> 00:07:46,960
+singleshot write a SQL command in order
+
+228
+00:07:45,280 --> 00:07:48,720
+to load data and then that would go to
+
+229
+00:07:46,960 --> 00:07:52,080
+another step in the workflow where it
+
+230
+00:07:48,720 --> 00:07:54,160
+would then uh write a chart uh to
+
+231
+00:07:52,080 --> 00:07:56,800
+display that data. And if the SQL
+
+232
+00:07:54,160 --> 00:07:58,319
+command failed, you know, this uh it
+
+233
+00:07:56,800 --> 00:07:59,680
+doesn't know that it's not returning any
+
+234
+00:07:58,319 --> 00:08:01,360
+data. uh and then the second step of the
+
+235
+00:07:59,680 --> 00:08:01,759
+workflow is kind of screwed. Completely
+
+236
+00:08:01,360 --> 00:08:03,919
+false.
+
+237
+00:08:01,759 --> 00:08:05,599
+>> Um but now I've seen people where each
+
+238
+00:08:03,919 --> 00:08:07,840
+one of those steps in the workflow is
+
+239
+00:08:05,599 --> 00:08:10,080
+actually a closed loop where instead of
+
+240
+00:08:07,840 --> 00:08:12,720
+just writing a single attempt at a SQL
+
+241
+00:08:10,080 --> 00:08:14,319
+query, it then runs Claude sees the
+
+242
+00:08:12,720 --> 00:08:15,840
+output and then it can keep iterating
+
+243
+00:08:14,319 --> 00:08:18,000
+and repeat until it knows that it got
+
+244
+00:08:15,840 --> 00:08:19,599
+the right value and then it transitions
+
+245
+00:08:18,000 --> 00:08:23,039
+to the next step in the workflow.
+
+246
+00:08:19,599 --> 00:08:25,120
+>> Okay, interesting. So yeah, it's this
+
+247
+00:08:23,039 --> 00:08:27,120
+this evolution I guess of like chaining
+
+248
+00:08:25,120 --> 00:08:28,479
+together prompts to now chaining
+
+249
+00:08:27,120 --> 00:08:30,319
+together agents in these loops
+
+250
+00:08:28,479 --> 00:08:33,440
+themselves. We'll see where that goes
+
+251
+00:08:30,319 --> 00:08:34,959
+from there. Uh one other big topic of
+
+252
+00:08:33,440 --> 00:08:39,440
+discussion I feel like that has taken a
+
+253
+00:08:34,959 --> 00:08:41,039
+lot more chatter as of late uh is this
+
+254
+00:08:39,440 --> 00:08:43,440
+question around observability and
+
+255
+00:08:41,039 --> 00:08:45,680
+verification. Can you explain what that
+
+256
+00:08:43,440 --> 00:08:47,040
+challenge is and how people are starting
+
+257
+00:08:45,680 --> 00:08:49,440
+to think about it? Yeah. So
+
+258
+00:08:47,040 --> 00:08:50,800
+observability is is very hard for agents
+
+259
+00:08:49,440 --> 00:08:52,959
+especially as the systems get more
+
+260
+00:08:50,800 --> 00:08:54,560
+complex and I think that's one of the
+
+261
+00:08:52,959 --> 00:08:56,640
+reasons where I still really believe
+
+262
+00:08:54,560 --> 00:08:58,800
+that even though the models are much
+
+263
+00:08:56,640 --> 00:09:01,600
+more capable today than they were a year
+
+264
+00:08:58,800 --> 00:09:03,680
+ago and they can work better in an agent
+
+265
+00:09:01,600 --> 00:09:05,600
+or even more complex setups, I think
+
+266
+00:09:03,680 --> 00:09:07,519
+that simplicity is still a really
+
+267
+00:09:05,600 --> 00:09:10,640
+important thing and that even though you
+
+268
+00:09:07,519 --> 00:09:12,800
+can build a big workflow of agents, you
+
+269
+00:09:10,640 --> 00:09:14,959
+should still start sort of by from the
+
+270
+00:09:12,800 --> 00:09:16,959
+simplest possible thing and then work up
+
+271
+00:09:14,959 --> 00:09:18,560
+uh to a more complex solution.
+
+272
+00:09:16,959 --> 00:09:21,040
+um you know that's first trying
+
+273
+00:09:18,560 --> 00:09:24,080
+singleshotting things or trying you know
+
+274
+00:09:21,040 --> 00:09:26,080
+singleshot prompt to claw code SDK which
+
+275
+00:09:24,080 --> 00:09:28,160
+is now just sort of such a simple uh
+
+276
+00:09:26,080 --> 00:09:30,720
+easy thing to use and then I think only
+
+277
+00:09:28,160 --> 00:09:32,240
+as needed adding layers and layers of
+
+278
+00:09:30,720 --> 00:09:33,600
+complexity because that's going to make
+
+279
+00:09:32,240 --> 00:09:36,240
+the observability harder.
+
+280
+00:09:33,600 --> 00:09:37,760
+>> Another term here uh maybe in parallel
+
+281
+00:09:36,240 --> 00:09:39,519
+to workflows of agents is is
+
+282
+00:09:37,760 --> 00:09:40,959
+multi-agent. Is that the same thing or
+
+283
+00:09:39,519 --> 00:09:43,040
+is that something different?
+
+284
+00:09:40,959 --> 00:09:45,279
+>> Yeah, so uh multi-agent is my main area
+
+285
+00:09:43,040 --> 00:09:46,800
+of research now. Um I'd say it's pretty
+
+286
+00:09:45,279 --> 00:09:48,800
+different from a workflow of agent.
+
+287
+00:09:46,800 --> 00:09:51,360
+Okay. Um workflows of agents are where
+
+288
+00:09:48,800 --> 00:09:53,760
+sort of an one agent goes finishes and
+
+289
+00:09:51,360 --> 00:09:55,839
+then it transitions or its output gets
+
+290
+00:09:53,760 --> 00:09:58,480
+sent to the next agent to work on.
+
+291
+00:09:55,839 --> 00:10:00,399
+>> Um multi- aent is where fundamentally
+
+292
+00:09:58,480 --> 00:10:03,360
+you have multiple agents or multiple
+
+293
+00:10:00,399 --> 00:10:06,640
+clouds working at the same time where
+
+294
+00:10:03,360 --> 00:10:09,120
+maybe one parent agent uh delegates uh
+
+295
+00:10:06,640 --> 00:10:11,360
+tasks to five sub aents that can each
+
+296
+00:10:09,120 --> 00:10:14,000
+then work in parallel. This is how our
+
+297
+00:10:11,360 --> 00:10:16,560
+deep research um search product works is
+
+298
+00:10:14,000 --> 00:10:19,040
+the main orchestrator agent uh will
+
+299
+00:10:16,560 --> 00:10:20,959
+decide and create several sub aents that
+
+300
+00:10:19,040 --> 00:10:22,880
+can do lots of searches in parallel and
+
+301
+00:10:20,959 --> 00:10:24,560
+that's way better for the user because
+
+302
+00:10:22,880 --> 00:10:27,120
+um you know all this happens in parallel
+
+303
+00:10:24,560 --> 00:10:29,120
+and you get the answer back much sooner.
+
+304
+00:10:27,120 --> 00:10:31,680
+Uh we also see things like in clawed
+
+305
+00:10:29,120 --> 00:10:34,320
+code um the model will use a sub aent.
+
+306
+00:10:31,680 --> 00:10:36,160
+So if something if some subtask is going
+
+307
+00:10:34,320 --> 00:10:38,399
+to take tens of thousands of tokens like
+
+308
+00:10:36,160 --> 00:10:40,640
+maybe finding a certain implementation
+
+309
+00:10:38,399 --> 00:10:42,800
+uh of a class but the answer really
+
+310
+00:10:40,640 --> 00:10:45,040
+boils down to something very small it
+
+311
+00:10:42,800 --> 00:10:47,440
+can do that work in a sub agent to
+
+312
+00:10:45,040 --> 00:10:49,120
+protect the main context from all of
+
+313
+00:10:47,440 --> 00:10:50,959
+that uh those tokens that aren't
+
+314
+00:10:49,120 --> 00:10:53,519
+necessary for the main work. So yeah
+
+315
+00:10:50,959 --> 00:10:54,880
+basically can offload uh offload this
+
+316
+00:10:53,519 --> 00:10:56,800
+piece of work and just get back the
+
+317
+00:10:54,880 --> 00:10:59,040
+final answer that it needs. So are we
+
+318
+00:10:56,800 --> 00:11:00,959
+exposing then this sub agent in the in
+
+319
+00:10:59,040 --> 00:11:02,399
+this case is is like a tool that claude
+
+320
+00:11:00,959 --> 00:11:04,640
+can call upon to
+
+321
+00:11:02,399 --> 00:11:06,079
+>> exactly pass in it'll pass in the prompt
+
+322
+00:11:04,640 --> 00:11:08,320
+as like a parameter or something.
+
+323
+00:11:06,079 --> 00:11:10,800
+>> Exactly. Yeah. So to the to Claude sub
+
+324
+00:11:08,320 --> 00:11:12,720
+aents look like a tool where uh it can
+
+325
+00:11:10,800 --> 00:11:14,640
+pass prompts to the sub aents that will
+
+326
+00:11:12,720 --> 00:11:16,240
+then go and do work. Uh and part of my
+
+327
+00:11:14,640 --> 00:11:18,160
+research is training Claude to be a
+
+328
+00:11:16,240 --> 00:11:20,000
+better manager and know how to give
+
+329
+00:11:18,160 --> 00:11:21,200
+clear instructions to its sub agents and
+
+330
+00:11:20,000 --> 00:11:22,640
+make sure that it gets the right things
+
+331
+00:11:21,200 --> 00:11:24,800
+it needs out of them. How is this
+
+332
+00:11:22,640 --> 00:11:26,560
+different than or is this maybe like a
+
+333
+00:11:24,800 --> 00:11:28,079
+specialized part of tool calling overall
+
+334
+00:11:26,560 --> 00:11:30,399
+or is it different in some ways?
+
+335
+00:11:28,079 --> 00:11:33,040
+>> I would say that this uh this uses the
+
+336
+00:11:30,399 --> 00:11:35,519
+framework of tool calling for that
+
+337
+00:11:33,040 --> 00:11:37,279
+communication protocol. Um and it just
+
+338
+00:11:35,519 --> 00:11:39,120
+happens to be a tool that itself is
+
+339
+00:11:37,279 --> 00:11:40,399
+backed by Claude by another Claude.
+
+340
+00:11:39,120 --> 00:11:42,800
+>> Does Claude have like an intuitive
+
+341
+00:11:40,399 --> 00:11:44,800
+understanding of what a sub agent is or
+
+342
+00:11:42,800 --> 00:11:46,079
+do we have to like teach it like you're
+
+343
+00:11:44,800 --> 00:11:48,560
+actually talking to another version of
+
+344
+00:11:46,079 --> 00:11:50,800
+yourself Claude? Like don't get freaked
+
+345
+00:11:48,560 --> 00:11:52,959
+out sort of thing. Uh I would say that
+
+346
+00:11:50,800 --> 00:11:55,279
+uh Claude makes a lot of the same
+
+347
+00:11:52,959 --> 00:11:58,000
+mistakes that first time managers make
+
+348
+00:11:55,279 --> 00:12:00,399
+uh of where it will give incomplete or
+
+349
+00:11:58,000 --> 00:12:02,640
+sort of unclear instructions uh to a sub
+
+350
+00:12:00,399 --> 00:12:04,399
+agent and you know kind of expect the
+
+351
+00:12:02,640 --> 00:12:06,399
+sub agent to have the right context when
+
+352
+00:12:04,399 --> 00:12:08,480
+actually it doesn't. Um and I think
+
+353
+00:12:06,399 --> 00:12:10,800
+something we've seen during training on
+
+354
+00:12:08,480 --> 00:12:12,880
+sub aents is that claude starts to get
+
+355
+00:12:10,800 --> 00:12:14,639
+much more verbose and much more detailed
+
+356
+00:12:12,880 --> 00:12:16,800
+and give its sub aents the overall
+
+357
+00:12:14,639 --> 00:12:18,480
+context of what's going on so that they
+
+358
+00:12:16,800 --> 00:12:20,720
+can do better work uh that adds up to
+
+359
+00:12:18,480 --> 00:12:23,920
+the whole. So I'd say that you know it
+
+360
+00:12:20,720 --> 00:12:25,360
+uh definitely Claude uh Claude has a lot
+
+361
+00:12:23,920 --> 00:12:25,920
+to learn and is learning to get better
+
+362
+00:12:25,360 --> 00:12:28,160
+at this.
+
+363
+00:12:25,920 --> 00:12:30,079
+>> Okay, cool. What are what are some of
+
+364
+00:12:28,160 --> 00:12:32,399
+the use cases here? So there's search is
+
+365
+00:12:30,079 --> 00:12:34,079
+one and like preserving context. Is
+
+366
+00:12:32,399 --> 00:12:35,680
+there other things that people are using
+
+367
+00:12:34,079 --> 00:12:38,320
+multi- aent for right now?
+
+368
+00:12:35,680 --> 00:12:40,560
+>> Yeah, I think uh coding is uh there's a
+
+369
+00:12:38,320 --> 00:12:42,720
+lot of sub aent use in coding. um
+
+370
+00:12:40,560 --> 00:12:44,720
+anything that can be parallelized or map
+
+371
+00:12:42,720 --> 00:12:47,440
+produced. If you have something where
+
+372
+00:12:44,720 --> 00:12:49,519
+you need to produce a lot of output or
+
+373
+00:12:47,440 --> 00:12:51,440
+there's maybe 10 parts of some output
+
+374
+00:12:49,519 --> 00:12:54,000
+you're creating, if you can split that
+
+375
+00:12:51,440 --> 00:12:56,000
+up among 10 sub aents, um that can be
+
+376
+00:12:54,000 --> 00:12:58,639
+really really effective for saving
+
+377
+00:12:56,000 --> 00:13:00,000
+context and getting faster results. Um I
+
+378
+00:12:58,639 --> 00:13:02,800
+think there's also a lot of interesting
+
+379
+00:13:00,000 --> 00:13:05,040
+things to explore of um multi- aent as a
+
+380
+00:13:02,800 --> 00:13:07,680
+form of test time compute. Uh basically
+
+381
+00:13:05,040 --> 00:13:10,160
+letting claw many clouds work on a
+
+382
+00:13:07,680 --> 00:13:12,000
+problem uh can be you know get you a
+
+383
+00:13:10,160 --> 00:13:13,360
+better final answer than just one. Just
+
+384
+00:13:12,000 --> 00:13:14,639
+like with people you know a bunch of
+
+385
+00:13:13,360 --> 00:13:17,680
+people putting their heads together can
+
+386
+00:13:14,639 --> 00:13:19,440
+get better results. In that case are we
+
+387
+00:13:17,680 --> 00:13:20,880
+specializing these agents in any way? Do
+
+388
+00:13:19,440 --> 00:13:23,839
+we gear them towards like one type of
+
+389
+00:13:20,880 --> 00:13:25,680
+persona or another or is it just kind of
+
+390
+00:13:23,839 --> 00:13:27,519
+let them take what whatever form?
+
+391
+00:13:25,680 --> 00:13:29,279
+>> I think you can do either. Um you know
+
+392
+00:13:27,519 --> 00:13:30,959
+sometimes it's it's helpful to give a
+
+393
+00:13:29,279 --> 00:13:32,320
+bunch of people the same exact task and
+
+394
+00:13:30,959 --> 00:13:34,320
+see what the different answers they come
+
+395
+00:13:32,320 --> 00:13:36,079
+up with are. Sometimes it's good to have
+
+396
+00:13:34,320 --> 00:13:37,920
+many people or many agents work from
+
+397
+00:13:36,079 --> 00:13:39,920
+different approaches to the same problem
+
+398
+00:13:37,920 --> 00:13:42,959
+uh or split it up. Um one thing I've
+
+399
+00:13:39,920 --> 00:13:45,440
+seen a lot is customers that have a lot
+
+400
+00:13:42,959 --> 00:13:47,760
+of tools, maybe a 100red or 200 tools
+
+401
+00:13:45,440 --> 00:13:49,279
+that they want an agent to use. Um they
+
+402
+00:13:47,760 --> 00:13:51,600
+found that it's really good to split up
+
+403
+00:13:49,279 --> 00:13:54,079
+those tools among sub agents. So the
+
+404
+00:13:51,600 --> 00:13:56,240
+main agent all it has to know is hey I
+
+405
+00:13:54,079 --> 00:13:57,920
+want to use this bucket of tools and
+
+406
+00:13:56,240 --> 00:13:59,839
+then there's a sub aent that goes and
+
+407
+00:13:57,920 --> 00:14:02,320
+does the actual work there. so that each
+
+408
+00:13:59,839 --> 00:14:04,000
+sub agent just has maybe 20 tools that
+
+409
+00:14:02,320 --> 00:14:07,040
+it needs to understand and know how to
+
+410
+00:14:04,000 --> 00:14:08,320
+use. Have we tried like scaling agents
+
+411
+00:14:07,040 --> 00:14:09,760
+like all the way up? Like what happens
+
+412
+00:14:08,320 --> 00:14:11,440
+if you have like a thousand versions of
+
+413
+00:14:09,760 --> 00:14:13,279
+cloud all working on one problem? Does
+
+414
+00:14:11,440 --> 00:14:15,279
+it just turn into chaos?
+
+415
+00:14:13,279 --> 00:14:15,920
+>> I've not tried that yet. Okay, but I'll
+
+416
+00:14:15,279 --> 00:14:17,519
+get back to you.
+
+417
+00:14:15,920 --> 00:14:19,680
+>> Good research idea right there. What are
+
+418
+00:14:17,519 --> 00:14:22,000
+some other like failure modes that we're
+
+419
+00:14:19,680 --> 00:14:25,040
+seeing right now with agents or multi-
+
+420
+00:14:22,000 --> 00:14:27,040
+aents? Yeah, I think uh just like any
+
+421
+00:14:25,040 --> 00:14:29,120
+sort of complex system, I think it's
+
+422
+00:14:27,040 --> 00:14:30,959
+easy to overbuild something and lose a
+
+423
+00:14:29,120 --> 00:14:32,880
+lot of efficiency and just create sort
+
+424
+00:14:30,959 --> 00:14:36,000
+of a lot of like dead weight. And so
+
+425
+00:14:32,880 --> 00:14:37,920
+I've seen overbuilt multi- aent systems
+
+426
+00:14:36,000 --> 00:14:39,519
+spend too much time just talking back
+
+427
+00:14:37,920 --> 00:14:41,279
+and forth with each other and not
+
+428
+00:14:39,519 --> 00:14:43,360
+actually making progress on the the main
+
+429
+00:14:41,279 --> 00:14:45,440
+task. And you know, human agents or
+
+430
+00:14:43,360 --> 00:14:47,360
+human uh organizations suffer from this
+
+431
+00:14:45,440 --> 00:14:49,199
+too. as companies get bigger, you have
+
+432
+00:14:47,360 --> 00:14:51,040
+more communication overhead and you know
+
+433
+00:14:49,199 --> 00:14:53,360
+less and less work is actually you know
+
+434
+00:14:51,040 --> 00:14:55,120
+the people on the ground um making
+
+435
+00:14:53,360 --> 00:14:56,560
+progress on things and so I think that's
+
+436
+00:14:55,120 --> 00:14:59,760
+another interesting thing to study is
+
+437
+00:14:56,560 --> 00:15:02,320
+like how can we make uh organizations of
+
+438
+00:14:59,760 --> 00:15:04,079
+clouds uh very effective while keeping
+
+439
+00:15:02,320 --> 00:15:06,480
+the overhead small if I'm a developer
+
+440
+00:15:04,079 --> 00:15:07,839
+and I want to get started with agents um
+
+441
+00:15:06,480 --> 00:15:10,079
+whether I'm building on the cloud code
+
+442
+00:15:07,839 --> 00:15:11,920
+SDK or just trying to roll my own do you
+
+443
+00:15:10,079 --> 00:15:13,360
+have any tips or best practices that you
+
+444
+00:15:11,920 --> 00:15:16,399
+give them? Yeah, I think the best
+
+445
+00:15:13,360 --> 00:15:18,160
+practices really remain start simple and
+
+446
+00:15:16,399 --> 00:15:20,079
+make sure you know you only add
+
+447
+00:15:18,160 --> 00:15:22,079
+complexity as you need. I think another
+
+448
+00:15:20,079 --> 00:15:24,320
+really important thing is is think from
+
+449
+00:15:22,079 --> 00:15:27,839
+the point of view of your agents. If
+
+450
+00:15:24,320 --> 00:15:30,399
+you're giving Claude tools uh or prompts
+
+451
+00:15:27,839 --> 00:15:32,800
+or sort of any affordances, uh put
+
+452
+00:15:30,399 --> 00:15:35,279
+yourself in Claude's shoes and read what
+
+453
+00:15:32,800 --> 00:15:36,560
+it actually gets uh what it sees as the
+
+454
+00:15:35,279 --> 00:15:38,320
+model and make sure there's actually
+
+455
+00:15:36,560 --> 00:15:40,240
+enough information there for you to
+
+456
+00:15:38,320 --> 00:15:42,320
+solve the problem. Um it's it's very
+
+457
+00:15:40,240 --> 00:15:44,639
+easy to sort of forget uh you know that
+
+458
+00:15:42,320 --> 00:15:46,880
+we're seeing everything and the model
+
+459
+00:15:44,639 --> 00:15:47,600
+only sees what we what we show and it's
+
+460
+00:15:46,880 --> 00:15:49,040
+uh Yeah.
+
+461
+00:15:47,600 --> 00:15:52,079
+>> Yeah. I feel like it's always important
+
+462
+00:15:49,040 --> 00:15:54,240
+to go back into like the raw transcript
+
+463
+00:15:52,079 --> 00:15:56,160
+of like your tool calls and your logs
+
+464
+00:15:54,240 --> 00:15:57,839
+and everything and just view that.
+
+465
+00:15:56,160 --> 00:16:00,000
+>> Exactly. And I think another thing is
+
+466
+00:15:57,839 --> 00:16:02,079
+that as people are building more things
+
+467
+00:16:00,000 --> 00:16:06,320
+like MCPs and trying to connect Claude
+
+468
+00:16:02,079 --> 00:16:08,079
+to more things, I think a a very natural
+
+469
+00:16:06,320 --> 00:16:11,199
+first instinct that people have that's
+
+470
+00:16:08,079 --> 00:16:13,360
+very wrong is that an MCP or tools
+
+471
+00:16:11,199 --> 00:16:16,160
+should be onetoone with your API.
+
+472
+00:16:13,360 --> 00:16:19,519
+>> And I think actually tools for the model
+
+473
+00:16:16,160 --> 00:16:22,639
+or MCPs should be onetoone uh with your
+
+474
+00:16:19,519 --> 00:16:24,639
+UI, not your API because ultimately the
+
+475
+00:16:22,639 --> 00:16:26,639
+model is a user of these things. It's
+
+476
+00:16:24,639 --> 00:16:29,199
+not uh it doesn't work like a
+
+477
+00:16:26,639 --> 00:16:31,920
+traditional program. So if your API
+
+478
+00:16:29,199 --> 00:16:35,759
+might have three separate endpoints for
+
+479
+00:16:31,920 --> 00:16:38,079
+say loading a Slack conversation and uh
+
+480
+00:16:35,759 --> 00:16:39,759
+turning a user ID into a username and
+
+481
+00:16:38,079 --> 00:16:41,440
+turning a channel ID into a channel
+
+482
+00:16:39,759 --> 00:16:44,480
+name. If those are the tools you give
+
+483
+00:16:41,440 --> 00:16:45,680
+the model to understand Slack, uh for it
+
+484
+00:16:44,480 --> 00:16:47,199
+to understand anything, it's going to
+
+485
+00:16:45,680 --> 00:16:49,199
+have to make three tool calls.
+
+486
+00:16:47,199 --> 00:16:51,120
+>> Whereas as a user, you know, we just see
+
+487
+00:16:49,199 --> 00:16:53,839
+everything all nicely rendered. And so
+
+488
+00:16:51,120 --> 00:16:56,160
+you want to create a tool or an MCP for
+
+489
+00:16:53,839 --> 00:16:58,160
+the model that it presents everything
+
+490
+00:16:56,160 --> 00:17:00,320
+all at once uh with as little
+
+491
+00:16:58,160 --> 00:17:01,759
+interaction as possible just like for a
+
+492
+00:17:00,320 --> 00:17:03,759
+user it would be terrible if every time
+
+493
+00:17:01,759 --> 00:17:06,160
+you had Slack you had to like click on a
+
+494
+00:17:03,759 --> 00:17:07,760
+user ID to see what the name was etc.
+
+495
+00:17:06,160 --> 00:17:09,919
+>> Right. Uh I like that. So kind of
+
+496
+00:17:07,760 --> 00:17:11,199
+working back from like the end state
+
+497
+00:17:09,919 --> 00:17:13,039
+almost instead of like just trying to
+
+498
+00:17:11,199 --> 00:17:14,400
+map the technical specs one to one.
+
+499
+00:17:13,039 --> 00:17:15,919
+>> Exactly. And and sort of surround
+
+500
+00:17:14,400 --> 00:17:18,240
+whatever context you need with them.
+
+501
+00:17:15,919 --> 00:17:20,480
+>> What do you think the future of agents
+
+502
+00:17:18,240 --> 00:17:22,079
+has in store for us? any predictions on
+
+503
+00:17:20,480 --> 00:17:24,319
+these next 6 to 12 months?
+
+504
+00:17:22,079 --> 00:17:26,640
+>> I think agents are going to become a lot
+
+505
+00:17:24,319 --> 00:17:28,559
+more pervasive sort of starting in areas
+
+506
+00:17:26,640 --> 00:17:30,720
+that are verifiable like software
+
+507
+00:17:28,559 --> 00:17:32,960
+engineering. Um you know coding agents
+
+508
+00:17:30,720 --> 00:17:35,360
+have already changed how I work and how
+
+509
+00:17:32,960 --> 00:17:36,880
+uh tons of people at anthropic work. Uh
+
+510
+00:17:35,360 --> 00:17:38,559
+and I think there's still a huge amount
+
+511
+00:17:36,880 --> 00:17:40,960
+to be be gained there. I think one of
+
+512
+00:17:38,559 --> 00:17:42,799
+the really exciting things is if agents
+
+513
+00:17:40,960 --> 00:17:44,640
+can start getting better at verifying
+
+514
+00:17:42,799 --> 00:17:47,120
+their own work uh with things like
+
+515
+00:17:44,640 --> 00:17:48,960
+computer use of they can write a web app
+
+516
+00:17:47,120 --> 00:17:51,039
+but can they go actually open it up and
+
+517
+00:17:48,960 --> 00:17:52,720
+test it and then find their own bug
+
+518
+00:17:51,039 --> 00:17:53,840
+instead of you needing to do that. I
+
+519
+00:17:52,720 --> 00:17:55,520
+think that's one of the most exciting
+
+520
+00:17:53,840 --> 00:17:57,200
+things is like closing that loop of
+
+521
+00:17:55,520 --> 00:17:58,480
+testing so that I don't have to be
+
+522
+00:17:57,200 --> 00:18:00,559
+Claude's QA engineer.
+
+523
+00:17:58,480 --> 00:18:01,840
+>> Right. So kind of combining all these
+
+524
+00:18:00,559 --> 00:18:04,160
+things from the software engineering
+
+525
+00:18:01,840 --> 00:18:06,320
+abilities to the computer use abilities
+
+526
+00:18:04,160 --> 00:18:08,559
+once we put all these pieces together.
+
+527
+00:18:06,320 --> 00:18:10,640
+>> Yep. And I think the computer use is
+
+528
+00:18:08,559 --> 00:18:13,520
+also going to really open up a lot of
+
+529
+00:18:10,640 --> 00:18:15,120
+other avenues um and domains where
+
+530
+00:18:13,520 --> 00:18:15,679
+agents have been sort of locked out of
+
+531
+00:18:15,120 --> 00:18:17,120
+so far.
+
+532
+00:18:15,679 --> 00:18:18,880
+>> What would be an example of that?
+
+533
+00:18:17,120 --> 00:18:21,280
+>> I think that if you want to have Claude
+
+534
+00:18:18,880 --> 00:18:23,120
+sort of do work for you in a Google doc
+
+535
+00:18:21,280 --> 00:18:24,720
+right now it's you know Claude can write
+
+536
+00:18:23,120 --> 00:18:25,600
+for you but you're copy and pasting back
+
+537
+00:18:24,720 --> 00:18:26,799
+and forth.
+
+538
+00:18:25,600 --> 00:18:28,160
+>> But if you have computer use and you
+
+539
+00:18:26,799 --> 00:18:29,840
+say, "Hey Claude, can you clean up this
+
+540
+00:18:28,160 --> 00:18:31,039
+Google Doc?" It can just do it right
+
+541
+00:18:29,840 --> 00:18:33,360
+there for you, scrolling around,
+
+542
+00:18:31,039 --> 00:18:35,120
+clicking, editing the text. And that's
+
+543
+00:18:33,360 --> 00:18:36,799
+just such a nicer experience than
+
+544
+00:18:35,120 --> 00:18:37,200
+needing to copy and paste back and
+
+545
+00:18:36,799 --> 00:18:37,440
+forth.
+
+546
+00:18:37,200 --> 00:18:39,039
+>> Yeah.
+
+547
+00:18:37,440 --> 00:18:40,799
+>> It's like wherever you are, Claude can
+
+548
+00:18:39,039 --> 00:18:41,120
+be there with you if it with computer
+
+549
+00:18:40,799 --> 00:18:42,720
+use.
+
+550
+00:18:41,120 --> 00:18:44,559
+>> Well, I'm very excited to have Claude
+
+551
+00:18:42,720 --> 00:18:45,600
+write my Google Docs and respond to all
+
+552
+00:18:44,559 --> 00:18:46,320
+my comments for me.
+
+553
+00:18:45,600 --> 00:18:48,320
+>> Exactly.
+
+554
+00:18:46,320 --> 00:18:49,600
+>> That would be a very nice future. Eric,
+
+555
+00:18:48,320 --> 00:18:50,559
+this has been great. Thank you so much
+
+556
+00:18:49,600 --> 00:18:53,480
+for the conversation.
+
+557
+00:18:50,559 --> 00:18:56,640
+>> Absolutely. Thank you.
+
+558
+00:18:53,480 --> 00:18:56,640
+[Music]
+

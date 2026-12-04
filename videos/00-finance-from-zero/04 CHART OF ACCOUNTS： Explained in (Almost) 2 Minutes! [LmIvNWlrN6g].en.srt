@@ -1,0 +1,214 @@
+1
+00:00:00,160 --> 00:00:05,440
+Why hello. Welcome back to Accounting Stuff. I'm\h
+James and in this video I'll attempt to explain\h\h
+
+2
+00:00:05,440 --> 00:00:12,880
+the chart of accounts in less than two minutes.\h
+Start the clock. What is a chart of accounts? A\h\h
+
+3
+00:00:12,880 --> 00:00:19,040
+chart of accounts is an organized list of every\h
+account held in a general ledger. You can think\h\h
+
+4
+00:00:19,040 --> 00:00:25,040
+of it as an index that categorizes a business's\h
+financial transactions into different accounts.\h\h
+
+5
+00:00:25,040 --> 00:00:31,360
+What does a chart of accounts look like? A chart\h
+of accounts is usually divided into five main\h\h
+
+6
+00:00:31,360 --> 00:00:38,160
+categories. We have assets, liabilities and equity\h
+which are balance sheet accounts and then revenue\h\h
+
+7
+00:00:38,160 --> 00:00:44,240
+and expenses which belong on the income statement.\h
+Each category is given a range of account numbers\h\h
+
+8
+00:00:44,240 --> 00:00:51,680
+to keep things organized and easy to find. For\h
+example, assets might use the 1,000s, liabilities\h\h
+
+9
+00:00:51,680 --> 00:00:58,960
+could get the 2,000s, equity the 3000s, revenue\h
+the fours, and expenses the fives. These five\h\h
+
+10
+00:00:58,960 --> 00:01:03,760
+groups of accounts are the same across all\h
+businesses because they align with the structure\h\h
+
+11
+00:01:03,760 --> 00:01:09,840
+of financial statements. But the specific accounts\h
+can vary depending on the industry and the type of\h\h
+
+12
+00:01:09,840 --> 00:01:16,320
+business. Allow me to demonstrate with three\h
+quick examples. We have a service business,\h\h
+
+13
+00:01:16,320 --> 00:01:23,360
+a retail business, and a manufacturing business.\h
+We'll start with a service-based business. Bing\h\h
+
+14
+00:01:23,360 --> 00:01:30,560
+it on, which is an advertising agency. Its chart\h
+of accounts might look like this. Under assets,\h\h
+
+15
+00:01:30,560 --> 00:01:36,560
+we have cash, accounts receivable, prepaid\h
+expenses, and property, plant, and equipment.\h\h
+
+16
+00:01:36,560 --> 00:01:43,520
+This is the stuff that Bing it on owns. And as you\h
+can see, all the account numbers begin with a one.\h\h
+
+17
+00:01:43,520 --> 00:01:49,200
+Bing it on also has some liability accounts.\h
+There's accounts payable, salaries payable,\h\h
+
+18
+00:01:49,200 --> 00:01:55,040
+deferred or unearned revenue, and accrued
+expenses. These represent the stuff that it\h\h
+
+19
+00:01:55,040 --> 00:02:01,600
+owes to external parties. And the codes begin with\h
+a two. Then we have a couple of equity accounts,\h\h
+
+20
+00:02:01,600 --> 00:02:08,400
+owner's equity, and retained earnings. These\h
+represent what the business owes to its owners.\h\h
+
+21
+00:02:08,400 --> 00:02:14,800
+The accounts start with a three. Then at 4,000\h
+we have service revenue since Bing it on provides\h\h
+
+22
+00:02:14,800 --> 00:02:21,520
+services to its clients. And finally we have the\h
+expense accounts in the 5,000s. Cost of services,\h\h
+
+23
+00:02:21,520 --> 00:02:28,800
+overhead expenses, interest expenses, and tax\h
+expenses. I hope that makes sense. Now let's look\h\h
+
+24
+00:02:28,800 --> 00:02:34,480
+at the chart of accounts for a retail business.\h
+In this example, we have a pet store called Mr.\h\h
+
+25
+00:02:34,480 --> 00:02:39,760
+Whiskerson's Pet Supplies. There are three key\h
+differences between this chart of accounts and\h\h
+
+26
+00:02:39,760 --> 00:02:45,120
+the one for Bing it on. Can you spot them?\h
+First, we've included inventory, which falls\h\h
+
+27
+00:02:45,120 --> 00:02:51,920
+under assets. Inventory represents goods available\h
+for sale. This is an important account for retail\h\h
+
+28
+00:02:51,920 --> 00:02:58,800
+businesses because they sell inventory directly to\h
+consumers. Next, we have sales revenue instead of\h\h
+
+29
+00:02:58,800 --> 00:03:04,480
+services revenue. This is because the main source\h
+of income for a retail business comes from selling\h\h
+
+30
+00:03:04,480 --> 00:03:10,640
+physical goods rather than providing services.\h
+And finally, we have cost of goods sold instead\h\h
+
+31
+00:03:10,640 --> 00:03:17,040
+of cost of services. These represent the direct\h
+costs associated with purchasing physical goods\h\h
+
+32
+00:03:17,040 --> 00:03:24,400
+that are later sold onto customers. Right? Let's\h
+look at a manufacturing business. Gunther's Golden\h\h
+
+33
+00:03:24,400 --> 00:03:30,640
+Beans is a coffee roaster. It's a manufacturing\h
+business because it takes raw coffee beans and\h\h
+
+34
+00:03:30,640 --> 00:03:35,920
+processes them through roasting, grinding, and\h
+packaging to create a finished product which\h\h
+
+35
+00:03:35,920 --> 00:03:42,480
+it then sells. This is a different business, so it\h
+has a different chart of accounts. As you can see,\h\h
+
+36
+00:03:42,480 --> 00:03:48,480
+inventory has been split into three accounts to\h
+reflect the three different stages of production.\h\h
+
+37
+00:03:48,480 --> 00:03:53,920
+We have raw materials, which represent the\h
+unroasted coffee beans and packaging materials.\h\h
+
+38
+00:03:53,920 --> 00:03:58,880
+work in progress, which includes partially\h
+completed products that aren't yet ready for sale,\h\h
+
+39
+00:03:58,880 --> 00:04:04,240
+and finished goods, which are roasted coffee beans\h
+that have been packaged and are ready to be sold.\h\h
+
+40
+00:04:04,240 --> 00:04:09,040
+A well structured chart of accounts can help\h
+businesses stay organized and prepare financial\h\h
+
+41
+00:04:09,040 --> 00:04:14,640
+statements. All we need now are some numbers,\h
+which we can get from the trial balance. I cover\h\h
+
+42
+00:04:14,640 --> 00:04:20,960
+that in this video right here. So, if you'd like\h
+to learn more, be sure to check that one out next.
+
+43
+00:04:20,960 --> 00:04:21,914
+And I'll see you there.
+

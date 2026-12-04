@@ -1,0 +1,430 @@
+1
+00:00:00,000 --> 00:00:06,680
+Your bookstore makes $2,000 in profit, but\h
+your accounts show a $7,000 profit in December\h\h
+
+2
+00:00:06,680 --> 00:00:14,360
+and a $5,000 loss in January. It's the same\h
+business, the same numbers. So, what's going on?\h\h
+
+3
+00:00:15,080 --> 00:00:19,960
+Hello there. I'm James. You're watching Accounting\h
+Stuff. And in this video, I'll attempt to explain\h\h
+
+4
+00:00:19,960 --> 00:00:25,880
+the difference between cash and accrual accounting\h
+in less than 2 minutes. Start the clock.\h\h
+
+5
+00:00:26,480 --> 00:00:31,800
+Before we get into the methods, there's one idea\h
+you really need to get your head around. Profit\h\h
+
+6
+00:00:31,800 --> 00:00:36,920
+and cash flow are not the same thing. Profit\h
+measures whether a business has earned more in\h\h
+
+7
+00:00:36,920 --> 00:00:43,120
+revenue than it has incurred in expenses. And cash\h
+flow measures how much cash has actually moved in\h\h
+
+8
+00:00:43,120 --> 00:00:49,240
+or out of the bank account. A business might make\h
+a sale today and receive the cash later or use\h\h
+
+9
+00:00:49,240 --> 00:00:55,480
+a service today and pay the bill next month. So\h
+the question is when should revenue and expenses\h\h
+
+10
+00:00:55,480 --> 00:01:02,600
+be recorded? When cash changes hands or when the\h
+work is actually done. This is where accounting\h\h
+
+11
+00:01:02,600 --> 00:01:08,520
+methods come in. These are the rules businesses\h
+use to decide when revenue and expenses should be\h\h
+
+12
+00:01:08,520 --> 00:01:16,680
+recorded. The two main methods are cash accounting\h
+and accrual accounting. What is cash accounting?\h\h
+
+13
+00:01:16,680 --> 00:01:22,440
+Under the cash method, revenue is recorded when\h
+cash is received and expenses are recorded when\h\h
+
+14
+00:01:22,440 --> 00:01:29,000
+cash is paid out. Basically, it follows the bank\h
+account. If a customer pays you today, you record\h\h
+
+15
+00:01:29,000 --> 00:01:36,200
+the income today. And if you pay rent today, you\h
+record that cost today. This makes cash accounting\h\h
+
+16
+00:01:36,200 --> 00:01:41,480
+simple. Your records match your bank account, so\h
+it's easy to check where you stand at any given\h\h
+
+17
+00:01:41,480 --> 00:01:47,560
+moment. And because it's straightforward,\h
+it costs less time and money to maintain.\h\h
+
+18
+00:01:47,560 --> 00:01:53,240
+That's why it's a popular choice amongst small\h
+businesses, freelancers, and soul traders who want\h\h
+
+19
+00:01:53,240 --> 00:01:59,640
+a straightforward way to manage their records.\h
+But there's a drawback, and it's a biggie.\h\h
+
+20
+00:01:59,640 --> 00:02:06,320
+Because cash accounting only tracks cash movement,\h
+it can make a genuinely good month look terrible\h\h
+
+21
+00:02:06,320 --> 00:02:13,000
+and a bad month look great. Remember, cash flow\h
+is not profit. If your records are treating them\h\h
+
+22
+00:02:13,000 --> 00:02:19,880
+as the same thing, decisions can get based on the\h
+wrong numbers. So how do we get the right numbers?\h\h
+
+23
+00:02:19,880 --> 00:02:26,240
+We use the accrual method of accounting. What\h
+is accrual accounting? Under the accrual method,\h\h
+
+24
+00:02:26,240 --> 00:02:32,560
+revenue is recorded when cash is earned and\h
+expenses are recorded as they are incurred\h\h
+
+25
+00:02:32,560 --> 00:02:39,880
+regardless of when cash changes hands. This\h
+method is built around two key ideas. The first\h\h
+
+26
+00:02:39,880 --> 00:02:45,000
+is the revenue recognition principle. It says that\h
+revenue should be recorded when the business has\h\h
+
+27
+00:02:45,000 --> 00:02:50,480
+earned it which is when the goods have been\h
+delivered or the services have been provided.\h\h
+
+28
+00:02:50,480 --> 00:02:55,360
+The second is the matching principle. It\h
+says that expenses should be recorded in\h\h
+
+29
+00:02:55,360 --> 00:03:01,640
+the same period as the revenue that they help\h
+generate. By matching revenue to related expenses,\h\h
+
+30
+00:03:01,640 --> 00:03:07,240
+we can calculate profit accurately. Together,\h
+these two principles give us a clearer view of\h\h
+
+31
+00:03:07,240 --> 00:03:13,760
+financial performance on the income statement. And\h
+this is what makes accrual accounting so powerful.\h\h
+
+32
+00:03:13,760 --> 00:03:19,680
+It also allows us to track what the business is\h
+owed through accounts receivable and what it owes\h\h
+
+33
+00:03:19,680 --> 00:03:24,880
+through accounts payable on the balance sheet.\h
+For these reasons, the accrual method is used by\h\h
+
+34
+00:03:24,880 --> 00:03:30,080
+most large businesses since it's required\h
+by accounting standards around the world.\h\h
+
+35
+00:03:30,080 --> 00:03:36,320
+But it has its problems, too. It's more complex,\h
+so it takes more time and money to maintain, and\h\h
+
+36
+00:03:36,320 --> 00:03:41,600
+it doesn't track cash flow directly. You'll need\h
+to do that separately on a cash flow statement,\h\h
+
+37
+00:03:41,600 --> 00:03:47,080
+but that's a video for later. I think it's\h
+best if I explain this with an example.\h\h
+
+38
+00:03:47,080 --> 00:03:54,160
+Imagine you run a bookstore called Lord of the\h
+Reads. It's November. The holiday season is coming\h\h
+
+39
+00:03:54,160 --> 00:03:59,000
+up, and you want to make sure your shelves are\h
+fully stocked. So, you place an order with your\h\h
+
+40
+00:03:59,000 --> 00:04:07,120
+publisher for $5,000 worth of books on credit.\h
+The books arrive, but no cash changes hands yet.\h\h
+
+41
+00:04:07,680 --> 00:04:12,880
+Then December hits, customers flood through the\h
+doors, and you sell every one of those books.\h\h
+
+42
+00:04:12,880 --> 00:04:19,640
+$7,000 in cash lands in your account. Great\h
+month. Then in January, the publishers's invoice\h\h
+
+43
+00:04:19,640 --> 00:04:26,760
+comes due, and you pay them their $5,000. So\h
+across these three months, you spend $5,000,\h\h
+
+44
+00:04:26,760 --> 00:04:36,360
+you earn $7,000, so your profit should be $2,000,\h
+right? Well, that's where things get interesting.\h\h
+
+45
+00:04:36,360 --> 00:04:41,360
+Depending on the accounting method you use,\h
+those same three months can tell a completely\h\h
+
+46
+00:04:41,360 --> 00:04:47,520
+different story. Let's see what happens when\h
+we apply the cash method to Lord of the Reads.\h\h
+
+47
+00:04:47,520 --> 00:04:53,680
+Under cash accounting, the rules are simple. We\h
+only record transactions when cash changes hands.\h\h
+
+48
+00:04:53,680 --> 00:04:58,840
+So, let's go through this timeline month by\h
+month using the income statement. In November,\h\h
+
+49
+00:04:58,840 --> 00:05:06,440
+we bought $5,000 worth of books on credit. No\h
+cash changes hands, so nothing gets recorded. The\h\h
+
+50
+00:05:06,440 --> 00:05:13,920
+income statement is blank. Then, in December, we\h
+sell all the books for $7,000. Cash is received,\h\h
+
+51
+00:05:13,920 --> 00:05:20,640
+so we record $7,000 in revenue. There's no\h
+expense because we haven't paid the publisher yet.\h\h
+
+52
+00:05:20,640 --> 00:05:28,720
+Profit for December is $7,000. Then in January,\h
+we pay the publisher their $5,000. Cash goes out,\h\h
+
+53
+00:05:28,720 --> 00:05:37,320
+so we record a $5,000 expense. Profit for January.\h
+No, we have a loss of $5,000. So, you see,\h\h
+
+54
+00:05:37,320 --> 00:05:43,400
+the cash method is pretty easy to use, but look at\h
+what the income statement is telling us. December\h\h
+
+55
+00:05:43,400 --> 00:05:50,480
+appears to be a cracker of a month with $7,000 in\h
+profit, but January is not looking so hot. There's\h\h
+
+56
+00:05:50,480 --> 00:05:56,720
+a loss of 5,000, but nothing unusual happened in\h
+January. We just paid a bill for the inventory\h\h
+
+57
+00:05:56,720 --> 00:06:04,160
+that we'd already sold. So, is there a better way\h
+to record these transactions? Indeed, there is.\h\h
+
+58
+00:06:04,160 --> 00:06:08,680
+Let's run through the same 3 months using the\h
+accrual method and see what happens to the\h\h
+
+59
+00:06:08,680 --> 00:06:15,960
+income statement. In November, we receive $5,000\h
+worth of books from the publisher on credit.\h\h
+
+60
+00:06:15,960 --> 00:06:22,360
+Under accrual accounting, no revenue has been earned\h
+and no expenses have been incurred. So, the income\h\h
+
+61
+00:06:22,360 --> 00:06:29,960
+statement is blank. Profit is zero. Then, in\h
+December, we sell all the books for $7,000.\h\h
+
+62
+00:06:29,960 --> 00:06:35,760
+The revenue recognition principle tells us that\h
+revenue should be recorded as it's earned. Well,\h\h
+
+63
+00:06:35,760 --> 00:06:42,080
+we delivered those books. So, we record the $7,000\h
+in revenue. And the matching principle says that\h\h
+
+64
+00:06:42,080 --> 00:06:48,400
+expenses should be recorded in the same period as\h
+the revenue they help generate. So, we match the\h\h
+
+65
+00:06:48,400 --> 00:06:56,560
+$5,000 cost of those books to the same month that\h
+they were sold. Revenue 7,000, expenses 5,000,\h\h
+
+66
+00:06:56,560 --> 00:07:04,200
+profit for December is $2,000. Things are looking\h
+clearer. Then in January, we pay the publisher,\h\h
+
+67
+00:07:04,200 --> 00:07:10,200
+but the expense was already recorded in December,\h
+so nothing new hits the income statement.\h\h
+
+68
+00:07:10,200 --> 00:07:16,200
+Profit for Jan, zero. As you can see, we've\h
+hopped off the cash accounting roller coaster.\h\h
+
+69
+00:07:16,200 --> 00:07:22,360
+There's just a clean $2,000 profit recorded\h
+accurately in the month we actually earned it.\h\h
+
+70
+00:07:22,360 --> 00:07:27,040
+But the accrualmethod doesn't stop at the income\h
+statement. It also tracks what the business\h\h
+
+71
+00:07:27,040 --> 00:07:33,000
+owns and what it owes on the balance sheet.\h
+Back in November when those books arrived,\h\h
+
+72
+00:07:33,000 --> 00:07:39,280
+the accrual method recorded $5,000 of inventory\h
+as an asset. And because we haven't paid for them\h\h
+
+73
+00:07:39,280 --> 00:07:46,640
+yet, it also recorded $5,000 in accounts payable,\h
+a liability. The balance sheet is balanced before\h\h
+
+74
+00:07:46,640 --> 00:07:53,560
+we've even made a sale. In December, the inventory\h
+is sold, so it's cleared from the balance sheet.\h\h
+
+75
+00:07:53,560 --> 00:08:00,000
+$7,000 in cash comes in as a new asset. The\h
+$2,000 profit flows into retained earnings\h\h
+
+76
+00:08:00,000 --> 00:08:06,760
+in the equity section and the $5,000 in accounts\h
+payable is still sitting there because we still\h\h
+
+77
+00:08:06,760 --> 00:08:13,560
+owe the publisher. Then in December, we pay the\h
+publisher their 5,000. Cash goes down by $5,000.\h\h
+
+78
+00:08:13,560 --> 00:08:20,360
+The accounts payable liability is gone and the\h
+balance sheet still balances. So, we can use\h\h
+
+79
+00:08:20,360 --> 00:08:26,040
+the accrual method to get a snapshot of assets,\h
+liabilities, and equity on the balance sheet.\h\h
+
+80
+00:08:26,040 --> 00:08:32,200
+and it lets us check revenue, expenses, and profit\h
+on the income statement. But as you can see,\h\h
+
+81
+00:08:32,200 --> 00:08:37,480
+there's a bit more work involved, and we've lost\h
+track of what's going on with cash. Remember,\h\h
+
+82
+00:08:37,480 --> 00:08:43,200
+cash flow and profit are not the same thing. So,\h
+under accrual accounting, cash flow needs to be\h\h
+
+83
+00:08:43,200 --> 00:08:49,760
+tracked separately on a third financial statement\h
+called the cash flow statement, which as it\h\h
+
+84
+00:08:49,760 --> 00:08:55,640
+turns out is a whole other topic. If you want to\h
+understand how cash flow statements work and how\h\h
+
+85
+00:08:55,640 --> 00:09:02,200
+they connect to everything we've just covered, the\h
+video you're after is right here. Don't skip it.\h\h
+
+86
+00:09:02,200 --> 00:09:08,000
+Plenty of businesses are profitable on paper\h
+and still run out of cash. I'll see you there.
+

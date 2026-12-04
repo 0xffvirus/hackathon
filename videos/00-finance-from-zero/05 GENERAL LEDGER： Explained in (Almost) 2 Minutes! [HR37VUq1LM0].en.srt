@@ -1,0 +1,270 @@
+1
+00:00:00,240 --> 00:00:06,320
+Every transaction a business records ends\h
+up in one place, the general ledger. But\h\h
+
+2
+00:00:06,320 --> 00:00:11,840
+what exactly is a general ledger? And how does\h
+it connect journal entries, the trial balance,\h\h
+
+3
+00:00:11,840 --> 00:00:16,800
+and financial statements? Hello there. I'm\h
+James. You're watching Accounting Stuff. And\h\h
+
+4
+00:00:16,800 --> 00:00:22,880
+in this video, I'll attempt to explain the\h
+general ledger in less than 2 minutes. Start\h\h
+
+5
+00:00:22,880 --> 00:00:29,680
+the clock. What is a general ledger? The general\h
+ledger is the main accounting record that stores\h\h
+
+6
+00:00:29,680 --> 00:00:36,160
+a complete history of a business's accounts and\h
+transactions. Think of it like a huge filing\h\h
+
+7
+00:00:36,160 --> 00:00:42,560
+cabinet. Instead of storing every transaction\h
+in one giant pile, the general ledger organizes\h\h
+
+8
+00:00:42,560 --> 00:00:48,400
+financial information into separate accounts.\h
+Here's how I like to picture it. We have a\h\h
+
+9
+00:00:48,400 --> 00:00:55,520
+complete set of a business's accounts which might\h
+include cash, equipment, owner's equity, revenue,\h\h
+
+10
+00:00:55,520 --> 00:01:01,760
+and expenses. And if we zoom into any one of\h
+these accounts, you'll see every journal entry\h\h
+
+11
+00:01:01,760 --> 00:01:08,400
+that has affected it over time. Every increase,\h
+every decrease, and the running balance. Take\h\h
+
+12
+00:01:08,400 --> 00:01:14,640
+the cash account for example. Increases in cash\h
+are recorded on the debit side, decreases on the\h\h
+
+13
+00:01:14,640 --> 00:01:20,480
+credit side, and the difference between the two\h
+gives us the account's balance. As the business\h\h
+
+14
+00:01:20,480 --> 00:01:27,280
+records more transactions, the account fills up\h
+with more information, which is all stored in\h\h
+
+15
+00:01:27,280 --> 00:01:34,400
+the general ledger. Every transaction and every\h
+account. How do transactions get into the general\h\h
+
+16
+00:01:34,400 --> 00:01:42,320
+ledger? Let's look at an example. Imagine we run a\h
+gym in Pewter City. At the start of June, our books\h\h
+
+17
+00:01:42,320 --> 00:01:51,920
+look like this. We have $20,000 in cash, $10,000\h
+in equipment, and $30,000 in owner's equity. These\h\h
+
+18
+00:01:51,920 --> 00:01:58,160
+are the opening balances recorded in our general\h
+ledger. We also have revenue and expense accounts,\h\h
+
+19
+00:01:58,160 --> 00:02:03,440
+but these are empty for now. They'll come\h
+into play when we work through these next\h\h
+
+20
+00:02:03,440 --> 00:02:10,560
+three transactions. Transaction one. On June 7th,\h
+the gym purchases some new training equipment for\h\h
+
+21
+00:02:10,560 --> 00:02:18,480
+$5,000 in cash. This is a financial transaction\h
+because it involves the transfer of money and\h\h
+
+22
+00:02:18,480 --> 00:02:24,720
+monetary value. So, we need to record it as\h
+a journal entry. We'll start by giving it a\h\h
+
+23
+00:02:24,720 --> 00:02:33,280
+unique journal number, a date, a description,\h
+and the accounts affected: equipment and cash.\h\h
+
+24
+00:02:33,280 --> 00:02:41,920
+We debit equipment by $5,000 and credit cash by\h
+$5,000. Now, how does this journal entry affect\h\h
+
+25
+00:02:41,920 --> 00:02:49,360
+the general ledger? Well, equipment and cash are\h
+both assets represented by the A in dealer, which\h\h
+
+26
+00:02:49,360 --> 00:02:55,440
+means debits increase them and credits decrease\h
+them. So, when we post this journal entry,\h\h
+
+27
+00:02:55,440 --> 00:03:01,840
+we debit the equipment account to increase it and\h
+credit the cash account to decrease it. Equipment\h\h
+
+28
+00:03:01,840 --> 00:03:12,640
+goes up from $10,000 to $15,000 and cash decreases\h
+from $20,000 to $15,000. Zoom out and here's our\h\h
+
+29
+00:03:12,640 --> 00:03:20,080
+updated general ledger for Pewter City Gym on\h
+June 7th. Now for transaction two. On June 14th,\h\h
+
+30
+00:03:20,080 --> 00:03:26,240
+the gym receives $2,000 cash for hosting a\h
+training camp. Let's create the journal entry.\h\h
+
+31
+00:03:26,240 --> 00:03:33,680
+We'll debit cash by $2,000 to increase it. And\h
+we'll credit revenue by $2,000 to increase it.\h\h
+
+32
+00:03:33,680 --> 00:03:39,680
+Revenue is the R and dealer, so it's a normal\h
+credit account. Now, we post the journal entry to\h\h
+
+33
+00:03:39,680 --> 00:03:47,280
+the relevant accounts in the general ledger. Cash\h
+increases from $15,000 to $17,000, and revenue\h\h
+
+34
+00:03:47,280 --> 00:03:56,400
+increases from $0 to $2,000. Zoom out and here's\h
+our updated general ledger on June 14th. Now,\h\h
+
+35
+00:03:56,400 --> 00:04:04,080
+let's record one more transaction. On June 21st,\h
+the gym pays out $1,000 in rent for its training\h\h
+
+36
+00:04:04,080 --> 00:04:10,960
+facility. So, let's create another journal entry.\h
+We'll debit expenses by $1,000 to increase them\h\h
+
+37
+00:04:10,960 --> 00:04:17,440
+because expenses are represented by the first\h
+E in dealer. And we'll credit cash by $1,000 to\h\h
+
+38
+00:04:17,440 --> 00:04:25,360
+decrease it. Time to post. Expenses increase\h
+from zero to $1,000 and cash decreases from\h\h
+
+39
+00:04:25,360 --> 00:04:33,120
+$17,000 to $16,000. We're three transactions\h
+in and our general ledger is starting to tell a\h\h
+
+40
+00:04:33,120 --> 00:04:38,480
+story. We can learn more about it by preparing\h
+financial reports like the trial balance,\h\h
+
+41
+00:04:38,480 --> 00:04:44,800
+which I'll show you in just a moment. But\h
+first, why does the general ledger matter?\h\h
+
+42
+00:04:44,800 --> 00:04:50,400
+Well, it's the one place where all of a business's\h
+financial information lives. Instead of searching\h\h
+
+43
+00:04:50,400 --> 00:04:56,480
+through individual journal entries, we can quickly\h
+check the balance of any account and zoom in to\h\h
+
+44
+00:04:56,480 --> 00:05:02,960
+see exactly how we got there. We can also use the\h
+general ledger to prepare key financial reports\h\h
+
+45
+00:05:02,960 --> 00:05:09,360
+like the trial balance, which is the foundation\h
+for making financial statements. So, how does the\h\h
+
+46
+00:05:09,360 --> 00:05:14,560
+general ledger relate to the trial balance?\h
+A trial balance is an accounting report that\h\h
+
+47
+00:05:14,560 --> 00:05:21,360
+lists every account and its balance at a point\h
+in time. After posting all three transactions,\h\h
+
+48
+00:05:21,360 --> 00:05:26,800
+here's what our general ledger looks like at the\h
+end of June. We can use it to make a trial balance\h\h
+
+49
+00:05:26,800 --> 00:05:34,800
+in one simple step. Watch carefully. We take the\h
+balance from every account and transfer it across.\h\h
+
+50
+00:05:34,800 --> 00:05:40,960
+Debit balances go on the left and credit balances\h
+go on the right. And if our books are in order,\h\h
+
+51
+00:05:40,960 --> 00:05:49,440
+total debits should equal total credits. So the\h
+trial balance is in balance. It's that simple.\h\h
+
+52
+00:05:49,440 --> 00:05:55,120
+From here, the trial balance becomes the base for\h
+preparing financial statements like the income\h\h
+
+53
+00:05:55,120 --> 00:06:00,480
+statement, the balance sheet, and the cash flow\h
+statement. I'll show you exactly how to do that\h\h
+
+54
+00:06:00,480 --> 00:06:06,880
+in this video right here. So give it a click\h
+to carry on learning, and I'll see you there.
+

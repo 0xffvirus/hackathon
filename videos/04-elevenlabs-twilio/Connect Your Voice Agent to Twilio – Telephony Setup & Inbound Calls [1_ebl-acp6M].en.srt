@@ -1,0 +1,264 @@
+1
+00:00:00,780 --> 00:00:06,439
+Welcome back to the ElevenLabs Agents
+Academy. In the previous video, you've
+
+2
+00:00:06,440 --> 00:00:12,550
+learned how to set up your very first
+conversational agent, defined the system
+
+3
+00:00:12,550 --> 00:00:18,720
+prompt as well as the personality and the
+guardrails for the agent, and find the
+
+4
+00:00:18,720 --> 00:00:24,480
+perfect voice to bring your agent to life.
+Now, let's look at how we can configure
+
+5
+00:00:24,480 --> 00:00:29,640
+our agent to be available through
+telephony. So we want our customers to be
+
+6
+00:00:29,640 --> 00:00:35,640
+able to call a hotline and speak to the
+agent through the phone. Now, the easiest
+
+7
+00:00:35,640 --> 00:00:41,380
+way to get started with this is through
+Twilio. We have a native Twilio
+
+8
+00:00:41,380 --> 00:00:48,100
+integration which allows you to simply
+import your number from Twilio. So we can
+
+9
+00:00:48,100 --> 00:00:53,520
+set a label here. Um, say that's our
+support assistant.
+
+10
+00:00:55,660 --> 00:01:00,580
+Uh, we will just need to find the number
+in our Twilio account, as well as our
+
+11
+00:01:00,580 --> 00:01:01,040
+Twilio
+
+12
+00:01:01,680 --> 00:01:08,480
+SID. So let's go ahead and open our Twilio
+console. So if you don't have a phone
+
+13
+00:01:08,480 --> 00:01:09,380
+number already,
+
+14
+00:01:10,480 --> 00:01:15,600
+you will simply need to buy a new Twilio
+phone number that you can use with your
+
+15
+00:01:15,600 --> 00:01:18,180
+use case.
+
+16
+00:01:19,760 --> 00:01:22,180
+So we'll just buy the first one here.
+
+17
+00:01:23,160 --> 00:01:25,940
+We will need Voice to be available with
+this,
+
+18
+00:01:26,600 --> 00:01:33,240
+and then we'll agree, and we'll buy this
+number. Great, so now the number is
+
+19
+00:01:33,240 --> 00:01:39,479
+available for use. So what we can do is we
+can simply copy this number
+
+20
+00:01:39,480 --> 00:01:45,520
+into our ElevenLabs account, and now we
+will need our Twilio SID. So we need to go
+
+21
+00:01:45,520 --> 00:01:52,480
+back to the dashboard. Um, we can copy
+our, um, Twilio SID here, paste that
+
+22
+00:01:52,480 --> 00:01:57,860
+in, and then finally we will need to
+paste in our Twilio auth token. So this is
+
+23
+00:01:57,860 --> 00:02:04,360
+the auth token here. Make sure this is a
+secure token, so keep that secure, and
+
+24
+00:02:04,360 --> 00:02:09,949
+just paste that in here. And then we'll go
+ahead and import this. So what happens in
+
+25
+00:02:09,949 --> 00:02:15,860
+the background is that, um, we will
+automatically configure your Twilio phone
+
+26
+00:02:15,860 --> 00:02:20,220
+number, so you can see now, when you go to
+the active numbers here, we've
+
+27
+00:02:20,220 --> 00:02:27,020
+automatically set this up to work with the
+ElevenLabs Agents platform. So
+
+28
+00:02:27,020 --> 00:02:32,320
+now, as you can see, we can... Uh, we have
+the number available, and we can assign
+
+29
+00:02:32,320 --> 00:02:38,799
+it to an agent. So here we have our store
+assistant agent that we've, um, set up in
+
+30
+00:02:38,800 --> 00:02:42,940
+the previous video. And so now that we
+assigned this phone number to our store
+
+31
+00:02:42,940 --> 00:02:49,079
+assistant agent, we're set up for inbound
+support calls.
+
+32
+00:02:49,080 --> 00:02:54,220
+So now what our callers can do is they can
+call up that number.
+
+33
+00:02:54,220 --> 00:02:58,440
+Hi there. I can help you track your order
+or answer questions you might have.
+
+34
+00:02:58,440 --> 00:03:03,890
+I was wondering, how do you do voice
+design?
+
+35
+00:03:03,890 --> 00:03:07,400
+I can help with that. When designing a
+voice for me, you should choose a voice
+
+36
+00:03:07,400 --> 00:03:11,360
+that matches the personality, tone, and
+purpose that I'm meant to have. You can
+
+37
+00:03:11,360 --> 00:03:16,240
+also adjust settings like stability and
+speed to change how I'm perceived. Is
+
+38
+00:03:16,240 --> 00:03:18,700
+there anything else I can help you with
+today?
+
+39
+00:03:18,700 --> 00:03:21,400
+No, that's it. Thank you. Bye-bye.
+
+40
+00:03:23,920 --> 00:03:26,540
+You're welcome. Have a great day.
+
+41
+00:03:27,740 --> 00:03:33,460
+So as you can see, through this native
+Twilio integration, we are up and running
+
+42
+00:03:33,460 --> 00:03:39,780
+with telephony use cases in a matter of
+minutes. Now, there's some documentation
+
+43
+00:03:39,780 --> 00:03:46,180
+you can look at for, uh, customizing your
+Twilio integration should you need to.
+
+44
+00:03:46,180 --> 00:03:52,880
+But this is a great place to start to get
+inbound calls running. Another thing you
+
+45
+00:03:52,880 --> 00:03:59,079
+can do is outbound calling. So you can
+test the outbound calling here with the
+
+46
+00:03:59,080 --> 00:04:04,600
+dashboard. However, for the outbound
+calling use cases, you will most likely
+
+47
+00:04:04,600 --> 00:04:10,760
+want to use the API. Now, this is only the
+beginning of what's possible with
+
+48
+00:04:10,760 --> 00:04:17,060
+ElevenLabs Agents and building telephony
+workflows for your customer support
+
+49
+00:04:17,060 --> 00:04:23,780
+needs. Have a look at the documentation
+where you can learn about customizing your
+
+50
+00:04:23,780 --> 00:04:30,600
+Twilio calls. You can also look at batch
+calling, performing outbound calls.
+
+51
+00:04:30,600 --> 00:04:35,740
+There's really a lot of different
+workflows that you can do. Now, we'll have
+
+52
+00:04:35,740 --> 00:04:41,160
+more videos covering these additional use
+cases. But at this point, congratulations
+
+53
+00:04:41,160 --> 00:04:47,220
+to connecting your first ElevenLabs
+Agents with Twilio and allowing your
+
+54
+00:04:47,220 --> 00:04:53,200
+customers to make calls. Thanks for tuning
+in, and I'll see you in the next one.
+

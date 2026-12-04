@@ -1,0 +1,1885 @@
+1
+00:00:00,080 --> 00:00:01,590
+ 
+Today I'm going to show you how you can
+
+2
+00:00:01,590 --> 00:00:01,600
+Today I'm going to show you how you can
+ 
+
+3
+00:00:01,600 --> 00:00:04,710
+Today I'm going to show you how you can
+deploy a full stack Nex.js project with
+
+4
+00:00:04,710 --> 00:00:04,720
+deploy a full stack Nex.js project with
+ 
+
+5
+00:00:04,720 --> 00:00:07,110
+deploy a full stack Nex.js project with
+superbase as the backend and deploy it
+
+6
+00:00:07,110 --> 00:00:07,120
+superbase as the backend and deploy it
+ 
+
+7
+00:00:07,120 --> 00:00:09,430
+superbase as the backend and deploy it
+using Versel. Now the very first step in
+
+8
+00:00:09,430 --> 00:00:09,440
+using Versel. Now the very first step in
+ 
+
+9
+00:00:09,440 --> 00:00:11,430
+using Versel. Now the very first step in
+this process is making sure that your
+
+10
+00:00:11,430 --> 00:00:11,440
+this process is making sure that your
+ 
+
+11
+00:00:11,440 --> 00:00:13,270
+this process is making sure that your
+code is all pushed to GitHub. I'm
+
+12
+00:00:13,270 --> 00:00:13,280
+code is all pushed to GitHub. I'm
+ 
+
+13
+00:00:13,280 --> 00:00:14,709
+code is all pushed to GitHub. I'm
+assuming that you know how to do this.
+
+14
+00:00:14,709 --> 00:00:14,719
+assuming that you know how to do this.
+ 
+
+15
+00:00:14,719 --> 00:00:16,550
+assuming that you know how to do this.
+You can see I already have this project
+
+16
+00:00:16,550 --> 00:00:16,560
+You can see I already have this project
+ 
+
+17
+00:00:16,560 --> 00:00:19,429
+You can see I already have this project
+pushed to GitHub here. But in your code
+
+18
+00:00:19,429 --> 00:00:19,439
+pushed to GitHub here. But in your code
+ 
+
+19
+00:00:19,439 --> 00:00:21,029
+pushed to GitHub here. But in your code
+editor, you might need to make sure that
+
+20
+00:00:21,029 --> 00:00:21,039
+editor, you might need to make sure that
+ 
+
+21
+00:00:21,039 --> 00:00:23,029
+editor, you might need to make sure that
+you're connected to Git and that you
+
+22
+00:00:23,029 --> 00:00:23,039
+you're connected to Git and that you
+ 
+
+23
+00:00:23,039 --> 00:00:25,029
+you're connected to Git and that you
+have pushed to GitHub. Now, if you're a
+
+24
+00:00:25,029 --> 00:00:25,039
+have pushed to GitHub. Now, if you're a
+ 
+
+25
+00:00:25,039 --> 00:00:26,870
+have pushed to GitHub. Now, if you're a
+little unsure how to do that, you can
+
+26
+00:00:26,870 --> 00:00:26,880
+little unsure how to do that, you can
+ 
+
+27
+00:00:26,880 --> 00:00:28,950
+little unsure how to do that, you can
+definitely talk to Chad Gypt and get
+
+28
+00:00:28,950 --> 00:00:28,960
+definitely talk to Chad Gypt and get
+ 
+
+29
+00:00:28,960 --> 00:00:30,470
+definitely talk to Chad Gypt and get
+everything pushed to GitHub. But I'm
+
+30
+00:00:30,470 --> 00:00:30,480
+everything pushed to GitHub. But I'm
+ 
+
+31
+00:00:30,480 --> 00:00:32,470
+everything pushed to GitHub. But I'm
+assuming that if you're watching this,
+
+32
+00:00:32,470 --> 00:00:32,480
+assuming that if you're watching this,
+ 
+
+33
+00:00:32,480 --> 00:00:33,990
+assuming that if you're watching this,
+you already know how to push your
+
+34
+00:00:33,990 --> 00:00:34,000
+you already know how to push your
+ 
+
+35
+00:00:34,000 --> 00:00:36,310
+you already know how to push your
+project to GitHub. So, make sure that
+
+36
+00:00:36,310 --> 00:00:36,320
+project to GitHub. So, make sure that
+ 
+
+37
+00:00:36,320 --> 00:00:38,229
+project to GitHub. So, make sure that
+your final project is pushed to GitHub.
+
+38
+00:00:38,229 --> 00:00:38,239
+your final project is pushed to GitHub.
+ 
+
+39
+00:00:38,239 --> 00:00:39,590
+your final project is pushed to GitHub.
+And then we're going to head over to
+
+40
+00:00:39,590 --> 00:00:39,600
+And then we're going to head over to
+ 
+
+41
+00:00:39,600 --> 00:00:42,069
+And then we're going to head over to
+Verscell. Now, at Versell, if you don't
+
+42
+00:00:42,069 --> 00:00:42,079
+Verscell. Now, at Versell, if you don't
+ 
+
+43
+00:00:42,079 --> 00:00:43,990
+Verscell. Now, at Versell, if you don't
+already have an account, go ahead and
+
+44
+00:00:43,990 --> 00:00:44,000
+already have an account, go ahead and
+ 
+
+45
+00:00:44,000 --> 00:00:46,790
+already have an account, go ahead and
+create an account. It is 100% free. And
+
+46
+00:00:46,790 --> 00:00:46,800
+create an account. It is 100% free. And
+ 
+
+47
+00:00:46,800 --> 00:00:49,750
+create an account. It is 100% free. And
+then once you do, go to in the top right
+
+48
+00:00:49,750 --> 00:00:49,760
+then once you do, go to in the top right
+ 
+
+49
+00:00:49,760 --> 00:00:52,310
+then once you do, go to in the top right
+hand corner, you should be logged in. Go
+
+50
+00:00:52,310 --> 00:00:52,320
+hand corner, you should be logged in. Go
+ 
+
+51
+00:00:52,320 --> 00:00:54,950
+hand corner, you should be logged in. Go
+to your dashboard. You can see this is
+
+52
+00:00:54,950 --> 00:00:54,960
+to your dashboard. You can see this is
+ 
+
+53
+00:00:54,960 --> 00:00:56,790
+to your dashboard. You can see this is
+my dashboard. I already have several
+
+54
+00:00:56,790 --> 00:00:56,800
+my dashboard. I already have several
+ 
+
+55
+00:00:56,800 --> 00:00:59,189
+my dashboard. I already have several
+like kind of demo projects here. But
+
+56
+00:00:59,189 --> 00:00:59,199
+like kind of demo projects here. But
+ 
+
+57
+00:00:59,199 --> 00:01:01,510
+like kind of demo projects here. But
+then you're going to click add new
+
+58
+00:01:01,510 --> 00:01:01,520
+then you're going to click add new
+ 
+
+59
+00:01:01,520 --> 00:01:03,029
+then you're going to click add new
+project.
+
+60
+00:01:03,029 --> 00:01:03,039
+project.
+ 
+
+61
+00:01:03,039 --> 00:01:05,830
+project.
+And what's important here is you might
+
+62
+00:01:05,830 --> 00:01:05,840
+And what's important here is you might
+ 
+
+63
+00:01:05,840 --> 00:01:08,870
+And what's important here is you might
+need to go and connect your GitHub to
+
+64
+00:01:08,870 --> 00:01:08,880
+need to go and connect your GitHub to
+ 
+
+65
+00:01:08,880 --> 00:01:11,109
+need to go and connect your GitHub to
+Verscell. If you come to this page and
+
+66
+00:01:11,109 --> 00:01:11,119
+Verscell. If you come to this page and
+ 
+
+67
+00:01:11,119 --> 00:01:13,270
+Verscell. If you come to this page and
+you don't already see your projects, you
+
+68
+00:01:13,270 --> 00:01:13,280
+you don't already see your projects, you
+ 
+
+69
+00:01:13,280 --> 00:01:16,230
+you don't already see your projects, you
+might have to connect your GitHub
+
+70
+00:01:16,230 --> 00:01:16,240
+might have to connect your GitHub
+ 
+
+71
+00:01:16,240 --> 00:01:19,030
+might have to connect your GitHub
+account to Verscell. It's very easy.
+
+72
+00:01:19,030 --> 00:01:19,040
+account to Verscell. It's very easy.
+ 
+
+73
+00:01:19,040 --> 00:01:20,710
+account to Verscell. It's very easy.
+It's very straightforward to do. it will
+
+74
+00:01:20,710 --> 00:01:20,720
+It's very straightforward to do. it will
+ 
+
+75
+00:01:20,720 --> 00:01:22,390
+It's very straightforward to do. it will
+give you kind of the step-by-step
+
+76
+00:01:22,390 --> 00:01:22,400
+give you kind of the step-by-step
+ 
+
+77
+00:01:22,400 --> 00:01:24,789
+give you kind of the step-by-step
+prompts on how to get things connected
+
+78
+00:01:24,789 --> 00:01:24,799
+prompts on how to get things connected
+ 
+
+79
+00:01:24,799 --> 00:01:27,670
+prompts on how to get things connected
+to your GitHub. So, right here, you
+
+80
+00:01:27,670 --> 00:01:27,680
+to your GitHub. So, right here, you
+ 
+
+81
+00:01:27,680 --> 00:01:29,030
+to your GitHub. So, right here, you
+should be able to be able to do
+
+82
+00:01:29,030 --> 00:01:29,040
+should be able to be able to do
+ 
+
+83
+00:01:29,040 --> 00:01:31,270
+should be able to be able to do
+something like add GitHub account and
+
+84
+00:01:31,270 --> 00:01:31,280
+something like add GitHub account and
+ 
+
+85
+00:01:31,280 --> 00:01:34,310
+something like add GitHub account and
+then make sure that you just sign in and
+
+86
+00:01:34,310 --> 00:01:34,320
+then make sure that you just sign in and
+ 
+
+87
+00:01:34,320 --> 00:01:36,630
+then make sure that you just sign in and
+add the account that is the same account
+
+88
+00:01:36,630 --> 00:01:36,640
+add the account that is the same account
+ 
+
+89
+00:01:36,640 --> 00:01:39,109
+add the account that is the same account
+that you pushed your project to. And
+
+90
+00:01:39,109 --> 00:01:39,119
+that you pushed your project to. And
+ 
+
+91
+00:01:39,119 --> 00:01:40,390
+that you pushed your project to. And
+then once you do that, you should be
+
+92
+00:01:40,390 --> 00:01:40,400
+then once you do that, you should be
+ 
+
+93
+00:01:40,400 --> 00:01:42,630
+then once you do that, you should be
+able to find your project. So, this is
+
+94
+00:01:42,630 --> 00:01:42,640
+able to find your project. So, this is
+ 
+
+95
+00:01:42,640 --> 00:01:44,710
+able to find your project. So, this is
+mine, Brainwave Final. We can see it's
+
+96
+00:01:44,710 --> 00:01:44,720
+mine, Brainwave Final. We can see it's
+ 
+
+97
+00:01:44,720 --> 00:01:46,710
+mine, Brainwave Final. We can see it's
+the same title in GitHub, Brainwave
+
+98
+00:01:46,710 --> 00:01:46,720
+the same title in GitHub, Brainwave
+ 
+
+99
+00:01:46,720 --> 00:01:48,950
+the same title in GitHub, Brainwave
+Final here. And then I'm going to select
+
+100
+00:01:48,950 --> 00:01:48,960
+Final here. And then I'm going to select
+ 
+
+101
+00:01:48,960 --> 00:01:51,270
+Final here. And then I'm going to select
+import. Now, a couple of important
+
+102
+00:01:51,270 --> 00:01:51,280
+import. Now, a couple of important
+ 
+
+103
+00:01:51,280 --> 00:01:55,190
+import. Now, a couple of important
+things as you do this is a we can keep
+
+104
+00:01:55,190 --> 00:01:55,200
+things as you do this is a we can keep
+ 
+
+105
+00:01:55,200 --> 00:01:56,710
+things as you do this is a we can keep
+everything the same. It already
+
+106
+00:01:56,710 --> 00:01:56,720
+everything the same. It already
+ 
+
+107
+00:01:56,720 --> 00:01:59,109
+everything the same. It already
+recognizes that it's an X.js project,
+
+108
+00:01:59,109 --> 00:01:59,119
+recognizes that it's an X.js project,
+ 
+
+109
+00:01:59,119 --> 00:02:00,789
+recognizes that it's an X.js project,
+but what we do need to do is add our
+
+110
+00:02:00,789 --> 00:02:00,799
+but what we do need to do is add our
+ 
+
+111
+00:02:00,799 --> 00:02:03,350
+but what we do need to do is add our
+environment variables in these columns
+
+112
+00:02:03,350 --> 00:02:03,360
+environment variables in these columns
+ 
+
+113
+00:02:03,360 --> 00:02:04,950
+environment variables in these columns
+here. So, it needs the key as well as
+
+114
+00:02:04,950 --> 00:02:04,960
+here. So, it needs the key as well as
+ 
+
+115
+00:02:04,960 --> 00:02:06,789
+here. So, it needs the key as well as
+the value. So, I'm going to come back to
+
+116
+00:02:06,789 --> 00:02:06,799
+the value. So, I'm going to come back to
+ 
+
+117
+00:02:06,799 --> 00:02:08,949
+the value. So, I'm going to come back to
+our VS Code project. And what I want you
+
+118
+00:02:08,949 --> 00:02:08,959
+our VS Code project. And what I want you
+ 
+
+119
+00:02:08,959 --> 00:02:13,030
+our VS Code project. And what I want you
+to do is in your.local file, you're
+
+120
+00:02:13,030 --> 00:02:13,040
+to do is in your.local file, you're
+ 
+
+121
+00:02:13,040 --> 00:02:16,470
+to do is in your.local file, you're
+going to copy everything. So command a
+
+122
+00:02:16,470 --> 00:02:16,480
+going to copy everything. So command a
+ 
+
+123
+00:02:16,480 --> 00:02:19,110
+going to copy everything. So command a
+command C and then once you copy
+
+124
+00:02:19,110 --> 00:02:19,120
+command C and then once you copy
+ 
+
+125
+00:02:19,120 --> 00:02:21,830
+command C and then once you copy
+everything in yourv.local local file. So
+
+126
+00:02:21,830 --> 00:02:21,840
+everything in yourv.local local file. So
+ 
+
+127
+00:02:21,840 --> 00:02:23,589
+everything in yourv.local local file. So
+it should be our three environment
+
+128
+00:02:23,589 --> 00:02:23,599
+it should be our three environment
+ 
+
+129
+00:02:23,599 --> 00:02:25,750
+it should be our three environment
+variables here. Next public superbase
+
+130
+00:02:25,750 --> 00:02:25,760
+variables here. Next public superbase
+ 
+
+131
+00:02:25,760 --> 00:02:29,030
+variables here. Next public superbase
+URL, next public superbase ani key, open
+
+132
+00:02:29,030 --> 00:02:29,040
+URL, next public superbase ani key, open
+ 
+
+133
+00:02:29,040 --> 00:02:31,750
+URL, next public superbase ani key, open
+API key, command A, command C. You can
+
+134
+00:02:31,750 --> 00:02:31,760
+API key, command A, command C. You can
+ 
+
+135
+00:02:31,760 --> 00:02:33,589
+API key, command A, command C. You can
+see I have all these highlighted. I'm
+
+136
+00:02:33,589 --> 00:02:33,599
+see I have all these highlighted. I'm
+ 
+
+137
+00:02:33,599 --> 00:02:36,150
+see I have all these highlighted. I'm
+going to copy all these. And then within
+
+138
+00:02:36,150 --> 00:02:36,160
+going to copy all these. And then within
+ 
+
+139
+00:02:36,160 --> 00:02:38,390
+going to copy all these. And then within
+Verscell, I should just be able to do
+
+140
+00:02:38,390 --> 00:02:38,400
+Verscell, I should just be able to do
+ 
+
+141
+00:02:38,400 --> 00:02:39,910
+Verscell, I should just be able to do
+commandV
+
+142
+00:02:39,910 --> 00:02:39,920
+commandV
+ 
+
+143
+00:02:39,920 --> 00:02:41,830
+commandV
+and then paste all three of those into
+
+144
+00:02:41,830 --> 00:02:41,840
+and then paste all three of those into
+ 
+
+145
+00:02:41,840 --> 00:02:44,229
+and then paste all three of those into
+Verscell here. And that should really be
+
+146
+00:02:44,229 --> 00:02:44,239
+Verscell here. And that should really be
+ 
+
+147
+00:02:44,239 --> 00:02:45,910
+Verscell here. And that should really be
+all that we have to do. Then we can
+
+148
+00:02:45,910 --> 00:02:45,920
+all that we have to do. Then we can
+ 
+
+149
+00:02:45,920 --> 00:02:48,309
+all that we have to do. Then we can
+click deploy. And then I can keep my
+
+150
+00:02:48,309 --> 00:02:48,319
+click deploy. And then I can keep my
+ 
+
+151
+00:02:48,319 --> 00:02:49,750
+click deploy. And then I can keep my
+fingers crossed that I didn't mess
+
+152
+00:02:49,750 --> 00:02:49,760
+fingers crossed that I didn't mess
+ 
+
+153
+00:02:49,760 --> 00:02:51,589
+fingers crossed that I didn't mess
+anything up. And then it just kind of
+
+154
+00:02:51,589 --> 00:02:51,599
+anything up. And then it just kind of
+ 
+
+155
+00:02:51,599 --> 00:02:53,350
+anything up. And then it just kind of
+works. So I'm going to give this some
+
+156
+00:02:53,350 --> 00:02:53,360
+works. So I'm going to give this some
+ 
+
+157
+00:02:53,360 --> 00:02:55,190
+works. So I'm going to give this some
+time here to deploy. It shouldn't take
+
+158
+00:02:55,190 --> 00:02:55,200
+time here to deploy. It shouldn't take
+ 
+
+159
+00:02:55,200 --> 00:02:57,589
+time here to deploy. It shouldn't take
+too long. And then I'll kind of cut the
+
+160
+00:02:57,589 --> 00:02:57,599
+too long. And then I'll kind of cut the
+ 
+
+161
+00:02:57,599 --> 00:02:59,589
+too long. And then I'll kind of cut the
+video when it's actually done. And it
+
+162
+00:02:59,589 --> 00:02:59,599
+video when it's actually done. And it
+ 
+
+163
+00:02:59,599 --> 00:03:01,990
+video when it's actually done. And it
+looks like things have been successfully
+
+164
+00:03:01,990 --> 00:03:02,000
+looks like things have been successfully
+ 
+
+165
+00:03:02,000 --> 00:03:03,910
+looks like things have been successfully
+deployed. So I can see you just deployed
+
+166
+00:03:03,910 --> 00:03:03,920
+deployed. So I can see you just deployed
+ 
+
+167
+00:03:03,920 --> 00:03:07,430
+deployed. So I can see you just deployed
+a new project. And then we see a little
+
+168
+00:03:07,430 --> 00:03:07,440
+a new project. And then we see a little
+ 
+
+169
+00:03:07,440 --> 00:03:08,710
+a new project. And then we see a little
+preview here. And then I'm going to
+
+170
+00:03:08,710 --> 00:03:08,720
+preview here. And then I'm going to
+ 
+
+171
+00:03:08,720 --> 00:03:11,190
+preview here. And then I'm going to
+click continue to dashboard here. And
+
+172
+00:03:11,190 --> 00:03:11,200
+click continue to dashboard here. And
+ 
+
+173
+00:03:11,200 --> 00:03:12,869
+click continue to dashboard here. And
+status says ready here. So it looks like
+
+174
+00:03:12,869 --> 00:03:12,879
+status says ready here. So it looks like
+ 
+
+175
+00:03:12,879 --> 00:03:15,509
+status says ready here. So it looks like
+the deployment was successful. Now what
+
+176
+00:03:15,509 --> 00:03:15,519
+the deployment was successful. Now what
+ 
+
+177
+00:03:15,519 --> 00:03:17,910
+the deployment was successful. Now what
+we need to do is I'm going to copy this
+
+178
+00:03:17,910 --> 00:03:17,920
+we need to do is I'm going to copy this
+ 
+
+179
+00:03:17,920 --> 00:03:20,070
+we need to do is I'm going to copy this
+domain here. This is the domain that
+
+180
+00:03:20,070 --> 00:03:20,080
+domain here. This is the domain that
+ 
+
+181
+00:03:20,080 --> 00:03:22,550
+domain here. This is the domain that
+Verscell gave us. So I'm going to copy
+
+182
+00:03:22,550 --> 00:03:22,560
+Verscell gave us. So I'm going to copy
+ 
+
+183
+00:03:22,560 --> 00:03:24,869
+Verscell gave us. So I'm going to copy
+this link address and then we need to
+
+184
+00:03:24,869 --> 00:03:24,879
+this link address and then we need to
+ 
+
+185
+00:03:24,879 --> 00:03:27,270
+this link address and then we need to
+head over to Superbase. So here within
+
+186
+00:03:27,270 --> 00:03:27,280
+head over to Superbase. So here within
+ 
+
+187
+00:03:27,280 --> 00:03:29,670
+head over to Superbase. So here within
+my Superbase dashboard, I've gone to
+
+188
+00:03:29,670 --> 00:03:29,680
+my Superbase dashboard, I've gone to
+ 
+
+189
+00:03:29,680 --> 00:03:31,910
+my Superbase dashboard, I've gone to
+authentication and then I've clicked on
+
+190
+00:03:31,910 --> 00:03:31,920
+authentication and then I've clicked on
+ 
+
+191
+00:03:31,920 --> 00:03:35,110
+authentication and then I've clicked on
+URL configuration. What we need to do is
+
+192
+00:03:35,110 --> 00:03:35,120
+URL configuration. What we need to do is
+ 
+
+193
+00:03:35,120 --> 00:03:37,910
+URL configuration. What we need to do is
+we need to add a site URL and then I'm
+
+194
+00:03:37,910 --> 00:03:37,920
+we need to add a site URL and then I'm
+ 
+
+195
+00:03:37,920 --> 00:03:40,309
+we need to add a site URL and then I'm
+also going to add a redirect URL. So,
+
+196
+00:03:40,309 --> 00:03:40,319
+also going to add a redirect URL. So,
+ 
+
+197
+00:03:40,319 --> 00:03:42,149
+also going to add a redirect URL. So,
+we're going to change our site URL to
+
+198
+00:03:42,149 --> 00:03:42,159
+we're going to change our site URL to
+ 
+
+199
+00:03:42,159 --> 00:03:44,949
+we're going to change our site URL to
+instead of localhost, it's going to be
+
+200
+00:03:44,949 --> 00:03:44,959
+instead of localhost, it's going to be
+ 
+
+201
+00:03:44,959 --> 00:03:48,309
+instead of localhost, it's going to be
+our https brainwave
+
+202
+00:03:48,309 --> 00:03:48,319
+our https brainwave
+ 
+
+203
+00:03:48,319 --> 00:03:49,830
+our https brainwave
+final.app.
+
+204
+00:03:49,830 --> 00:03:49,840
+final.app.
+ 
+
+205
+00:03:49,840 --> 00:03:51,830
+final.app.
+It's going to be the link that we just
+
+206
+00:03:51,830 --> 00:03:51,840
+It's going to be the link that we just
+ 
+
+207
+00:03:51,840 --> 00:03:55,670
+It's going to be the link that we just
+copied for our deployed versel link. So,
+
+208
+00:03:55,670 --> 00:03:55,680
+copied for our deployed versel link. So,
+ 
+
+209
+00:03:55,680 --> 00:03:56,949
+copied for our deployed versel link. So,
+you're going to change that to your site
+
+210
+00:03:56,949 --> 00:03:56,959
+you're going to change that to your site
+ 
+
+211
+00:03:56,959 --> 00:03:59,429
+you're going to change that to your site
+URL. Click save changes. And then I'm
+
+212
+00:03:59,429 --> 00:03:59,439
+URL. Click save changes. And then I'm
+ 
+
+213
+00:03:59,439 --> 00:04:01,350
+URL. Click save changes. And then I'm
+also going to add a URL as a redirect
+
+214
+00:04:01,350 --> 00:04:01,360
+also going to add a URL as a redirect
+ 
+
+215
+00:04:01,360 --> 00:04:02,710
+also going to add a URL as a redirect
+URL. And it's going to be the same one,
+
+216
+00:04:02,710 --> 00:04:02,720
+URL. And it's going to be the same one,
+ 
+
+217
+00:04:02,720 --> 00:04:06,149
+URL. And it's going to be the same one,
+brainwave final versel app or whatever
+
+218
+00:04:06,149 --> 00:04:06,159
+brainwave final versel app or whatever
+ 
+
+219
+00:04:06,159 --> 00:04:08,229
+brainwave final versel app or whatever
+you named it here. It's going to be this
+
+220
+00:04:08,229 --> 00:04:08,239
+you named it here. It's going to be this
+ 
+
+221
+00:04:08,239 --> 00:04:11,350
+you named it here. It's going to be this
+domain that Verscell gave us here and
+
+222
+00:04:11,350 --> 00:04:11,360
+domain that Verscell gave us here and
+ 
+
+223
+00:04:11,360 --> 00:04:13,589
+domain that Verscell gave us here and
+then I'm going to click save URLs. So
+
+224
+00:04:13,589 --> 00:04:13,599
+then I'm going to click save URLs. So
+ 
+
+225
+00:04:13,599 --> 00:04:17,030
+then I'm going to click save URLs. So
+this should make sure that Superbase
+
+226
+00:04:17,030 --> 00:04:17,040
+this should make sure that Superbase
+ 
+
+227
+00:04:17,040 --> 00:04:19,990
+this should make sure that Superbase
+will correctly work with our deployed
+
+228
+00:04:19,990 --> 00:04:20,000
+will correctly work with our deployed
+ 
+
+229
+00:04:20,000 --> 00:04:22,550
+will correctly work with our deployed
+application. So with all this set up,
+
+230
+00:04:22,550 --> 00:04:22,560
+application. So with all this set up,
+ 
+
+231
+00:04:22,560 --> 00:04:25,189
+application. So with all this set up,
+let's go back to Verscell and I am going
+
+232
+00:04:25,189 --> 00:04:25,199
+let's go back to Verscell and I am going
+ 
+
+233
+00:04:25,199 --> 00:04:27,350
+let's go back to Verscell and I am going
+to go ahead and we're going to go visit
+
+234
+00:04:27,350 --> 00:04:27,360
+to go ahead and we're going to go visit
+ 
+
+235
+00:04:27,360 --> 00:04:31,430
+to go ahead and we're going to go visit
+this domain. So we see we're at our
+
+236
+00:04:31,430 --> 00:04:31,440
+this domain. So we see we're at our
+ 
+
+237
+00:04:31,440 --> 00:04:33,909
+this domain. So we see we're at our
+deployed application here. I'm going to
+
+238
+00:04:33,909 --> 00:04:33,919
+deployed application here. I'm going to
+ 
+
+239
+00:04:33,919 --> 00:04:36,710
+deployed application here. I'm going to
+click get started. I'm going to try to
+
+240
+00:04:36,710 --> 00:04:36,720
+click get started. I'm going to try to
+ 
+
+241
+00:04:36,720 --> 00:04:38,950
+click get started. I'm going to try to
+log in with an account that I already
+
+242
+00:04:38,950 --> 00:04:38,960
+log in with an account that I already
+ 
+
+243
+00:04:38,960 --> 00:04:40,469
+log in with an account that I already
+know that exists. If you don't already
+
+244
+00:04:40,469 --> 00:04:40,479
+know that exists. If you don't already
+ 
+
+245
+00:04:40,479 --> 00:04:41,830
+know that exists. If you don't already
+have that, you can create a new account
+
+246
+00:04:41,830 --> 00:04:41,840
+have that, you can create a new account
+ 
+
+247
+00:04:41,840 --> 00:04:43,510
+have that, you can create a new account
+here. But I'm going to try to log in and
+
+248
+00:04:43,510 --> 00:04:43,520
+here. But I'm going to try to log in and
+ 
+
+249
+00:04:43,520 --> 00:04:47,030
+here. But I'm going to try to log in and
+hopefully we're able to sign in to this
+
+250
+00:04:47,030 --> 00:04:47,040
+hopefully we're able to sign in to this
+ 
+
+251
+00:04:47,040 --> 00:04:49,189
+hopefully we're able to sign in to this
+project. And it looks like we are
+
+252
+00:04:49,189 --> 00:04:49,199
+project. And it looks like we are
+ 
+
+253
+00:04:49,199 --> 00:04:50,870
+project. And it looks like we are
+successfully able to sign in. Let's see
+
+254
+00:04:50,870 --> 00:04:50,880
+successfully able to sign in. Let's see
+ 
+
+255
+00:04:50,880 --> 00:04:53,830
+successfully able to sign in. Let's see
+if we can add a additional note here. So
+
+256
+00:04:53,830 --> 00:04:53,840
+if we can add a additional note here. So
+ 
+
+257
+00:04:53,840 --> 00:04:58,390
+if we can add a additional note here. So
+I'm going to say test note. This is a
+
+258
+00:04:58,390 --> 00:04:58,400
+I'm going to say test note. This is a
+ 
+
+259
+00:04:58,400 --> 00:05:02,870
+I'm going to say test note. This is a
+test note for test purposes.
+
+260
+00:05:02,870 --> 00:05:02,880
+test note for test purposes.
+ 
+
+261
+00:05:02,880 --> 00:05:06,230
+test note for test purposes.
+I'm going to try to save this note.
+
+262
+00:05:06,230 --> 00:05:06,240
+I'm going to try to save this note.
+ 
+
+263
+00:05:06,240 --> 00:05:09,510
+I'm going to try to save this note.
+And we do see the note shows up here,
+
+264
+00:05:09,510 --> 00:05:09,520
+And we do see the note shows up here,
+ 
+
+265
+00:05:09,520 --> 00:05:10,710
+And we do see the note shows up here,
+which is great. I'm going to try to
+
+266
+00:05:10,710 --> 00:05:10,720
+which is great. I'm going to try to
+ 
+
+267
+00:05:10,720 --> 00:05:12,629
+which is great. I'm going to try to
+delete one of our other notes. Yes,
+
+268
+00:05:12,629 --> 00:05:12,639
+delete one of our other notes. Yes,
+ 
+
+269
+00:05:12,639 --> 00:05:15,270
+delete one of our other notes. Yes,
+we'll delete that note.
+
+270
+00:05:15,270 --> 00:05:15,280
+we'll delete that note.
+ 
+
+271
+00:05:15,280 --> 00:05:17,990
+we'll delete that note.
+Looks like that note gets deleted.
+
+272
+00:05:17,990 --> 00:05:18,000
+Looks like that note gets deleted.
+ 
+
+273
+00:05:18,000 --> 00:05:20,790
+Looks like that note gets deleted.
+Let's click into one of these notes.
+
+274
+00:05:20,790 --> 00:05:20,800
+Let's click into one of these notes.
+ 
+
+275
+00:05:20,800 --> 00:05:23,909
+Let's click into one of these notes.
+Okay, we see that uh we have our summary
+
+276
+00:05:23,909 --> 00:05:23,919
+Okay, we see that uh we have our summary
+ 
+
+277
+00:05:23,919 --> 00:05:25,670
+Okay, we see that uh we have our summary
+here. Let's see if we can edit it. So,
+
+278
+00:05:25,670 --> 00:05:25,680
+here. Let's see if we can edit it. So,
+ 
+
+279
+00:05:25,680 --> 00:05:27,590
+here. Let's see if we can edit it. So,
+I'm going to say instead of research
+
+280
+00:05:27,590 --> 00:05:27,600
+I'm going to say instead of research
+ 
+
+281
+00:05:27,600 --> 00:05:29,189
+I'm going to say instead of research
+competitor analysis, I'm just going to
+
+282
+00:05:29,189 --> 00:05:29,199
+competitor analysis, I'm just going to
+ 
+
+283
+00:05:29,199 --> 00:05:32,310
+competitor analysis, I'm just going to
+change this title to all capitals test
+
+284
+00:05:32,310 --> 00:05:32,320
+change this title to all capitals test
+ 
+
+285
+00:05:32,320 --> 00:05:34,950
+change this title to all capitals test
+and then click save changes. And then if
+
+286
+00:05:34,950 --> 00:05:34,960
+and then click save changes. And then if
+ 
+
+287
+00:05:34,960 --> 00:05:37,350
+and then click save changes. And then if
+we go back to our dashboard, we should
+
+288
+00:05:37,350 --> 00:05:37,360
+we go back to our dashboard, we should
+ 
+
+289
+00:05:37,360 --> 00:05:39,510
+we go back to our dashboard, we should
+see a note that has all capitals test,
+
+290
+00:05:39,510 --> 00:05:39,520
+see a note that has all capitals test,
+ 
+
+291
+00:05:39,520 --> 00:05:41,670
+see a note that has all capitals test,
+which is great. And then let's see if
+
+292
+00:05:41,670 --> 00:05:41,680
+which is great. And then let's see if
+ 
+
+293
+00:05:41,680 --> 00:05:43,670
+which is great. And then let's see if
+our summary feature still works. So for
+
+294
+00:05:43,670 --> 00:05:43,680
+our summary feature still works. So for
+ 
+
+295
+00:05:43,680 --> 00:05:46,950
+our summary feature still works. So for
+test note here, let's go click on
+
+296
+00:05:46,950 --> 00:05:46,960
+test note here, let's go click on
+ 
+
+297
+00:05:46,960 --> 00:05:48,629
+test note here, let's go click on
+summarize and see if it gets us a little
+
+298
+00:05:48,629 --> 00:05:48,639
+summarize and see if it gets us a little
+ 
+
+299
+00:05:48,639 --> 00:05:49,909
+summarize and see if it gets us a little
+summary. The summary is probably not
+
+300
+00:05:49,909 --> 00:05:49,919
+summary. The summary is probably not
+ 
+
+301
+00:05:49,919 --> 00:05:51,670
+summary. The summary is probably not
+going to be great because we don't
+
+302
+00:05:51,670 --> 00:05:51,680
+going to be great because we don't
+ 
+
+303
+00:05:51,680 --> 00:05:53,749
+going to be great because we don't
+really have much content here, but let's
+
+304
+00:05:53,749 --> 00:05:53,759
+really have much content here, but let's
+ 
+
+305
+00:05:53,759 --> 00:05:55,510
+really have much content here, but let's
+go ahead and give it a try anyways. So
+
+306
+00:05:55,510 --> 00:05:55,520
+go ahead and give it a try anyways. So
+ 
+
+307
+00:05:55,520 --> 00:05:58,070
+go ahead and give it a try anyways. So
+it's summarizing. And then we see this
+
+308
+00:05:58,070 --> 00:05:58,080
+it's summarizing. And then we see this
+ 
+
+309
+00:05:58,080 --> 00:05:59,830
+it's summarizing. And then we see this
+note is intended for testing purposes.
+
+310
+00:05:59,830 --> 00:05:59,840
+note is intended for testing purposes.
+ 
+
+311
+00:05:59,840 --> 00:06:01,510
+note is intended for testing purposes.
+No specific actions or steps are
+
+312
+00:06:01,510 --> 00:06:01,520
+No specific actions or steps are
+ 
+
+313
+00:06:01,520 --> 00:06:03,990
+No specific actions or steps are
+outlined. So yeah, it looks like our AI
+
+314
+00:06:03,990 --> 00:06:04,000
+outlined. So yeah, it looks like our AI
+ 
+
+315
+00:06:04,000 --> 00:06:06,309
+outlined. So yeah, it looks like our AI
+summaries are working and it looks like
+
+316
+00:06:06,309 --> 00:06:06,319
+summaries are working and it looks like
+ 
+
+317
+00:06:06,319 --> 00:06:08,870
+summaries are working and it looks like
+everything is working pretty well. Let's
+
+318
+00:06:08,870 --> 00:06:08,880
+everything is working pretty well. Let's
+ 
+
+319
+00:06:08,880 --> 00:06:10,710
+everything is working pretty well. Let's
+test and see if this delete button works
+
+320
+00:06:10,710 --> 00:06:10,720
+test and see if this delete button works
+ 
+
+321
+00:06:10,720 --> 00:06:13,749
+test and see if this delete button works
+here. Okay, delete note. It should
+
+322
+00:06:13,749 --> 00:06:13,759
+here. Okay, delete note. It should
+ 
+
+323
+00:06:13,759 --> 00:06:15,510
+here. Okay, delete note. It should
+redirect us back to dashboard with the
+
+324
+00:06:15,510 --> 00:06:15,520
+redirect us back to dashboard with the
+ 
+
+325
+00:06:15,520 --> 00:06:18,070
+redirect us back to dashboard with the
+note deleted. And it does. And then we
+
+326
+00:06:18,070 --> 00:06:18,080
+note deleted. And it does. And then we
+ 
+
+327
+00:06:18,080 --> 00:06:20,870
+note deleted. And it does. And then we
+should be able to log out. And it looks
+
+328
+00:06:20,870 --> 00:06:20,880
+should be able to log out. And it looks
+ 
+
+329
+00:06:20,880 --> 00:06:23,029
+should be able to log out. And it looks
+like we can also log out. And everything
+
+330
+00:06:23,029 --> 00:06:23,039
+like we can also log out. And everything
+ 
+
+331
+00:06:23,039 --> 00:06:25,430
+like we can also log out. And everything
+looks good here. So we have successfully
+
+332
+00:06:25,430 --> 00:06:25,440
+looks good here. So we have successfully
+ 
+
+333
+00:06:25,440 --> 00:06:28,070
+looks good here. So we have successfully
+deployed our Nex.js superbase
+
+334
+00:06:28,070 --> 00:06:28,080
+deployed our Nex.js superbase
+ 
+
+335
+00:06:28,080 --> 00:06:30,950
+deployed our Nex.js superbase
+application using Verscell. And really
+
+336
+00:06:30,950 --> 00:06:30,960
+application using Verscell. And really
+ 
+
+337
+00:06:30,960 --> 00:06:33,189
+application using Verscell. And really
+just the matter of a few minutes which
+
+338
+00:06:33,189 --> 00:06:33,199
+just the matter of a few minutes which
+ 
+
+339
+00:06:33,199 --> 00:06:35,830
+just the matter of a few minutes which
+is pretty dang cool. So this concludes
+
+340
+00:06:35,830 --> 00:06:35,840
+is pretty dang cool. So this concludes
+ 
+
+341
+00:06:35,840 --> 00:06:37,749
+is pretty dang cool. So this concludes
+our project here. We have added
+
+342
+00:06:37,749 --> 00:06:37,759
+our project here. We have added
+ 
+
+343
+00:06:37,759 --> 00:06:41,270
+our project here. We have added
+authentication. We added some cool CRUD
+
+344
+00:06:41,270 --> 00:06:41,280
+authentication. We added some cool CRUD
+ 
+
+345
+00:06:41,280 --> 00:06:43,670
+authentication. We added some cool CRUD
+functionality. We used some AI summaries
+
+346
+00:06:43,670 --> 00:06:43,680
+functionality. We used some AI summaries
+ 
+
+347
+00:06:43,680 --> 00:06:45,749
+functionality. We used some AI summaries
+with OpenAI. And then we even went and
+
+348
+00:06:45,749 --> 00:06:45,759
+with OpenAI. And then we even went and
+ 
+
+349
+00:06:45,759 --> 00:06:47,990
+with OpenAI. And then we even went and
+deployed this application to where you
+
+350
+00:06:47,990 --> 00:06:48,000
+deployed this application to where you
+ 
+
+351
+00:06:48,000 --> 00:06:50,309
+deployed this application to where you
+now have a working application that you
+
+352
+00:06:50,309 --> 00:06:50,319
+now have a working application that you
+ 
+
+353
+00:06:50,319 --> 00:06:52,469
+now have a working application that you
+could, you know, share around and, you
+
+354
+00:06:52,469 --> 00:06:52,479
+could, you know, share around and, you
+ 
+
+355
+00:06:52,479 --> 00:06:54,150
+could, you know, share around and, you
+know, extend this. There's a ton of
+
+356
+00:06:54,150 --> 00:06:54,160
+know, extend this. There's a ton of
+ 
+
+357
+00:06:54,160 --> 00:06:55,270
+know, extend this. There's a ton of
+different things that you could add to
+
+358
+00:06:55,270 --> 00:06:55,280
+different things that you could add to
+ 
+
+359
+00:06:55,280 --> 00:06:57,510
+different things that you could add to
+this to make it really, really cool. So,
+
+360
+00:06:57,510 --> 00:06:57,520
+this to make it really, really cool. So,
+ 
+
+361
+00:06:57,520 --> 00:06:59,830
+this to make it really, really cool. So,
+thank you for following along here.
+
+362
+00:06:59,830 --> 00:06:59,840
+thank you for following along here.
+ 
+
+363
+00:06:59,840 --> 00:07:01,029
+thank you for following along here.
+Thanks for watching this video. If you
+
+364
+00:07:01,029 --> 00:07:01,039
+Thanks for watching this video. If you
+ 
+
+365
+00:07:01,039 --> 00:07:02,469
+Thanks for watching this video. If you
+just wanted to see how easy it is to
+
+366
+00:07:02,469 --> 00:07:02,479
+just wanted to see how easy it is to
+ 
+
+367
+00:07:02,479 --> 00:07:05,670
+just wanted to see how easy it is to
+deploy with Versel and uh NextJS Superb
+
+368
+00:07:05,670 --> 00:07:05,680
+deploy with Versel and uh NextJS Superb
+ 
+
+369
+00:07:05,680 --> 00:07:07,909
+deploy with Versel and uh NextJS Superb
+Base app, that's cool, too. But thanks
+
+370
+00:07:07,909 --> 00:07:07,919
+Base app, that's cool, too. But thanks
+ 
+
+371
+00:07:07,919 --> 00:07:09,430
+Base app, that's cool, too. But thanks
+for following along with this and thanks
+
+372
+00:07:09,430 --> 00:07:09,440
+for following along with this and thanks
+ 
+
+373
+00:07:09,440 --> 00:07:11,189
+for following along with this and thanks
+for watching. I I really do appreciate
+
+374
+00:07:11,189 --> 00:07:11,199
+for watching. I I really do appreciate
+ 
+
+375
+00:07:11,199 --> 00:07:13,350
+for watching. I I really do appreciate
+it and I hope that you got something out
+
+376
+00:07:13,350 --> 00:07:13,360
+it and I hope that you got something out
+ 
+
+377
+00:07:13,360 --> 00:07:17,840
+it and I hope that you got something out
+of it. though. I'll see you in that next
+

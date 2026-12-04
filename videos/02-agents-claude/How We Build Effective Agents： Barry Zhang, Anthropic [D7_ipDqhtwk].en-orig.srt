@@ -1,0 +1,1588 @@
+1
+00:00:00,490 --> 00:00:18,960
+[Music]
+
+2
+00:00:17,039 --> 00:00:20,640
+Wow, it's uh incredible to be on the
+
+3
+00:00:18,960 --> 00:00:23,519
+same stage as uh so many people I've
+
+4
+00:00:20,640 --> 00:00:25,359
+learned so much from. Let's get into it.
+
+5
+00:00:23,519 --> 00:00:26,720
+My name is Barry and today we're going
+
+6
+00:00:25,359 --> 00:00:28,199
+to be talking about how we build
+
+7
+00:00:26,720 --> 00:00:31,119
+effective
+
+8
+00:00:28,199 --> 00:00:32,719
+agents. About two months ago, Eric and I
+
+9
+00:00:31,119 --> 00:00:35,120
+wrote a blog post called Building
+
+10
+00:00:32,719 --> 00:00:37,200
+Effective Agents. In there, we shared
+
+11
+00:00:35,120 --> 00:00:39,600
+some opinionated take on what an agent
+
+12
+00:00:37,200 --> 00:00:41,239
+is and isn't, and we give some practical
+
+13
+00:00:39,600 --> 00:00:44,079
+learnings that we have gained along the
+
+14
+00:00:41,239 --> 00:00:46,399
+way. Today, I'd like to go deeper on
+
+15
+00:00:44,079 --> 00:00:48,239
+three core ideas from the blog post and
+
+16
+00:00:46,399 --> 00:00:49,960
+provide you with some personal musings
+
+17
+00:00:48,239 --> 00:00:52,039
+at the
+
+18
+00:00:49,960 --> 00:00:55,480
+end. Here are those
+
+19
+00:00:52,039 --> 00:00:58,960
+ideas. First, don't build agents for
+
+20
+00:00:55,480 --> 00:01:01,879
+everything. Second, keep it simple. And
+
+21
+00:00:58,960 --> 00:01:04,720
+third, think like your
+
+22
+00:01:01,879 --> 00:01:07,600
+agents. Let's first start with a recap
+
+23
+00:01:04,720 --> 00:01:09,680
+of how we got here. Most of us probably
+
+24
+00:01:07,600 --> 00:01:10,920
+started building very simple features.
+
+25
+00:01:09,680 --> 00:01:13,360
+Things like summarization,
+
+26
+00:01:10,920 --> 00:01:14,960
+classification, extraction, just really
+
+27
+00:01:13,360 --> 00:01:16,799
+simple things that felt like magic two
+
+28
+00:01:14,960 --> 00:01:19,600
+to three years ago and have now become
+
+29
+00:01:16,799 --> 00:01:22,000
+table stakes. Then as we got more
+
+30
+00:01:19,600 --> 00:01:24,479
+sophisticated and as products mature, we
+
+31
+00:01:22,000 --> 00:01:26,720
+got more creative. One model call often
+
+32
+00:01:24,479 --> 00:01:28,880
+wasn't enough. So we started
+
+33
+00:01:26,720 --> 00:01:32,000
+orchestrating multiple model calls in
+
+34
+00:01:28,880 --> 00:01:33,680
+predefined control flows. This basically
+
+35
+00:01:32,000 --> 00:01:36,320
+gave us a way to trade off cause and
+
+36
+00:01:33,680 --> 00:01:37,960
+latency for better performance and we
+
+37
+00:01:36,320 --> 00:01:39,920
+call these
+
+38
+00:01:37,960 --> 00:01:42,119
+workflows. We believe this is the
+
+39
+00:01:39,920 --> 00:01:44,640
+beginning of agentic
+
+40
+00:01:42,119 --> 00:01:47,079
+systems. Now models are even more
+
+41
+00:01:44,640 --> 00:01:49,840
+capable and we are seeing more and more
+
+42
+00:01:47,079 --> 00:01:52,960
+domain domain specific agents start to
+
+43
+00:01:49,840 --> 00:01:54,960
+pop up in production. Unlike workflows,
+
+44
+00:01:52,960 --> 00:01:57,360
+agents can decide their own trajectory
+
+45
+00:01:54,960 --> 00:01:59,680
+and operate almost independently based
+
+46
+00:01:57,360 --> 00:02:01,960
+on environment feedback. This is going
+
+47
+00:01:59,680 --> 00:02:04,159
+to be our focus
+
+48
+00:02:01,960 --> 00:02:05,759
+today. It's probably a little bit too
+
+49
+00:02:04,159 --> 00:02:07,280
+early to name what the next phase of
+
+50
+00:02:05,759 --> 00:02:09,520
+agentic system is going to look like,
+
+51
+00:02:07,280 --> 00:02:11,039
+especially in production. Single agents
+
+52
+00:02:09,520 --> 00:02:13,120
+could become a lot more general purpose
+
+53
+00:02:11,039 --> 00:02:14,879
+and more capable or we can start to see
+
+54
+00:02:13,120 --> 00:02:17,840
+collaboration and delegation in multi-
+
+55
+00:02:14,879 --> 00:02:20,560
+aent settings. Regardless, I think the
+
+56
+00:02:17,840 --> 00:02:22,640
+broad trend here is that as we give
+
+57
+00:02:20,560 --> 00:02:24,879
+these systems a lot more agency, they
+
+58
+00:02:22,640 --> 00:02:27,040
+become more useful and more capable. But
+
+59
+00:02:24,879 --> 00:02:29,400
+as a result, the cost, the latency, the
+
+60
+00:02:27,040 --> 00:02:31,680
+consequences of errors also go
+
+61
+00:02:29,400 --> 00:02:34,680
+up. And that brings us to the first
+
+62
+00:02:31,680 --> 00:02:38,160
+point. Don't build agents for
+
+63
+00:02:34,680 --> 00:02:40,400
+everything. Well, why not? We think of
+
+64
+00:02:38,160 --> 00:02:42,879
+agents as a way to scale complex and
+
+65
+00:02:40,400 --> 00:02:46,080
+valuable tasks. They shouldn't be a drop
+
+66
+00:02:42,879 --> 00:02:47,519
+in upgrade for every use case. If uh if
+
+67
+00:02:46,080 --> 00:02:49,760
+you have read the blog post, you'll know
+
+68
+00:02:47,519 --> 00:02:51,360
+that we talked a lot about workflows and
+
+69
+00:02:49,760 --> 00:02:53,680
+that's because we really like them and
+
+70
+00:02:51,360 --> 00:02:54,760
+they're a great concrete way to deliver
+
+71
+00:02:53,680 --> 00:02:57,560
+values
+
+72
+00:02:54,760 --> 00:02:59,640
+today. Well, so when should you build an
+
+73
+00:02:57,560 --> 00:03:01,840
+agent? Here's our
+
+74
+00:02:59,640 --> 00:03:04,560
+checklist. The first thing to consider
+
+75
+00:03:01,840 --> 00:03:06,480
+is the complexity of your task. Agents
+
+76
+00:03:04,560 --> 00:03:08,560
+really thrive in ambiguous problem
+
+77
+00:03:06,480 --> 00:03:11,120
+spaces. And if you can map out the
+
+78
+00:03:08,560 --> 00:03:13,440
+entire decision tree pretty easily, just
+
+79
+00:03:11,120 --> 00:03:16,000
+build that explicitly and then optimize
+
+80
+00:03:13,440 --> 00:03:17,519
+every node of that decision tree, it's a
+
+81
+00:03:16,000 --> 00:03:19,239
+lot more cost- effective and it's going
+
+82
+00:03:17,519 --> 00:03:21,440
+to give you a lot more
+
+83
+00:03:19,239 --> 00:03:23,680
+control. Next thing to consider is the
+
+84
+00:03:21,440 --> 00:03:25,200
+value of your task. That exploration I
+
+85
+00:03:23,680 --> 00:03:27,760
+just mentioned is going to cost you a
+
+86
+00:03:25,200 --> 00:03:31,200
+lot of tokens. So the task really needs
+
+87
+00:03:27,760 --> 00:03:33,120
+to justify the cost. If your budget per
+
+88
+00:03:31,200 --> 00:03:35,440
+task is around 10 cents, for example,
+
+89
+00:03:33,120 --> 00:03:38,319
+you're building a u high volume customer
+
+90
+00:03:35,440 --> 00:03:41,360
+support system, that only affords you 30
+
+91
+00:03:38,319 --> 00:03:43,040
+to 50,000 tokens. In that case, just use
+
+92
+00:03:41,360 --> 00:03:44,959
+a workflow to solve the most common
+
+93
+00:03:43,040 --> 00:03:48,000
+scenarios and you're able to capture the
+
+94
+00:03:44,959 --> 00:03:49,440
+majority of the values from there. On
+
+95
+00:03:48,000 --> 00:03:51,360
+the other hand, though, if you look at
+
+96
+00:03:49,440 --> 00:03:53,280
+this question and your first thought is,
+
+97
+00:03:51,360 --> 00:03:55,280
+I don't care how many tokens I spend. I
+
+98
+00:03:53,280 --> 00:03:56,959
+just want to get the task done. Please
+
+99
+00:03:55,280 --> 00:04:00,560
+see me after the talk. Our go to market
+
+100
+00:03:56,959 --> 00:04:02,480
+team would love to speak with you.
+
+101
+00:04:00,560 --> 00:04:04,720
+From there, we want to derisk the
+
+102
+00:04:02,480 --> 00:04:06,239
+critical capabilities. This is to make
+
+103
+00:04:04,720 --> 00:04:09,120
+sure that there aren't any significant
+
+104
+00:04:06,239 --> 00:04:10,720
+bottlenecks in the agent's trajectory.
+
+105
+00:04:09,120 --> 00:04:11,920
+If you're doing a coding agent, you want
+
+106
+00:04:10,720 --> 00:04:13,760
+to make sure it's able to write good
+
+107
+00:04:11,920 --> 00:04:15,880
+code, it's able to debug, and it's able
+
+108
+00:04:13,760 --> 00:04:18,639
+to recover from its
+
+109
+00:04:15,880 --> 00:04:20,160
+errors. If you do have bottlenecks,
+
+110
+00:04:18,639 --> 00:04:21,960
+that's probably not going to be fatal,
+
+111
+00:04:20,160 --> 00:04:24,560
+but they will multiply your cost and
+
+112
+00:04:21,960 --> 00:04:26,479
+latency. So, in that case, we normally
+
+113
+00:04:24,560 --> 00:04:29,919
+just reduce the scope, simplify the
+
+114
+00:04:26,479 --> 00:04:29,919
+task, and try again.
+
+115
+00:04:29,960 --> 00:04:34,320
+Finally, the the the last important
+
+116
+00:04:32,240 --> 00:04:37,440
+thing to consider is the cost of error
+
+117
+00:04:34,320 --> 00:04:39,199
+and error discovery. If your errors are
+
+118
+00:04:37,440 --> 00:04:40,639
+going to be high stake and very hard to
+
+119
+00:04:39,199 --> 00:04:42,080
+discover, it's going to be very
+
+120
+00:04:40,639 --> 00:04:44,160
+difficult for you to trust the agent to
+
+121
+00:04:42,080 --> 00:04:46,639
+take actions on your behalf and to have
+
+122
+00:04:44,160 --> 00:04:48,800
+more autonomy. You can always mitigate
+
+123
+00:04:46,639 --> 00:04:50,800
+this by limiting the scope, right? You
+
+124
+00:04:48,800 --> 00:04:53,199
+can have read only access. You can have
+
+125
+00:04:50,800 --> 00:04:55,120
+more human in the loop, but this will
+
+126
+00:04:53,199 --> 00:04:58,400
+also limit how well you're able to scale
+
+127
+00:04:55,120 --> 00:05:00,880
+your agent in your use case.
+
+128
+00:04:58,400 --> 00:05:03,440
+Let's see this checklist in in action.
+
+129
+00:05:00,880 --> 00:05:06,400
+Why is coding a great agent use case?
+
+130
+00:05:03,440 --> 00:05:08,000
+First, to go from design doc to a PR is
+
+131
+00:05:06,400 --> 00:05:11,600
+obviously a very ambiguous and very
+
+132
+00:05:08,000 --> 00:05:13,360
+complex task. And second, um we're a lot
+
+133
+00:05:11,600 --> 00:05:16,440
+of us are developers here, so we know
+
+134
+00:05:13,360 --> 00:05:18,880
+that good code has a lot of value. And
+
+135
+00:05:16,440 --> 00:05:20,960
+third, many of us already use cloud for
+
+136
+00:05:18,880 --> 00:05:23,600
+coding. So we know that it's great at
+
+137
+00:05:20,960 --> 00:05:25,840
+many parts of the coding workflow. And
+
+138
+00:05:23,600 --> 00:05:28,160
+last, coding has this really nice
+
+139
+00:05:25,840 --> 00:05:31,840
+property where the output is easily
+
+140
+00:05:28,160 --> 00:05:33,600
+verifiable through unit test and CI. And
+
+141
+00:05:31,840 --> 00:05:35,759
+that's probably why we're seeing so many
+
+142
+00:05:33,600 --> 00:05:38,000
+creative and successful coding agents.
+
+143
+00:05:35,759 --> 00:05:38,000
+Right
+
+144
+00:05:38,199 --> 00:05:44,240
+now, once you find a good use case for
+
+145
+00:05:41,240 --> 00:05:46,680
+agents, this is the second core idea,
+
+146
+00:05:44,240 --> 00:05:49,000
+which is to keep it as simple as
+
+147
+00:05:46,680 --> 00:05:51,840
+possible. Let me show you what I
+
+148
+00:05:49,000 --> 00:05:54,560
+mean. This is what agents look like to
+
+149
+00:05:51,840 --> 00:05:57,199
+us. They're models using tools in a
+
+150
+00:05:54,560 --> 00:05:59,360
+loop. And in this frame, three
+
+151
+00:05:57,199 --> 00:06:02,080
+components define what an agent really
+
+152
+00:05:59,360 --> 00:06:03,840
+looks like. First is the environment.
+
+153
+00:06:02,080 --> 00:06:04,759
+This is a system that the agent is
+
+154
+00:06:03,840 --> 00:06:07,440
+operating
+
+155
+00:06:04,759 --> 00:06:09,520
+in. Then we have a set of tools which
+
+156
+00:06:07,440 --> 00:06:11,240
+offer an interface for the agent to take
+
+157
+00:06:09,520 --> 00:06:13,840
+action and get
+
+158
+00:06:11,240 --> 00:06:15,919
+feedback. Then we have the system prompt
+
+159
+00:06:13,840 --> 00:06:18,160
+which defines the goals, the constraints
+
+160
+00:06:15,919 --> 00:06:20,720
+and the ideal behavior for the agent to
+
+161
+00:06:18,160 --> 00:06:24,080
+actually work in this environment.
+
+162
+00:06:20,720 --> 00:06:25,000
+Then the model gets called in a loop and
+
+163
+00:06:24,080 --> 00:06:27,520
+that's
+
+164
+00:06:25,000 --> 00:06:29,840
+agents. We have learned the hard way to
+
+165
+00:06:27,520 --> 00:06:31,280
+keep this simple because any complexity
+
+166
+00:06:29,840 --> 00:06:34,240
+up front is really going to kill
+
+167
+00:06:31,280 --> 00:06:35,759
+iteration speed. Iterating on just these
+
+168
+00:06:34,240 --> 00:06:37,759
+three basic components is going to give
+
+169
+00:06:35,759 --> 00:06:41,360
+you by far the highest ROI and
+
+170
+00:06:37,759 --> 00:06:41,360
+optimizations can come
+
+171
+00:06:41,560 --> 00:06:45,759
+later. Here are examples of three agent
+
+172
+00:06:44,319 --> 00:06:47,840
+use cases that we have built for
+
+173
+00:06:45,759 --> 00:06:49,759
+ourselves or or our customers just to
+
+174
+00:06:47,840 --> 00:06:51,039
+make it more concrete. They're going to
+
+175
+00:06:49,759 --> 00:06:52,319
+look very different on the product
+
+176
+00:06:51,039 --> 00:06:53,680
+surface. They're going to look very
+
+177
+00:06:52,319 --> 00:06:55,680
+different in their scope. They're going
+
+178
+00:06:53,680 --> 00:06:57,639
+to look different in the capability, but
+
+179
+00:06:55,680 --> 00:07:00,240
+they share almost exactly the same
+
+180
+00:06:57,639 --> 00:07:01,800
+backbone. They they actually share
+
+181
+00:07:00,240 --> 00:07:04,400
+almost the exact same
+
+182
+00:07:01,800 --> 00:07:06,960
+code. The environment largely depends on
+
+183
+00:07:04,400 --> 00:07:08,880
+your use case. So really the only two
+
+184
+00:07:06,960 --> 00:07:10,800
+design decisions is what are the set of
+
+185
+00:07:08,880 --> 00:07:12,319
+tools you want to offer to the agent and
+
+186
+00:07:10,800 --> 00:07:16,000
+what is the prompt that you want to
+
+187
+00:07:12,319 --> 00:07:17,599
+instruct your agent to follow.
+
+188
+00:07:16,000 --> 00:07:19,440
+Um, on this note, if you want to learn
+
+189
+00:07:17,599 --> 00:07:21,199
+more about tools, my friend Mahes is
+
+190
+00:07:19,440 --> 00:07:23,759
+going to be giving a workshop on model
+
+191
+00:07:21,199 --> 00:07:25,199
+context protocol MCP tomorrow morning.
+
+192
+00:07:23,759 --> 00:07:26,720
+Um, I've seen that workshop. It's going
+
+193
+00:07:25,199 --> 00:07:29,440
+to be really fun. So, I highly encourage
+
+194
+00:07:26,720 --> 00:07:31,360
+you guys to to check that out. Um, but
+
+195
+00:07:29,440 --> 00:07:33,120
+back to our talk. Once you have figured
+
+196
+00:07:31,360 --> 00:07:34,639
+out these three basic components, you
+
+197
+00:07:33,120 --> 00:07:37,120
+have a lot of optimizations to do from
+
+198
+00:07:34,639 --> 00:07:39,120
+there. Uh, for coding and computer use,
+
+199
+00:07:37,120 --> 00:07:41,759
+uh, you might want to, uh, catch the
+
+200
+00:07:39,120 --> 00:07:43,360
+trajectory to reduce cost. For search
+
+201
+00:07:41,759 --> 00:07:45,199
+where you have a lot of tool calls, you
+
+202
+00:07:43,360 --> 00:07:47,840
+can parallelize a lot of those to reduce
+
+203
+00:07:45,199 --> 00:07:49,599
+latency. And for almost all of these, we
+
+204
+00:07:47,840 --> 00:07:51,880
+want to make sure to present the agents
+
+205
+00:07:49,599 --> 00:07:54,479
+progress in such a way that gain user
+
+206
+00:07:51,880 --> 00:07:56,240
+trust. But that's it. Keep it as simple
+
+207
+00:07:54,479 --> 00:07:58,319
+as possible as you're iterating. Build
+
+208
+00:07:56,240 --> 00:08:02,639
+these three components first and then
+
+209
+00:07:58,319 --> 00:08:02,639
+optimize once you have the behaviors
+
+210
+00:08:03,400 --> 00:08:09,440
+down. All right, this is the last idea.
+
+211
+00:08:06,319 --> 00:08:11,199
+Um, is to think like your agents. I've
+
+212
+00:08:09,440 --> 00:08:13,680
+seen a lot of builders and myself
+
+213
+00:08:11,199 --> 00:08:16,160
+included who develop agents from our own
+
+214
+00:08:13,680 --> 00:08:17,919
+perspectives and get confused when
+
+215
+00:08:16,160 --> 00:08:20,639
+agents make a mistake. It seems
+
+216
+00:08:17,919 --> 00:08:22,800
+counterintuitive to us. And that's why
+
+217
+00:08:20,639 --> 00:08:24,440
+we always recommend to put yourself in
+
+218
+00:08:22,800 --> 00:08:27,120
+the agents context
+
+219
+00:08:24,440 --> 00:08:28,720
+window. Agents can exhibit some really
+
+220
+00:08:27,120 --> 00:08:32,240
+sophisticated behavior. It could look
+
+221
+00:08:28,720 --> 00:08:33,839
+incredibly complex, but at each step,
+
+222
+00:08:32,240 --> 00:08:35,760
+what the model is doing is still just
+
+223
+00:08:33,839 --> 00:08:37,919
+running inference on a very limited set
+
+224
+00:08:35,760 --> 00:08:39,519
+of contexts.
+
+225
+00:08:37,919 --> 00:08:41,360
+Everything that the model knows about
+
+226
+00:08:39,519 --> 00:08:43,560
+the current state of the world is going
+
+227
+00:08:41,360 --> 00:08:46,320
+to be explained in that 10 to 20k
+
+228
+00:08:43,560 --> 00:08:48,480
+tokens. And it's really helpful to limit
+
+229
+00:08:46,320 --> 00:08:51,279
+ourselves in that context and see if
+
+230
+00:08:48,480 --> 00:08:52,720
+it's actually sufficient and coherent.
+
+231
+00:08:51,279 --> 00:08:54,720
+This will give you a much better
+
+232
+00:08:52,720 --> 00:08:56,399
+understanding of how agents see the
+
+233
+00:08:54,720 --> 00:09:00,080
+world and then kind of bridge the gap
+
+234
+00:08:56,399 --> 00:09:00,080
+between our understanding and
+
+235
+00:09:00,440 --> 00:09:04,640
+theirs. Let's imagine for a second that
+
+236
+00:09:02,720 --> 00:09:06,720
+we're computer use agents now and then
+
+237
+00:09:04,640 --> 00:09:09,279
+see what that feels like. All we're
+
+238
+00:09:06,720 --> 00:09:11,040
+going to get is a static screenshot and
+
+239
+00:09:09,279 --> 00:09:12,959
+a very poorly written description. This
+
+240
+00:09:11,040 --> 00:09:14,399
+is by yours truly. Let's read through
+
+241
+00:09:12,959 --> 00:09:16,399
+it. You know, you're a computer use
+
+242
+00:09:14,399 --> 00:09:19,600
+agent. You have a set of tools and you
+
+243
+00:09:16,399 --> 00:09:22,240
+have a task. Terrible. Uh we can think
+
+244
+00:09:19,600 --> 00:09:23,760
+and talk and reason all we want, but the
+
+245
+00:09:22,240 --> 00:09:25,800
+only thing that's going to take effect
+
+246
+00:09:23,760 --> 00:09:28,880
+in the environment are our
+
+247
+00:09:25,800 --> 00:09:30,959
+tools. So, we attempt a click without
+
+248
+00:09:28,880 --> 00:09:32,480
+really seeing what's happening. And
+
+249
+00:09:30,959 --> 00:09:34,560
+while the inference is happening, while
+
+250
+00:09:32,480 --> 00:09:36,320
+the two execution is happening, this is
+
+251
+00:09:34,560 --> 00:09:38,320
+basically equivalent to us closing our
+
+252
+00:09:36,320 --> 00:09:41,440
+eyes for three to five seconds and using
+
+253
+00:09:38,320 --> 00:09:42,720
+the computer in the dark. Then you open
+
+254
+00:09:41,440 --> 00:09:44,800
+up your eyes and you see another
+
+255
+00:09:42,720 --> 00:09:46,399
+screenshot. Whatever you did could have
+
+256
+00:09:44,800 --> 00:09:48,399
+worked or you could have shut down the
+
+257
+00:09:46,399 --> 00:09:50,640
+computer. You just don't know. This is a
+
+258
+00:09:48,399 --> 00:09:53,760
+huge lethal phase and the cycle kind of
+
+259
+00:09:50,640 --> 00:09:56,320
+starts again. I highly recommend just
+
+260
+00:09:53,760 --> 00:09:58,880
+trying doing a full task from the
+
+261
+00:09:56,320 --> 00:10:00,880
+agent's perspective like this. I promise
+
+262
+00:09:58,880 --> 00:10:03,519
+you it's a fascinating and only mildly
+
+263
+00:10:00,880 --> 00:10:03,519
+uncomfortable
+
+264
+00:10:04,600 --> 00:10:08,640
+experience. However, once you go through
+
+265
+00:10:06,720 --> 00:10:10,240
+that mildly uncomfortable experience, uh
+
+266
+00:10:08,640 --> 00:10:12,240
+I think it becomes very clear what the
+
+267
+00:10:10,240 --> 00:10:14,560
+agents would have actually needed. It's
+
+268
+00:10:12,240 --> 00:10:16,480
+clearly very crucial to know uh what the
+
+269
+00:10:14,560 --> 00:10:19,040
+screen resolution is so I know how to
+
+270
+00:10:16,480 --> 00:10:21,360
+click. Um it's also good to have
+
+271
+00:10:19,040 --> 00:10:23,519
+recommended actions and limitations just
+
+272
+00:10:21,360 --> 00:10:25,839
+so that you know uh we can uh put some
+
+273
+00:10:23,519 --> 00:10:28,120
+guardrails around uh what we should be
+
+274
+00:10:25,839 --> 00:10:29,920
+exploring and we can avoid unnecessary
+
+275
+00:10:28,120 --> 00:10:31,839
+exploration. These are just some
+
+276
+00:10:29,920 --> 00:10:34,000
+examples and you know do this exercise
+
+277
+00:10:31,839 --> 00:10:35,680
+for your own own agent use case and
+
+278
+00:10:34,000 --> 00:10:38,600
+figure out what kind of context do you
+
+279
+00:10:35,680 --> 00:10:41,440
+actually want to provide for the
+
+280
+00:10:38,600 --> 00:10:42,720
+agent. Fortunately though um we are
+
+281
+00:10:41,440 --> 00:10:44,880
+building systems that speak our
+
+282
+00:10:42,720 --> 00:10:47,279
+language. So we could just ask cloud to
+
+283
+00:10:44,880 --> 00:10:49,440
+understand cloud. You can throw in your
+
+284
+00:10:47,279 --> 00:10:51,360
+your system prompt and ask well is any
+
+285
+00:10:49,440 --> 00:10:52,720
+of this instruction ambiguous? Does it
+
+286
+00:10:51,360 --> 00:10:54,880
+make sense to you? Are you able to
+
+287
+00:10:52,720 --> 00:10:56,800
+follow this? You can throw in a two
+
+288
+00:10:54,880 --> 00:10:58,399
+description and see whether the agent
+
+289
+00:10:56,800 --> 00:11:00,360
+knows how to use the tool. You can see
+
+290
+00:10:58,399 --> 00:11:02,720
+if it wants more parameter, fewer
+
+291
+00:11:00,360 --> 00:11:04,399
+parameter. And one thing that we do
+
+292
+00:11:02,720 --> 00:11:06,720
+quite frequently is we throw the entire
+
+293
+00:11:04,399 --> 00:11:08,720
+agent's trajectory into cloud and just
+
+294
+00:11:06,720 --> 00:11:10,800
+ask it, hey, why do you think we made
+
+295
+00:11:08,720 --> 00:11:12,720
+this decision right here? And is there
+
+296
+00:11:10,800 --> 00:11:14,800
+anything that we can do to help you make
+
+297
+00:11:12,720 --> 00:11:16,079
+better decisions?
+
+298
+00:11:14,800 --> 00:11:17,839
+This shouldn't replace your own
+
+299
+00:11:16,079 --> 00:11:19,760
+understanding of the context, but you'll
+
+300
+00:11:17,839 --> 00:11:22,320
+help you gain a much closer perspective
+
+301
+00:11:19,760 --> 00:11:24,480
+on how the agent is seeing the world. So
+
+302
+00:11:22,320 --> 00:11:26,640
+once again, think like your agent as
+
+303
+00:11:24,480 --> 00:11:26,640
+you're
+
+304
+00:11:26,680 --> 00:11:31,120
+iterating. All right. Uh I've I've spent
+
+305
+00:11:29,279 --> 00:11:32,959
+most of the talk about very practical
+
+306
+00:11:31,120 --> 00:11:35,600
+stuff. Uh I'm going to indulge myself
+
+307
+00:11:32,959 --> 00:11:37,680
+and spend one slide on personal musings.
+
+308
+00:11:35,600 --> 00:11:39,440
+This is going to be my view on how this
+
+309
+00:11:37,680 --> 00:11:41,279
+might evolve and some open questions I
+
+310
+00:11:39,440 --> 00:11:43,519
+think we need to answer together as AI
+
+311
+00:11:41,279 --> 00:11:44,959
+engineers.
+
+312
+00:11:43,519 --> 00:11:47,200
+These are the top three things that are
+
+313
+00:11:44,959 --> 00:11:49,120
+always on my mind. First, I think we
+
+314
+00:11:47,200 --> 00:11:52,160
+need to make agents a lot more budget
+
+315
+00:11:49,120 --> 00:11:53,920
+aare. Unlike workflows, we don't really
+
+316
+00:11:52,160 --> 00:11:56,160
+have a great sense of control for the
+
+317
+00:11:53,920 --> 00:11:58,240
+cost and latency for agents. I think
+
+318
+00:11:56,160 --> 00:12:00,160
+figuring this out will enable a lot more
+
+319
+00:11:58,240 --> 00:12:02,720
+use cases as it gives us the necessary
+
+320
+00:12:00,160 --> 00:12:04,640
+control to deploy them in production.
+
+321
+00:12:02,720 --> 00:12:06,560
+The open question is just what's the
+
+322
+00:12:04,640 --> 00:12:08,560
+best way to define and enforce budgets
+
+323
+00:12:06,560 --> 00:12:10,399
+in terms of time, in terms of money, in
+
+324
+00:12:08,560 --> 00:12:12,000
+terms of tokens, the things that we care
+
+325
+00:12:10,399 --> 00:12:14,600
+about.
+
+326
+00:12:12,000 --> 00:12:16,720
+Next up is this concept of self-evolving
+
+327
+00:12:14,600 --> 00:12:18,800
+tools. I've I've already hinted at this
+
+328
+00:12:16,720 --> 00:12:21,160
+two slides ago, but uh we are already
+
+329
+00:12:18,800 --> 00:12:23,279
+using models to help iterate on the two
+
+330
+00:12:21,160 --> 00:12:25,279
+description, but this should generalize
+
+331
+00:12:23,279 --> 00:12:27,120
+pretty well into a meta tool where
+
+332
+00:12:25,279 --> 00:12:28,040
+agents can design and improve their own
+
+333
+00:12:27,120 --> 00:12:30,399
+tool
+
+334
+00:12:28,040 --> 00:12:32,959
+ergonomics. This will make agents a lot
+
+335
+00:12:30,399 --> 00:12:36,200
+more general purpose as they can adopt
+
+336
+00:12:32,959 --> 00:12:38,959
+the tools that they need for each use
+
+337
+00:12:36,200 --> 00:12:40,720
+case. Finally, um I don't even think
+
+338
+00:12:38,959 --> 00:12:42,480
+this is a hot take anymore. I have a
+
+339
+00:12:40,720 --> 00:12:44,480
+personal conviction that we will see a
+
+340
+00:12:42,480 --> 00:12:46,800
+lot more multi- aent uh collaborations
+
+341
+00:12:44,480 --> 00:12:48,560
+in production by the end of this year.
+
+342
+00:12:46,800 --> 00:12:50,959
+They're well parallelized. They have
+
+343
+00:12:48,560 --> 00:12:53,519
+very nice separation of concerns and
+
+344
+00:12:50,959 --> 00:12:55,959
+having sub agent for example will really
+
+345
+00:12:53,519 --> 00:12:59,600
+protect the main agents context
+
+346
+00:12:55,959 --> 00:13:02,240
+window. Um but I think a big open
+
+347
+00:12:59,600 --> 00:13:03,680
+question here is um how how do these
+
+348
+00:13:02,240 --> 00:13:05,839
+agents actually communicate with each
+
+349
+00:13:03,680 --> 00:13:08,959
+other? We're currently in this very
+
+350
+00:13:05,839 --> 00:13:11,279
+rigid frame of having mostly synchronous
+
+351
+00:13:08,959 --> 00:13:13,200
+user assistant terms and I think most of
+
+352
+00:13:11,279 --> 00:13:14,959
+our systems are built around that. So
+
+353
+00:13:13,200 --> 00:13:16,800
+how do we expand from there and build in
+
+354
+00:13:14,959 --> 00:13:18,800
+asynchronous communication and and
+
+355
+00:13:16,800 --> 00:13:20,079
+enable more roles that that afford
+
+356
+00:13:18,800 --> 00:13:22,240
+agents to communicate with each other
+
+357
+00:13:20,079 --> 00:13:23,839
+and recognize each other? I think that's
+
+358
+00:13:22,240 --> 00:13:26,360
+going to be a big open question as we
+
+359
+00:13:23,839 --> 00:13:28,720
+explore this more multi- aent
+
+360
+00:13:26,360 --> 00:13:30,959
+future. These are the areas that take up
+
+361
+00:13:28,720 --> 00:13:33,200
+a lot of my mind space. If you're also
+
+362
+00:13:30,959 --> 00:13:35,959
+thinking about this uh please shoot me a
+
+363
+00:13:33,200 --> 00:13:38,399
+text. I would love to
+
+364
+00:13:35,959 --> 00:13:40,079
+chat. Okay, let's uh bring it all
+
+365
+00:13:38,399 --> 00:13:41,560
+together. If you forget everything I
+
+366
+00:13:40,079 --> 00:13:44,600
+said today, these are the three
+
+367
+00:13:41,560 --> 00:13:46,720
+takeaways. First, don't build agents for
+
+368
+00:13:44,600 --> 00:13:48,720
+everything. If you do find a good use
+
+369
+00:13:46,720 --> 00:13:51,839
+case and want to build an agent, keep it
+
+370
+00:13:48,720 --> 00:13:54,079
+as simple for as long as possible. And
+
+371
+00:13:51,839 --> 00:13:56,079
+finally, as you iterate, try to think
+
+372
+00:13:54,079 --> 00:13:59,959
+like your agent, gain their perspective,
+
+373
+00:13:56,079 --> 00:13:59,959
+and help them do their job.
+
+374
+00:14:00,399 --> 00:14:03,360
+I would love to keep in touch with
+
+375
+00:14:01,839 --> 00:14:04,800
+everyone of you. If you want to chat
+
+376
+00:14:03,360 --> 00:14:06,800
+about agents, especially those open
+
+377
+00:14:04,800 --> 00:14:08,959
+questions that I talked about, uh you'll
+
+378
+00:14:06,800 --> 00:14:12,399
+be incredibly lovely. You can just, you
+
+379
+00:14:08,959 --> 00:14:14,000
+know, uh jam on some of these ideas. Uh
+
+380
+00:14:12,399 --> 00:14:15,920
+these are my socials if you want to get
+
+381
+00:14:14,000 --> 00:14:18,720
+connected. And I'm going to end the
+
+382
+00:14:15,920 --> 00:14:20,959
+presentation on a personal anecdote. So
+
+383
+00:14:18,720 --> 00:14:22,959
+back in 2023, I was building AI product
+
+384
+00:14:20,959 --> 00:14:24,079
+at Meta and we had this funny thing
+
+385
+00:14:22,959 --> 00:14:26,399
+where we could change our job
+
+386
+00:14:24,079 --> 00:14:28,480
+description to anything we want. Um,
+
+387
+00:14:26,399 --> 00:14:30,519
+after reading that blog post from Swix,
+
+388
+00:14:28,480 --> 00:14:33,440
+I decided I was going to be the first AI
+
+389
+00:14:30,519 --> 00:14:35,839
+engineer. Uh, I I really love the focus
+
+390
+00:14:33,440 --> 00:14:38,079
+on practicality and just making AI
+
+391
+00:14:35,839 --> 00:14:39,720
+actually useful to the world. And I
+
+392
+00:14:38,079 --> 00:14:42,720
+think that aspiration brought me here
+
+393
+00:14:39,720 --> 00:14:44,720
+today. So, I hope you enjoy the rest of
+
+394
+00:14:42,720 --> 00:14:46,639
+the AI engineer summit. And in the
+
+395
+00:14:44,720 --> 00:14:49,639
+meantime, let's keep building. Thank
+
+396
+00:14:46,639 --> 00:14:49,639
+you.
+
+397
+00:14:51,700 --> 00:15:10,700
+[Music]
+

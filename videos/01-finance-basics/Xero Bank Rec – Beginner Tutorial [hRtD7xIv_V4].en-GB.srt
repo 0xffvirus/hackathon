@@ -1,0 +1,1112 @@
+1
+00:00:00,170 --> 00:00:01,170
+Hello!
+
+2
+00:00:01,170 --> 00:00:03,270
+Welcome back to another Learn About Xero video.
+
+3
+00:00:03,270 --> 00:00:05,009
+My name’s Jon.
+
+4
+00:00:05,009 --> 00:00:08,800
+In today’s session, I’ll walk you through
+the full bank reconciliation process, showing
+
+5
+00:00:08,800 --> 00:00:14,440
+you how to deal with different types of transactions
+such as part payments, prepayments, overpayments,
+
+6
+00:00:14,440 --> 00:00:17,119
+minor adjustments, and more.
+
+7
+00:00:17,119 --> 00:00:22,920
+I’ll show you how Xero makes it easy and
+quick, with features such as automatic matching,
+
+8
+00:00:22,920 --> 00:00:25,619
+auto suggestions, and bank rules.
+
+9
+00:00:25,619 --> 00:00:30,470
+Once we’ve covered the basics, I’ll show
+you cash coding – a really powerful feature
+
+10
+00:00:30,470 --> 00:00:35,980
+that lets you reconcile multiple cash transactions
+at once.
+
+11
+00:00:35,980 --> 00:00:39,260
+So, let’s get started.
+
+12
+00:00:39,260 --> 00:00:43,070
+Now for this session, I’ll be using Xero's
+Demo Company, which is a great resource where
+
+13
+00:00:43,070 --> 00:00:46,420
+you can try things out in a completely safe
+environment.
+
+14
+00:00:46,420 --> 00:00:55,140
+To access the Demo Company, go to the navigation
+menu, scroll down to My Xero.
+
+15
+00:00:55,140 --> 00:00:59,550
+And this is where you see your organisation,
+as well as the Demo Company at the bottom.
+
+16
+00:00:59,550 --> 00:01:03,850
+You can reset its example data at any time,
+and you can even change country if you need
+
+17
+00:01:03,850 --> 00:01:04,850
+to.
+
+18
+00:01:04,850 --> 00:01:09,439
+If you’re using a different region’s Demo
+Company – I’m using the Global edition
+
+19
+00:01:09,439 --> 00:01:16,280
+– some of the examples might be slightly
+different, but it’s gonna be 95% the same.
+
+20
+00:01:16,280 --> 00:01:20,900
+So you can play along while you’re watching
+this video in the Demo Company and practise
+
+21
+00:01:20,900 --> 00:01:22,150
+things as I show them.
+
+22
+00:01:22,150 --> 00:01:26,710
+At any time you can return to your organisation
+using the banner at the top, or from the organisation
+
+23
+00:01:26,710 --> 00:01:27,710
+menu.
+
+24
+00:01:27,710 --> 00:01:29,939
+OK, so let’s start with the bank!
+
+25
+00:01:29,939 --> 00:01:31,800
+Here we can see the bank balance in Xero.
+
+26
+00:01:31,800 --> 00:01:35,899
+And the balance on our Xero bank statement.
+
+27
+00:01:35,899 --> 00:01:41,420
+The process of reconciling is simply ensuring
+that we’ve recorded all our transactions
+
+28
+00:01:41,420 --> 00:01:44,070
+in Xero from the bank statement.
+
+29
+00:01:44,070 --> 00:01:47,030
+We can see there are 27 items to reconcile.
+
+30
+00:01:47,030 --> 00:01:53,790
+So let’s click that button and go to the
+bank rec screen.
+
+31
+00:01:53,790 --> 00:01:57,630
+Now everything on the left comes from our
+bank statements.
+
+32
+00:01:57,630 --> 00:02:02,570
+If you’ve set up bank feeds, these flow
+into Xero automatically.
+
+33
+00:02:02,570 --> 00:02:07,049
+If you haven’t set up a bank feed, or now
+bank bank is available, you can still manually
+
+34
+00:02:07,049 --> 00:02:09,300
+import your bank statement lines.
+
+35
+00:02:09,300 --> 00:02:13,350
+Now I do have a video on my channel about
+this, so check that out if you want to learn
+
+36
+00:02:13,350 --> 00:02:17,500
+all about importing your bank statements.
+
+37
+00:02:17,500 --> 00:02:21,580
+On the right hand side, are your Xero transactions.
+
+38
+00:02:21,580 --> 00:02:27,920
+The process of reconciling is simply creating
+and matching the Xero transaction with your
+
+39
+00:02:27,920 --> 00:02:30,319
+bank statement.
+
+40
+00:02:30,319 --> 00:02:33,390
+The first transaction is for Ridgeway University.
+
+41
+00:02:33,390 --> 00:02:35,480
+We’ve received $6,187.50.
+
+42
+00:02:35,480 --> 00:02:42,349
+We’ve already got a transaction in Xero,
+and I can see it’s for a sales invoice.
+
+43
+00:02:42,349 --> 00:02:49,750
+Xero’s automatically matched it because
+the amounts are an exact match.
+
+44
+00:02:49,750 --> 00:02:53,670
+And when there’s an automatic match, Xero
+highlights that transaction in green, really
+
+45
+00:02:53,670 --> 00:02:55,700
+obvious to see.
+
+46
+00:02:55,700 --> 00:02:58,140
+All I need to do is click OK to reconcile
+it.
+
+47
+00:02:58,140 --> 00:03:03,470
+So when I click OK, Xero does a couple of
+things:
+
+48
+00:03:03,470 --> 00:03:09,610
+It will create a bank account transaction,
+which is a received money transaction, and
+
+49
+00:03:09,610 --> 00:03:17,530
+it will update the balance in Xero.
+
+50
+00:03:17,530 --> 00:03:21,459
+So nothing else we need to do with it.
+
+51
+00:03:21,459 --> 00:03:25,390
+Now we spent some money at Smart Agency – $4,500.
+
+52
+00:03:25,390 --> 00:03:30,560
+Smart Agency is one of my main suppliers,
+so I’m not really sure why there’s no
+
+53
+00:03:30,560 --> 00:03:32,220
+bill to match it against.
+
+54
+00:03:32,220 --> 00:03:38,490
+So I’m gonna click Find & Match on the right
+hand side, to try and find the Smart Agency
+
+55
+00:03:38,490 --> 00:03:46,420
+bill.
+
+56
+00:03:46,420 --> 00:03:50,939
+Here we see a list of unreconciled transactions
+recorded in Xero.
+
+57
+00:03:50,939 --> 00:03:53,860
+I can filter this list by searching.
+
+58
+00:03:53,860 --> 00:03:54,860
+I'm gonna search for “Smart”.
+
+59
+00:03:54,860 --> 00:03:58,277
+There are 2 bills to Smart Agency that add
+up to the 4,500 that we paid.
+
+60
+00:03:58,277 --> 00:03:59,277
+Xero only suggests a match where there’s
+one transaction with the same amount – that’s
+
+61
+00:03:59,277 --> 00:04:00,277
+why there wasn’t an automatic match.
+
+62
+00:04:00,277 --> 00:04:06,140
+Ok, I can see we’ve got 2 bills for Smart
+Agency, and together these add up to $4,500.
+
+63
+00:04:06,140 --> 00:04:10,850
+So these 2 bills now match what’s on our
+bank statement.
+
+64
+00:04:10,850 --> 00:04:15,110
+Xero only automatically matches if there’s
+an exact match for one transaction.
+
+65
+00:04:15,110 --> 00:04:17,340
+Here there are 2 transactions.
+
+66
+00:04:17,340 --> 00:04:24,800
+So we’ve selected them, we can click OK,
+and Xero will mark those bills as paid and
+
+67
+00:04:24,800 --> 00:04:29,740
+update our aged payables balance.
+
+68
+00:04:29,740 --> 00:04:38,030
+We’ve got some received money on our bank
+statement on the left from City Limousines.
+
+69
+00:04:38,030 --> 00:04:42,940
+Now City Limousines is one of my customers,
+so again I would have thought there’d be
+
+70
+00:04:42,940 --> 00:04:44,550
+an exact match.
+
+71
+00:04:44,550 --> 00:04:48,389
+Notice somebody’s left a comment using the
+Discuss tab on the right, so they weren’t
+
+72
+00:04:48,389 --> 00:04:50,669
+sure what to do with it.
+
+73
+00:04:50,669 --> 00:04:59,300
+So again, I’ll use Find & Match and see
+if I can find a sales invoice to City Limousines.
+
+74
+00:04:59,300 --> 00:05:09,100
+Again I’ll use search to filter the results.
+
+75
+00:05:09,100 --> 00:05:10,470
+There’s still no match.
+
+76
+00:05:10,470 --> 00:05:13,280
+This is because we’ve received $100.
+
+77
+00:05:13,280 --> 00:05:17,700
+This is a partial payment against invoice
+number 6.
+
+78
+00:05:17,700 --> 00:05:24,280
+So I’ll select that invoice, and click Split.
+
+79
+00:05:24,280 --> 00:05:29,639
+And that will let me split the transaction
+in Xero, so I can allocate that partial payment
+
+80
+00:05:29,639 --> 00:05:34,060
+against it.
+
+81
+00:05:34,060 --> 00:05:39,530
+So we’re gonna create a transaction in Xero
+for $100, and match it against the bank statement.
+
+82
+00:05:39,530 --> 00:05:46,289
+And that will leave $150 outstanding.
+
+83
+00:05:46,289 --> 00:05:52,960
+And click OK to reconcile.
+
+84
+00:05:52,960 --> 00:05:58,020
+Now for Truxton Property Management, we’ve
+paid $1,181.25.
+
+85
+00:05:58,020 --> 00:06:04,419
+There’s already a bank transaction recorded
+in Xero.
+
+86
+00:06:04,419 --> 00:06:10,220
+So this means when I click OK to reconcile
+the transaction against the bank statement,
+
+87
+00:06:10,220 --> 00:06:15,740
+the balance in Xero at the top won’t update,
+because that already takes into account that
+
+88
+00:06:15,740 --> 00:06:16,740
+payment.
+
+89
+00:06:16,740 --> 00:06:23,440
+There’s already a bank payment in Xero.
+
+90
+00:06:23,440 --> 00:06:28,599
+Now we’ve received an upfront payment from
+our customer Jakaranda Maple Systems.
+
+91
+00:06:28,599 --> 00:06:32,680
+They’ve made a deposit for some work that
+we haven’t yet done.
+
+92
+00:06:32,680 --> 00:06:34,000
+So they’ve made a prepayment.
+
+93
+00:06:34,000 --> 00:06:38,030
+For us, it’s revenue received in advance.
+
+94
+00:06:38,030 --> 00:06:43,240
+If this was a normal cash transaction, I’d
+just simply fill out the who, what, and why
+
+95
+00:06:43,240 --> 00:06:45,400
+to create a new transaction.
+
+96
+00:06:45,400 --> 00:06:55,670
+But for prepayments and overpayments, we need
+to add details.
+
+97
+00:06:55,670 --> 00:07:00,270
+Let Xero know what kind of transaction this
+is.
+
+98
+00:07:00,270 --> 00:07:04,879
+Here, it’s a prepayment transaction.
+
+99
+00:07:04,879 --> 00:07:12,310
+I’ll allocate this to “Revenue Received
+in Advance”.
+
+100
+00:07:12,310 --> 00:07:17,000
+And Save.
+
+101
+00:07:17,000 --> 00:07:22,120
+So we can see that Xero’s created a prepayment
+transaction and matched it to the receipt
+
+102
+00:07:22,120 --> 00:07:28,150
+on our bank statement, so all we need to do
+is click OK to reconcile.
+
+103
+00:07:28,150 --> 00:07:33,900
+We’ve spent some money at Ridgeway Banking
+Corporation.
+
+104
+00:07:33,900 --> 00:07:37,919
+On the right, Xero has automatically filled
+in some details.
+
+105
+00:07:37,919 --> 00:07:39,139
+Now this is a auto suggestion.
+
+106
+00:07:39,139 --> 00:07:41,560
+It’s a great time saver.
+
+107
+00:07:41,560 --> 00:07:46,169
+Xero remembers the last time we had a payment
+to Ridgeway Banking Corporation, we coded
+
+108
+00:07:46,169 --> 00:07:48,250
+it to bank fees.
+
+109
+00:07:48,250 --> 00:07:51,849
+If we’re happy we want to code this one
+to bank fees as well, all we need to do is
+
+110
+00:07:51,849 --> 00:07:52,950
+click OK.
+
+111
+00:07:52,950 --> 00:07:57,870
+We could choose to allocate it to a different
+account.
+
+112
+00:07:57,870 --> 00:08:00,159
+But here, I’m happy it’s bank fees.
+
+113
+00:08:00,159 --> 00:08:01,490
+I’ll click OK.
+
+114
+00:08:01,490 --> 00:08:06,650
+That will create a transaction in Xero and
+reconcile it to our bank statement.
+
+115
+00:08:06,650 --> 00:08:11,400
+We’ve paid $15.50 at 7-Eleven.
+
+116
+00:08:11,400 --> 00:08:16,550
+And because we spend money at 7-Eleven quite
+a lot, we’ve set up a bank rule previously.
+
+117
+00:08:16,550 --> 00:08:20,810
+And the bank rule says something like everytime
+we spend money at 7-Eleven, I want to create
+
+118
+00:08:20,810 --> 00:08:25,350
+a transaction and code it to General Expenses.
+
+119
+00:08:25,350 --> 00:08:30,199
+So all you need to do if there’s a bank
+rule is click OK to create a transaction and
+
+120
+00:08:30,199 --> 00:08:31,300
+reconcile it to your bank statement.
+
+121
+00:08:31,300 --> 00:08:37,020
+It’s a real time saver when you regularly
+spend or receive money from the same supplier
+
+122
+00:08:37,020 --> 00:08:38,950
+or customer.
+
+123
+00:08:38,950 --> 00:08:44,050
+We’ve spend 15.75 at Cooper Street Bakery.
+
+124
+00:08:44,050 --> 00:08:45,860
+There’s no auto suggestion.
+
+125
+00:08:45,860 --> 00:08:49,769
+There’s no match because this was just a
+cash payment in the shop.
+
+126
+00:08:49,769 --> 00:08:53,779
+And there’s no auto suggestion because this
+is the first time we’ve spent money at Cooper
+
+127
+00:08:53,779 --> 00:08:55,440
+St Bakery.
+
+128
+00:08:55,440 --> 00:08:57,829
+So we need to create a brand new transaction.
+
+129
+00:08:57,829 --> 00:09:01,270
+Whenever you create a transaction you need
+the who, what and why.
+
+130
+00:09:01,270 --> 00:09:03,220
+The “who” is the name of the contact.
+
+131
+00:09:03,220 --> 00:09:04,820
+Here it’s Cooper St Bakery.
+
+132
+00:09:04,820 --> 00:09:08,810
+As you start typing, you can select from a
+list of contacts.
+
+133
+00:09:08,810 --> 00:09:13,140
+We haven’t got Cooper Street Bakery set
+up, so when we save this transaction, it will
+
+134
+00:09:13,140 --> 00:09:19,140
+create a new contact called Cooper St Bakery.
+
+135
+00:09:19,140 --> 00:09:26,959
+I’ll allocate this to General Expenses.
+
+136
+00:09:26,959 --> 00:09:29,370
+And a description is always useful.
+
+137
+00:09:29,370 --> 00:09:33,450
+Especially if you want to go back and review
+any historical transactions.
+
+138
+00:09:33,450 --> 00:09:37,050
+It gives you a heads up as to what that transaction
+was for.
+
+139
+00:09:37,050 --> 00:09:47,970
+This was for some muffins for the team meeting.
+
+140
+00:09:47,970 --> 00:09:52,750
+And I’ll click OK to create that transaction
+and reconcile.
+
+141
+00:09:52,750 --> 00:09:56,720
+We’ve spent some money at Swanston Security.
+
+142
+00:09:56,720 --> 00:10:01,450
+And again Swanston Security is one of my main
+suppliers, so I was expecting it to come up
+
+143
+00:10:01,450 --> 00:10:02,490
+with an automatic match.
+
+144
+00:10:02,490 --> 00:10:06,899
+I’m pretty sure there’s a bill recorded
+in Xero for Swanston Security.
+
+145
+00:10:06,899 --> 00:10:08,690
+So let’s try and find that bill.
+
+146
+00:10:08,690 --> 00:10:11,100
+Click Find & Match.
+
+147
+00:10:11,100 --> 00:10:16,930
+Again, I’ll search…
+
+148
+00:10:16,930 --> 00:10:23,990
+Ah I can see why it hasn’t automatically
+matched this one.
+
+149
+00:10:23,990 --> 00:10:27,080
+The amount is slightly different.
+
+150
+00:10:27,080 --> 00:10:33,830
+We paid $59.55 on our bank statement, but
+the bill in Xero was only $59.54.
+
+151
+00:10:33,830 --> 00:10:36,300
+So we’ve actually overpaid here.
+
+152
+00:10:36,300 --> 00:10:40,690
+Now in this example it’s only 1 cent – I’m
+gonna write off this difference as a minor
+
+153
+00:10:40,690 --> 00:10:42,420
+adjustment.
+
+154
+00:10:42,420 --> 00:10:51,590
+I’m gonna select this on the left, scroll
+down and click Adjustments.
+
+155
+00:10:51,590 --> 00:10:53,440
+And this is a Minor adjustment.
+
+156
+00:10:53,440 --> 00:10:58,410
+When you record a minor adjustment, it will
+post a transaction to the rounding account.
+
+157
+00:10:58,410 --> 00:11:03,180
+It’s for 1 cent.
+
+158
+00:11:03,180 --> 00:11:08,870
+So I can click Reconcile or up at the top,
+click OK.
+
+159
+00:11:08,870 --> 00:11:13,560
+We’ve got another match.
+
+160
+00:11:13,560 --> 00:11:15,260
+This one for Gateway Motors.
+
+161
+00:11:15,260 --> 00:11:20,240
+Again, all we need to do is click OK to reconcile.
+
+162
+00:11:20,240 --> 00:11:25,810
+We’ve received money here from another bank
+account.
+
+163
+00:11:25,810 --> 00:11:27,260
+It’s an e-bank deposit.
+
+164
+00:11:27,260 --> 00:11:30,519
+This was a bank transfer from our Business
+Savings account.
+
+165
+00:11:30,519 --> 00:11:35,720
+To deal with bank transfers, click that Transfer
+tab.
+
+166
+00:11:35,720 --> 00:11:40,360
+Select the bank account that it came from,
+or was paid to.
+
+167
+00:11:40,360 --> 00:11:41,920
+And a reference is always handy.
+
+168
+00:11:41,920 --> 00:11:50,550
+I’m just gonna write what this was for.
+
+169
+00:11:50,550 --> 00:11:51,780
+And click OK.
+
+170
+00:11:51,780 --> 00:11:54,019
+When you click OK, Xero does 2 things:
+
+171
+00:11:54,019 --> 00:11:59,220
+It creates and reconciles a transaction in
+the Business Bank account, which is this bank
+
+172
+00:11:59,220 --> 00:12:04,000
+account, but it also creates a new transaction
+in the other bank account, in the Business
+
+173
+00:12:04,000 --> 00:12:06,810
+Savings account.
+
+174
+00:12:06,810 --> 00:12:14,190
+So we could go into the Business Savings account
+and reconcile that new transaction.
+
+175
+00:12:14,190 --> 00:12:17,880
+Again we’ve paid some more money at Cooper
+St Bakery – $11.90.
+
+176
+00:12:17,880 --> 00:12:22,769
+This time there is an automatic suggestion,
+an auto suggestion.
+
+177
+00:12:22,769 --> 00:12:27,550
+If we’re happy it’s the correct code…general
+expenses – I’m happy with that.
+
+178
+00:12:27,550 --> 00:12:28,920
+All we need to do is click OK.
+
+179
+00:12:28,920 --> 00:12:34,230
+Xero will create a new transaction and reconcile
+it to our bank statement.
+
+180
+00:12:34,230 --> 00:12:35,920
+You could update the description if necessary.
+
+181
+00:12:35,920 --> 00:12:38,139
+But again, this was for some more muffins.
+
+182
+00:12:38,139 --> 00:12:43,130
+Click OK to reconcile.
+
+183
+00:12:43,130 --> 00:12:46,160
+So those are some of the basic tools of the
+bank reconciliation in Xero.
+
+184
+00:12:46,160 --> 00:12:51,110
+I could go through and reconcile the remaining
+items in the same way.
+
+185
+00:12:51,110 --> 00:12:54,600
+But I want to show you something even more
+powerful that’s a lot quicker!
+
+186
+00:12:54,600 --> 00:12:56,870
+I want to show you cash coding.
+
+187
+00:12:56,870 --> 00:13:00,240
+Now you’ll only see this tab if you’ve
+got the cash coding permission.
+
+188
+00:13:00,240 --> 00:13:05,990
+It’s a really powerful way of coding up
+cash transactions in bulk.
+
+189
+00:13:05,990 --> 00:13:09,870
+So let’s take a look.
+
+190
+00:13:09,870 --> 00:13:13,389
+You can see it looks more like a spreadsheet.
+
+191
+00:13:13,389 --> 00:13:16,380
+Here you’ll see all your unreconciled bank
+statement lines.
+
+192
+00:13:16,380 --> 00:13:21,050
+And you can sort the information by any of
+these headings in blue.
+
+193
+00:13:21,050 --> 00:13:25,520
+I’ll sort by Payee.
+
+194
+00:13:25,520 --> 00:13:32,740
+If you see that any of these transactions
+have got an account code already, it’s because
+
+195
+00:13:32,740 --> 00:13:34,589
+you’ve set up a bank rule.
+
+196
+00:13:34,589 --> 00:13:40,810
+So if you spend money at the same place regularly,
+it’s really useful to set up bank rules
+
+197
+00:13:40,810 --> 00:13:43,019
+so you’ll have quite a few of these filled
+out.
+
+198
+00:13:43,019 --> 00:13:47,589
+All you need to do is click Save & Reconcile
+All and quickly create a heap of transactions
+
+199
+00:13:47,589 --> 00:13:48,750
+and reconcile them.
+
+200
+00:13:48,750 --> 00:13:49,750
+Here it’s just 1.
+
+201
+00:13:49,750 --> 00:13:54,490
+But you can see, this could potentially save
+you heaps of time.
+
+202
+00:13:54,490 --> 00:14:01,320
+So bank rules together with cash coding is
+a really powerful combination.
+
+203
+00:14:01,320 --> 00:14:03,680
+So let’s reconcile a few of these transactions
+quickly.
+
+204
+00:14:03,680 --> 00:14:10,400
+The payment to ACL Conferences was for Advertising.
+
+205
+00:14:10,400 --> 00:14:13,300
+Central City Parking – this was all motor
+vehicle expenses.
+
+206
+00:14:13,300 --> 00:14:20,870
+Now to select multiple ones, tick the first
+box, then hold down the shift key and select
+
+207
+00:14:20,870 --> 00:14:22,130
+the last one.
+
+208
+00:14:22,130 --> 00:14:29,820
+And I’ll code these to Motor Vehicle Expenses.
+
+209
+00:14:29,820 --> 00:14:35,860
+Notice because I’ve selected 5 lines here,
+the button at the bottom says “Save & Reconcile
+
+210
+00:14:35,860 --> 00:14:36,860
+Selected”.
+
+211
+00:14:36,860 --> 00:14:42,399
+I’ve actually got 6 transactions here to
+reconcile, so I’ll Uncheck all, and Save
+
+212
+00:14:42,399 --> 00:14:44,199
+& Reconcile All.
+
+213
+00:14:44,199 --> 00:14:53,329
+That’s 6 transactions created and reconciled
+– really quick!
+
+214
+00:14:53,329 --> 00:14:59,209
+Now the e-cash deposit, this was for some
+funds introduced into the business.
+
+215
+00:14:59,209 --> 00:15:06,180
+Majestic Contracting, this was for some cash
+sales.
+
+216
+00:15:06,180 --> 00:15:10,779
+We didn’t actually have an invoice for this
+– I’m just gonna code this directly to
+
+217
+00:15:10,779 --> 00:15:14,740
+sales.
+
+218
+00:15:14,740 --> 00:15:18,420
+The payment to New World was for a couple
+of different things.
+
+219
+00:15:18,420 --> 00:15:23,089
+It was for some stationery and for some items
+for personal use.
+
+220
+00:15:23,089 --> 00:15:26,860
+So I need to code this to 2 different account
+codes.
+
+221
+00:15:26,860 --> 00:15:31,899
+So click into the account field, and hit the
+forward slash key.
+
+222
+00:15:31,899 --> 00:15:34,470
+And this brings up the spend money box.
+
+223
+00:15:34,470 --> 00:15:42,300
+It allows you to allocate this payment, or
+a receipt, against multiple items.
+
+224
+00:15:42,300 --> 00:15:49,950
+So some of this was for some stationery.
+
+225
+00:15:49,950 --> 00:15:55,060
+And the remainder was drawings.
+
+226
+00:15:55,060 --> 00:15:58,370
+And Save.
+
+227
+00:15:58,370 --> 00:16:09,100
+And the payments to Parkside Kiosk and Whitcoulls,
+these were all stationery.
+
+228
+00:16:09,100 --> 00:16:14,250
+And again you’ll see Save & Reconcile Selected
+is shown, so I'm gonna uncheck all, and Save
+
+229
+00:16:14,250 --> 00:16:16,959
+& Reconcile All.
+
+230
+00:16:16,959 --> 00:16:20,569
+So again that’s 7 more transactions created
+in Xero and reconciled to our bank statements
+
+231
+00:16:20,569 --> 00:16:23,889
+– really quick!
+
+232
+00:16:23,889 --> 00:16:25,380
+And I’m left with just one.
+
+233
+00:16:25,380 --> 00:16:27,140
+This was another bank transfer.
+
+234
+00:16:27,140 --> 00:16:34,829
+So remember, to deal with bank transfers we
+do that on the bank reconciliation screen.
+
+235
+00:16:34,829 --> 00:16:37,899
+We can see the transfer tab is selected automatically.
+
+236
+00:16:37,899 --> 00:16:41,139
+All we need to do is click OK to reconcile.
+
+237
+00:16:41,139 --> 00:16:45,850
+And that’s everything reconciled, so we
+know in Xero we’ve recorded all our transactions
+
+238
+00:16:45,850 --> 00:16:47,910
+from our bank statement.
+
+239
+00:16:47,910 --> 00:16:51,029
+And you get a nice lovely warm feeling when
+you see that green tick.
+
+240
+00:16:51,029 --> 00:16:52,600
+I certainly do!
+
+241
+00:16:52,600 --> 00:16:56,040
+So hopefully you’ve enjoyed this walk-through
+of the bank reconciliation.
+
+242
+00:16:56,040 --> 00:16:58,250
+Hopefully you’ve picked up a couple of tips.
+
+243
+00:16:58,250 --> 00:17:02,199
+If you did enjoy this, please give the video
+a like and take a look at my channel, I’ve
+
+244
+00:17:02,199 --> 00:17:05,250
+got loads more videos around the bank reconciliation.
+
+245
+00:17:05,250 --> 00:17:08,419
+And let me know in the comments if there’s
+other videos you’d like to see.
+
+246
+00:17:08,419 --> 00:17:09,350
+Thanks for watching!
+

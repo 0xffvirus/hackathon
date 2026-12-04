@@ -1,0 +1,667 @@
+1
+00:00:00,539 --> 00:00:01,720
+What's an Invoice?
+
+2
+00:00:01,720 --> 00:00:02,880
+Why's it important?
+
+3
+00:00:02,880 --> 00:00:04,400
+What does it even look like?
+
+4
+00:00:04,400 --> 00:00:05,310
+You'll find the answers
+
+5
+00:00:05,310 --> 00:00:07,840
+to all of these questions
+in this video.
+
+6
+00:00:07,840 --> 00:00:12,270
+[Music]
+
+7
+00:00:12,270 --> 00:00:13,140
+Hey viewers,
+
+8
+00:00:13,140 --> 00:00:15,180
+I'm James and welcome to
+Accounting Stuff.
+
+9
+00:00:15,180 --> 00:00:16,680
+The channel that teaches you all there
+
+10
+00:00:16,680 --> 00:00:19,080
+is to know about Accounting and Bookkeeping.
+
+11
+00:00:19,080 --> 00:00:21,540
+If that's your thing then hit the
+Subscribe button so you don't
+
+12
+00:00:21,540 --> 00:00:23,400
+miss out on all
+of the new videos.
+
+13
+00:00:23,400 --> 00:00:25,570
+and don't forget to
+check out the playlist up here
+
+14
+00:00:25,570 --> 00:00:26,940
+for more Accounting Basics.
+
+15
+00:00:26,940 --> 00:00:29,560
+In today's video
+we're going to talk invoices.
+
+16
+00:00:29,560 --> 00:00:31,620
+You'll find out what invoices are,
+
+17
+00:00:31,620 --> 00:00:34,160
+why they're important
+and I'll talk you through the key features
+
+18
+00:00:34,160 --> 00:00:35,140
+with an example.
+
+19
+00:00:35,140 --> 00:00:37,240
+Don't forget to watch this video
+through until the end
+
+20
+00:00:37,240 --> 00:00:39,140
+because I'll be answering
+some common questions
+
+21
+00:00:39,140 --> 00:00:41,840
+that'll make this whole
+topic seem a lot clearer.
+
+22
+00:00:41,840 --> 00:00:45,160
+Invoicing is an essential part of any business
+whether you're working
+
+23
+00:00:45,160 --> 00:00:47,000
+for yourself or for a corporation.
+
+24
+00:00:47,000 --> 00:00:49,820
+If you want to get paid you've
+got to know what an Invoice is
+
+25
+00:00:49,820 --> 00:00:51,000
+and how to use it.
+
+26
+00:00:51,000 --> 00:00:52,520
+So what is an Invoice?
+
+27
+00:00:52,520 --> 00:00:54,100
+Let me explain...
+
+28
+00:00:55,140 --> 00:00:58,320
+A normal business transaction
+involves two parties...
+
+29
+00:00:58,320 --> 00:01:00,060
+A Buyer and a Seller.
+
+30
+00:01:00,060 --> 00:01:02,960
+The Seller provides Goods or
+Services to the Buyer
+
+31
+00:01:02,960 --> 00:01:05,220
+and in return,
+they want to get paid.
+
+32
+00:01:05,220 --> 00:01:07,620
+This is a transaction,
+so that's the whole point.
+
+33
+00:01:07,620 --> 00:01:10,240
+So the Buyer owes money
+to the Seller...
+
+34
+00:01:10,240 --> 00:01:11,380
+But how much exactly?
+
+35
+00:01:11,380 --> 00:01:13,380
+And what specifically are
+they are paying for?
+
+36
+00:01:13,380 --> 00:01:15,160
+And how long do they have
+to make the payment?
+
+37
+00:01:15,160 --> 00:01:16,940
+To answer all of these questions
+
+38
+00:01:16,940 --> 00:01:21,120
+The Seller sends them an Invoice
+which sets out all of this information.
+
+39
+00:01:21,130 --> 00:01:24,240
+So the buyer know's what they owe,
+they've got an itemised list of
+
+40
+00:01:24,240 --> 00:01:26,740
+all of the goods and services
+that they're paying for,
+
+41
+00:01:26,740 --> 00:01:28,940
+and they know the terms
+of the transaction.
+
+42
+00:01:28,940 --> 00:01:29,540
+They are happy.
+
+43
+00:01:29,540 --> 00:01:32,980
+So they send the money to the Supplier and the transaction is complete.
+
+44
+00:01:32,980 --> 00:01:35,740
+I've got bills,
+I've gotta pay!
+
+45
+00:01:36,680 --> 00:01:39,300
+Bills and Invoices are actually
+the same thing.
+
+46
+00:01:39,300 --> 00:01:41,180
+They relate to the document
+that is sent to the Buyer
+
+47
+00:01:41,190 --> 00:01:45,610
+to request the payment for the Goods and
+Services that have been provided by the Seller.
+
+48
+00:01:45,610 --> 00:01:48,000
+Great, so now we've got a feel
+for what Invoices are..
+
+49
+00:01:48,000 --> 00:01:49,670
+But why are they important?
+
+50
+00:01:49,670 --> 00:01:52,380
+Well for starters, and we've
+touched on this already...
+
+51
+00:01:52,380 --> 00:01:54,100
+Sellers want to get paid.
+
+52
+00:01:54,100 --> 00:01:56,860
+So it's important to them that
+invoices are sent out
+
+53
+00:01:56,860 --> 00:01:58,380
+as early as possible so they're not
+
+54
+00:01:58,380 --> 00:01:59,840
+waiting around for that cash.
+
+55
+00:01:59,840 --> 00:02:02,580
+The Government is also keen on invoices.
+
+56
+00:02:02,580 --> 00:02:08,360
+Most countries charge some form of sales tax on
+transactions involving taxable Goods and Services.
+
+57
+00:02:08,360 --> 00:02:11,920
+GST, VAT, State or Provincial Tax
+
+58
+00:02:11,920 --> 00:02:13,480
+You might have heard of
+some of these.
+
+59
+00:02:13,480 --> 00:02:15,860
+An Invoice is a record
+of a transaction
+
+60
+00:02:15,860 --> 00:02:18,462
+that splits out and identifies the Sales Tax.
+
+61
+00:02:18,462 --> 00:02:20,139
+So they are actually required
+
+62
+00:02:20,139 --> 00:02:25,019
+by law for transactions involving registered businesses.
+If you'd like to know the specifics
+
+63
+00:02:25,019 --> 00:02:28,409
+then I recommend that you check out
+your local tax authorities website.
+
+64
+00:02:28,409 --> 00:02:31,460
+From an Accounting point of view,
+Invoices are also important
+
+65
+00:02:31,460 --> 00:02:33,120
+because they trigger the Accounting Entries
+
+66
+00:02:33,120 --> 00:02:35,100
+in the books of both the buyer and seller.
+
+67
+00:02:35,100 --> 00:02:38,420
+They are also used to track
+Accounts Receivable and Accounts Payable
+
+68
+00:02:38,420 --> 00:02:41,360
+So we know what Invoices are
+and we know that they're important.
+
+69
+00:02:41,360 --> 00:02:42,629
+But what do they actually look like?
+
+70
+00:02:42,629 --> 00:02:44,780
+Let's create one and find out.
+
+71
+00:02:44,780 --> 00:02:47,139
+There are plenty of ways to make invoices.
+
+72
+00:02:47,139 --> 00:02:51,700
+Google Sheets actually has a built in Invoice
+template if you need to fire one off quickly,
+
+73
+00:02:51,700 --> 00:02:56,549
+but if you want to be more organised and have
+the ability to track payments and make reports,
+
+74
+00:02:56,549 --> 00:03:00,400
+then I recommend you use some sort
+of Cloud Accounting Software like
+
+75
+00:03:00,400 --> 00:03:04,760
+QuickBooks Online, Xero or FreshBooks. 
+I'll link to all of these down below.
+
+76
+00:03:04,760 --> 00:03:09,220
+Here we've got an invoice that I've thrown together
+using the sample company from QuickBooks Online.
+
+77
+00:03:09,220 --> 00:03:13,239
+This is a very typical Invoice layout
+so it's a great place for us to start and
+
+78
+00:03:13,239 --> 00:03:17,069
+run through the key features.
+First of all we've got the Names and Addresses
+
+79
+00:03:17,069 --> 00:03:18,820
+of the Buyer and the Seller.
+
+80
+00:03:18,820 --> 00:03:20,540
+Who's this transaction
+between?
+
+81
+00:03:20,540 --> 00:03:21,820
+Well in this example we've got
+
+82
+00:03:21,860 --> 00:03:24,300
+Craig's Design and Landscaping Services
+
+83
+00:03:24,300 --> 00:03:25,760
+selling to Cool Cars.
+
+84
+00:03:25,760 --> 00:03:28,460
+And on the other side we've got the Invoice Number...
+
+85
+00:03:28,460 --> 00:03:29,580
+1038.
+
+86
+00:03:29,580 --> 00:03:32,600
+This is a unique number that identifies the Invoice.
+
+87
+00:03:32,600 --> 00:03:37,080
+Usually Invoice numbers are sequential,
+so the next invoice raised by this company
+
+88
+00:03:37,080 --> 00:03:41,400
+would most likely be 1039.
+Below that we have the Invoice Date.
+
+89
+00:03:41,400 --> 00:03:43,480
+In this case it's the 17th Jan.
+
+90
+00:03:43,480 --> 00:03:46,340
+This is the date that the
+Invoice was created and it's critical to
+
+91
+00:03:46,340 --> 00:03:50,220
+include it because it starts the count down
+for when the payment is due from the Buyer.
+
+92
+00:03:50,220 --> 00:03:51,520
+And how long have they got?
+
+93
+00:03:51,520 --> 00:03:55,340
+Well that's determined by the Sale Terms,
+which in this case is "net 30 days".
+
+94
+00:03:55,340 --> 00:03:58,980
+So the whole payment is due
+within 30 days of the Invoice date.
+
+95
+00:03:58,980 --> 00:04:00,680
+That's a common wait time but terms can vary
+
+96
+00:04:00,680 --> 00:04:04,620
+depending on what's been agreed.
+30 Days after the 17th Jan
+
+97
+00:04:04,620 --> 00:04:08,359
+is the 16th Feb which is the due date
+that we can also see here.
+
+98
+00:04:08,360 --> 00:04:11,880
+Next we have the description of the Goods and Services that this Invoice relates to.
+
+99
+00:04:11,880 --> 00:04:15,020
+In this case it appears to be some kind of Custom Design work.
+
+100
+00:04:15,020 --> 00:04:17,799
+It's best to be as specific as possible in the Invoice
+
+101
+00:04:17,799 --> 00:04:21,350
+description because you don't want to cause
+any confusion and delay that payment.
+
+102
+00:04:21,350 --> 00:04:24,880
+To the right of the description we have the
+Quantity, Rate and Amount.
+
+103
+00:04:24,880 --> 00:04:30,100
+Here the service has been provided just once, and the amount per unit was $350
+
+104
+00:04:30,100 --> 00:04:32,960
+So in this case both the Amount and the Subtotal
+
+105
+00:04:32,970 --> 00:04:37,040
+are for $350.
+Below that we've tacked on a sales tax of
+
+106
+00:04:37,050 --> 00:04:43,540
+8% because a taxable service has been provided.
+That comes out at $28 and that leaves us with an
+
+107
+00:04:43,540 --> 00:04:47,880
+Invoice Total, inclusive of tax of $378.
+
+108
+00:04:49,000 --> 00:04:51,020
+Before we wrap up this video, I'd like to
+
+109
+00:04:51,020 --> 00:04:55,040
+answer four common questions that people tend
+to have when it comes to invoices.
+
+110
+00:04:55,040 --> 00:04:56,940
+Question 1...
+When should I Invoice?
+
+111
+00:04:56,940 --> 00:05:00,000
+Invoices are most commonly sent out after Goods and
+
+112
+00:05:00,000 --> 00:05:04,430
+Services have been provided, however they can also get sent out before depending on what's
+
+113
+00:05:04,430 --> 00:05:06,220
+been agreed between the two parties.
+
+114
+00:05:06,220 --> 00:05:09,700
+However the Accounting treatment in each situation is different.
+
+115
+00:05:09,700 --> 00:05:13,500
+Question 2...
+Are Invoices and Sales Receipts the same thing?
+
+116
+00:05:13,500 --> 00:05:15,280
+The short answer is no.
+
+117
+00:05:15,900 --> 00:05:18,720
+However this is confusing because there are
+a few similarities...
+
+118
+00:05:18,720 --> 00:05:21,140
+Both serve as evidence of a transaction.
+
+119
+00:05:21,140 --> 00:05:23,740
+And both are produced by the Seller
+and are given to the Buyer.
+
+120
+00:05:23,740 --> 00:05:25,791
+However the key difference is that an Invoice
+
+121
+00:05:25,800 --> 00:05:30,280
+is a request for payment, so it is issued
+before the payment has been made whereas a
+
+122
+00:05:30,280 --> 00:05:32,160
+Receipt, that's issued after.
+
+123
+00:05:32,160 --> 00:05:34,620
+Question 3...
+What's the difference between
+
+124
+00:05:34,620 --> 00:05:37,480
+a Sales Invoice and a Supplier or Purchase
+Invoice?
+
+125
+00:05:37,480 --> 00:05:39,160
+Well they are actually the same thing.
+
+126
+00:05:39,160 --> 00:05:40,800
+They are both Invoices.
+
+127
+00:05:40,800 --> 00:05:43,610
+The difference in their names
+depends on your perspective.
+
+128
+00:05:43,610 --> 00:05:46,200
+If you're the Seller then you'd call it the Sales Invoice.
+
+129
+00:05:46,200 --> 00:05:49,360
+And if you're the Buyer then you'd call it a Supplier or a Purchase Invoice.
+
+130
+00:05:49,380 --> 00:05:52,400
+Finally, Question 4...
+Is an Invoice legally binding?
+
+131
+00:05:52,400 --> 00:05:53,880
+In general, no they're not.
+
+132
+00:05:53,880 --> 00:05:56,400
+An invoice by itself isn't legally binding.
+
+133
+00:05:56,400 --> 00:05:58,720
+If they were then what would stop you from just making all the money
+
+134
+00:05:58,720 --> 00:06:01,060
+by just firing out invoices out to whoever you want.
+
+135
+00:06:01,060 --> 00:06:02,960
+In order for them to become legally binding both
+
+136
+00:06:02,960 --> 00:06:06,970
+the Buyer and Seller have to agree on the terms.
+I can't speak for the specifics of
+
+137
+00:06:06,970 --> 00:06:11,280
+your country, but in general it's important
+that both sides have evidence of the agreement
+
+138
+00:06:11,280 --> 00:06:12,867
+at least in email, or better yet
+
+139
+00:06:12,867 --> 00:06:14,380
+in a signed contract.
+
+140
+00:06:14,380 --> 00:06:19,240
+You don't want to be that person that get's in the situation where the client or customer is refusing to pay.
+
+141
+00:06:19,240 --> 00:06:21,480
+Because that sucks.
+Pretty bad.
+
+142
+00:06:21,480 --> 00:06:25,200
+I hope that helped clear up some of your
+questions about Invoices.
+
+143
+00:06:25,200 --> 00:06:28,260
+If you've got any more
+Let me know down in the comments below.
+
+144
+00:06:28,260 --> 00:06:29,940
+And thanks for watching today's video
+
+145
+00:06:29,940 --> 00:06:33,840
+if you found it useful, give it a like, share it, comment
+and subscribe if you haven’t already!
+
+146
+00:06:33,840 --> 00:06:36,640
+There are new videos every week
+here on Accounting Stuff.
+
+147
+00:06:36,640 --> 00:06:38,320
+See you next time!
+
+148
+00:06:38,320 --> 00:06:40,900
+[Music]
+

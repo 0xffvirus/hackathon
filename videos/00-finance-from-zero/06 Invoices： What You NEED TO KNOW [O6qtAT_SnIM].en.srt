@@ -1,0 +1,2005 @@
+1
+00:00:00,440 --> 00:00:02,870
+ 
+What's an invoice? Why is it important?
+
+2
+00:00:02,870 --> 00:00:02,880
+What's an invoice? Why is it important?
+ 
+
+3
+00:00:02,880 --> 00:00:04,830
+What's an invoice? Why is it important?
+What does it even look like? You'll find
+
+4
+00:00:04,830 --> 00:00:04,840
+What does it even look like? You'll find
+ 
+
+5
+00:00:04,840 --> 00:00:07,070
+What does it even look like? You'll find
+the answers to all of these questions in
+
+6
+00:00:07,070 --> 00:00:07,080
+the answers to all of these questions in
+ 
+
+7
+00:00:07,080 --> 00:00:12,190
+the answers to all of these questions in
+this video.
+
+8
+00:00:12,190 --> 00:00:12,200
+
+ 
+
+9
+00:00:12,200 --> 00:00:14,310
+ 
+Hey viewers, I'm James and welcome to
+
+10
+00:00:14,310 --> 00:00:14,320
+Hey viewers, I'm James and welcome to
+ 
+
+11
+00:00:14,320 --> 00:00:15,670
+Hey viewers, I'm James and welcome to
+Accounting Stuff, the channel that
+
+12
+00:00:15,670 --> 00:00:15,680
+Accounting Stuff, the channel that
+ 
+
+13
+00:00:15,680 --> 00:00:17,430
+Accounting Stuff, the channel that
+teaches you all there is to know about
+
+14
+00:00:17,430 --> 00:00:17,440
+teaches you all there is to know about
+ 
+
+15
+00:00:17,440 --> 00:00:19,310
+teaches you all there is to know about
+accounting and bookkeeping. If that's
+
+16
+00:00:19,310 --> 00:00:19,320
+accounting and bookkeeping. If that's
+ 
+
+17
+00:00:19,320 --> 00:00:20,830
+accounting and bookkeeping. If that's
+your thing, then hit the subscribe
+
+18
+00:00:20,830 --> 00:00:20,840
+your thing, then hit the subscribe
+ 
+
+19
+00:00:20,840 --> 00:00:22,510
+your thing, then hit the subscribe
+button so you don't miss out on all of
+
+20
+00:00:22,510 --> 00:00:22,520
+button so you don't miss out on all of
+ 
+
+21
+00:00:22,520 --> 00:00:24,070
+button so you don't miss out on all of
+the new videos. And don't forget to
+
+22
+00:00:24,070 --> 00:00:24,080
+the new videos. And don't forget to
+ 
+
+23
+00:00:24,080 --> 00:00:25,750
+the new videos. And don't forget to
+check out the playlist up here for more
+
+24
+00:00:25,750 --> 00:00:25,760
+check out the playlist up here for more
+ 
+
+25
+00:00:25,760 --> 00:00:27,790
+check out the playlist up here for more
+accounting basics. In today's video,
+
+26
+00:00:27,790 --> 00:00:27,800
+accounting basics. In today's video,
+ 
+
+27
+00:00:27,800 --> 00:00:29,710
+accounting basics. In today's video,
+we're going to talk invoices. You'll
+
+28
+00:00:29,710 --> 00:00:29,720
+we're going to talk invoices. You'll
+ 
+
+29
+00:00:29,720 --> 00:00:31,870
+we're going to talk invoices. You'll
+find out what invoices are, why they're
+
+30
+00:00:31,870 --> 00:00:31,880
+find out what invoices are, why they're
+ 
+
+31
+00:00:31,880 --> 00:00:33,430
+find out what invoices are, why they're
+important, and I'll talk you through the
+
+32
+00:00:33,430 --> 00:00:33,440
+important, and I'll talk you through the
+ 
+
+33
+00:00:33,440 --> 00:00:35,350
+important, and I'll talk you through the
+key features with an example. Don't
+
+34
+00:00:35,350 --> 00:00:35,360
+key features with an example. Don't
+ 
+
+35
+00:00:35,360 --> 00:00:36,870
+key features with an example. Don't
+forget to watch this video through until
+
+36
+00:00:36,870 --> 00:00:36,880
+forget to watch this video through until
+ 
+
+37
+00:00:36,880 --> 00:00:38,510
+forget to watch this video through until
+the end because I'll be answering some
+
+38
+00:00:38,510 --> 00:00:38,520
+the end because I'll be answering some
+ 
+
+39
+00:00:38,520 --> 00:00:40,190
+the end because I'll be answering some
+common questions that'll make this whole
+
+40
+00:00:40,190 --> 00:00:40,200
+common questions that'll make this whole
+ 
+
+41
+00:00:40,200 --> 00:00:42,510
+common questions that'll make this whole
+topic seem a lot clearer. Invoicing is
+
+42
+00:00:42,510 --> 00:00:42,520
+topic seem a lot clearer. Invoicing is
+ 
+
+43
+00:00:42,520 --> 00:00:44,430
+topic seem a lot clearer. Invoicing is
+an essential part of any business,
+
+44
+00:00:44,430 --> 00:00:44,440
+an essential part of any business,
+ 
+
+45
+00:00:44,440 --> 00:00:45,830
+an essential part of any business,
+whether you're working for yourself or
+
+46
+00:00:45,830 --> 00:00:45,840
+whether you're working for yourself or
+ 
+
+47
+00:00:45,840 --> 00:00:47,710
+whether you're working for yourself or
+for a corporation. If you want to get
+
+48
+00:00:47,710 --> 00:00:47,720
+for a corporation. If you want to get
+ 
+
+49
+00:00:47,720 --> 00:00:49,470
+for a corporation. If you want to get
+paid, you've got to know what an invoice
+
+50
+00:00:49,470 --> 00:00:49,480
+paid, you've got to know what an invoice
+ 
+
+51
+00:00:49,480 --> 00:00:51,510
+paid, you've got to know what an invoice
+is and how to use it. So, what is an
+
+52
+00:00:51,510 --> 00:00:51,520
+is and how to use it. So, what is an
+ 
+
+53
+00:00:51,520 --> 00:00:55,070
+is and how to use it. So, what is an
+invoice? Let me explain.
+
+54
+00:00:55,070 --> 00:00:55,080
+invoice? Let me explain.
+ 
+
+55
+00:00:55,080 --> 00:00:57,150
+invoice? Let me explain.
+A normal business transaction involves
+
+56
+00:00:57,150 --> 00:00:57,160
+A normal business transaction involves
+ 
+
+57
+00:00:57,160 --> 00:01:00,070
+A normal business transaction involves
+two parties, a buyer and a seller. The
+
+58
+00:01:00,070 --> 00:01:00,080
+two parties, a buyer and a seller. The
+ 
+
+59
+00:01:00,080 --> 00:01:02,430
+two parties, a buyer and a seller. The
+seller provides goods or services to the
+
+60
+00:01:02,430 --> 00:01:02,440
+seller provides goods or services to the
+ 
+
+61
+00:01:02,440 --> 00:01:04,549
+seller provides goods or services to the
+buyer, and in return, they want to get
+
+62
+00:01:04,549 --> 00:01:04,559
+buyer, and in return, they want to get
+ 
+
+63
+00:01:04,559 --> 00:01:06,670
+buyer, and in return, they want to get
+paid. This is a transaction, so that's
+
+64
+00:01:06,670 --> 00:01:06,680
+paid. This is a transaction, so that's
+ 
+
+65
+00:01:06,680 --> 00:01:08,750
+paid. This is a transaction, so that's
+the whole point. So, the buyer owes
+
+66
+00:01:08,750 --> 00:01:08,760
+the whole point. So, the buyer owes
+ 
+
+67
+00:01:08,760 --> 00:01:10,630
+the whole point. So, the buyer owes
+money to the seller. But how much
+
+68
+00:01:10,630 --> 00:01:10,640
+money to the seller. But how much
+ 
+
+69
+00:01:10,640 --> 00:01:12,430
+money to the seller. But how much
+exactly? And what specifically are they
+
+70
+00:01:12,430 --> 00:01:12,440
+exactly? And what specifically are they
+ 
+
+71
+00:01:12,440 --> 00:01:14,230
+exactly? And what specifically are they
+paying for? And how long do they have to
+
+72
+00:01:14,230 --> 00:01:14,240
+paying for? And how long do they have to
+ 
+
+73
+00:01:14,240 --> 00:01:16,270
+paying for? And how long do they have to
+make the payment? To answer all of these
+
+74
+00:01:16,270 --> 00:01:16,280
+make the payment? To answer all of these
+ 
+
+75
+00:01:16,280 --> 00:01:18,030
+make the payment? To answer all of these
+questions, the seller sends them an
+
+76
+00:01:18,030 --> 00:01:18,040
+questions, the seller sends them an
+ 
+
+77
+00:01:18,040 --> 00:01:20,110
+questions, the seller sends them an
+invoice which sets out all of this
+
+78
+00:01:20,110 --> 00:01:20,120
+invoice which sets out all of this
+ 
+
+79
+00:01:20,120 --> 00:01:22,150
+invoice which sets out all of this
+information. So, the buyer knows what
+
+80
+00:01:22,150 --> 00:01:22,160
+information. So, the buyer knows what
+ 
+
+81
+00:01:22,160 --> 00:01:24,030
+information. So, the buyer knows what
+they owe, they've got an itemized list
+
+82
+00:01:24,030 --> 00:01:24,040
+they owe, they've got an itemized list
+ 
+
+83
+00:01:24,040 --> 00:01:25,590
+they owe, they've got an itemized list
+of all of the goods and services that
+
+84
+00:01:25,590 --> 00:01:25,600
+of all of the goods and services that
+ 
+
+85
+00:01:25,600 --> 00:01:27,350
+of all of the goods and services that
+they're paying for, and they know the
+
+86
+00:01:27,350 --> 00:01:27,360
+they're paying for, and they know the
+ 
+
+87
+00:01:27,360 --> 00:01:29,470
+they're paying for, and they know the
+terms of the transaction. They're happy,
+
+88
+00:01:29,470 --> 00:01:29,480
+terms of the transaction. They're happy,
+ 
+
+89
+00:01:29,480 --> 00:01:31,590
+terms of the transaction. They're happy,
+so they send the money to the supplier,
+
+90
+00:01:31,590 --> 00:01:31,600
+so they send the money to the supplier,
+ 
+
+91
+00:01:31,600 --> 00:01:33,350
+so they send the money to the supplier,
+and the transaction's complete. I've got
+
+92
+00:01:33,350 --> 00:01:33,360
+and the transaction's complete. I've got
+ 
+
+93
+00:01:33,360 --> 00:01:34,670
+and the transaction's complete. I've got
+bills.
+
+94
+00:01:34,670 --> 00:01:34,680
+bills.
+ 
+
+95
+00:01:34,680 --> 00:01:36,670
+bills.
+I've got to pay.
+
+96
+00:01:36,670 --> 00:01:36,680
+I've got to pay.
+ 
+
+97
+00:01:36,680 --> 00:01:38,830
+I've got to pay.
+Bills and invoices are actually the same
+
+98
+00:01:38,830 --> 00:01:38,840
+Bills and invoices are actually the same
+ 
+
+99
+00:01:38,840 --> 00:01:40,470
+Bills and invoices are actually the same
+thing. They relate to the document that
+
+100
+00:01:40,470 --> 00:01:40,480
+thing. They relate to the document that
+ 
+
+101
+00:01:40,480 --> 00:01:42,070
+thing. They relate to the document that
+is sent to the buyer to request the
+
+102
+00:01:42,070 --> 00:01:42,080
+is sent to the buyer to request the
+ 
+
+103
+00:01:42,080 --> 00:01:43,710
+is sent to the buyer to request the
+payment for the goods and services that
+
+104
+00:01:43,710 --> 00:01:43,720
+payment for the goods and services that
+ 
+
+105
+00:01:43,720 --> 00:01:45,870
+payment for the goods and services that
+have been provided by the seller. Great.
+
+106
+00:01:45,870 --> 00:01:45,880
+have been provided by the seller. Great.
+ 
+
+107
+00:01:45,880 --> 00:01:47,030
+have been provided by the seller. Great.
+So, now we've got a feel for what
+
+108
+00:01:47,030 --> 00:01:47,040
+So, now we've got a feel for what
+ 
+
+109
+00:01:47,040 --> 00:01:48,710
+So, now we've got a feel for what
+invoices are, but why are they
+
+110
+00:01:48,710 --> 00:01:48,720
+invoices are, but why are they
+ 
+
+111
+00:01:48,720 --> 00:01:50,950
+invoices are, but why are they
+important? Well, for starters, and we've
+
+112
+00:01:50,950 --> 00:01:50,960
+important? Well, for starters, and we've
+ 
+
+113
+00:01:50,960 --> 00:01:53,030
+important? Well, for starters, and we've
+touched on this already, sellers want to
+
+114
+00:01:53,030 --> 00:01:53,040
+touched on this already, sellers want to
+ 
+
+115
+00:01:53,040 --> 00:01:55,190
+touched on this already, sellers want to
+get paid. So, it's important to them
+
+116
+00:01:55,190 --> 00:01:55,200
+get paid. So, it's important to them
+ 
+
+117
+00:01:55,200 --> 00:01:57,310
+get paid. So, it's important to them
+that invoices are sent out as early as
+
+118
+00:01:57,310 --> 00:01:57,320
+that invoices are sent out as early as
+ 
+
+119
+00:01:57,320 --> 00:01:59,030
+that invoices are sent out as early as
+possible, so they're not waiting around
+
+120
+00:01:59,030 --> 00:01:59,040
+possible, so they're not waiting around
+ 
+
+121
+00:01:59,040 --> 00:02:01,190
+possible, so they're not waiting around
+for that cash. The government is also
+
+122
+00:02:01,190 --> 00:02:01,200
+for that cash. The government is also
+ 
+
+123
+00:02:01,200 --> 00:02:03,710
+for that cash. The government is also
+keen on invoices. Most countries charge
+
+124
+00:02:03,710 --> 00:02:03,720
+keen on invoices. Most countries charge
+ 
+
+125
+00:02:03,720 --> 00:02:06,070
+keen on invoices. Most countries charge
+some form of sales tax on transactions
+
+126
+00:02:06,070 --> 00:02:06,080
+some form of sales tax on transactions
+ 
+
+127
+00:02:06,080 --> 00:02:08,270
+some form of sales tax on transactions
+involving taxable goods and services.
+
+128
+00:02:08,270 --> 00:02:08,280
+involving taxable goods and services.
+ 
+
+129
+00:02:08,280 --> 00:02:11,949
+involving taxable goods and services.
+GST, VAT, state or provincial tax, you
+
+130
+00:02:11,949 --> 00:02:11,959
+GST, VAT, state or provincial tax, you
+ 
+
+131
+00:02:11,959 --> 00:02:13,630
+GST, VAT, state or provincial tax, you
+might have heard of some of these. An
+
+132
+00:02:13,630 --> 00:02:13,640
+might have heard of some of these. An
+ 
+
+133
+00:02:13,640 --> 00:02:15,750
+might have heard of some of these. An
+invoice is a record of a transaction
+
+134
+00:02:15,750 --> 00:02:15,760
+invoice is a record of a transaction
+ 
+
+135
+00:02:15,760 --> 00:02:18,350
+invoice is a record of a transaction
+that splits out and identifies the sales
+
+136
+00:02:18,350 --> 00:02:18,360
+that splits out and identifies the sales
+ 
+
+137
+00:02:18,360 --> 00:02:20,310
+that splits out and identifies the sales
+tax. So, they're actually required by
+
+138
+00:02:20,310 --> 00:02:20,320
+tax. So, they're actually required by
+ 
+
+139
+00:02:20,320 --> 00:02:22,030
+tax. So, they're actually required by
+law for transactions involving
+
+140
+00:02:22,030 --> 00:02:22,040
+law for transactions involving
+ 
+
+141
+00:02:22,040 --> 00:02:24,030
+law for transactions involving
+registered businesses. If you'd like to
+
+142
+00:02:24,030 --> 00:02:24,040
+registered businesses. If you'd like to
+ 
+
+143
+00:02:24,040 --> 00:02:25,830
+registered businesses. If you'd like to
+know the specifics, then I recommend you
+
+144
+00:02:25,830 --> 00:02:25,840
+know the specifics, then I recommend you
+ 
+
+145
+00:02:25,840 --> 00:02:27,550
+know the specifics, then I recommend you
+check out your local tax authorities
+
+146
+00:02:27,550 --> 00:02:27,560
+check out your local tax authorities
+ 
+
+147
+00:02:27,560 --> 00:02:29,270
+check out your local tax authorities
+website. From an accounting point of
+
+148
+00:02:29,270 --> 00:02:29,280
+website. From an accounting point of
+ 
+
+149
+00:02:29,280 --> 00:02:31,270
+website. From an accounting point of
+view, invoices are also important
+
+150
+00:02:31,270 --> 00:02:31,280
+view, invoices are also important
+ 
+
+151
+00:02:31,280 --> 00:02:32,710
+view, invoices are also important
+because they trigger the accounting
+
+152
+00:02:32,710 --> 00:02:32,720
+because they trigger the accounting
+ 
+
+153
+00:02:32,720 --> 00:02:34,670
+because they trigger the accounting
+entries in the books of both the buyer
+
+154
+00:02:34,670 --> 00:02:34,680
+entries in the books of both the buyer
+ 
+
+155
+00:02:34,680 --> 00:02:36,390
+entries in the books of both the buyer
+and the seller. They're used to track
+
+156
+00:02:36,390 --> 00:02:36,400
+and the seller. They're used to track
+ 
+
+157
+00:02:36,400 --> 00:02:37,910
+and the seller. They're used to track
+accounts receivable and accounts
+
+158
+00:02:37,910 --> 00:02:37,920
+accounts receivable and accounts
+ 
+
+159
+00:02:37,920 --> 00:02:39,910
+accounts receivable and accounts
+payable. So, we know what invoices are
+
+160
+00:02:39,910 --> 00:02:39,920
+payable. So, we know what invoices are
+ 
+
+161
+00:02:39,920 --> 00:02:41,270
+payable. So, we know what invoices are
+and we know that they're important, but
+
+162
+00:02:41,270 --> 00:02:41,280
+and we know that they're important, but
+ 
+
+163
+00:02:41,280 --> 00:02:42,870
+and we know that they're important, but
+what do they actually look like? Let's
+
+164
+00:02:42,870 --> 00:02:42,880
+what do they actually look like? Let's
+ 
+
+165
+00:02:42,880 --> 00:02:44,990
+what do they actually look like? Let's
+create one and find out. There are
+
+166
+00:02:44,990 --> 00:02:45,000
+create one and find out. There are
+ 
+
+167
+00:02:45,000 --> 00:02:47,390
+create one and find out. There are
+plenty of ways to make invoices. Google
+
+168
+00:02:47,390 --> 00:02:47,400
+plenty of ways to make invoices. Google
+ 
+
+169
+00:02:47,400 --> 00:02:49,550
+plenty of ways to make invoices. Google
+Sheets actually has a built-in invoice
+
+170
+00:02:49,550 --> 00:02:49,560
+Sheets actually has a built-in invoice
+ 
+
+171
+00:02:49,560 --> 00:02:51,150
+Sheets actually has a built-in invoice
+template if you need to file one off
+
+172
+00:02:51,150 --> 00:02:51,160
+template if you need to file one off
+ 
+
+173
+00:02:51,160 --> 00:02:52,910
+template if you need to file one off
+quickly, but if you want to be more
+
+174
+00:02:52,910 --> 00:02:52,920
+quickly, but if you want to be more
+ 
+
+175
+00:02:52,920 --> 00:02:55,270
+quickly, but if you want to be more
+organized and have the ability to track
+
+176
+00:02:55,270 --> 00:02:55,280
+organized and have the ability to track
+ 
+
+177
+00:02:55,280 --> 00:02:57,390
+organized and have the ability to track
+payments and make reports, then I
+
+178
+00:02:57,390 --> 00:02:57,400
+payments and make reports, then I
+ 
+
+179
+00:02:57,400 --> 00:02:59,070
+payments and make reports, then I
+recommend you use some sort of cloud
+
+180
+00:02:59,070 --> 00:02:59,080
+recommend you use some sort of cloud
+ 
+
+181
+00:02:59,080 --> 00:03:00,750
+recommend you use some sort of cloud
+accounting software like QuickBooks
+
+182
+00:03:00,750 --> 00:03:00,760
+accounting software like QuickBooks
+ 
+
+183
+00:03:00,760 --> 00:03:03,310
+accounting software like QuickBooks
+Online, Xero, or FreshBooks. I'll link
+
+184
+00:03:03,310 --> 00:03:03,320
+Online, Xero, or FreshBooks. I'll link
+ 
+
+185
+00:03:03,320 --> 00:03:05,030
+Online, Xero, or FreshBooks. I'll link
+to all of these down below. Here, we've
+
+186
+00:03:05,030 --> 00:03:05,040
+to all of these down below. Here, we've
+ 
+
+187
+00:03:05,040 --> 00:03:06,710
+to all of these down below. Here, we've
+got an invoice that I've thrown together
+
+188
+00:03:06,710 --> 00:03:06,720
+got an invoice that I've thrown together
+ 
+
+189
+00:03:06,720 --> 00:03:08,750
+got an invoice that I've thrown together
+using the sample company from QuickBooks
+
+190
+00:03:08,750 --> 00:03:08,760
+using the sample company from QuickBooks
+ 
+
+191
+00:03:08,760 --> 00:03:10,949
+using the sample company from QuickBooks
+Online. This is a very typical invoice
+
+192
+00:03:10,949 --> 00:03:10,959
+Online. This is a very typical invoice
+ 
+
+193
+00:03:10,959 --> 00:03:12,590
+Online. This is a very typical invoice
+layout, so it's a great place for us to
+
+194
+00:03:12,590 --> 00:03:12,600
+layout, so it's a great place for us to
+ 
+
+195
+00:03:12,600 --> 00:03:14,350
+layout, so it's a great place for us to
+start and run through all of the key
+
+196
+00:03:14,350 --> 00:03:14,360
+start and run through all of the key
+ 
+
+197
+00:03:14,360 --> 00:03:16,030
+start and run through all of the key
+features. First of all, we've got the
+
+198
+00:03:16,030 --> 00:03:16,040
+features. First of all, we've got the
+ 
+
+199
+00:03:16,040 --> 00:03:18,150
+features. First of all, we've got the
+names and addresses of both the buyer
+
+200
+00:03:18,150 --> 00:03:18,160
+names and addresses of both the buyer
+ 
+
+201
+00:03:18,160 --> 00:03:19,750
+names and addresses of both the buyer
+and the seller. Who's this transaction
+
+202
+00:03:19,750 --> 00:03:19,760
+and the seller. Who's this transaction
+ 
+
+203
+00:03:19,760 --> 00:03:21,509
+and the seller. Who's this transaction
+between? Well, in this example, we've
+
+204
+00:03:21,509 --> 00:03:21,519
+between? Well, in this example, we've
+ 
+
+205
+00:03:21,519 --> 00:03:23,350
+between? Well, in this example, we've
+got Craig's Design and Landscaping
+
+206
+00:03:23,350 --> 00:03:23,360
+got Craig's Design and Landscaping
+ 
+
+207
+00:03:23,360 --> 00:03:25,990
+got Craig's Design and Landscaping
+Services selling to Cool Cars. And on
+
+208
+00:03:25,990 --> 00:03:26,000
+Services selling to Cool Cars. And on
+ 
+
+209
+00:03:26,000 --> 00:03:27,590
+Services selling to Cool Cars. And on
+the other side, we've got the invoice
+
+210
+00:03:27,590 --> 00:03:27,600
+the other side, we've got the invoice
+ 
+
+211
+00:03:27,600 --> 00:03:30,910
+the other side, we've got the invoice
+number, 1038. This is a unique number
+
+212
+00:03:30,910 --> 00:03:30,920
+number, 1038. This is a unique number
+ 
+
+213
+00:03:30,920 --> 00:03:33,070
+number, 1038. This is a unique number
+that identifies the invoice. Usually,
+
+214
+00:03:33,070 --> 00:03:33,080
+that identifies the invoice. Usually,
+ 
+
+215
+00:03:33,080 --> 00:03:34,750
+that identifies the invoice. Usually,
+invoice numbers are sequential, so the
+
+216
+00:03:34,750 --> 00:03:34,760
+invoice numbers are sequential, so the
+ 
+
+217
+00:03:34,760 --> 00:03:36,990
+invoice numbers are sequential, so the
+next invoice raised by this company
+
+218
+00:03:36,990 --> 00:03:37,000
+next invoice raised by this company
+ 
+
+219
+00:03:37,000 --> 00:03:39,790
+next invoice raised by this company
+would most likely be 1039. Below that,
+
+220
+00:03:39,790 --> 00:03:39,800
+would most likely be 1039. Below that,
+ 
+
+221
+00:03:39,800 --> 00:03:41,949
+would most likely be 1039. Below that,
+we have the invoice date. In this case,
+
+222
+00:03:41,949 --> 00:03:41,959
+we have the invoice date. In this case,
+ 
+
+223
+00:03:41,959 --> 00:03:44,030
+we have the invoice date. In this case,
+it's the 17th of Jan. This is the day
+
+224
+00:03:44,030 --> 00:03:44,040
+it's the 17th of Jan. This is the day
+ 
+
+225
+00:03:44,040 --> 00:03:45,670
+it's the 17th of Jan. This is the day
+that the invoice was created and it's
+
+226
+00:03:45,670 --> 00:03:45,680
+that the invoice was created and it's
+ 
+
+227
+00:03:45,680 --> 00:03:47,430
+that the invoice was created and it's
+critical to include it because it starts
+
+228
+00:03:47,430 --> 00:03:47,440
+critical to include it because it starts
+ 
+
+229
+00:03:47,440 --> 00:03:49,070
+critical to include it because it starts
+the countdown for when the payment is
+
+230
+00:03:49,070 --> 00:03:49,080
+the countdown for when the payment is
+ 
+
+231
+00:03:49,080 --> 00:03:50,670
+the countdown for when the payment is
+due from the buyer. And how long have
+
+232
+00:03:50,670 --> 00:03:50,680
+due from the buyer. And how long have
+ 
+
+233
+00:03:50,680 --> 00:03:52,510
+due from the buyer. And how long have
+they got? Well, that's determined by the
+
+234
+00:03:52,510 --> 00:03:52,520
+they got? Well, that's determined by the
+ 
+
+235
+00:03:52,520 --> 00:03:54,950
+they got? Well, that's determined by the
+sale terms, which in this case is net 30
+
+236
+00:03:54,950 --> 00:03:54,960
+sale terms, which in this case is net 30
+ 
+
+237
+00:03:54,960 --> 00:03:56,870
+sale terms, which in this case is net 30
+days. So, the whole payment is due
+
+238
+00:03:56,870 --> 00:03:56,880
+days. So, the whole payment is due
+ 
+
+239
+00:03:56,880 --> 00:03:58,950
+days. So, the whole payment is due
+within 30 days of the invoice date.
+
+240
+00:03:58,950 --> 00:03:58,960
+within 30 days of the invoice date.
+ 
+
+241
+00:03:58,960 --> 00:04:00,750
+within 30 days of the invoice date.
+That's a common wait time, but terms can
+
+242
+00:04:00,750 --> 00:04:00,760
+That's a common wait time, but terms can
+ 
+
+243
+00:04:00,760 --> 00:04:02,710
+That's a common wait time, but terms can
+vary depending on what's been agreed. 30
+
+244
+00:04:02,710 --> 00:04:02,720
+vary depending on what's been agreed. 30
+ 
+
+245
+00:04:02,720 --> 00:04:05,590
+vary depending on what's been agreed. 30
+days after the 17th of Jan is the 16th
+
+246
+00:04:05,590 --> 00:04:05,600
+days after the 17th of Jan is the 16th
+ 
+
+247
+00:04:05,600 --> 00:04:07,030
+days after the 17th of Jan is the 16th
+of Feb, which is the due date that we
+
+248
+00:04:07,030 --> 00:04:07,040
+of Feb, which is the due date that we
+ 
+
+249
+00:04:07,040 --> 00:04:08,670
+of Feb, which is the due date that we
+can also see here. Next, we have the
+
+250
+00:04:08,670 --> 00:04:08,680
+can also see here. Next, we have the
+ 
+
+251
+00:04:08,680 --> 00:04:10,350
+can also see here. Next, we have the
+description of the goods and services
+
+252
+00:04:10,350 --> 00:04:10,360
+description of the goods and services
+ 
+
+253
+00:04:10,360 --> 00:04:12,110
+description of the goods and services
+that this invoice relates to. In this
+
+254
+00:04:12,110 --> 00:04:12,120
+that this invoice relates to. In this
+ 
+
+255
+00:04:12,120 --> 00:04:13,750
+that this invoice relates to. In this
+case, it appears to be for some kind of
+
+256
+00:04:13,750 --> 00:04:13,760
+case, it appears to be for some kind of
+ 
+
+257
+00:04:13,760 --> 00:04:15,830
+case, it appears to be for some kind of
+custom design work. It's best to be as
+
+258
+00:04:15,830 --> 00:04:15,840
+custom design work. It's best to be as
+ 
+
+259
+00:04:15,840 --> 00:04:17,590
+custom design work. It's best to be as
+specific as possible in the invoice
+
+260
+00:04:17,590 --> 00:04:17,600
+specific as possible in the invoice
+ 
+
+261
+00:04:17,600 --> 00:04:18,949
+specific as possible in the invoice
+description because you don't want to
+
+262
+00:04:18,949 --> 00:04:18,959
+description because you don't want to
+ 
+
+263
+00:04:18,959 --> 00:04:20,750
+description because you don't want to
+cause any confusion and delay that
+
+264
+00:04:20,750 --> 00:04:20,760
+cause any confusion and delay that
+ 
+
+265
+00:04:20,760 --> 00:04:21,910
+cause any confusion and delay that
+payment. To the right of the
+
+266
+00:04:21,910 --> 00:04:21,920
+payment. To the right of the
+ 
+
+267
+00:04:21,920 --> 00:04:24,110
+payment. To the right of the
+description, we have the quantity, rate,
+
+268
+00:04:24,110 --> 00:04:24,120
+description, we have the quantity, rate,
+ 
+
+269
+00:04:24,120 --> 00:04:26,070
+description, we have the quantity, rate,
+and amount. Here, the service has been
+
+270
+00:04:26,070 --> 00:04:26,080
+and amount. Here, the service has been
+ 
+
+271
+00:04:26,080 --> 00:04:28,110
+and amount. Here, the service has been
+provided just once, and the amount per
+
+272
+00:04:28,110 --> 00:04:28,120
+provided just once, and the amount per
+ 
+
+273
+00:04:28,120 --> 00:04:30,990
+provided just once, and the amount per
+unit was for $350. So, in this case,
+
+274
+00:04:30,990 --> 00:04:31,000
+unit was for $350. So, in this case,
+ 
+
+275
+00:04:31,000 --> 00:04:33,430
+unit was for $350. So, in this case,
+both the amount and the subtotal are for
+
+276
+00:04:33,430 --> 00:04:33,440
+both the amount and the subtotal are for
+ 
+
+277
+00:04:33,440 --> 00:04:36,150
+both the amount and the subtotal are for
+$350. Below that, we've tacked on a
+
+278
+00:04:36,150 --> 00:04:36,160
+$350. Below that, we've tacked on a
+ 
+
+279
+00:04:36,160 --> 00:04:38,790
+$350. Below that, we've tacked on a
+sales tax of 8% because a taxable
+
+280
+00:04:38,790 --> 00:04:38,800
+sales tax of 8% because a taxable
+ 
+
+281
+00:04:38,800 --> 00:04:40,790
+sales tax of 8% because a taxable
+service has been provided. That comes
+
+282
+00:04:40,790 --> 00:04:40,800
+service has been provided. That comes
+ 
+
+283
+00:04:40,800 --> 00:04:43,110
+service has been provided. That comes
+out at $28, and that leads us with an
+
+284
+00:04:43,110 --> 00:04:43,120
+out at $28, and that leads us with an
+ 
+
+285
+00:04:43,120 --> 00:04:45,750
+out at $28, and that leads us with an
+invoice total, inclusive of tax, of
+
+286
+00:04:45,750 --> 00:04:45,760
+invoice total, inclusive of tax, of
+ 
+
+287
+00:04:45,760 --> 00:04:48,870
+invoice total, inclusive of tax, of
+$378.
+
+288
+00:04:48,870 --> 00:04:48,880
+
+ 
+
+289
+00:04:48,880 --> 00:04:50,909
+ 
+Before we wrap up this video, I'd like
+
+290
+00:04:50,909 --> 00:04:50,919
+Before we wrap up this video, I'd like
+ 
+
+291
+00:04:50,919 --> 00:04:52,590
+Before we wrap up this video, I'd like
+to answer four common questions that
+
+292
+00:04:52,590 --> 00:04:52,600
+to answer four common questions that
+ 
+
+293
+00:04:52,600 --> 00:04:53,990
+to answer four common questions that
+people tend to have when it comes to
+
+294
+00:04:53,990 --> 00:04:54,000
+people tend to have when it comes to
+ 
+
+295
+00:04:54,000 --> 00:04:56,350
+people tend to have when it comes to
+invoices. Question one, when should I
+
+296
+00:04:56,350 --> 00:04:56,360
+invoices. Question one, when should I
+ 
+
+297
+00:04:56,360 --> 00:04:58,750
+invoices. Question one, when should I
+invoice? Invoices are most commonly sent
+
+298
+00:04:58,750 --> 00:04:58,760
+invoice? Invoices are most commonly sent
+ 
+
+299
+00:04:58,760 --> 00:05:00,630
+invoice? Invoices are most commonly sent
+out after the goods and services have
+
+300
+00:05:00,630 --> 00:05:00,640
+out after the goods and services have
+ 
+
+301
+00:05:00,640 --> 00:05:02,630
+out after the goods and services have
+been provided. However, they can also
+
+302
+00:05:02,630 --> 00:05:02,640
+been provided. However, they can also
+ 
+
+303
+00:05:02,640 --> 00:05:04,390
+been provided. However, they can also
+get sent out before, depending on what's
+
+304
+00:05:04,390 --> 00:05:04,400
+get sent out before, depending on what's
+ 
+
+305
+00:05:04,400 --> 00:05:06,110
+get sent out before, depending on what's
+been agreed between the two parties.
+
+306
+00:05:06,110 --> 00:05:06,120
+been agreed between the two parties.
+ 
+
+307
+00:05:06,120 --> 00:05:07,790
+been agreed between the two parties.
+However, the accounting treatment in
+
+308
+00:05:07,790 --> 00:05:07,800
+However, the accounting treatment in
+ 
+
+309
+00:05:07,800 --> 00:05:10,150
+However, the accounting treatment in
+each situation is different. Question
+
+310
+00:05:10,150 --> 00:05:10,160
+each situation is different. Question
+ 
+
+311
+00:05:10,160 --> 00:05:12,710
+each situation is different. Question
+two, are invoices and sales receipts the
+
+312
+00:05:12,710 --> 00:05:12,720
+two, are invoices and sales receipts the
+ 
+
+313
+00:05:12,720 --> 00:05:15,750
+two, are invoices and sales receipts the
+same thing? The short answer is no.
+
+314
+00:05:15,750 --> 00:05:15,760
+same thing? The short answer is no.
+ 
+
+315
+00:05:15,760 --> 00:05:17,430
+same thing? The short answer is no.
+However, this is confusing because there
+
+316
+00:05:17,430 --> 00:05:17,440
+However, this is confusing because there
+ 
+
+317
+00:05:17,440 --> 00:05:19,550
+However, this is confusing because there
+are a few similarities. Both serve as
+
+318
+00:05:19,550 --> 00:05:19,560
+are a few similarities. Both serve as
+ 
+
+319
+00:05:19,560 --> 00:05:21,550
+are a few similarities. Both serve as
+evidence of the transaction, and both
+
+320
+00:05:21,550 --> 00:05:21,560
+evidence of the transaction, and both
+ 
+
+321
+00:05:21,560 --> 00:05:23,190
+evidence of the transaction, and both
+are produced by the seller and given to
+
+322
+00:05:23,190 --> 00:05:23,200
+are produced by the seller and given to
+ 
+
+323
+00:05:23,200 --> 00:05:24,909
+are produced by the seller and given to
+the buyer. However, the key difference
+
+324
+00:05:24,909 --> 00:05:24,919
+the buyer. However, the key difference
+ 
+
+325
+00:05:24,919 --> 00:05:26,630
+the buyer. However, the key difference
+is that an invoice is a request for a
+
+326
+00:05:26,630 --> 00:05:26,640
+is that an invoice is a request for a
+ 
+
+327
+00:05:26,640 --> 00:05:28,550
+is that an invoice is a request for a
+payment, so it's issued before the
+
+328
+00:05:28,550 --> 00:05:28,560
+payment, so it's issued before the
+ 
+
+329
+00:05:28,560 --> 00:05:30,670
+payment, so it's issued before the
+payment's been made, whereas a receipt,
+
+330
+00:05:30,670 --> 00:05:30,680
+payment's been made, whereas a receipt,
+ 
+
+331
+00:05:30,680 --> 00:05:33,110
+payment's been made, whereas a receipt,
+that's issued after. Question three,
+
+332
+00:05:33,110 --> 00:05:33,120
+that's issued after. Question three,
+ 
+
+333
+00:05:33,120 --> 00:05:34,590
+that's issued after. Question three,
+what's the difference between a sales
+
+334
+00:05:34,590 --> 00:05:34,600
+what's the difference between a sales
+ 
+
+335
+00:05:34,600 --> 00:05:36,790
+what's the difference between a sales
+invoice and a supplier or a purchase
+
+336
+00:05:36,790 --> 00:05:36,800
+invoice and a supplier or a purchase
+ 
+
+337
+00:05:36,800 --> 00:05:38,670
+invoice and a supplier or a purchase
+invoice? Well, they're actually the same
+
+338
+00:05:38,670 --> 00:05:38,680
+invoice? Well, they're actually the same
+ 
+
+339
+00:05:38,680 --> 00:05:40,870
+invoice? Well, they're actually the same
+thing. They're both invoices. The
+
+340
+00:05:40,870 --> 00:05:40,880
+thing. They're both invoices. The
+ 
+
+341
+00:05:40,880 --> 00:05:42,430
+thing. They're both invoices. The
+difference in their names depends on
+
+342
+00:05:42,430 --> 00:05:42,440
+difference in their names depends on
+ 
+
+343
+00:05:42,440 --> 00:05:44,190
+difference in their names depends on
+your perspective. If you're the seller,
+
+344
+00:05:44,190 --> 00:05:44,200
+your perspective. If you're the seller,
+ 
+
+345
+00:05:44,200 --> 00:05:46,270
+your perspective. If you're the seller,
+then you call it the sales invoice, and
+
+346
+00:05:46,270 --> 00:05:46,280
+then you call it the sales invoice, and
+ 
+
+347
+00:05:46,280 --> 00:05:47,550
+then you call it the sales invoice, and
+if you're the buyer, you'd call it a
+
+348
+00:05:47,550 --> 00:05:47,560
+if you're the buyer, you'd call it a
+ 
+
+349
+00:05:47,560 --> 00:05:49,790
+if you're the buyer, you'd call it a
+supplier or a purchase invoice. Finally,
+
+350
+00:05:49,790 --> 00:05:49,800
+supplier or a purchase invoice. Finally,
+ 
+
+351
+00:05:49,800 --> 00:05:51,790
+supplier or a purchase invoice. Finally,
+question four, is an invoice legally
+
+352
+00:05:51,790 --> 00:05:51,800
+question four, is an invoice legally
+ 
+
+353
+00:05:51,800 --> 00:05:53,910
+question four, is an invoice legally
+binding? In general, no, they're not. An
+
+354
+00:05:53,910 --> 00:05:53,920
+binding? In general, no, they're not. An
+ 
+
+355
+00:05:53,920 --> 00:05:56,350
+binding? In general, no, they're not. An
+invoice by itself isn't legally binding.
+
+356
+00:05:56,350 --> 00:05:56,360
+invoice by itself isn't legally binding.
+ 
+
+357
+00:05:56,360 --> 00:05:57,630
+invoice by itself isn't legally binding.
+If they were, then what would stop you
+
+358
+00:05:57,630 --> 00:05:57,640
+If they were, then what would stop you
+ 
+
+359
+00:05:57,640 --> 00:05:59,230
+If they were, then what would stop you
+from just making all the money by just
+
+360
+00:05:59,230 --> 00:05:59,240
+from just making all the money by just
+ 
+
+361
+00:05:59,240 --> 00:06:00,990
+from just making all the money by just
+firing out invoices to whoever you want.
+
+362
+00:06:00,990 --> 00:06:01,000
+firing out invoices to whoever you want.
+ 
+
+363
+00:06:01,000 --> 00:06:02,350
+firing out invoices to whoever you want.
+In order for them to become legally
+
+364
+00:06:02,350 --> 00:06:02,360
+In order for them to become legally
+ 
+
+365
+00:06:02,360 --> 00:06:04,030
+In order for them to become legally
+binding, both the buyer and the seller
+
+366
+00:06:04,030 --> 00:06:04,040
+binding, both the buyer and the seller
+ 
+
+367
+00:06:04,040 --> 00:06:05,870
+binding, both the buyer and the seller
+have to agree on the terms. I can't
+
+368
+00:06:05,870 --> 00:06:05,880
+have to agree on the terms. I can't
+ 
+
+369
+00:06:05,880 --> 00:06:07,590
+have to agree on the terms. I can't
+speak for the specifics of your country,
+
+370
+00:06:07,590 --> 00:06:07,600
+speak for the specifics of your country,
+ 
+
+371
+00:06:07,600 --> 00:06:09,430
+speak for the specifics of your country,
+but in general, it's important that both
+
+372
+00:06:09,430 --> 00:06:09,440
+but in general, it's important that both
+ 
+
+373
+00:06:09,440 --> 00:06:11,350
+but in general, it's important that both
+sides have evidence of the agreement, at
+
+374
+00:06:11,350 --> 00:06:11,360
+sides have evidence of the agreement, at
+ 
+
+375
+00:06:11,360 --> 00:06:13,270
+sides have evidence of the agreement, at
+least in email, or better yet, in a
+
+376
+00:06:13,270 --> 00:06:13,280
+least in email, or better yet, in a
+ 
+
+377
+00:06:13,280 --> 00:06:14,990
+least in email, or better yet, in a
+signed contract. You don't want to be
+
+378
+00:06:14,990 --> 00:06:15,000
+signed contract. You don't want to be
+ 
+
+379
+00:06:15,000 --> 00:06:16,630
+signed contract. You don't want to be
+that person that gets in a situation
+
+380
+00:06:16,630 --> 00:06:16,640
+that person that gets in a situation
+ 
+
+381
+00:06:16,640 --> 00:06:18,510
+that person that gets in a situation
+where the client or customer is refusing
+
+382
+00:06:18,510 --> 00:06:18,520
+where the client or customer is refusing
+ 
+
+383
+00:06:18,520 --> 00:06:21,790
+where the client or customer is refusing
+to pay, because that sucks pretty bad. I
+
+384
+00:06:21,790 --> 00:06:21,800
+to pay, because that sucks pretty bad. I
+ 
+
+385
+00:06:21,800 --> 00:06:23,390
+to pay, because that sucks pretty bad. I
+hope that helps clear up some of your
+
+386
+00:06:23,390 --> 00:06:23,400
+hope that helps clear up some of your
+ 
+
+387
+00:06:23,400 --> 00:06:25,630
+hope that helps clear up some of your
+questions about invoices. If you've got
+
+388
+00:06:25,630 --> 00:06:25,640
+questions about invoices. If you've got
+ 
+
+389
+00:06:25,640 --> 00:06:27,110
+questions about invoices. If you've got
+any more, let me know down in the
+
+390
+00:06:27,110 --> 00:06:27,120
+any more, let me know down in the
+ 
+
+391
+00:06:27,120 --> 00:06:28,909
+any more, let me know down in the
+comments below. And thanks for watching
+
+392
+00:06:28,909 --> 00:06:28,919
+comments below. And thanks for watching
+ 
+
+393
+00:06:28,919 --> 00:06:30,750
+comments below. And thanks for watching
+today's video. If you found it useful,
+
+394
+00:06:30,750 --> 00:06:30,760
+today's video. If you found it useful,
+ 
+
+395
+00:06:30,760 --> 00:06:32,390
+today's video. If you found it useful,
+give it a like, share it, comment,
+
+396
+00:06:32,390 --> 00:06:32,400
+give it a like, share it, comment,
+ 
+
+397
+00:06:32,400 --> 00:06:33,950
+give it a like, share it, comment,
+subscribe if you haven't already. There
+
+398
+00:06:33,950 --> 00:06:33,960
+subscribe if you haven't already. There
+ 
+
+399
+00:06:33,960 --> 00:06:35,750
+subscribe if you haven't already. There
+are new videos every week here on
+
+400
+00:06:35,750 --> 00:06:35,760
+are new videos every week here on
+ 
+
+401
+00:06:35,760 --> 00:06:39,880
+are new videos every week here on
+Accounting Stuff. See you next time.
+

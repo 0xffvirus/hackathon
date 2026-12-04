@@ -1,0 +1,1405 @@
+1
+00:00:00,000 --> 00:00:02,350
+ 
+Every transaction a business records
+
+2
+00:00:02,350 --> 00:00:02,360
+Every transaction a business records
+ 
+
+3
+00:00:02,360 --> 00:00:05,350
+Every transaction a business records
+ends up in one place, the general
+
+4
+00:00:05,350 --> 00:00:05,360
+ends up in one place, the general
+ 
+
+5
+00:00:05,360 --> 00:00:07,710
+ends up in one place, the general
+ledger. But what exactly is a general
+
+6
+00:00:07,710 --> 00:00:07,720
+ledger. But what exactly is a general
+ 
+
+7
+00:00:07,720 --> 00:00:10,070
+ledger. But what exactly is a general
+ledger and how does it connect journal
+
+8
+00:00:10,070 --> 00:00:10,080
+ledger and how does it connect journal
+ 
+
+9
+00:00:10,080 --> 00:00:12,150
+ledger and how does it connect journal
+entries, the trial balance, and
+
+10
+00:00:12,150 --> 00:00:12,160
+entries, the trial balance, and
+ 
+
+11
+00:00:12,160 --> 00:00:14,790
+entries, the trial balance, and
+financial statements? Hello there, I'm
+
+12
+00:00:14,790 --> 00:00:14,800
+financial statements? Hello there, I'm
+ 
+
+13
+00:00:14,800 --> 00:00:16,550
+financial statements? Hello there, I'm
+James. You're watching Accounting Stuff
+
+14
+00:00:16,550 --> 00:00:16,560
+James. You're watching Accounting Stuff
+ 
+
+15
+00:00:16,560 --> 00:00:18,830
+James. You're watching Accounting Stuff
+and in this video I'll attempt to
+
+16
+00:00:18,830 --> 00:00:18,840
+and in this video I'll attempt to
+ 
+
+17
+00:00:18,840 --> 00:00:20,910
+and in this video I'll attempt to
+explain the general ledger in less than
+
+18
+00:00:20,910 --> 00:00:20,920
+explain the general ledger in less than
+ 
+
+19
+00:00:20,920 --> 00:00:24,990
+explain the general ledger in less than
+two minutes. Start the clock. What is a
+
+20
+00:00:24,990 --> 00:00:25,000
+two minutes. Start the clock. What is a
+ 
+
+21
+00:00:25,000 --> 00:00:27,350
+two minutes. Start the clock. What is a
+general ledger? The general ledger is
+
+22
+00:00:27,350 --> 00:00:27,360
+general ledger? The general ledger is
+ 
+
+23
+00:00:27,360 --> 00:00:29,670
+general ledger? The general ledger is
+the main accounting record that stores a
+
+24
+00:00:29,670 --> 00:00:29,680
+the main accounting record that stores a
+ 
+
+25
+00:00:29,680 --> 00:00:31,830
+the main accounting record that stores a
+complete history of a business's
+
+26
+00:00:31,830 --> 00:00:31,840
+complete history of a business's
+ 
+
+27
+00:00:31,840 --> 00:00:34,510
+complete history of a business's
+accounts and transactions. Think of it
+
+28
+00:00:34,510 --> 00:00:34,520
+accounts and transactions. Think of it
+ 
+
+29
+00:00:34,520 --> 00:00:37,350
+accounts and transactions. Think of it
+like a huge filing cabinet. Instead of
+
+30
+00:00:37,350 --> 00:00:37,360
+like a huge filing cabinet. Instead of
+ 
+
+31
+00:00:37,360 --> 00:00:39,990
+like a huge filing cabinet. Instead of
+storing every transaction in one giant
+
+32
+00:00:39,990 --> 00:00:40,000
+storing every transaction in one giant
+ 
+
+33
+00:00:40,000 --> 00:00:42,470
+storing every transaction in one giant
+pile, the general ledger organizes
+
+34
+00:00:42,470 --> 00:00:42,480
+pile, the general ledger organizes
+ 
+
+35
+00:00:42,480 --> 00:00:44,750
+pile, the general ledger organizes
+financial information into separate
+
+36
+00:00:44,750 --> 00:00:44,760
+financial information into separate
+ 
+
+37
+00:00:44,760 --> 00:00:47,190
+financial information into separate
+accounts. Here's how I like to picture
+
+38
+00:00:47,190 --> 00:00:47,200
+accounts. Here's how I like to picture
+ 
+
+39
+00:00:47,200 --> 00:00:49,270
+accounts. Here's how I like to picture
+it. We have a complete set of a
+
+40
+00:00:49,270 --> 00:00:49,280
+it. We have a complete set of a
+ 
+
+41
+00:00:49,280 --> 00:00:51,990
+it. We have a complete set of a
+business's accounts, which might include
+
+42
+00:00:51,990 --> 00:00:52,000
+business's accounts, which might include
+ 
+
+43
+00:00:52,000 --> 00:00:54,830
+business's accounts, which might include
+cash, equipment, owner's equity,
+
+44
+00:00:54,830 --> 00:00:54,840
+cash, equipment, owner's equity,
+ 
+
+45
+00:00:54,840 --> 00:00:58,350
+cash, equipment, owner's equity,
+revenue, and expenses. And if we zoom
+
+46
+00:00:58,350 --> 00:00:58,360
+revenue, and expenses. And if we zoom
+ 
+
+47
+00:00:58,360 --> 00:01:00,390
+revenue, and expenses. And if we zoom
+into any one of these accounts, you'll
+
+48
+00:01:00,390 --> 00:01:00,400
+into any one of these accounts, you'll
+ 
+
+49
+00:01:00,400 --> 00:01:02,030
+into any one of these accounts, you'll
+see every journal entry that has
+
+50
+00:01:02,030 --> 00:01:02,040
+see every journal entry that has
+ 
+
+51
+00:01:02,040 --> 00:01:04,180
+see every journal entry that has
+affected it over time. Every
+
+52
+00:01:04,180 --> 00:01:04,190
+affected it over time. Every
+ 
+
+53
+00:01:04,190 --> 00:01:05,310
+affected it over time. Every
+[clears throat] increase, every
+
+54
+00:01:05,310 --> 00:01:05,320
+[clears throat] increase, every
+ 
+
+55
+00:01:05,320 --> 00:01:08,350
+[clears throat] increase, every
+decrease, and the running balance. Take
+
+56
+00:01:08,350 --> 00:01:08,360
+decrease, and the running balance. Take
+ 
+
+57
+00:01:08,360 --> 00:01:10,710
+decrease, and the running balance. Take
+the cash account for example. Increases
+
+58
+00:01:10,710 --> 00:01:10,720
+the cash account for example. Increases
+ 
+
+59
+00:01:10,720 --> 00:01:13,430
+the cash account for example. Increases
+in cash are recorded on the debit side,
+
+60
+00:01:13,430 --> 00:01:13,440
+in cash are recorded on the debit side,
+ 
+
+61
+00:01:13,440 --> 00:01:15,870
+in cash are recorded on the debit side,
+decreases on the credit side, and the
+
+62
+00:01:15,870 --> 00:01:15,880
+decreases on the credit side, and the
+ 
+
+63
+00:01:15,880 --> 00:01:17,670
+decreases on the credit side, and the
+difference between the two gives us the
+
+64
+00:01:17,670 --> 00:01:17,680
+difference between the two gives us the
+ 
+
+65
+00:01:17,680 --> 00:01:20,230
+difference between the two gives us the
+account's balance. As the business
+
+66
+00:01:20,230 --> 00:01:20,240
+account's balance. As the business
+ 
+
+67
+00:01:20,240 --> 00:01:23,030
+account's balance. As the business
+records more transactions, the account
+
+68
+00:01:23,030 --> 00:01:23,040
+records more transactions, the account
+ 
+
+69
+00:01:23,040 --> 00:01:25,870
+records more transactions, the account
+fills up with more information, which is
+
+70
+00:01:25,870 --> 00:01:25,880
+fills up with more information, which is
+ 
+
+71
+00:01:25,880 --> 00:01:28,870
+fills up with more information, which is
+all stored in the general ledger. Every
+
+72
+00:01:28,870 --> 00:01:28,880
+all stored in the general ledger. Every
+ 
+
+73
+00:01:28,880 --> 00:01:32,230
+all stored in the general ledger. Every
+transaction and every account. How do
+
+74
+00:01:32,230 --> 00:01:32,240
+transaction and every account. How do
+ 
+
+75
+00:01:32,240 --> 00:01:34,230
+transaction and every account. How do
+transactions get into the general
+
+76
+00:01:34,230 --> 00:01:34,240
+transactions get into the general
+ 
+
+77
+00:01:34,240 --> 00:01:37,150
+transactions get into the general
+ledger? Let's look at an example.
+
+78
+00:01:37,150 --> 00:01:37,160
+ledger? Let's look at an example.
+ 
+
+79
+00:01:37,160 --> 00:01:40,310
+ledger? Let's look at an example.
+Imagine we run a gym in Pewter City. At
+
+80
+00:01:40,310 --> 00:01:40,320
+Imagine we run a gym in Pewter City. At
+ 
+
+81
+00:01:40,320 --> 00:01:42,910
+Imagine we run a gym in Pewter City. At
+the start of June, our books look like
+
+82
+00:01:42,910 --> 00:01:42,920
+the start of June, our books look like
+ 
+
+83
+00:01:42,920 --> 00:01:47,310
+the start of June, our books look like
+this. We have $20,000 in cash, $10,000
+
+84
+00:01:47,310 --> 00:01:47,320
+this. We have $20,000 in cash, $10,000
+ 
+
+85
+00:01:47,320 --> 00:01:50,550
+this. We have $20,000 in cash, $10,000
+in equipment, and $30,000 in owner's
+
+86
+00:01:50,550 --> 00:01:50,560
+in equipment, and $30,000 in owner's
+ 
+
+87
+00:01:50,560 --> 00:01:53,150
+in equipment, and $30,000 in owner's
+equity. These are the opening balances
+
+88
+00:01:53,150 --> 00:01:53,160
+equity. These are the opening balances
+ 
+
+89
+00:01:53,160 --> 00:01:55,750
+equity. These are the opening balances
+recorded in our general ledger. We also
+
+90
+00:01:55,750 --> 00:01:55,760
+recorded in our general ledger. We also
+ 
+
+91
+00:01:55,760 --> 00:01:58,350
+recorded in our general ledger. We also
+have revenue and expense accounts, but
+
+92
+00:01:58,350 --> 00:01:58,360
+have revenue and expense accounts, but
+ 
+
+93
+00:01:58,360 --> 00:02:01,150
+have revenue and expense accounts, but
+these are empty for now. They'll come
+
+94
+00:02:01,150 --> 00:02:01,160
+these are empty for now. They'll come
+ 
+
+95
+00:02:01,160 --> 00:02:02,870
+these are empty for now. They'll come
+into play when we work through these
+
+96
+00:02:02,870 --> 00:02:02,880
+into play when we work through these
+ 
+
+97
+00:02:02,880 --> 00:02:05,110
+into play when we work through these
+next three transactions.
+
+98
+00:02:05,110 --> 00:02:05,120
+next three transactions.
+ 
+
+99
+00:02:05,120 --> 00:02:08,109
+next three transactions.
+Transaction one. On June 7th, the gym
+
+100
+00:02:08,109 --> 00:02:08,119
+Transaction one. On June 7th, the gym
+ 
+
+101
+00:02:08,119 --> 00:02:09,910
+Transaction one. On June 7th, the gym
+purchases some new training equipment
+
+102
+00:02:09,910 --> 00:02:09,920
+purchases some new training equipment
+ 
+
+103
+00:02:09,920 --> 00:02:11,750
+purchases some new training equipment
+for $5,000
+
+104
+00:02:11,750 --> 00:02:11,760
+for $5,000
+ 
+
+105
+00:02:11,760 --> 00:02:14,550
+for $5,000
+in a cash. This is a financial
+
+106
+00:02:14,550 --> 00:02:14,560
+in a cash. This is a financial
+ 
+
+107
+00:02:14,560 --> 00:02:16,470
+in a cash. This is a financial
+transaction because it involves the
+
+108
+00:02:16,470 --> 00:02:16,480
+transaction because it involves the
+ 
+
+109
+00:02:16,480 --> 00:02:19,750
+transaction because it involves the
+transfer of money and monetary value.
+
+110
+00:02:19,750 --> 00:02:19,760
+transfer of money and monetary value.
+ 
+
+111
+00:02:19,760 --> 00:02:22,150
+transfer of money and monetary value.
+So, we need to record it as a journal
+
+112
+00:02:22,150 --> 00:02:22,160
+So, we need to record it as a journal
+ 
+
+113
+00:02:22,160 --> 00:02:25,150
+So, we need to record it as a journal
+entry. We'll start by giving it a unique
+
+114
+00:02:25,150 --> 00:02:25,160
+entry. We'll start by giving it a unique
+ 
+
+115
+00:02:25,160 --> 00:02:28,510
+entry. We'll start by giving it a unique
+journal number, a date, a description,
+
+116
+00:02:28,510 --> 00:02:28,520
+journal number, a date, a description,
+ 
+
+117
+00:02:28,520 --> 00:02:32,110
+journal number, a date, a description,
+and the accounts affected. Equipment and
+
+118
+00:02:32,110 --> 00:02:32,120
+and the accounts affected. Equipment and
+ 
+
+119
+00:02:32,120 --> 00:02:35,790
+and the accounts affected. Equipment and
+cash. We debit equipment by $5,000 and
+
+120
+00:02:35,790 --> 00:02:35,800
+cash. We debit equipment by $5,000 and
+ 
+
+121
+00:02:35,800 --> 00:02:39,110
+cash. We debit equipment by $5,000 and
+credit cash by $5,000.
+
+122
+00:02:39,110 --> 00:02:39,120
+credit cash by $5,000.
+ 
+
+123
+00:02:39,120 --> 00:02:41,870
+credit cash by $5,000.
+Now, how does this journal entry affect
+
+124
+00:02:41,870 --> 00:02:41,880
+Now, how does this journal entry affect
+ 
+
+125
+00:02:41,880 --> 00:02:44,670
+Now, how does this journal entry affect
+the general ledger? Well, equipment and
+
+126
+00:02:44,670 --> 00:02:44,680
+the general ledger? Well, equipment and
+ 
+
+127
+00:02:44,680 --> 00:02:47,790
+the general ledger? Well, equipment and
+cash are both assets represented by the
+
+128
+00:02:47,790 --> 00:02:47,800
+cash are both assets represented by the
+ 
+
+129
+00:02:47,800 --> 00:02:50,510
+cash are both assets represented by the
+A in dealer, which means debits increase
+
+130
+00:02:50,510 --> 00:02:50,520
+A in dealer, which means debits increase
+ 
+
+131
+00:02:50,520 --> 00:02:53,990
+A in dealer, which means debits increase
+them and credits decrease them. So, when
+
+132
+00:02:53,990 --> 00:02:54,000
+them and credits decrease them. So, when
+ 
+
+133
+00:02:54,000 --> 00:02:55,949
+them and credits decrease them. So, when
+we post this journal entry, we debit the
+
+134
+00:02:55,949 --> 00:02:55,959
+we post this journal entry, we debit the
+ 
+
+135
+00:02:55,959 --> 00:02:58,150
+we post this journal entry, we debit the
+equipment account to increase it and
+
+136
+00:02:58,150 --> 00:02:58,160
+equipment account to increase it and
+ 
+
+137
+00:02:58,160 --> 00:03:01,190
+equipment account to increase it and
+credit the cash account to decrease it.
+
+138
+00:03:01,190 --> 00:03:01,200
+credit the cash account to decrease it.
+ 
+
+139
+00:03:01,200 --> 00:03:03,310
+credit the cash account to decrease it.
+Equipment goes up from $10,000 to
+
+140
+00:03:03,310 --> 00:03:03,320
+Equipment goes up from $10,000 to
+ 
+
+141
+00:03:03,320 --> 00:03:04,949
+Equipment goes up from $10,000 to
+$15,000
+
+142
+00:03:04,949 --> 00:03:04,959
+$15,000
+ 
+
+143
+00:03:04,959 --> 00:03:08,190
+$15,000
+and cash decreases from $20,000 to
+
+144
+00:03:08,190 --> 00:03:08,200
+and cash decreases from $20,000 to
+ 
+
+145
+00:03:08,200 --> 00:03:10,550
+and cash decreases from $20,000 to
+$15,000.
+
+146
+00:03:10,550 --> 00:03:10,560
+$15,000.
+ 
+
+147
+00:03:10,560 --> 00:03:13,350
+$15,000.
+Zoom out and here's our updated general
+
+148
+00:03:13,350 --> 00:03:13,360
+Zoom out and here's our updated general
+ 
+
+149
+00:03:13,360 --> 00:03:17,110
+Zoom out and here's our updated general
+ledger for Pooter City Gym on June 7th.
+
+150
+00:03:17,110 --> 00:03:17,120
+ledger for Pooter City Gym on June 7th.
+ 
+
+151
+00:03:17,120 --> 00:03:20,030
+ledger for Pooter City Gym on June 7th.
+Now for transaction two. On June 14th,
+
+152
+00:03:20,030 --> 00:03:20,040
+Now for transaction two. On June 14th,
+ 
+
+153
+00:03:20,040 --> 00:03:22,990
+Now for transaction two. On June 14th,
+the gym receives $2,000 cash for hosting
+
+154
+00:03:22,990 --> 00:03:23,000
+the gym receives $2,000 cash for hosting
+ 
+
+155
+00:03:23,000 --> 00:03:25,070
+the gym receives $2,000 cash for hosting
+a training camp. Let's create the
+
+156
+00:03:25,070 --> 00:03:25,080
+a training camp. Let's create the
+ 
+
+157
+00:03:25,080 --> 00:03:27,229
+a training camp. Let's create the
+journal entry. We'll debit cash by
+
+158
+00:03:27,229 --> 00:03:27,239
+journal entry. We'll debit cash by
+ 
+
+159
+00:03:27,239 --> 00:03:30,190
+journal entry. We'll debit cash by
+$2,000 to increase it and we'll credit
+
+160
+00:03:30,190 --> 00:03:30,200
+$2,000 to increase it and we'll credit
+ 
+
+161
+00:03:30,200 --> 00:03:33,590
+$2,000 to increase it and we'll credit
+revenue by $2,000 to increase it.
+
+162
+00:03:33,590 --> 00:03:33,600
+revenue by $2,000 to increase it.
+ 
+
+163
+00:03:33,600 --> 00:03:35,910
+revenue by $2,000 to increase it.
+Revenue is the R in dealer, so it's a
+
+164
+00:03:35,910 --> 00:03:35,920
+Revenue is the R in dealer, so it's a
+ 
+
+165
+00:03:35,920 --> 00:03:38,509
+Revenue is the R in dealer, so it's a
+normal credits account. Now, we post the
+
+166
+00:03:38,509 --> 00:03:38,519
+normal credits account. Now, we post the
+ 
+
+167
+00:03:38,519 --> 00:03:40,710
+normal credits account. Now, we post the
+journal entry to the relevant accounts
+
+168
+00:03:40,710 --> 00:03:40,720
+journal entry to the relevant accounts
+ 
+
+169
+00:03:40,720 --> 00:03:43,229
+journal entry to the relevant accounts
+in the general ledger. Cash increases
+
+170
+00:03:43,229 --> 00:03:43,239
+in the general ledger. Cash increases
+ 
+
+171
+00:03:43,239 --> 00:03:46,229
+in the general ledger. Cash increases
+from $15,000 to $17,000
+
+172
+00:03:46,229 --> 00:03:46,239
+from $15,000 to $17,000
+ 
+
+173
+00:03:46,239 --> 00:03:50,949
+from $15,000 to $17,000
+and revenue increases from $0 to $2,000.
+
+174
+00:03:50,949 --> 00:03:50,959
+and revenue increases from $0 to $2,000.
+ 
+
+175
+00:03:50,959 --> 00:03:53,550
+and revenue increases from $0 to $2,000.
+Zoom out and here's our updated general
+
+176
+00:03:53,550 --> 00:03:53,560
+Zoom out and here's our updated general
+ 
+
+177
+00:03:53,560 --> 00:03:57,150
+Zoom out and here's our updated general
+ledger on June 14th. Now, let's record
+
+178
+00:03:57,150 --> 00:03:57,160
+ledger on June 14th. Now, let's record
+ 
+
+179
+00:03:57,160 --> 00:04:00,790
+ledger on June 14th. Now, let's record
+one more transaction. On June 21st, the
+
+180
+00:04:00,790 --> 00:04:00,800
+one more transaction. On June 21st, the
+ 
+
+181
+00:04:00,800 --> 00:04:03,510
+one more transaction. On June 21st, the
+gym pays out $1,000 in rent for his
+
+182
+00:04:03,510 --> 00:04:03,520
+gym pays out $1,000 in rent for his
+ 
+
+183
+00:04:03,520 --> 00:04:05,830
+gym pays out $1,000 in rent for his
+training facility. So, let's create
+
+184
+00:04:05,830 --> 00:04:05,840
+training facility. So, let's create
+ 
+
+185
+00:04:05,840 --> 00:04:08,230
+training facility. So, let's create
+another journal entry. We'll debit
+
+186
+00:04:08,230 --> 00:04:08,240
+another journal entry. We'll debit
+ 
+
+187
+00:04:08,240 --> 00:04:10,910
+another journal entry. We'll debit
+expenses by $1,000 to increase them
+
+188
+00:04:10,910 --> 00:04:10,920
+expenses by $1,000 to increase them
+ 
+
+189
+00:04:10,920 --> 00:04:12,870
+expenses by $1,000 to increase them
+because expenses are represented by the
+
+190
+00:04:12,870 --> 00:04:12,880
+because expenses are represented by the
+ 
+
+191
+00:04:12,880 --> 00:04:15,830
+because expenses are represented by the
+first E in dealer. And we'll credit cash
+
+192
+00:04:15,830 --> 00:04:15,840
+first E in dealer. And we'll credit cash
+ 
+
+193
+00:04:15,840 --> 00:04:18,750
+first E in dealer. And we'll credit cash
+by $1,000 to decrease it.
+
+194
+00:04:18,750 --> 00:04:18,760
+by $1,000 to decrease it.
+ 
+
+195
+00:04:18,760 --> 00:04:21,430
+by $1,000 to decrease it.
+Time to post. Expenses increase from
+
+196
+00:04:21,430 --> 00:04:21,440
+Time to post. Expenses increase from
+ 
+
+197
+00:04:21,440 --> 00:04:25,070
+Time to post. Expenses increase from
+zero to $1,000 and cash decreases from
+
+198
+00:04:25,070 --> 00:04:25,080
+zero to $1,000 and cash decreases from
+ 
+
+199
+00:04:25,080 --> 00:04:26,670
+zero to $1,000 and cash decreases from
+$17,000
+
+200
+00:04:26,670 --> 00:04:26,680
+$17,000
+ 
+
+201
+00:04:26,680 --> 00:04:29,190
+$17,000
+to $16,000.
+
+202
+00:04:29,190 --> 00:04:29,200
+to $16,000.
+ 
+
+203
+00:04:29,200 --> 00:04:30,950
+to $16,000.
+With three transactions in and our
+
+204
+00:04:30,950 --> 00:04:30,960
+With three transactions in and our
+ 
+
+205
+00:04:30,960 --> 00:04:32,790
+With three transactions in and our
+general ledger is starting to tell a
+
+206
+00:04:32,790 --> 00:04:32,800
+general ledger is starting to tell a
+ 
+
+207
+00:04:32,800 --> 00:04:35,230
+general ledger is starting to tell a
+story. We can learn more about it by
+
+208
+00:04:35,230 --> 00:04:35,240
+story. We can learn more about it by
+ 
+
+209
+00:04:35,240 --> 00:04:37,390
+story. We can learn more about it by
+preparing financial reports like the
+
+210
+00:04:37,390 --> 00:04:37,400
+preparing financial reports like the
+ 
+
+211
+00:04:37,400 --> 00:04:39,550
+preparing financial reports like the
+trial balance, which I'll show you in
+
+212
+00:04:39,550 --> 00:04:39,560
+trial balance, which I'll show you in
+ 
+
+213
+00:04:39,560 --> 00:04:42,710
+trial balance, which I'll show you in
+just a moment. But first, why does the
+
+214
+00:04:42,710 --> 00:04:42,720
+just a moment. But first, why does the
+ 
+
+215
+00:04:42,720 --> 00:04:45,270
+just a moment. But first, why does the
+general ledger matter? Well, it's the
+
+216
+00:04:45,270 --> 00:04:45,280
+general ledger matter? Well, it's the
+ 
+
+217
+00:04:45,280 --> 00:04:47,350
+general ledger matter? Well, it's the
+one place where all of the business's
+
+218
+00:04:47,350 --> 00:04:47,360
+one place where all of the business's
+ 
+
+219
+00:04:47,360 --> 00:04:49,909
+one place where all of the business's
+financial information lives. Instead of
+
+220
+00:04:49,909 --> 00:04:49,919
+financial information lives. Instead of
+ 
+
+221
+00:04:49,919 --> 00:04:51,590
+financial information lives. Instead of
+searching through individual journal
+
+222
+00:04:51,590 --> 00:04:51,600
+searching through individual journal
+ 
+
+223
+00:04:51,600 --> 00:04:53,190
+searching through individual journal
+entries, we can quickly check the
+
+224
+00:04:53,190 --> 00:04:53,200
+entries, we can quickly check the
+ 
+
+225
+00:04:53,200 --> 00:04:56,230
+entries, we can quickly check the
+balance of any account and zoom in to
+
+226
+00:04:56,230 --> 00:04:56,240
+balance of any account and zoom in to
+ 
+
+227
+00:04:56,240 --> 00:04:59,030
+balance of any account and zoom in to
+see exactly how we got there. We can
+
+228
+00:04:59,030 --> 00:04:59,040
+see exactly how we got there. We can
+ 
+
+229
+00:04:59,040 --> 00:05:00,990
+see exactly how we got there. We can
+also use the general ledger to prepare
+
+230
+00:05:00,990 --> 00:05:01,000
+also use the general ledger to prepare
+ 
+
+231
+00:05:01,000 --> 00:05:03,550
+also use the general ledger to prepare
+key financial reports like the trial
+
+232
+00:05:03,550 --> 00:05:03,560
+key financial reports like the trial
+ 
+
+233
+00:05:03,560 --> 00:05:05,710
+key financial reports like the trial
+balance, which is the foundation for
+
+234
+00:05:05,710 --> 00:05:05,720
+balance, which is the foundation for
+ 
+
+235
+00:05:05,720 --> 00:05:08,510
+balance, which is the foundation for
+making financial statements. So, how
+
+236
+00:05:08,510 --> 00:05:08,520
+making financial statements. So, how
+ 
+
+237
+00:05:08,520 --> 00:05:10,710
+making financial statements. So, how
+does the general ledger relate to the
+
+238
+00:05:10,710 --> 00:05:10,720
+does the general ledger relate to the
+ 
+
+239
+00:05:10,720 --> 00:05:13,270
+does the general ledger relate to the
+trial balance? A trial balance is an
+
+240
+00:05:13,270 --> 00:05:13,280
+trial balance? A trial balance is an
+ 
+
+241
+00:05:13,280 --> 00:05:15,110
+trial balance? A trial balance is an
+accounting report that lists every
+
+242
+00:05:15,110 --> 00:05:15,120
+accounting report that lists every
+ 
+
+243
+00:05:15,120 --> 00:05:17,870
+accounting report that lists every
+account and its balance at a point in
+
+244
+00:05:17,870 --> 00:05:17,880
+account and its balance at a point in
+ 
+
+245
+00:05:17,880 --> 00:05:20,190
+account and its balance at a point in
+time. After posting all three
+
+246
+00:05:20,190 --> 00:05:20,200
+time. After posting all three
+ 
+
+247
+00:05:20,200 --> 00:05:22,150
+time. After posting all three
+transactions, here's what our general
+
+248
+00:05:22,150 --> 00:05:22,160
+transactions, here's what our general
+ 
+
+249
+00:05:22,160 --> 00:05:24,950
+transactions, here's what our general
+ledger looks like at the end of June. We
+
+250
+00:05:24,950 --> 00:05:24,960
+ledger looks like at the end of June. We
+ 
+
+251
+00:05:24,960 --> 00:05:27,030
+ledger looks like at the end of June. We
+can use it to make a trial balance in
+
+252
+00:05:27,030 --> 00:05:27,040
+can use it to make a trial balance in
+ 
+
+253
+00:05:27,040 --> 00:05:30,630
+can use it to make a trial balance in
+one simple step. Watch carefully.
+
+254
+00:05:30,630 --> 00:05:30,640
+one simple step. Watch carefully.
+ 
+
+255
+00:05:30,640 --> 00:05:32,950
+one simple step. Watch carefully.
+We take the balance from every account
+
+256
+00:05:32,950 --> 00:05:32,960
+We take the balance from every account
+ 
+
+257
+00:05:32,960 --> 00:05:35,590
+We take the balance from every account
+and transfer it across. Debit balances
+
+258
+00:05:35,590 --> 00:05:35,600
+and transfer it across. Debit balances
+ 
+
+259
+00:05:35,600 --> 00:05:38,030
+and transfer it across. Debit balances
+go on the left and credit balances go on
+
+260
+00:05:38,030 --> 00:05:38,040
+go on the left and credit balances go on
+ 
+
+261
+00:05:38,040 --> 00:05:40,230
+go on the left and credit balances go on
+the right. And if our books are in
+
+262
+00:05:40,230 --> 00:05:40,240
+the right. And if our books are in
+ 
+
+263
+00:05:40,240 --> 00:05:43,230
+the right. And if our books are in
+order, total debits should equal total
+
+264
+00:05:43,230 --> 00:05:43,240
+order, total debits should equal total
+ 
+
+265
+00:05:43,240 --> 00:05:46,070
+order, total debits should equal total
+credits. So, the trial balance is in
+
+266
+00:05:46,070 --> 00:05:46,080
+credits. So, the trial balance is in
+ 
+
+267
+00:05:46,080 --> 00:05:49,950
+credits. So, the trial balance is in
+balance. It's that simple. From here,
+
+268
+00:05:49,950 --> 00:05:49,960
+balance. It's that simple. From here,
+ 
+
+269
+00:05:49,960 --> 00:05:51,870
+balance. It's that simple. From here,
+the trial balance becomes the base for
+
+270
+00:05:51,870 --> 00:05:51,880
+the trial balance becomes the base for
+ 
+
+271
+00:05:51,880 --> 00:05:54,550
+the trial balance becomes the base for
+preparing financial statements like the
+
+272
+00:05:54,550 --> 00:05:54,560
+preparing financial statements like the
+ 
+
+273
+00:05:54,560 --> 00:05:56,950
+preparing financial statements like the
+income statement, the balance sheet, and
+
+274
+00:05:56,950 --> 00:05:56,960
+income statement, the balance sheet, and
+ 
+
+275
+00:05:56,960 --> 00:05:59,030
+income statement, the balance sheet, and
+the cash flow statement. I'll show you
+
+276
+00:05:59,030 --> 00:05:59,040
+the cash flow statement. I'll show you
+ 
+
+277
+00:05:59,040 --> 00:06:01,750
+the cash flow statement. I'll show you
+exactly how to do that in this video
+
+278
+00:06:01,750 --> 00:06:01,760
+exactly how to do that in this video
+ 
+
+279
+00:06:01,760 --> 00:06:04,350
+exactly how to do that in this video
+right here. So, give it a click to carry
+
+280
+00:06:04,350 --> 00:06:04,360
+right here. So, give it a click to carry
+ 
+
+281
+00:06:04,360 --> 00:06:08,720
+right here. So, give it a click to carry
+on learning, and I'll see you there.
+

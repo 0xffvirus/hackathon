@@ -1,0 +1,100 @@
+1
+00:00:07,440 --> 00:00:12,080
+Watch this video as we take a look at
+
+2
+00:00:09,840 --> 00:00:15,200
+how to match bank statement lines to
+
+3
+00:00:12,080 --> 00:00:19,359
+transactions in Zero.
+
+4
+00:00:15,200 --> 00:00:23,039
+From the homepage, click reconcile items
+
+5
+00:00:19,359 --> 00:00:24,800
+on the account you want to reconcile.
+
+6
+00:00:23,039 --> 00:00:27,840
+When a bank statement comes into your
+
+7
+00:00:24,800 --> 00:00:32,719
+organization, zero will look at the
+
+8
+00:00:27,840 --> 00:00:37,120
+date, pay, and amount and try to find a
+
+9
+00:00:32,719 --> 00:00:39,520
+match against an existing transaction.
+
+10
+00:00:37,120 --> 00:00:43,040
+In this example, we received a payment
+
+11
+00:00:39,520 --> 00:00:45,280
+from Bayside Club. Zero found an invoice
+
+12
+00:00:43,040 --> 00:00:48,320
+with the same details of the payment and
+
+13
+00:00:45,280 --> 00:00:52,480
+suggested a match.
+
+14
+00:00:48,320 --> 00:00:55,600
+Zero highlights direct matches in green.
+
+15
+00:00:52,480 --> 00:00:58,719
+In this case, the match is correct. And
+
+16
+00:00:55,600 --> 00:01:01,440
+all you need to do is click okay, which
+
+17
+00:00:58,719 --> 00:01:04,080
+does two things. It marks the invoice as
+
+18
+00:01:01,440 --> 00:01:06,320
+paid and it reconciles the statement
+
+19
+00:01:04,080 --> 00:01:08,720
+line.
+
+20
+00:01:06,320 --> 00:01:11,040
+Exact matches are the easiest way to use
+
+21
+00:01:08,720 --> 00:01:13,600
+the match tab in the bank reconciliation
+
+22
+00:01:11,040 --> 00:01:15,920
+in zero.
+
+23
+00:01:13,600 --> 00:01:18,240
+You're now able to reconcile direct
+
+24
+00:01:15,920 --> 00:01:22,439
+matches between a bank statement line
+
+25
+00:01:18,240 --> 00:01:22,439
+and a transaction in zero.
+

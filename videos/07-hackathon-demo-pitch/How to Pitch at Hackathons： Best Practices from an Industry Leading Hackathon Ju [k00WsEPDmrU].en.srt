@@ -1,0 +1,395 @@
+1
+00:00:00,000 --> 00:00:02,670
+In 2018, I led a
+team of three first
+
+2
+00:00:02,670 --> 00:00:04,560
+semester computer
+science students to
+
+3
+00:00:04,560 --> 00:00:06,600
+win the United
+Nations World Summit
+
+4
+00:00:06,600 --> 00:00:08,670
+on the Information
+Society hack for
+
+5
+00:00:08,670 --> 00:00:10,920
+education. And these
+are my top three
+
+6
+00:00:10,920 --> 00:00:12,630
+tips for how to
+pitch a winning
+
+7
+00:00:12,630 --> 00:00:14,430
+solution. And these
+tips are inspired by
+
+8
+00:00:14,430 --> 00:00:17,010
+Simon Sinek. Start
+with Why. And that's
+
+9
+00:00:17,010 --> 00:00:19,800
+our first tip number
+one, start with why
+
+10
+00:00:19,860 --> 00:00:22,890
+why is your solution
+relevant either from
+
+11
+00:00:22,890 --> 00:00:24,630
+a technical
+perspective, or from
+
+12
+00:00:24,630 --> 00:00:26,400
+a societal
+perspective, now,
+
+13
+00:00:26,400 --> 00:00:28,350
+usually, a hackathon
+will start with a
+
+14
+00:00:28,350 --> 00:00:30,510
+problem. So the
+temptation may be
+
+15
+00:00:30,510 --> 00:00:32,130
+just to restate the
+problem that you
+
+16
+00:00:32,130 --> 00:00:33,690
+were given. But I
+think this is super
+
+17
+00:00:33,690 --> 00:00:35,400
+lame, because often
+the jury already
+
+18
+00:00:35,400 --> 00:00:37,380
+knows what problem
+you've been given.
+
+19
+00:00:37,410 --> 00:00:39,270
+What they want to
+see from you is how
+
+20
+00:00:39,270 --> 00:00:41,340
+you interpret that
+problem, how you
+
+21
+00:00:41,340 --> 00:00:42,450
+understand the
+problem, from your
+
+22
+00:00:42,450 --> 00:00:44,490
+own perspective, and
+from the perspective
+
+23
+00:00:44,490 --> 00:00:46,350
+of your team. So
+don't restate the
+
+24
+00:00:46,350 --> 00:00:47,910
+problem that you
+were given, but
+
+25
+00:00:47,910 --> 00:00:50,160
+reinterpret it in
+your own imagination
+
+26
+00:00:50,190 --> 00:00:54,060
+and explain why your
+solution is relevant
+
+27
+00:00:54,090 --> 00:00:56,250
+for that specific
+technical problem or
+
+28
+00:00:56,250 --> 00:00:58,800
+social issue. Tip
+number two, how will
+
+29
+00:00:58,800 --> 00:01:01,230
+your solution solve
+the problem? Now the
+
+30
+00:01:01,230 --> 00:01:03,060
+tendency here is to
+go right into the
+
+31
+00:01:03,060 --> 00:01:05,100
+functions of your
+solution, and try to
+
+32
+00:01:05,100 --> 00:01:06,510
+explain what it is
+that your solution
+
+33
+00:01:06,510 --> 00:01:07,830
+does. But it's
+really important for
+
+34
+00:01:07,830 --> 00:01:09,570
+the jury that you
+connect the ways in
+
+35
+00:01:09,570 --> 00:01:12,330
+which your solution
+solves a problem. So
+
+36
+00:01:12,330 --> 00:01:13,950
+it's not good enough
+to just go straight
+
+37
+00:01:13,950 --> 00:01:15,540
+into what your
+problem does, you
+
+38
+00:01:15,540 --> 00:01:17,370
+need to be able to
+explain how your
+
+39
+00:01:17,370 --> 00:01:19,470
+problem creates
+value, and in which
+
+40
+00:01:19,470 --> 00:01:21,090
+ways it solves the
+problem that you're
+
+41
+00:01:21,090 --> 00:01:22,890
+talking about in the
+fly. So you're gonna
+
+42
+00:01:22,890 --> 00:01:24,690
+have to move up one
+step from what your
+
+43
+00:01:24,690 --> 00:01:26,490
+solution does, to
+try to think on a
+
+44
+00:01:26,490 --> 00:01:28,500
+higher level about
+how your solution
+
+45
+00:01:28,500 --> 00:01:30,240
+solves a specific
+problem. And
+
+46
+00:01:30,240 --> 00:01:31,470
+finally, what you've
+all been waiting
+
+47
+00:01:31,470 --> 00:01:33,750
+for. The last tip is
+all about the what.
+
+48
+00:01:33,750 --> 00:01:35,880
+So number three,
+what specifically
+
+49
+00:01:35,880 --> 00:01:37,500
+does your solution
+do now it's
+
+50
+00:01:37,500 --> 00:01:39,690
+important here to be
+clear, and concrete.
+
+51
+00:01:39,750 --> 00:01:40,920
+A lot of times
+innovators try to
+
+52
+00:01:40,920 --> 00:01:42,780
+hide behind creating
+solutions that do
+
+53
+00:01:42,780 --> 00:01:44,520
+everything for
+everyone, or they
+
+54
+00:01:44,520 --> 00:01:45,990
+make implicit
+assumptions that
+
+55
+00:01:45,990 --> 00:01:47,670
+they may not see,
+but the jury can
+
+56
+00:01:47,670 --> 00:01:49,470
+pick out very
+easily. So be very
+
+57
+00:01:49,470 --> 00:01:51,630
+concrete, be very
+specific. And this
+
+58
+00:01:51,630 --> 00:01:52,950
+means you're going
+to have to be brave.
+
+59
+00:01:52,980 --> 00:01:54,210
+This means that if
+you think your
+
+60
+00:01:54,210 --> 00:01:55,680
+solution can solve a
+very specific
+
+61
+00:01:55,680 --> 00:01:57,720
+problem, you need to
+lean into that and
+
+62
+00:01:57,720 --> 00:01:59,490
+spell it out for
+them, show them in
+
+63
+00:01:59,490 --> 00:02:01,680
+what concrete ways
+your solution solves
+
+64
+00:02:01,680 --> 00:02:03,090
+that specific
+problem. So top
+
+65
+00:02:03,090 --> 00:02:04,380
+three ways of making
+a pitch that will
+
+66
+00:02:04,380 --> 00:02:05,640
+help you win a
+hackathon. Number
+
+67
+00:02:05,640 --> 00:02:07,950
+one, start with why
+number two be able
+
+68
+00:02:07,950 --> 00:02:10,020
+to articulate how
+your solution
+
+69
+00:02:10,020 --> 00:02:12,060
+creates value. And
+number three, be
+
+70
+00:02:12,060 --> 00:02:14,580
+able to specify what
+your solution does.
+
+71
+00:02:14,610 --> 00:02:15,900
+And here's a bonus
+tip no matter how
+
+72
+00:02:15,900 --> 00:02:18,360
+much time you're
+given. Spend 20% of
+
+73
+00:02:18,360 --> 00:02:21,450
+that time explaining
+the Why spend 30% of
+
+74
+00:02:21,450 --> 00:02:23,910
+the time explaining
+the how and use 50%
+
+75
+00:02:23,910 --> 00:02:25,320
+of the time
+explaining the what
+
+76
+00:02:25,350 --> 00:02:27,120
+so if you've got a
+10 minute pitch, two
+
+77
+00:02:27,120 --> 00:02:28,830
+minutes on the Y
+three minutes on the
+
+78
+00:02:28,830 --> 00:02:30,840
+how five minutes on
+the Wat Good luck,
+
+79
+00:02:30,840 --> 00:02:32,160
+you're gonna do
+amazingly well.
+

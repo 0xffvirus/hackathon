@@ -1,0 +1,748 @@
+1
+00:00:00,000 --> 00:00:03,520
+hi my name is garrett watson and i'm a
+
+2
+00:00:02,320 --> 00:00:05,759
+senior business development
+
+3
+00:00:03,520 --> 00:00:07,680
+representative at flowcast prior to
+
+4
+00:00:05,759 --> 00:00:10,480
+joining the flowcast team i spent the
+
+5
+00:00:07,680 --> 00:00:13,280
+previous six years as a senior associate
+
+6
+00:00:10,480 --> 00:00:15,200
+working in tax and audit today's video
+
+7
+00:00:13,280 --> 00:00:17,279
+is all about the monthly close
+
+8
+00:00:15,200 --> 00:00:19,039
+what it is and how to do it we'll give
+
+9
+00:00:17,279 --> 00:00:21,199
+you an idea of how long the month in
+
+10
+00:00:19,039 --> 00:00:23,199
+close process should take and recommend
+
+11
+00:00:21,199 --> 00:00:24,640
+some resources to help make closing your
+
+12
+00:00:23,199 --> 00:00:26,480
+books each month a little less
+
+13
+00:00:24,640 --> 00:00:28,000
+overwhelming so what is the month
+
+14
+00:00:26,480 --> 00:00:29,920
+enclosed process
+
+15
+00:00:28,000 --> 00:00:32,559
+closing the books is part of following
+
+16
+00:00:29,920 --> 00:00:34,480
+good accounting principles essentially
+
+17
+00:00:32,559 --> 00:00:36,000
+it sets your numbers in stone by
+
+18
+00:00:34,480 --> 00:00:38,239
+ensuring that nobody in your accounting
+
+19
+00:00:36,000 --> 00:00:40,960
+department changes transactions from a
+
+20
+00:00:38,239 --> 00:00:43,120
+previous month or even a previous year
+
+21
+00:00:40,960 --> 00:00:44,879
+without you knowing about it including a
+
+22
+00:00:43,120 --> 00:00:46,879
+monthly closing process in your regular
+
+23
+00:00:44,879 --> 00:00:50,079
+accounting procedures ensures that your
+
+24
+00:00:46,879 --> 00:00:52,480
+numbers are reliable stable and accurate
+
+25
+00:00:50,079 --> 00:00:54,320
+the month end close involves verifying
+
+26
+00:00:52,480 --> 00:00:56,640
+and adjusting your company's month end
+
+27
+00:00:54,320 --> 00:00:58,480
+balances to ensure that your financial
+
+28
+00:00:56,640 --> 00:01:00,480
+reports accurately reflect the
+
+29
+00:00:58,480 --> 00:01:02,640
+businesses performance for the month so
+
+30
+00:01:00,480 --> 00:01:04,879
+how do i complete the month end close
+
+31
+00:01:02,640 --> 00:01:06,880
+each small business is unique so the
+
+32
+00:01:04,879 --> 00:01:09,360
+specific tasks involved in closing the
+
+33
+00:01:06,880 --> 00:01:11,360
+books vary from company to company but
+
+34
+00:01:09,360 --> 00:01:13,680
+there are a few common activities such
+
+35
+00:01:11,360 --> 00:01:15,119
+as recording daily operational
+
+36
+00:01:13,680 --> 00:01:16,400
+transactions
+
+37
+00:01:15,119 --> 00:01:17,920
+ideally you
+
+38
+00:01:16,400 --> 00:01:20,080
+or your accounting software linked to
+
+39
+00:01:17,920 --> 00:01:22,080
+your bank account are staying on top of
+
+40
+00:01:20,080 --> 00:01:24,880
+bookkeeping and recording financial
+
+41
+00:01:22,080 --> 00:01:26,560
+transactions as they happen rather than
+
+42
+00:01:24,880 --> 00:01:28,080
+waiting until the end of the month but
+
+43
+00:01:26,560 --> 00:01:30,400
+make sure you've accounted for all of
+
+44
+00:01:28,080 --> 00:01:33,119
+sales and revenue transactions including
+
+45
+00:01:30,400 --> 00:01:34,240
+cash expense transactions accounts
+
+46
+00:01:33,119 --> 00:01:35,520
+receivable
+
+47
+00:01:34,240 --> 00:01:38,000
+if you do extend credit to your
+
+48
+00:01:35,520 --> 00:01:40,000
+customers and accounts payable
+
+49
+00:01:38,000 --> 00:01:41,920
+if you purchase from suppliers on credit
+
+50
+00:01:40,000 --> 00:01:44,479
+from there you'll record your monthly
+
+51
+00:01:41,920 --> 00:01:46,960
+journal entries monthly journal entries
+
+52
+00:01:44,479 --> 00:01:49,119
+are used to record unusual transactions
+
+53
+00:01:46,960 --> 00:01:50,640
+that don't affect cash and aren't picked
+
+54
+00:01:49,119 --> 00:01:53,040
+up by your accounting software's bank
+
+55
+00:01:50,640 --> 00:01:55,200
+feed for example you might need to post
+
+56
+00:01:53,040 --> 00:01:57,439
+a journal entry to record depreciation
+
+57
+00:01:55,200 --> 00:01:59,680
+and amortization adjust a prepaid
+
+58
+00:01:57,439 --> 00:02:02,000
+insurance account post accruals or
+
+59
+00:01:59,680 --> 00:02:03,680
+recognize previously unearned revenue
+
+60
+00:02:02,000 --> 00:02:06,079
+most accounting software can automate
+
+61
+00:02:03,680 --> 00:02:07,680
+reoccurring adjusting entries for you
+
+62
+00:02:06,079 --> 00:02:08,959
+then you're going to reconcile balance
+
+63
+00:02:07,680 --> 00:02:11,039
+sheet accounts
+
+64
+00:02:08,959 --> 00:02:13,200
+reconciling accounts ensures that all
+
+65
+00:02:11,039 --> 00:02:15,599
+the transactions impacting an account
+
+66
+00:02:13,200 --> 00:02:17,440
+are accurately reflected in your books
+
+67
+00:02:15,599 --> 00:02:19,920
+you do this by matching your numbers to
+
+68
+00:02:17,440 --> 00:02:21,840
+outside financial records such as bank
+
+69
+00:02:19,920 --> 00:02:24,560
+statements credit card statements or
+
+70
+00:02:21,840 --> 00:02:26,640
+loan statements a bank reconciliation is
+
+71
+00:02:24,560 --> 00:02:29,040
+one of the easiest ways to spot missing
+
+72
+00:02:26,640 --> 00:02:31,280
+or incorrect entries since cash is part
+
+73
+00:02:29,040 --> 00:02:32,879
+of most transactions depending on your
+
+74
+00:02:31,280 --> 00:02:34,959
+business you might also need to
+
+75
+00:02:32,879 --> 00:02:37,360
+reconcile credit card transaction
+
+76
+00:02:34,959 --> 00:02:40,640
+accounts payable accounts receivable
+
+77
+00:02:37,360 --> 00:02:43,120
+payroll liabilities fixed assets prepaid
+
+78
+00:02:40,640 --> 00:02:45,120
+expenses unearned revenue loans and
+
+79
+00:02:43,120 --> 00:02:46,800
+lines of credit and other balance sheet
+
+80
+00:02:45,120 --> 00:02:48,640
+accounts then you're going to review
+
+81
+00:02:46,800 --> 00:02:50,800
+revenue and expense accounts
+
+82
+00:02:48,640 --> 00:02:52,800
+finally review your revenue and expense
+
+83
+00:02:50,800 --> 00:02:54,239
+accounts to ensure they're accurate you
+
+84
+00:02:52,800 --> 00:02:56,239
+don't have to perform an in-depth
+
+85
+00:02:54,239 --> 00:02:58,080
+reconciliation for your income statement
+
+86
+00:02:56,239 --> 00:02:59,920
+accounts as you do for the balance sheet
+
+87
+00:02:58,080 --> 00:03:02,080
+accounts but a quick review of the trial
+
+88
+00:02:59,920 --> 00:03:04,000
+balance perhaps comparing the current
+
+89
+00:03:02,080 --> 00:03:06,159
+month's numbers to the prior month or
+
+90
+00:03:04,000 --> 00:03:08,560
+prior year to date can help you spot any
+
+91
+00:03:06,159 --> 00:03:10,879
+glaring issues like a debit to a revenue
+
+92
+00:03:08,560 --> 00:03:11,920
+account or misclassified expenses
+
+93
+00:03:10,879 --> 00:03:13,760
+then you're going to start preparing
+
+94
+00:03:11,920 --> 00:03:15,599
+your financial statements once you're
+
+95
+00:03:13,760 --> 00:03:17,280
+satisfied that your general ledger is
+
+96
+00:03:15,599 --> 00:03:19,280
+accurate you're ready to prepare
+
+97
+00:03:17,280 --> 00:03:21,599
+financial statements that includes a
+
+98
+00:03:19,280 --> 00:03:23,680
+balance sheet profit and loss statement
+
+99
+00:03:21,599 --> 00:03:25,040
+and a statement of cash flows usually
+
+100
+00:03:23,680 --> 00:03:26,720
+you can generate these statements right
+
+101
+00:03:25,040 --> 00:03:28,640
+from your accounting system although
+
+102
+00:03:26,720 --> 00:03:30,159
+some companies prefer to run reports and
+
+103
+00:03:28,640 --> 00:03:32,480
+compile the numbers in an excel
+
+104
+00:03:30,159 --> 00:03:34,400
+spreadsheet now give those financial
+
+105
+00:03:32,480 --> 00:03:36,000
+statements to management to review
+
+106
+00:03:34,400 --> 00:03:38,000
+having senior management review the
+
+107
+00:03:36,000 --> 00:03:40,080
+financial statements is a critical part
+
+108
+00:03:38,000 --> 00:03:41,519
+of your company's internal controls
+
+109
+00:03:40,080 --> 00:03:42,959
+because the person reviewing the
+
+110
+00:03:41,519 --> 00:03:44,400
+financial data and supporting
+
+111
+00:03:42,959 --> 00:03:47,040
+documentation isn't part of the
+
+112
+00:03:44,400 --> 00:03:48,319
+preparation process finally you're ready
+
+113
+00:03:47,040 --> 00:03:50,480
+to close the month in your accounting
+
+114
+00:03:48,319 --> 00:03:52,400
+software once management approves the
+
+115
+00:03:50,480 --> 00:03:53,920
+financial statements you can close the
+
+116
+00:03:52,400 --> 00:03:55,599
+month in your system
+
+117
+00:03:53,920 --> 00:03:57,280
+most accounting software will handle the
+
+118
+00:03:55,599 --> 00:03:59,280
+step for you when you check a box
+
+119
+00:03:57,280 --> 00:04:00,879
+indicating you want to close the books
+
+120
+00:03:59,280 --> 00:04:02,560
+closing the month prevents future
+
+121
+00:04:00,879 --> 00:04:04,400
+transactions from being accidentally
+
+122
+00:04:02,560 --> 00:04:06,239
+recorded in a prior period after the
+
+123
+00:04:04,400 --> 00:04:07,760
+closing date so how long does the
+
+124
+00:04:06,239 --> 00:04:09,680
+monthly close take
+
+125
+00:04:07,760 --> 00:04:11,439
+in many businesses there's a lot of
+
+126
+00:04:09,680 --> 00:04:13,840
+pressure to get the books closed as fast
+
+127
+00:04:11,439 --> 00:04:14,640
+as possible ideally within a business
+
+128
+00:04:13,840 --> 00:04:16,639
+week
+
+129
+00:04:14,640 --> 00:04:18,560
+business owners and executives often use
+
+130
+00:04:16,639 --> 00:04:20,720
+last month's financial information to
+
+131
+00:04:18,560 --> 00:04:22,560
+make decisions for the next month so the
+
+132
+00:04:20,720 --> 00:04:24,479
+sooner they get the numbers the sooner
+
+133
+00:04:22,560 --> 00:04:26,080
+they can see what worked last month what
+
+134
+00:04:24,479 --> 00:04:27,680
+didn't work and where they need to make
+
+135
+00:04:26,080 --> 00:04:29,280
+changes going forward
+
+136
+00:04:27,680 --> 00:04:30,800
+so what accounts need to be closed at
+
+137
+00:04:29,280 --> 00:04:32,800
+the end of the month your month-end
+
+138
+00:04:30,800 --> 00:04:34,479
+closing process will vary depending on
+
+139
+00:04:32,800 --> 00:04:36,400
+the type of business you're in your
+
+140
+00:04:34,479 --> 00:04:38,560
+chart of accounts and whether you use
+
+141
+00:04:36,400 --> 00:04:40,160
+the cash or accrual method of accounting
+
+142
+00:04:38,560 --> 00:04:42,160
+here's a list of some common accounts
+
+143
+00:04:40,160 --> 00:04:44,000
+that need to be closed each month petty
+
+144
+00:04:42,160 --> 00:04:46,400
+cash fund your checking and savings
+
+145
+00:04:44,000 --> 00:04:48,560
+accounts accounts and notes receivable
+
+146
+00:04:46,400 --> 00:04:51,680
+allowance for doubtful accounts prepaid
+
+147
+00:04:48,560 --> 00:04:54,400
+expenses investments inventory fixed
+
+148
+00:04:51,680 --> 00:04:56,479
+assets intangible assets accumulated
+
+149
+00:04:54,400 --> 00:04:58,639
+depreciation and amortization
+
+150
+00:04:56,479 --> 00:05:01,360
+accounts payable credit cards payable
+
+151
+00:04:58,639 --> 00:05:04,000
+accrued payroll vacation pay and payroll
+
+152
+00:05:01,360 --> 00:05:06,560
+taxes accrued property tax and sales tax
+
+153
+00:05:04,000 --> 00:05:09,360
+deferred income taxes unearned revenue
+
+154
+00:05:06,560 --> 00:05:11,280
+deposits bank loans and notes and equity
+
+155
+00:05:09,360 --> 00:05:13,360
+accounts now let's review what we
+
+156
+00:05:11,280 --> 00:05:14,960
+learned about month-end closing closing
+
+157
+00:05:13,360 --> 00:05:16,720
+your books at the end of the month
+
+158
+00:05:14,960 --> 00:05:19,120
+ensures that nobody in your accounting
+
+159
+00:05:16,720 --> 00:05:20,800
+team inadvertently post transactions to
+
+160
+00:05:19,120 --> 00:05:22,800
+a previous accounting period without you
+
+161
+00:05:20,800 --> 00:05:25,280
+knowing about it this helps keep your
+
+162
+00:05:22,800 --> 00:05:26,240
+financial reporting reliable stable and
+
+163
+00:05:25,280 --> 00:05:28,639
+accurate
+
+164
+00:05:26,240 --> 00:05:30,000
+your month-end close process involves
+
+165
+00:05:28,639 --> 00:05:32,080
+ensuring you've accounted for all
+
+166
+00:05:30,000 --> 00:05:34,560
+day-to-day transactions recording
+
+167
+00:05:32,080 --> 00:05:36,800
+monthly journal entries reconciling all
+
+168
+00:05:34,560 --> 00:05:38,720
+balance sheet accounts reviewing profit
+
+169
+00:05:36,800 --> 00:05:40,880
+and loss statements for accuracy
+
+170
+00:05:38,720 --> 00:05:42,240
+preparing financial statements having
+
+171
+00:05:40,880 --> 00:05:44,400
+management review the financial
+
+172
+00:05:42,240 --> 00:05:45,840
+statements and then finally physically
+
+173
+00:05:44,400 --> 00:05:48,800
+closing the month in your accounting
+
+174
+00:05:45,840 --> 00:05:50,479
+software and finally ideally you should
+
+175
+00:05:48,800 --> 00:05:52,720
+be able to complete your monthly close
+
+176
+00:05:50,479 --> 00:05:54,240
+process within seven business days
+
+177
+00:05:52,720 --> 00:05:55,680
+automating certain elements of your
+
+178
+00:05:54,240 --> 00:05:57,600
+close process makes hitting that
+
+179
+00:05:55,680 --> 00:05:59,840
+deadline a lot easier if you need help
+
+180
+00:05:57,600 --> 00:06:01,600
+streamlining your existing close process
+
+181
+00:05:59,840 --> 00:06:03,840
+be sure to download our free month end
+
+182
+00:06:01,600 --> 00:06:06,080
+close checklist we've included a link to
+
+183
+00:06:03,840 --> 00:06:08,000
+the download below and hey if you found
+
+184
+00:06:06,080 --> 00:06:09,759
+this video useful hit that like button
+
+185
+00:06:08,000 --> 00:06:11,520
+and don't forget to subscribe that's all
+
+186
+00:06:09,759 --> 00:06:14,680
+for today and good luck with your month
+
+187
+00:06:11,520 --> 00:06:14,680
+and close
+

@@ -1,0 +1,1065 @@
+1
+00:00:00,160 --> 00:00:02,070
+ 
+Why hello. Welcome back to Accounting
+
+2
+00:00:02,070 --> 00:00:02,080
+Why hello. Welcome back to Accounting
+ 
+
+3
+00:00:02,080 --> 00:00:04,550
+Why hello. Welcome back to Accounting
+Stuff. I'm James and in this video I'll
+
+4
+00:00:04,550 --> 00:00:04,560
+Stuff. I'm James and in this video I'll
+ 
+
+5
+00:00:04,560 --> 00:00:06,710
+Stuff. I'm James and in this video I'll
+attempt to explain the chart of accounts
+
+6
+00:00:06,710 --> 00:00:06,720
+attempt to explain the chart of accounts
+ 
+
+7
+00:00:06,720 --> 00:00:09,430
+attempt to explain the chart of accounts
+in less than two minutes. Start the
+
+8
+00:00:09,430 --> 00:00:09,440
+in less than two minutes. Start the
+ 
+
+9
+00:00:09,440 --> 00:00:12,870
+in less than two minutes. Start the
+clock. What is a chart of accounts? A
+
+10
+00:00:12,870 --> 00:00:12,880
+clock. What is a chart of accounts? A
+ 
+
+11
+00:00:12,880 --> 00:00:15,190
+clock. What is a chart of accounts? A
+chart of accounts is an organized list
+
+12
+00:00:15,190 --> 00:00:15,200
+chart of accounts is an organized list
+ 
+
+13
+00:00:15,200 --> 00:00:17,910
+chart of accounts is an organized list
+of every account held in a general
+
+14
+00:00:17,910 --> 00:00:17,920
+of every account held in a general
+ 
+
+15
+00:00:17,920 --> 00:00:20,070
+of every account held in a general
+ledger. You can think of it as an index
+
+16
+00:00:20,070 --> 00:00:20,080
+ledger. You can think of it as an index
+ 
+
+17
+00:00:20,080 --> 00:00:22,390
+ledger. You can think of it as an index
+that categorizes a business's financial
+
+18
+00:00:22,390 --> 00:00:22,400
+that categorizes a business's financial
+ 
+
+19
+00:00:22,400 --> 00:00:25,029
+that categorizes a business's financial
+transactions into different accounts.
+
+20
+00:00:25,029 --> 00:00:25,039
+transactions into different accounts.
+ 
+
+21
+00:00:25,039 --> 00:00:27,589
+transactions into different accounts.
+What does a chart of accounts look like?
+
+22
+00:00:27,589 --> 00:00:27,599
+What does a chart of accounts look like?
+ 
+
+23
+00:00:27,599 --> 00:00:29,830
+What does a chart of accounts look like?
+A chart of accounts is usually divided
+
+24
+00:00:29,830 --> 00:00:29,840
+A chart of accounts is usually divided
+ 
+
+25
+00:00:29,840 --> 00:00:32,950
+A chart of accounts is usually divided
+into five main categories. We have
+
+26
+00:00:32,950 --> 00:00:32,960
+into five main categories. We have
+ 
+
+27
+00:00:32,960 --> 00:00:35,750
+into five main categories. We have
+assets, liabilities and equity which are
+
+28
+00:00:35,750 --> 00:00:35,760
+assets, liabilities and equity which are
+ 
+
+29
+00:00:35,760 --> 00:00:38,150
+assets, liabilities and equity which are
+balance sheet accounts and then revenue
+
+30
+00:00:38,150 --> 00:00:38,160
+balance sheet accounts and then revenue
+ 
+
+31
+00:00:38,160 --> 00:00:40,470
+balance sheet accounts and then revenue
+and expenses which belong on the income
+
+32
+00:00:40,470 --> 00:00:40,480
+and expenses which belong on the income
+ 
+
+33
+00:00:40,480 --> 00:00:43,030
+and expenses which belong on the income
+statement. Each category is given a
+
+34
+00:00:43,030 --> 00:00:43,040
+statement. Each category is given a
+ 
+
+35
+00:00:43,040 --> 00:00:44,950
+statement. Each category is given a
+range of account numbers to keep things
+
+36
+00:00:44,950 --> 00:00:44,960
+range of account numbers to keep things
+ 
+
+37
+00:00:44,960 --> 00:00:48,389
+range of account numbers to keep things
+organized and easy to find. For example,
+
+38
+00:00:48,389 --> 00:00:48,399
+organized and easy to find. For example,
+ 
+
+39
+00:00:48,399 --> 00:00:51,670
+organized and easy to find. For example,
+assets might use the 1,000s, liabilities
+
+40
+00:00:51,670 --> 00:00:51,680
+assets might use the 1,000s, liabilities
+ 
+
+41
+00:00:51,680 --> 00:00:55,029
+assets might use the 1,000s, liabilities
+could get the 2,000s, equity the 3000s,
+
+42
+00:00:55,029 --> 00:00:55,039
+could get the 2,000s, equity the 3000s,
+ 
+
+43
+00:00:55,039 --> 00:00:57,270
+could get the 2,000s, equity the 3000s,
+revenue the fours, and expenses the
+
+44
+00:00:57,270 --> 00:00:57,280
+revenue the fours, and expenses the
+ 
+
+45
+00:00:57,280 --> 00:00:59,910
+revenue the fours, and expenses the
+fives. These five groups of accounts are
+
+46
+00:00:59,910 --> 00:00:59,920
+fives. These five groups of accounts are
+ 
+
+47
+00:00:59,920 --> 00:01:02,389
+fives. These five groups of accounts are
+the same across all businesses because
+
+48
+00:01:02,389 --> 00:01:02,399
+the same across all businesses because
+ 
+
+49
+00:01:02,399 --> 00:01:04,070
+the same across all businesses because
+they align with the structure of
+
+50
+00:01:04,070 --> 00:01:04,080
+they align with the structure of
+ 
+
+51
+00:01:04,080 --> 00:01:06,390
+they align with the structure of
+financial statements. But the specific
+
+52
+00:01:06,390 --> 00:01:06,400
+financial statements. But the specific
+ 
+
+53
+00:01:06,400 --> 00:01:08,149
+financial statements. But the specific
+accounts can vary depending on the
+
+54
+00:01:08,149 --> 00:01:08,159
+accounts can vary depending on the
+ 
+
+55
+00:01:08,159 --> 00:01:11,270
+accounts can vary depending on the
+industry and the type of business. Allow
+
+56
+00:01:11,270 --> 00:01:11,280
+industry and the type of business. Allow
+ 
+
+57
+00:01:11,280 --> 00:01:13,429
+industry and the type of business. Allow
+me to demonstrate with three quick
+
+58
+00:01:13,429 --> 00:01:13,439
+me to demonstrate with three quick
+ 
+
+59
+00:01:13,439 --> 00:01:16,550
+me to demonstrate with three quick
+examples. We have a service business, a
+
+60
+00:01:16,550 --> 00:01:16,560
+examples. We have a service business, a
+ 
+
+61
+00:01:16,560 --> 00:01:19,109
+examples. We have a service business, a
+retail business, and a manufacturing
+
+62
+00:01:19,109 --> 00:01:19,119
+retail business, and a manufacturing
+ 
+
+63
+00:01:19,119 --> 00:01:21,109
+retail business, and a manufacturing
+business. We'll start with a
+
+64
+00:01:21,109 --> 00:01:21,119
+business. We'll start with a
+ 
+
+65
+00:01:21,119 --> 00:01:23,910
+business. We'll start with a
+service-based business. Bing it on,
+
+66
+00:01:23,910 --> 00:01:23,920
+service-based business. Bing it on,
+ 
+
+67
+00:01:23,920 --> 00:01:26,469
+service-based business. Bing it on,
+which is an advertising agency. Its
+
+68
+00:01:26,469 --> 00:01:26,479
+which is an advertising agency. Its
+ 
+
+69
+00:01:26,479 --> 00:01:29,749
+which is an advertising agency. Its
+chart of accounts might look like this.
+
+70
+00:01:29,749 --> 00:01:29,759
+chart of accounts might look like this.
+ 
+
+71
+00:01:29,759 --> 00:01:32,069
+chart of accounts might look like this.
+Under assets, we have cash, accounts
+
+72
+00:01:32,069 --> 00:01:32,079
+Under assets, we have cash, accounts
+ 
+
+73
+00:01:32,079 --> 00:01:34,390
+Under assets, we have cash, accounts
+receivable, prepaid expenses, and
+
+74
+00:01:34,390 --> 00:01:34,400
+receivable, prepaid expenses, and
+ 
+
+75
+00:01:34,400 --> 00:01:36,789
+receivable, prepaid expenses, and
+property, plant, and equipment. This is
+
+76
+00:01:36,789 --> 00:01:36,799
+property, plant, and equipment. This is
+ 
+
+77
+00:01:36,799 --> 00:01:39,270
+property, plant, and equipment. This is
+the stuff that Bingiton owns. And as you
+
+78
+00:01:39,270 --> 00:01:39,280
+the stuff that Bingiton owns. And as you
+ 
+
+79
+00:01:39,280 --> 00:01:41,670
+the stuff that Bingiton owns. And as you
+can see, all the account numbers begin
+
+80
+00:01:41,670 --> 00:01:41,680
+can see, all the account numbers begin
+ 
+
+81
+00:01:41,680 --> 00:01:44,950
+can see, all the account numbers begin
+with a one. Bingiton also has some
+
+82
+00:01:44,950 --> 00:01:44,960
+with a one. Bingiton also has some
+ 
+
+83
+00:01:44,960 --> 00:01:47,109
+with a one. Bingiton also has some
+liability accounts. There's accounts
+
+84
+00:01:47,109 --> 00:01:47,119
+liability accounts. There's accounts
+ 
+
+85
+00:01:47,119 --> 00:01:49,910
+liability accounts. There's accounts
+payable, salaries payable, deferred or
+
+86
+00:01:49,910 --> 00:01:49,920
+payable, salaries payable, deferred or
+ 
+
+87
+00:01:49,920 --> 00:01:53,190
+payable, salaries payable, deferred or
+unearned revenue, and acred expenses.
+
+88
+00:01:53,190 --> 00:01:53,200
+unearned revenue, and acred expenses.
+ 
+
+89
+00:01:53,200 --> 00:01:55,190
+unearned revenue, and acred expenses.
+These represent the stuff that it owes
+
+90
+00:01:55,190 --> 00:01:55,200
+These represent the stuff that it owes
+ 
+
+91
+00:01:55,200 --> 00:01:58,069
+These represent the stuff that it owes
+to external parties. And the codes begin
+
+92
+00:01:58,069 --> 00:01:58,079
+to external parties. And the codes begin
+ 
+
+93
+00:01:58,079 --> 00:02:00,230
+to external parties. And the codes begin
+with a two. Then we have a couple of
+
+94
+00:02:00,230 --> 00:02:00,240
+with a two. Then we have a couple of
+ 
+
+95
+00:02:00,240 --> 00:02:02,950
+with a two. Then we have a couple of
+equity accounts, owner's equity, and
+
+96
+00:02:02,950 --> 00:02:02,960
+equity accounts, owner's equity, and
+ 
+
+97
+00:02:02,960 --> 00:02:05,350
+equity accounts, owner's equity, and
+retained earnings. These represent what
+
+98
+00:02:05,350 --> 00:02:05,360
+retained earnings. These represent what
+ 
+
+99
+00:02:05,360 --> 00:02:08,550
+retained earnings. These represent what
+the business owes to its owners. The
+
+100
+00:02:08,550 --> 00:02:08,560
+the business owes to its owners. The
+ 
+
+101
+00:02:08,560 --> 00:02:10,949
+the business owes to its owners. The
+accounts start with a three. Then at
+
+102
+00:02:10,949 --> 00:02:10,959
+accounts start with a three. Then at
+ 
+
+103
+00:02:10,959 --> 00:02:13,510
+accounts start with a three. Then at
+4,000 we have service revenue since
+
+104
+00:02:13,510 --> 00:02:13,520
+4,000 we have service revenue since
+ 
+
+105
+00:02:13,520 --> 00:02:15,830
+4,000 we have service revenue since
+Bingiton provides services to its
+
+106
+00:02:15,830 --> 00:02:15,840
+Bingiton provides services to its
+ 
+
+107
+00:02:15,840 --> 00:02:18,309
+Bingiton provides services to its
+clients. And finally we have the expense
+
+108
+00:02:18,309 --> 00:02:18,319
+clients. And finally we have the expense
+ 
+
+109
+00:02:18,319 --> 00:02:20,790
+clients. And finally we have the expense
+accounts in the 5,000s. Cost of
+
+110
+00:02:20,790 --> 00:02:20,800
+accounts in the 5,000s. Cost of
+ 
+
+111
+00:02:20,800 --> 00:02:23,270
+accounts in the 5,000s. Cost of
+services, overhead expenses, interest
+
+112
+00:02:23,270 --> 00:02:23,280
+services, overhead expenses, interest
+ 
+
+113
+00:02:23,280 --> 00:02:26,790
+services, overhead expenses, interest
+expenses, and tax expenses. I hope that
+
+114
+00:02:26,790 --> 00:02:26,800
+expenses, and tax expenses. I hope that
+ 
+
+115
+00:02:26,800 --> 00:02:29,430
+expenses, and tax expenses. I hope that
+makes sense. Now let's look at the chart
+
+116
+00:02:29,430 --> 00:02:29,440
+makes sense. Now let's look at the chart
+ 
+
+117
+00:02:29,440 --> 00:02:32,229
+makes sense. Now let's look at the chart
+of accounts for a retail business. In
+
+118
+00:02:32,229 --> 00:02:32,239
+of accounts for a retail business. In
+ 
+
+119
+00:02:32,239 --> 00:02:34,070
+of accounts for a retail business. In
+this example, we have a pet store called
+
+120
+00:02:34,070 --> 00:02:34,080
+this example, we have a pet store called
+ 
+
+121
+00:02:34,080 --> 00:02:36,790
+this example, we have a pet store called
+Mr. Whiskerson's Pet Supplies. There are
+
+122
+00:02:36,790 --> 00:02:36,800
+Mr. Whiskerson's Pet Supplies. There are
+ 
+
+123
+00:02:36,800 --> 00:02:38,869
+Mr. Whiskerson's Pet Supplies. There are
+three key differences between this chart
+
+124
+00:02:38,869 --> 00:02:38,879
+three key differences between this chart
+ 
+
+125
+00:02:38,879 --> 00:02:41,350
+three key differences between this chart
+of accounts and the one for Bing it on.
+
+126
+00:02:41,350 --> 00:02:41,360
+of accounts and the one for Bing it on.
+ 
+
+127
+00:02:41,360 --> 00:02:43,830
+of accounts and the one for Bing it on.
+Can you spot them? First, we've included
+
+128
+00:02:43,830 --> 00:02:43,840
+Can you spot them? First, we've included
+ 
+
+129
+00:02:43,840 --> 00:02:46,630
+Can you spot them? First, we've included
+inventory, which falls under assets.
+
+130
+00:02:46,630 --> 00:02:46,640
+inventory, which falls under assets.
+ 
+
+131
+00:02:46,640 --> 00:02:49,270
+inventory, which falls under assets.
+Inventory represents goods available for
+
+132
+00:02:49,270 --> 00:02:49,280
+Inventory represents goods available for
+ 
+
+133
+00:02:49,280 --> 00:02:51,509
+Inventory represents goods available for
+sale. This is an important account for
+
+134
+00:02:51,509 --> 00:02:51,519
+sale. This is an important account for
+ 
+
+135
+00:02:51,519 --> 00:02:53,430
+sale. This is an important account for
+retail businesses because they sell
+
+136
+00:02:53,430 --> 00:02:53,440
+retail businesses because they sell
+ 
+
+137
+00:02:53,440 --> 00:02:56,869
+retail businesses because they sell
+inventory directly to consumers. Next,
+
+138
+00:02:56,869 --> 00:02:56,879
+inventory directly to consumers. Next,
+ 
+
+139
+00:02:56,879 --> 00:02:58,790
+inventory directly to consumers. Next,
+we have sales revenue instead of
+
+140
+00:02:58,790 --> 00:02:58,800
+we have sales revenue instead of
+ 
+
+141
+00:02:58,800 --> 00:03:00,869
+we have sales revenue instead of
+services revenue. This is because the
+
+142
+00:03:00,869 --> 00:03:00,879
+services revenue. This is because the
+ 
+
+143
+00:03:00,879 --> 00:03:02,710
+services revenue. This is because the
+main source of income for a retail
+
+144
+00:03:02,710 --> 00:03:02,720
+main source of income for a retail
+ 
+
+145
+00:03:02,720 --> 00:03:05,030
+main source of income for a retail
+business comes from selling physical
+
+146
+00:03:05,030 --> 00:03:05,040
+business comes from selling physical
+ 
+
+147
+00:03:05,040 --> 00:03:07,670
+business comes from selling physical
+goods rather than providing services.
+
+148
+00:03:07,670 --> 00:03:07,680
+goods rather than providing services.
+ 
+
+149
+00:03:07,680 --> 00:03:10,229
+goods rather than providing services.
+And finally, we have cost of goods sold
+
+150
+00:03:10,229 --> 00:03:10,239
+And finally, we have cost of goods sold
+ 
+
+151
+00:03:10,239 --> 00:03:12,790
+And finally, we have cost of goods sold
+instead of cost of services. These
+
+152
+00:03:12,790 --> 00:03:12,800
+instead of cost of services. These
+ 
+
+153
+00:03:12,800 --> 00:03:15,030
+instead of cost of services. These
+represent the direct costs associated
+
+154
+00:03:15,030 --> 00:03:15,040
+represent the direct costs associated
+ 
+
+155
+00:03:15,040 --> 00:03:17,509
+represent the direct costs associated
+with purchasing physical goods that are
+
+156
+00:03:17,509 --> 00:03:17,519
+with purchasing physical goods that are
+ 
+
+157
+00:03:17,519 --> 00:03:20,869
+with purchasing physical goods that are
+later sold onto customers. Right? Let's
+
+158
+00:03:20,869 --> 00:03:20,879
+later sold onto customers. Right? Let's
+ 
+
+159
+00:03:20,879 --> 00:03:23,270
+later sold onto customers. Right? Let's
+look at a manufacturing business.
+
+160
+00:03:23,270 --> 00:03:23,280
+look at a manufacturing business.
+ 
+
+161
+00:03:23,280 --> 00:03:25,750
+look at a manufacturing business.
+Gunther's Golden Beans is a coffee
+
+162
+00:03:25,750 --> 00:03:25,760
+Gunther's Golden Beans is a coffee
+ 
+
+163
+00:03:25,760 --> 00:03:27,910
+Gunther's Golden Beans is a coffee
+roaster. It's a manufacturing business
+
+164
+00:03:27,910 --> 00:03:27,920
+roaster. It's a manufacturing business
+ 
+
+165
+00:03:27,920 --> 00:03:30,630
+roaster. It's a manufacturing business
+because it takes raw coffee beans and
+
+166
+00:03:30,630 --> 00:03:30,640
+because it takes raw coffee beans and
+ 
+
+167
+00:03:30,640 --> 00:03:32,550
+because it takes raw coffee beans and
+processes them through roasting,
+
+168
+00:03:32,550 --> 00:03:32,560
+processes them through roasting,
+ 
+
+169
+00:03:32,560 --> 00:03:34,869
+processes them through roasting,
+grinding, and packaging to create a
+
+170
+00:03:34,869 --> 00:03:34,879
+grinding, and packaging to create a
+ 
+
+171
+00:03:34,879 --> 00:03:37,270
+grinding, and packaging to create a
+finished product which it then sells.
+
+172
+00:03:37,270 --> 00:03:37,280
+finished product which it then sells.
+ 
+
+173
+00:03:37,280 --> 00:03:39,350
+finished product which it then sells.
+This is a different business, so it has
+
+174
+00:03:39,350 --> 00:03:39,360
+This is a different business, so it has
+ 
+
+175
+00:03:39,360 --> 00:03:41,670
+This is a different business, so it has
+a different chart of accounts. As you
+
+176
+00:03:41,670 --> 00:03:41,680
+a different chart of accounts. As you
+ 
+
+177
+00:03:41,680 --> 00:03:44,470
+a different chart of accounts. As you
+can see, inventory has been split into
+
+178
+00:03:44,470 --> 00:03:44,480
+can see, inventory has been split into
+ 
+
+179
+00:03:44,480 --> 00:03:46,630
+can see, inventory has been split into
+three accounts to reflect the three
+
+180
+00:03:46,630 --> 00:03:46,640
+three accounts to reflect the three
+ 
+
+181
+00:03:46,640 --> 00:03:49,030
+three accounts to reflect the three
+different stages of production. We have
+
+182
+00:03:49,030 --> 00:03:49,040
+different stages of production. We have
+ 
+
+183
+00:03:49,040 --> 00:03:50,869
+different stages of production. We have
+raw materials, which represent the
+
+184
+00:03:50,869 --> 00:03:50,879
+raw materials, which represent the
+ 
+
+185
+00:03:50,879 --> 00:03:53,030
+raw materials, which represent the
+unroasted coffee beans and packaging
+
+186
+00:03:53,030 --> 00:03:53,040
+unroasted coffee beans and packaging
+ 
+
+187
+00:03:53,040 --> 00:03:54,949
+unroasted coffee beans and packaging
+materials. work in progress, which
+
+188
+00:03:54,949 --> 00:03:54,959
+materials. work in progress, which
+ 
+
+189
+00:03:54,959 --> 00:03:56,789
+materials. work in progress, which
+includes partially completed products
+
+190
+00:03:56,789 --> 00:03:56,799
+includes partially completed products
+ 
+
+191
+00:03:56,799 --> 00:03:59,270
+includes partially completed products
+that aren't yet ready for sale, and
+
+192
+00:03:59,270 --> 00:03:59,280
+that aren't yet ready for sale, and
+ 
+
+193
+00:03:59,280 --> 00:04:01,030
+that aren't yet ready for sale, and
+finished goods, which are roasted coffee
+
+194
+00:04:01,030 --> 00:04:01,040
+finished goods, which are roasted coffee
+ 
+
+195
+00:04:01,040 --> 00:04:02,869
+finished goods, which are roasted coffee
+beans that have been packaged and are
+
+196
+00:04:02,869 --> 00:04:02,879
+beans that have been packaged and are
+ 
+
+197
+00:04:02,879 --> 00:04:05,190
+beans that have been packaged and are
+ready to be sold. A well ststructured
+
+198
+00:04:05,190 --> 00:04:05,200
+ready to be sold. A well ststructured
+ 
+
+199
+00:04:05,200 --> 00:04:07,030
+ready to be sold. A well ststructured
+chart of accounts can help businesses
+
+200
+00:04:07,030 --> 00:04:07,040
+chart of accounts can help businesses
+ 
+
+201
+00:04:07,040 --> 00:04:09,030
+chart of accounts can help businesses
+stay organized and prepare financial
+
+202
+00:04:09,030 --> 00:04:09,040
+stay organized and prepare financial
+ 
+
+203
+00:04:09,040 --> 00:04:11,270
+stay organized and prepare financial
+statements. All we need now are some
+
+204
+00:04:11,270 --> 00:04:11,280
+statements. All we need now are some
+ 
+
+205
+00:04:11,280 --> 00:04:13,429
+statements. All we need now are some
+numbers, which we can get from the trial
+
+206
+00:04:13,429 --> 00:04:13,439
+numbers, which we can get from the trial
+ 
+
+207
+00:04:13,439 --> 00:04:16,150
+numbers, which we can get from the trial
+balance. I cover that in this video
+
+208
+00:04:16,150 --> 00:04:16,160
+balance. I cover that in this video
+ 
+
+209
+00:04:16,160 --> 00:04:17,909
+balance. I cover that in this video
+right here. So, if you'd like to learn
+
+210
+00:04:17,909 --> 00:04:17,919
+right here. So, if you'd like to learn
+ 
+
+211
+00:04:17,919 --> 00:04:20,310
+right here. So, if you'd like to learn
+more, be sure to check that one out
+
+212
+00:04:20,310 --> 00:04:20,320
+more, be sure to check that one out
+ 
+
+213
+00:04:20,320 --> 00:04:22,959
+more, be sure to check that one out
+next.
+

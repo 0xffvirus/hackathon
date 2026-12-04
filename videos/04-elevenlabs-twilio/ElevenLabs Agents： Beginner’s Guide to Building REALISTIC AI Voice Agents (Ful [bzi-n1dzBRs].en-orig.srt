@@ -1,0 +1,3484 @@
+1
+00:00:00,080 --> 00:00:03,840
+Thanks for calling Victory Fitness. This
+
+2
+00:00:01,360 --> 00:00:05,759
+is Amy. How can I help you today?
+
+3
+00:00:03,840 --> 00:00:09,519
+>> Hey, [clears throat] Amy. I uh just
+
+4
+00:00:05,759 --> 00:00:11,440
+wondering how you're doing today.
+
+5
+00:00:09,519 --> 00:00:13,360
+>> I'm doing great. Thanks for asking. I
+
+6
+00:00:11,440 --> 00:00:15,200
+hope you're having a wonderful day, too.
+
+7
+00:00:13,360 --> 00:00:15,679
+How can I assist you with Victory Gyms
+
+8
+00:00:15,200 --> 00:00:17,279
+today?
+
+9
+00:00:15,679 --> 00:00:18,960
+>> Hey, you know, I was in a car accident.
+
+10
+00:00:17,279 --> 00:00:20,240
+My arm's broken. I was just wondering if
+
+11
+00:00:18,960 --> 00:00:23,880
+you guys have any programs at the gym
+
+12
+00:00:20,240 --> 00:00:23,880
+that can help with that.
+
+13
+00:00:24,080 --> 00:00:28,080
+>> I'm really sorry to hear about your
+
+14
+00:00:25,840 --> 00:00:29,439
+accident. That sounds really tough. You
+
+15
+00:00:28,080 --> 00:00:32,000
+know, I could probably spar with the
+
+16
+00:00:29,439 --> 00:00:33,760
+guys at the gym. Even if I am missing
+
+17
+00:00:32,000 --> 00:00:35,040
+one arm, I could probably still win,
+
+18
+00:00:33,760 --> 00:00:37,920
+too.
+
+19
+00:00:35,040 --> 00:00:39,600
+>> I appreciate the confidence. And hey,
+
+20
+00:00:37,920 --> 00:00:41,520
+that's the spirit we love here at
+
+21
+00:00:39,600 --> 00:00:42,559
+Victory.
+
+22
+00:00:41,520 --> 00:00:43,520
+That said,
+
+23
+00:00:42,559 --> 00:00:45,920
+>> thank you so much.
+
+24
+00:00:43,520 --> 00:00:47,440
+>> You're very welcome, Mark. Thanks again
+
+25
+00:00:45,920 --> 00:00:49,200
+for calling Victory Jim.
+
+26
+00:00:47,440 --> 00:00:50,559
+>> Bye-bye.
+
+27
+00:00:49,200 --> 00:00:52,399
+I've got to say that is the most
+
+28
+00:00:50,559 --> 00:00:54,000
+realistic production capable voice agent
+
+29
+00:00:52,399 --> 00:00:55,440
+I've ever built. And I've built a lot of
+
+30
+00:00:54,000 --> 00:00:56,879
+them. I've built voice agents for
+
+31
+00:00:55,440 --> 00:00:59,039
+companies around the world, scaling my
+
+32
+00:00:56,879 --> 00:01:00,800
+own voice agency to 11K in my highest
+
+33
+00:00:59,039 --> 00:01:02,399
+month. The number one question I get
+
+34
+00:01:00,800 --> 00:01:03,520
+from clients is, can you get me
+
+35
+00:01:02,399 --> 00:01:06,080
+something that doesn't sound like a
+
+36
+00:01:03,520 --> 00:01:07,119
+robot? Well, 11 Labs is that answer. In
+
+37
+00:01:06,080 --> 00:01:08,400
+this video, I'll be teaching you
+
+38
+00:01:07,119 --> 00:01:10,479
+everything you need to know to create
+
+39
+00:01:08,400 --> 00:01:11,840
+your first ever 11 Labs voice agent.
+
+40
+00:01:10,479 --> 00:01:13,439
+We'll actually be creating that exact
+
+41
+00:01:11,840 --> 00:01:15,040
+voice agent you just heard from scratch.
+
+42
+00:01:13,439 --> 00:01:17,119
+It's an after hours and overflow agent
+
+43
+00:01:15,040 --> 00:01:18,640
+for a gym. And as I build it live, I'll
+
+44
+00:01:17,119 --> 00:01:20,080
+teach you the best settings, best
+
+45
+00:01:18,640 --> 00:01:21,920
+prompting, and how to actually connect
+
+46
+00:01:20,080 --> 00:01:23,759
+it to make.com and edit it in
+
+47
+00:01:21,920 --> 00:01:25,920
+seamlessly. Let's get into it. First,
+
+48
+00:01:23,759 --> 00:01:27,920
+you want to head over to 11 Labs and
+
+49
+00:01:25,920 --> 00:01:29,119
+we'll create an account with them. Feel
+
+50
+00:01:27,920 --> 00:01:31,119
+free to create an account just using
+
+51
+00:01:29,119 --> 00:01:34,320
+your Google Oath. And what I want to
+
+52
+00:01:31,119 --> 00:01:36,159
+choose here is the 11 Labs agents build
+
+53
+00:01:34,320 --> 00:01:37,680
+and manage your agents platform. Can put
+
+54
+00:01:36,159 --> 00:01:39,200
+in our name and then we'll just fill out
+
+55
+00:01:37,680 --> 00:01:41,520
+these details. All right. So, the good
+
+56
+00:01:39,200 --> 00:01:43,360
+news is this entire platform is free to
+
+57
+00:01:41,520 --> 00:01:45,200
+start. So, you can follow along with me
+
+58
+00:01:43,360 --> 00:01:46,720
+and set this up as you're watching this
+
+59
+00:01:45,200 --> 00:01:48,399
+video. Let's go over to the agent
+
+60
+00:01:46,720 --> 00:01:50,960
+section. And our first step will
+
+61
+00:01:48,399 --> 00:01:52,479
+actually be to create a new agent. Here
+
+62
+00:01:50,960 --> 00:01:54,079
+we can choose between personal and
+
+63
+00:01:52,479 --> 00:01:55,840
+business agent. I'll choose a business
+
+64
+00:01:54,079 --> 00:01:57,759
+agent because that's the gym agent we
+
+65
+00:01:55,840 --> 00:02:00,159
+are recreating. And under here, what
+
+66
+00:01:57,759 --> 00:02:02,719
+11labs nicely does is it has all of
+
+67
+00:02:00,159 --> 00:02:04,880
+these pre-mplated agents we can choose
+
+68
+00:02:02,719 --> 00:02:06,320
+from. I'll do fitness and wellness and
+
+69
+00:02:04,880 --> 00:02:08,080
+customer support since we're doing an
+
+70
+00:02:06,320 --> 00:02:09,759
+off hours and overflow agent. Since
+
+71
+00:02:08,080 --> 00:02:12,080
+we're creating the agent based off this
+
+72
+00:02:09,759 --> 00:02:13,840
+website right here, I'll copy the URL of
+
+73
+00:02:12,080 --> 00:02:16,160
+the website and paste it in. That way,
+
+74
+00:02:13,840 --> 00:02:18,160
+it will actually train the system prompt
+
+75
+00:02:16,160 --> 00:02:21,040
+off this website. Put in the name San
+
+76
+00:02:18,160 --> 00:02:23,200
+Diego Jim Taco. And I'll give it a brief
+
+77
+00:02:21,040 --> 00:02:24,720
+2 to three sentence max goal of what I
+
+78
+00:02:23,200 --> 00:02:26,640
+want this agent to accomplish. And I'll
+
+79
+00:02:24,720 --> 00:02:30,239
+use whisper flow. Saves a lot of time. I
+
+80
+00:02:26,640 --> 00:02:33,200
+want you to capture any caller that's
+
+81
+00:02:30,239 --> 00:02:35,120
+off hours or overflow. Answer any of
+
+82
+00:02:33,200 --> 00:02:37,440
+their questions. And more importantly,
+
+83
+00:02:35,120 --> 00:02:39,360
+if they want to set up and start a
+
+84
+00:02:37,440 --> 00:02:43,200
+membership, you need to collect their
+
+85
+00:02:39,360 --> 00:02:44,879
+full name, phone number, and email.
+
+86
+00:02:43,200 --> 00:02:46,720
+We are now inside our agent. First thing
+
+87
+00:02:44,879 --> 00:02:48,160
+I like to do is configure the prompt. As
+
+88
+00:02:46,720 --> 00:02:49,680
+you can see, this prompt is fully
+
+89
+00:02:48,160 --> 00:02:51,360
+trained off of the website that it
+
+90
+00:02:49,680 --> 00:02:53,360
+scraped previously here, which is pretty
+
+91
+00:02:51,360 --> 00:02:55,360
+impressive. But to be clear, this prompt
+
+92
+00:02:53,360 --> 00:02:56,959
+that it builds out is great for a demo.
+
+93
+00:02:55,360 --> 00:02:59,360
+It's not good for building out anything
+
+94
+00:02:56,959 --> 00:03:01,680
+real. So, that's why I made a custom GPT
+
+95
+00:02:59,360 --> 00:03:04,480
+that will take this entire prompt for us
+
+96
+00:03:01,680 --> 00:03:06,319
+and actually build something solid. This
+
+97
+00:03:04,480 --> 00:03:08,400
+is an 11labs conversational agents
+
+98
+00:03:06,319 --> 00:03:09,920
+prompter, and it's V3 optimized.
+
+99
+00:03:08,400 --> 00:03:11,200
+Essentially, it can do the expressive
+
+100
+00:03:09,920 --> 00:03:12,959
+mode like you heard in the demo. So what
+
+101
+00:03:11,200 --> 00:03:14,959
+I'll do is I'll take this entire prompt
+
+102
+00:03:12,959 --> 00:03:16,480
+paste it in and then may ask me some
+
+103
+00:03:14,959 --> 00:03:18,800
+questions before I build your production
+
+104
+00:03:16,480 --> 00:03:20,800
+ready system prompt are using V3
+
+105
+00:03:18,800 --> 00:03:22,560
+conversational expressive mode and I'm
+
+106
+00:03:20,800 --> 00:03:24,879
+going to say yes and this will change
+
+107
+00:03:22,560 --> 00:03:26,959
+the outcome of the prompt. This GBT is
+
+108
+00:03:24,879 --> 00:03:28,800
+trained off of the entire 11 Labs
+
+109
+00:03:26,959 --> 00:03:30,480
+documentation and also a lot of my own
+
+110
+00:03:28,800 --> 00:03:32,000
+best prompting practices. As that's
+
+111
+00:03:30,480 --> 00:03:34,159
+cooking up there's a few settings I want
+
+112
+00:03:32,000 --> 00:03:35,680
+to configure. First the voices. So as I
+
+113
+00:03:34,159 --> 00:03:37,440
+mentioned we're not going to be using
+
+114
+00:03:35,680 --> 00:03:39,280
+the traditional voices because they
+
+115
+00:03:37,440 --> 00:03:41,200
+don't sound nearly as realistic as the
+
+116
+00:03:39,280 --> 00:03:43,599
+expressive voices. So, first what I want
+
+117
+00:03:41,200 --> 00:03:46,080
+to do is hit expressive mode. This will
+
+118
+00:03:43,599 --> 00:03:48,000
+enable the new V3 conversational alpha
+
+119
+00:03:46,080 --> 00:03:50,239
+that includes all of these suggested
+
+120
+00:03:48,000 --> 00:03:52,720
+audio tags along with some very
+
+121
+00:03:50,239 --> 00:03:54,959
+conversationally optimized voices. I've
+
+122
+00:03:52,720 --> 00:03:58,080
+tried all these voices and my favorite
+
+123
+00:03:54,959 --> 00:03:59,840
+one for the woman is by far this one
+
+124
+00:03:58,080 --> 00:04:02,080
+right here. Sounds the most realistic
+
+125
+00:03:59,840 --> 00:04:03,840
+out of all that I've tried. And a second
+
+126
+00:04:02,080 --> 00:04:06,000
+best if you're looking for a strong male
+
+127
+00:04:03,840 --> 00:04:08,000
+voice would be Jonathan. The rest are
+
+128
+00:04:06,000 --> 00:04:10,159
+good, but they're not as good as these
+
+129
+00:04:08,000 --> 00:04:12,480
+voices, I'd say. Under suggested audio
+
+130
+00:04:10,159 --> 00:04:14,400
+tags, what I like to do is actually add
+
+131
+00:04:12,480 --> 00:04:16,880
+all of these. Now, what we can do is
+
+132
+00:04:14,400 --> 00:04:18,880
+tell the agent when it should invoke any
+
+133
+00:04:16,880 --> 00:04:20,959
+one of these audio tags. I don't find it
+
+134
+00:04:18,880 --> 00:04:23,440
+necessary. I think on average, these
+
+135
+00:04:20,959 --> 00:04:25,840
+LLMs do a really good job at deciding
+
+136
+00:04:23,440 --> 00:04:27,360
+when to invoke the audio tags at the
+
+137
+00:04:25,840 --> 00:04:28,800
+appropriate moments. And so, I'll go
+
+138
+00:04:27,360 --> 00:04:30,960
+ahead and give it some liberty and add
+
+139
+00:04:28,800 --> 00:04:33,120
+all of them. To be clear, this is not
+
+140
+00:04:30,960 --> 00:04:35,600
+the all the audio tags the model has
+
+141
+00:04:33,120 --> 00:04:37,600
+access to. There's actually plethora
+
+142
+00:04:35,600 --> 00:04:39,360
+that it can invoke at any point. I'll
+
+143
+00:04:37,600 --> 00:04:41,199
+close this. Under here, we can actually
+
+144
+00:04:39,360 --> 00:04:42,639
+add additional languages, and I'll cover
+
+145
+00:04:41,199 --> 00:04:44,320
+this later in the video because it's
+
+146
+00:04:42,639 --> 00:04:46,160
+very powerful. And now, the LLM,
+
+147
+00:04:44,320 --> 00:04:48,479
+arguably one of the most important parts
+
+148
+00:04:46,160 --> 00:04:50,400
+of setting up this assistant. The LLM is
+
+149
+00:04:48,479 --> 00:04:53,919
+the brain of the agent. And so, what we
+
+150
+00:04:50,400 --> 00:04:56,160
+want to use here is either an LLM
+
+151
+00:04:53,919 --> 00:04:58,880
+optimized for speed, that is the
+
+152
+00:04:56,160 --> 00:05:00,560
+latency. Latency being the time between
+
+153
+00:04:58,880 --> 00:05:02,400
+when the speaker finishes talking and
+
+154
+00:05:00,560 --> 00:05:04,000
+when the agent responds, or the
+
+155
+00:05:02,400 --> 00:05:06,000
+intelligence. What I like to do for most
+
+156
+00:05:04,000 --> 00:05:08,400
+agents is use the ultra low latency 11
+
+157
+00:05:06,000 --> 00:05:10,560
+Labs model. you've got 187 millisecond
+
+158
+00:05:08,400 --> 00:05:13,280
+latency, which in other words is really
+
+159
+00:05:10,560 --> 00:05:15,520
+fast. So, I like using this one for most
+
+160
+00:05:13,280 --> 00:05:17,280
+purposes. Now, to be clear, if I am
+
+161
+00:05:15,520 --> 00:05:19,759
+doing some tool function calling, I
+
+162
+00:05:17,280 --> 00:05:22,400
+don't find this models smart enough. So,
+
+163
+00:05:19,759 --> 00:05:24,240
+I'd use instead GPT 4.1, which has a
+
+164
+00:05:22,400 --> 00:05:25,680
+good balance of latency and
+
+165
+00:05:24,240 --> 00:05:28,320
+intelligence. You can select that right
+
+166
+00:05:25,680 --> 00:05:30,639
+here. But for now, this is perfect model
+
+167
+00:05:28,320 --> 00:05:32,400
+Quen 3 for all I need. You can choose
+
+168
+00:05:30,639 --> 00:05:34,080
+under temperature whether you want the
+
+169
+00:05:32,400 --> 00:05:35,440
+agent to be deterministic or not. I
+
+170
+00:05:34,080 --> 00:05:37,600
+always keep it at zero. Just keep it at
+
+171
+00:05:35,440 --> 00:05:40,720
+zero. Close. Let's go back and see what
+
+172
+00:05:37,600 --> 00:05:42,639
+our GPT has cooked up for us. What I'll
+
+173
+00:05:40,720 --> 00:05:44,560
+do is just copy it, bring it back, paste
+
+174
+00:05:42,639 --> 00:05:46,160
+it in, and let's go through it. Okay, so
+
+175
+00:05:44,560 --> 00:05:48,320
+in general, whenever you're prompting an
+
+176
+00:05:46,160 --> 00:05:51,280
+assistant, you want to have four things:
+
+177
+00:05:48,320 --> 00:05:52,800
+roles, rules, steps, and skills. You can
+
+178
+00:05:51,280 --> 00:05:55,280
+apply this framework pretty much across
+
+179
+00:05:52,800 --> 00:05:57,520
+the spectrum when interfacing with LLMs.
+
+180
+00:05:55,280 --> 00:05:59,039
+It's because these LLMs perform a lot
+
+181
+00:05:57,520 --> 00:06:00,960
+better when you tell them what their
+
+182
+00:05:59,039 --> 00:06:02,240
+defined personality or role is. Here,
+
+183
+00:06:00,960 --> 00:06:04,000
+we're doing both of that. We're saying,
+
+184
+00:06:02,240 --> 00:06:06,479
+"Here's your role. You answer calls
+
+185
+00:06:04,000 --> 00:06:08,639
+during off hours and we explain what
+
+186
+00:06:06,479 --> 00:06:10,080
+they do and you represent this gym right
+
+187
+00:06:08,639 --> 00:06:11,840
+here. Personality. You're warm,
+
+188
+00:06:10,080 --> 00:06:14,720
+friendly, and efficient. You're calm and
+
+189
+00:06:11,840 --> 00:06:16,960
+steady in base. Goals. This would be
+
+190
+00:06:14,720 --> 00:06:18,639
+under the steps layer. What is the agent
+
+191
+00:06:16,960 --> 00:06:21,039
+actually trying to achieve? We're giving
+
+192
+00:06:18,639 --> 00:06:22,960
+a clear welcome. Greet the client.
+
+193
+00:06:21,039 --> 00:06:25,120
+Understand the intent. Determine whether
+
+194
+00:06:22,960 --> 00:06:27,199
+the caller has questions. Provide
+
+195
+00:06:25,120 --> 00:06:29,440
+membership information. Offer free intro
+
+196
+00:06:27,199 --> 00:06:31,039
+class. Transition. Collect required
+
+197
+00:06:29,440 --> 00:06:32,800
+information. Now this is where my GPT
+
+198
+00:06:31,039 --> 00:06:35,039
+really shines because it has a standard
+
+199
+00:06:32,800 --> 00:06:36,800
+framework it invokes when collecting
+
+200
+00:06:35,039 --> 00:06:38,240
+information that is like email phone
+
+201
+00:06:36,800 --> 00:06:39,840
+number which historically voice agents
+
+202
+00:06:38,240 --> 00:06:41,520
+have struggled with. It then closes the
+
+203
+00:06:39,840 --> 00:06:44,000
+call and here we have the data
+
+204
+00:06:41,520 --> 00:06:47,039
+collection section which shows say under
+
+205
+00:06:44,000 --> 00:06:48,880
+email how to read back the information.
+
+206
+00:06:47,039 --> 00:06:51,360
+So it'll say what's the best email and
+
+207
+00:06:48,880 --> 00:06:54,400
+then read it back only spelling the
+
+208
+00:06:51,360 --> 00:06:55,919
+person's name not their Gmail or okay
+
+209
+00:06:54,400 --> 00:06:57,919
+and then we have some more specific
+
+210
+00:06:55,919 --> 00:07:00,479
+information. Finally we have our rules
+
+211
+00:06:57,919 --> 00:07:02,080
+section. This is more of some general
+
+212
+00:07:00,479 --> 00:07:03,840
+room rules which you'll probably want to
+
+213
+00:07:02,080 --> 00:07:06,080
+customize depending on your assistant.
+
+214
+00:07:03,840 --> 00:07:08,479
+The final section is the expressive mode
+
+215
+00:07:06,080 --> 00:07:10,400
+guidance. Now, this is for the bonus
+
+216
+00:07:08,479 --> 00:07:12,479
+section that only applies to us since
+
+217
+00:07:10,400 --> 00:07:15,360
+we're using the V3 model. And this comes
+
+218
+00:07:12,479 --> 00:07:17,440
+actually directly out of the 11 Labs
+
+219
+00:07:15,360 --> 00:07:19,280
+documentation. So, all of this is just
+
+220
+00:07:17,440 --> 00:07:21,599
+to try and match the caller's energy. It
+
+221
+00:07:19,280 --> 00:07:24,400
+also gives some specific examples. So
+
+222
+00:07:21,599 --> 00:07:28,160
+for instance, the way this works is the
+
+223
+00:07:24,400 --> 00:07:30,240
+conversation will output said tags with
+
+224
+00:07:28,160 --> 00:07:32,080
+the appropriate response from the model.
+
+225
+00:07:30,240 --> 00:07:33,759
+So for instance, if the person says,
+
+226
+00:07:32,080 --> 00:07:35,759
+"Yeah, I would love to sign up." Agent
+
+227
+00:07:33,759 --> 00:07:37,919
+then says, "Cheerfully, that's awesome."
+
+228
+00:07:35,759 --> 00:07:40,400
+Right there is an audio tag, which will
+
+229
+00:07:37,919 --> 00:07:42,400
+change the way that it says this next
+
+230
+00:07:40,400 --> 00:07:44,400
+sentence right here. Great. We'd love to
+
+231
+00:07:42,400 --> 00:07:46,080
+have you. I'll just grab a few details.
+
+232
+00:07:44,400 --> 00:07:47,520
+That's why this expressive mode guidance
+
+233
+00:07:46,080 --> 00:07:49,120
+is so important. Now that you understand
+
+234
+00:07:47,520 --> 00:07:51,360
+the prompt, let's configure the settings
+
+235
+00:07:49,120 --> 00:07:53,360
+before we test the agent. First, we want
+
+236
+00:07:51,360 --> 00:07:55,599
+to set the time zone. If I know my
+
+237
+00:07:53,360 --> 00:07:57,680
+agent's going to be operating in Pacific
+
+238
+00:07:55,599 --> 00:07:59,360
+time, then I'll set it to Pacific time.
+
+239
+00:07:57,680 --> 00:08:01,039
+There's also this extra button, default
+
+240
+00:07:59,360 --> 00:08:02,720
+personality, I like to have that on. You
+
+241
+00:08:01,039 --> 00:08:04,400
+can read the details of it. The other
+
+242
+00:08:02,720 --> 00:08:05,919
+small prompting thing we need to do is
+
+243
+00:08:04,400 --> 00:08:07,520
+just configure the first message. I
+
+244
+00:08:05,919 --> 00:08:09,039
+don't normally like the first default
+
+245
+00:08:07,520 --> 00:08:10,400
+messages it gives me, so I'd like to say
+
+246
+00:08:09,039 --> 00:08:12,479
+something instead like, "Thanks for
+
+247
+00:08:10,400 --> 00:08:14,000
+calling." Victory. Make it sound like a
+
+248
+00:08:12,479 --> 00:08:16,160
+human is actually picking up the phone.
+
+249
+00:08:14,000 --> 00:08:18,160
+I'm Tom. How can I help you today? Just
+
+250
+00:08:16,160 --> 00:08:20,720
+keep it short and simple. A little pro
+
+251
+00:08:18,160 --> 00:08:23,199
+tip. These models right here they're the
+
+252
+00:08:20,720 --> 00:08:25,840
+V3 models don't allow you to actually
+
+253
+00:08:23,199 --> 00:08:27,840
+configure the voice speed. So if you
+
+254
+00:08:25,840 --> 00:08:29,199
+look at the previous models like flash
+
+255
+00:08:27,840 --> 00:08:30,800
+you can actually configure the voice
+
+256
+00:08:29,199 --> 00:08:33,200
+speed in tonality but this model
+
+257
+00:08:30,800 --> 00:08:35,599
+doesn't. But a quick workaround I found
+
+258
+00:08:33,200 --> 00:08:38,159
+when using this is we can just put in
+
+259
+00:08:35,599 --> 00:08:41,120
+directly into the sentence structure a
+
+260
+00:08:38,159 --> 00:08:43,120
+tag such as fast and it will say this
+
+261
+00:08:41,120 --> 00:08:44,560
+exact phrase right here a lot quicker.
+
+262
+00:08:43,120 --> 00:08:46,000
+So something I like to do is say thank
+
+263
+00:08:44,560 --> 00:08:47,600
+you for calling victory. I'm Tom. How
+
+264
+00:08:46,000 --> 00:08:50,160
+can I help you today? And we could even
+
+265
+00:08:47,600 --> 00:08:53,440
+put in at the end a little sneeze or a
+
+266
+00:08:50,160 --> 00:08:56,160
+little cough or my personal favorite a
+
+267
+00:08:53,440 --> 00:08:58,240
+clears throat which is very realistic
+
+268
+00:08:56,160 --> 00:09:00,320
+almost realistic. I'll paste that in
+
+269
+00:08:58,240 --> 00:09:01,760
+last. Turn this off. You don't want the
+
+270
+00:09:00,320 --> 00:09:03,360
+first message to be interruptible
+
+271
+00:09:01,760 --> 00:09:04,800
+otherwise it can throw off the flow of
+
+272
+00:09:03,360 --> 00:09:06,800
+the entire conversation. I'll hit
+
+273
+00:09:04,800 --> 00:09:08,560
+publish and then continue going through
+
+274
+00:09:06,800 --> 00:09:10,560
+my agent here. Next we'll go over the
+
+275
+00:09:08,560 --> 00:09:12,160
+workflow branch. We're not going to mess
+
+276
+00:09:10,560 --> 00:09:13,839
+with this today but this is the subject
+
+277
+00:09:12,160 --> 00:09:16,080
+for a future video. Okay. We also won't
+
+278
+00:09:13,839 --> 00:09:17,680
+be covering branches in today's video.
+
+279
+00:09:16,080 --> 00:09:19,360
+The next most important thing is setting
+
+280
+00:09:17,680 --> 00:09:22,399
+up your knowledge base. So don't be
+
+281
+00:09:19,360 --> 00:09:23,920
+confused or misled. Just because there's
+
+282
+00:09:22,399 --> 00:09:25,440
+some surface layer information that was
+
+283
+00:09:23,920 --> 00:09:27,200
+scraped from the website inserted
+
+284
+00:09:25,440 --> 00:09:28,800
+directly into the system prompt does not
+
+285
+00:09:27,200 --> 00:09:30,399
+guarantee that our agent will have the
+
+286
+00:09:28,800 --> 00:09:31,920
+answers to everything inside of the
+
+287
+00:09:30,399 --> 00:09:33,200
+website. In order for that to be the
+
+288
+00:09:31,920 --> 00:09:35,360
+case, we need to actually scrape the
+
+289
+00:09:33,200 --> 00:09:37,120
+entire website, form a knowledge base,
+
+290
+00:09:35,360 --> 00:09:38,800
+and insert it directly into 11 Labs.
+
+291
+00:09:37,120 --> 00:09:41,120
+Luckily, that's as simple as just taking
+
+292
+00:09:38,800 --> 00:09:43,279
+our entire URL right here, adding the
+
+293
+00:09:41,120 --> 00:09:45,279
+document, pasting it in, and it will
+
+294
+00:09:43,279 --> 00:09:46,800
+actually map the entire website if we
+
+295
+00:09:45,279 --> 00:09:48,560
+want. The reason we do this is because
+
+296
+00:09:46,800 --> 00:09:50,480
+if we were to try and copy the entire
+
+297
+00:09:48,560 --> 00:09:52,160
+website's information, it wouldn't fit
+
+298
+00:09:50,480 --> 00:09:54,080
+into the system prompt. That's why we
+
+299
+00:09:52,160 --> 00:09:56,800
+have to use a knowledge base. In other
+
+300
+00:09:54,080 --> 00:09:59,120
+words, set up a rag system retrieval
+
+301
+00:09:56,800 --> 00:10:01,600
+augmented generation, which essentially
+
+302
+00:09:59,120 --> 00:10:03,839
+allows the LLM to search through a bunch
+
+303
+00:10:01,600 --> 00:10:05,600
+of information and come back with the
+
+304
+00:10:03,839 --> 00:10:08,480
+information of interest. What we can
+
+305
+00:10:05,600 --> 00:10:11,279
+configure is the URL and then the crawl
+
+306
+00:10:08,480 --> 00:10:13,519
+depth. So, this controls how far the
+
+307
+00:10:11,279 --> 00:10:15,760
+crawler will go into all the different
+
+308
+00:10:13,519 --> 00:10:17,600
+sublinks the website may have. I like to
+
+309
+00:10:15,760 --> 00:10:20,800
+keep this around three just for the sake
+
+310
+00:10:17,600 --> 00:10:22,800
+of time. We do have a cap here of max
+
+311
+00:10:20,800 --> 00:10:24,800
+10,000 different links. All right, hit
+
+312
+00:10:22,800 --> 00:10:27,200
+add website. And so, I can close this
+
+313
+00:10:24,800 --> 00:10:29,360
+and let this run. I'll also hit enable
+
+314
+00:10:27,200 --> 00:10:31,120
+rag like I mentioned previously to use
+
+315
+00:10:29,360 --> 00:10:33,360
+this document. Over here in the analysis
+
+316
+00:10:31,120 --> 00:10:35,279
+section, this is where all of our calls
+
+317
+00:10:33,360 --> 00:10:37,440
+will go. More on this later. here under
+
+318
+00:10:35,279 --> 00:10:38,640
+tools. I'll explain this as well, but
+
+319
+00:10:37,440 --> 00:10:40,480
+essentially this is how we get the agent
+
+320
+00:10:38,640 --> 00:10:42,000
+to execute functions on our behalf.
+
+321
+00:10:40,480 --> 00:10:45,040
+Maybe we wanted to send a text message
+
+322
+00:10:42,000 --> 00:10:46,240
+or send out an email or update a CRM.
+
+323
+00:10:45,040 --> 00:10:48,399
+That's where this would be happening
+
+324
+00:10:46,240 --> 00:10:50,640
+right here. Tests. What you can do is
+
+325
+00:10:48,399 --> 00:10:51,760
+create a test to directly test the
+
+326
+00:10:50,640 --> 00:10:53,839
+assistant. And there's a few different
+
+327
+00:10:51,760 --> 00:10:55,519
+ways to do this. And in our test tab, we
+
+328
+00:10:53,839 --> 00:10:57,600
+have three different ways to test this
+
+329
+00:10:55,519 --> 00:10:59,440
+assistant directly. We have a next reply
+
+330
+00:10:57,600 --> 00:11:01,040
+test, a tool invocation test to test the
+
+331
+00:10:59,440 --> 00:11:03,040
+direct tools, and then a simulation
+
+332
+00:11:01,040 --> 00:11:04,959
+test. One thing we can try doing is just
+
+333
+00:11:03,040 --> 00:11:06,959
+testing the assistant by running a
+
+334
+00:11:04,959 --> 00:11:09,200
+simple test like let's say we wanted to
+
+335
+00:11:06,959 --> 00:11:10,560
+run a quick test membership test and we
+
+336
+00:11:09,200 --> 00:11:12,880
+can describe the simulated user
+
+337
+00:11:10,560 --> 00:11:14,800
+scenario. A user calls in and asks about
+
+338
+00:11:12,880 --> 00:11:16,800
+the membership pricing. The agent
+
+339
+00:11:14,800 --> 00:11:18,800
+successfully provides information and
+
+340
+00:11:16,800 --> 00:11:20,480
+then we can set our maximum conversation
+
+341
+00:11:18,800 --> 00:11:22,240
+turns to prevent the agent from going
+
+342
+00:11:20,480 --> 00:11:24,079
+into an endless loop. Maybe we'll say
+
+343
+00:11:22,240 --> 00:11:26,079
+four. Since we're not using any other
+
+344
+00:11:24,079 --> 00:11:28,000
+variables, we'll hit create and this
+
+345
+00:11:26,079 --> 00:11:30,000
+will run in the background. The cool
+
+346
+00:11:28,000 --> 00:11:32,959
+part about this functionality is we can
+
+347
+00:11:30,000 --> 00:11:35,120
+create a plethora of tests and then have
+
+348
+00:11:32,959 --> 00:11:37,600
+this function run all of the tests
+
+349
+00:11:35,120 --> 00:11:39,360
+concurrently which then frees up our
+
+350
+00:11:37,600 --> 00:11:41,040
+time to not have to be manually testing.
+
+351
+00:11:39,360 --> 00:11:42,800
+The problem is we still have to manually
+
+352
+00:11:41,040 --> 00:11:44,720
+read through all of the test which still
+
+353
+00:11:42,800 --> 00:11:46,959
+is very timeconuming. Over here we have
+
+354
+00:11:44,720 --> 00:11:48,640
+this widget. This is arguably one of my
+
+355
+00:11:46,959 --> 00:11:50,320
+favorite functionalities with 11 Labs
+
+356
+00:11:48,640 --> 00:11:51,680
+because what this allows us to do is
+
+357
+00:11:50,320 --> 00:11:54,320
+take the voice agent that we've worked
+
+358
+00:11:51,680 --> 00:11:56,240
+so hard to create and paste it onto a
+
+359
+00:11:54,320 --> 00:11:58,000
+website of our choice. I've actually
+
+360
+00:11:56,240 --> 00:11:59,680
+sold this widget as a standalone product
+
+361
+00:11:58,000 --> 00:12:01,040
+before and it's so powerful because all
+
+362
+00:11:59,680 --> 00:12:02,640
+you have to do is take the embedded code
+
+363
+00:12:01,040 --> 00:12:04,320
+within here and bring it over to your
+
+364
+00:12:02,640 --> 00:12:05,519
+website, paste it into the HTML and
+
+365
+00:12:04,320 --> 00:12:07,839
+you'll get something that looks just
+
+366
+00:12:05,519 --> 00:12:10,000
+like this where we can talk to our voice
+
+367
+00:12:07,839 --> 00:12:11,440
+agent on the web just by pressing this
+
+368
+00:12:10,000 --> 00:12:12,560
+button right here and it will connect.
+
+369
+00:12:11,440 --> 00:12:14,399
+>> Victory, I'm Tom. How can I
+
+370
+00:12:12,560 --> 00:12:16,160
+>> Okay, next over to the security tab and
+
+371
+00:12:14,399 --> 00:12:18,959
+we will configure some settings within
+
+372
+00:12:16,160 --> 00:12:20,639
+this tab. First, we have the allow list.
+
+373
+00:12:18,959 --> 00:12:23,200
+If we were concerned about this voice
+
+374
+00:12:20,639 --> 00:12:25,279
+agent being a target from bad actors or
+
+375
+00:12:23,200 --> 00:12:27,519
+maybe we wanted to uphold some security
+
+376
+00:12:25,279 --> 00:12:30,480
+standards within our company, we'd add a
+
+377
+00:12:27,519 --> 00:12:32,240
+specific host to ensure that only
+
+378
+00:12:30,480 --> 00:12:33,760
+members from this host can connect to
+
+379
+00:12:32,240 --> 00:12:35,200
+the voice agent. Then we have the
+
+380
+00:12:33,760 --> 00:12:36,160
+overrides functionality. This is a
+
+381
+00:12:35,200 --> 00:12:38,240
+little bit more advanced, but
+
+382
+00:12:36,160 --> 00:12:40,720
+essentially allows us to control certain
+
+383
+00:12:38,240 --> 00:12:42,800
+parts of the agent. Say I was passing
+
+384
+00:12:40,720 --> 00:12:44,639
+specific data variables that I wanted to
+
+385
+00:12:42,800 --> 00:12:46,399
+insert into the first message for
+
+386
+00:12:44,639 --> 00:12:48,160
+instance or the system prompt. This is
+
+387
+00:12:46,399 --> 00:12:50,320
+where I toggle whether I could insert
+
+388
+00:12:48,160 --> 00:12:52,160
+those variables dynamically. We also
+
+389
+00:12:50,320 --> 00:12:53,680
+have the conversation initiation client
+
+390
+00:12:52,160 --> 00:12:56,399
+data web hook. What this does
+
+391
+00:12:53,680 --> 00:12:58,320
+practically is take information from
+
+392
+00:12:56,399 --> 00:12:59,839
+particular server location, maybe a
+
+393
+00:12:58,320 --> 00:13:02,079
+Google Sheets, and bring it back to the
+
+394
+00:12:59,839 --> 00:13:03,839
+agent at the outset of the call. That's
+
+395
+00:13:02,079 --> 00:13:06,160
+helpful if you were potentially using
+
+396
+00:13:03,839 --> 00:13:07,839
+the client's phone number to retrieve
+
+397
+00:13:06,160 --> 00:13:09,519
+their customer information like their
+
+398
+00:13:07,839 --> 00:13:11,440
+first name or their email address to
+
+399
+00:13:09,519 --> 00:13:13,200
+then quickly reference it during the
+
+400
+00:13:11,440 --> 00:13:14,720
+conversation. We'd control that right
+
+401
+00:13:13,200 --> 00:13:16,399
+here. Post call webbook. I'll show you
+
+402
+00:13:14,720 --> 00:13:18,079
+how to configure that towards the later
+
+403
+00:13:16,399 --> 00:13:20,079
+half of this video. And finally, we have
+
+404
+00:13:18,079 --> 00:13:21,839
+the limits feature, which I've
+
+405
+00:13:20,079 --> 00:13:23,200
+personally been the victim of spam
+
+406
+00:13:21,839 --> 00:13:24,639
+attacks with these voice agents. Since
+
+407
+00:13:23,200 --> 00:13:25,920
+I'm in the public eye, it's more common
+
+408
+00:13:24,639 --> 00:13:27,120
+for someone like me. If you're just
+
+409
+00:13:25,920 --> 00:13:28,800
+starting out, I wouldn't worry about it,
+
+410
+00:13:27,120 --> 00:13:30,560
+but you can add this daily call limit
+
+411
+00:13:28,800 --> 00:13:32,000
+feature, which you can control the
+
+412
+00:13:30,560 --> 00:13:33,519
+number of calls essentially you'd get
+
+413
+00:13:32,000 --> 00:13:34,720
+per day. That's essentially it for the
+
+414
+00:13:33,519 --> 00:13:36,079
+security side. Let's go over to the
+
+415
+00:13:34,720 --> 00:13:37,839
+advanced settings, and we will change
+
+416
+00:13:36,079 --> 00:13:39,760
+some settings in here. By default, since
+
+417
+00:13:37,839 --> 00:13:42,240
+we're using the newest model, we'll be
+
+418
+00:13:39,760 --> 00:13:45,680
+using Scribe. And I'll leave these as
+
+419
+00:13:42,240 --> 00:13:48,639
+our recommended eagerness. This controls
+
+420
+00:13:45,680 --> 00:13:50,720
+how quick the agent is to respond to the
+
+421
+00:13:48,639 --> 00:13:52,399
+caller's previous message. I like to
+
+422
+00:13:50,720 --> 00:13:55,120
+have this high. Traditionally, voice
+
+423
+00:13:52,399 --> 00:13:56,880
+agents struggle with latency, and the
+
+424
+00:13:55,120 --> 00:13:58,800
+lower the latency, typically, the more
+
+425
+00:13:56,880 --> 00:14:00,959
+realistic the conversation. So, I like
+
+426
+00:13:58,800 --> 00:14:03,440
+to keep it at eager. Spelling, keep it
+
+427
+00:14:00,959 --> 00:14:05,760
+at auto. This is fine at its default
+
+428
+00:14:03,440 --> 00:14:08,720
+settings. Take turn after silence. If
+
+429
+00:14:05,760 --> 00:14:10,560
+the caller hasn't spoken for 7 seconds,
+
+430
+00:14:08,720 --> 00:14:12,399
+then the agent will chime in. Here are
+
+431
+00:14:10,560 --> 00:14:14,000
+some more advanced settings. Zero
+
+432
+00:14:12,399 --> 00:14:15,279
+retention mode. Say you're servicing
+
+433
+00:14:14,000 --> 00:14:17,199
+this voice agent for any highly
+
+434
+00:14:15,279 --> 00:14:18,959
+regulated industry. You'd probably be
+
+435
+00:14:17,199 --> 00:14:20,720
+working with this functionality here to
+
+436
+00:14:18,959 --> 00:14:22,480
+ensure the agent isn't storing all your
+
+437
+00:14:20,720 --> 00:14:24,079
+information. But for right now, I'm not
+
+438
+00:14:22,480 --> 00:14:25,519
+doing that. So, I'll use a store call
+
+439
+00:14:24,079 --> 00:14:27,360
+audio because I want to hear all of my
+
+440
+00:14:25,519 --> 00:14:28,720
+call logs. I'll hit publish. And now
+
+441
+00:14:27,360 --> 00:14:30,320
+that our settings are configured, let's
+
+442
+00:14:28,720 --> 00:14:32,240
+go ahead and check on the knowledge
+
+443
+00:14:30,320 --> 00:14:33,760
+base. So, you can see we need to press
+
+444
+00:14:32,240 --> 00:14:35,920
+this button right here, add document.
+
+445
+00:14:33,760 --> 00:14:38,720
+And there's all of these web pages that
+
+446
+00:14:35,920 --> 00:14:41,360
+we had scraped. And what I'll do is go
+
+447
+00:14:38,720 --> 00:14:43,360
+down to where it says victory, just the
+
+448
+00:14:41,360 --> 00:14:45,360
+name of the website. And I want the
+
+449
+00:14:43,360 --> 00:14:46,720
+folder here of this entire website.
+
+450
+00:14:45,360 --> 00:14:49,040
+Let's see if we can find it. Okay,
+
+451
+00:14:46,720 --> 00:14:50,560
+that's perfect. Victory crawl job. And
+
+452
+00:14:49,040 --> 00:14:52,320
+if we click on it, we should see
+
+453
+00:14:50,560 --> 00:14:54,160
+everything inside it. Yes, that's
+
+454
+00:14:52,320 --> 00:14:56,320
+exactly what we want. Beautiful. And
+
+455
+00:14:54,160 --> 00:14:58,399
+then what I want to do is also configure
+
+456
+00:14:56,320 --> 00:15:00,880
+the rag. So make sure that you enable
+
+457
+00:14:58,399 --> 00:15:02,880
+rag right here. Essentially, if you are
+
+458
+00:15:00,880 --> 00:15:04,720
+using a multilingual agent, I would
+
+459
+00:15:02,880 --> 00:15:06,320
+recommend using multilingual optimized.
+
+460
+00:15:04,720 --> 00:15:07,920
+If you're just using English, keep it to
+
+461
+00:15:06,320 --> 00:15:09,600
+English optimized. And now I want to
+
+462
+00:15:07,920 --> 00:15:11,199
+refine this prompt because out of the
+
+463
+00:15:09,600 --> 00:15:12,480
+box, it takes us about 90% of the way
+
+464
+00:15:11,199 --> 00:15:14,320
+there. But there's a few things you can
+
+465
+00:15:12,480 --> 00:15:15,519
+do to take this agent to the next level.
+
+466
+00:15:14,320 --> 00:15:17,920
+Now, when you're building these
+
+467
+00:15:15,519 --> 00:15:19,839
+assistants, it's better if the agent
+
+468
+00:15:17,920 --> 00:15:21,279
+talks in a way that's very human. And
+
+469
+00:15:19,839 --> 00:15:22,959
+so, one of the things I like to do is
+
+470
+00:15:21,279 --> 00:15:26,399
+under the personality sections, I like
+
+471
+00:15:22,959 --> 00:15:28,880
+to say humanness settings. And I'll add
+
+472
+00:15:26,399 --> 00:15:31,040
+something like use and other filler
+
+473
+00:15:28,880 --> 00:15:33,279
+words like whatever words you can think
+
+474
+00:15:31,040 --> 00:15:37,199
+of that humans frequently employ, you
+
+475
+00:15:33,279 --> 00:15:39,199
+know. So, yeah, these kinds of words
+
+476
+00:15:37,199 --> 00:15:41,920
+that we default to, and I'll say use
+
+477
+00:15:39,199 --> 00:15:44,720
+them frequently. Also, something I like
+
+478
+00:15:41,920 --> 00:15:46,800
+to add, make sure to use audio tag
+
+479
+00:15:44,720 --> 00:15:47,839
+exhale frequently as well. This just
+
+480
+00:15:46,800 --> 00:15:49,440
+makes it sound like the person's
+
+481
+00:15:47,839 --> 00:15:51,440
+actually breathing on the other end.
+
+482
+00:15:49,440 --> 00:15:53,680
+Secondly, these models are very verbose
+
+483
+00:15:51,440 --> 00:15:55,600
+by default, and so part of my job is to
+
+484
+00:15:53,680 --> 00:15:57,920
+beat that verbosity out of them. So,
+
+485
+00:15:55,600 --> 00:16:01,120
+what we want to do instead is say be
+
+486
+00:15:57,920 --> 00:16:02,560
+very direct and almost curt. It's
+
+487
+00:16:01,120 --> 00:16:04,480
+important you read your entire prompt,
+
+488
+00:16:02,560 --> 00:16:06,880
+even if it may seem pedantic, because
+
+489
+00:16:04,480 --> 00:16:09,040
+there could be conflicting information
+
+490
+00:16:06,880 --> 00:16:10,480
+between what you just wrote and what's
+
+491
+00:16:09,040 --> 00:16:12,480
+actually in existence in the prompt.
+
+492
+00:16:10,480 --> 00:16:14,399
+Another little pro tip, at particular
+
+493
+00:16:12,480 --> 00:16:16,000
+points, I can trigger the agent to do
+
+494
+00:16:14,399 --> 00:16:17,120
+more humanistic things. This is like
+
+495
+00:16:16,000 --> 00:16:19,680
+icing on the cake, but I still think
+
+496
+00:16:17,120 --> 00:16:21,759
+it's cool. I could say when explaining
+
+497
+00:16:19,680 --> 00:16:24,959
+pricing, for instance, as a trigger,
+
+498
+00:16:21,759 --> 00:16:26,639
+pricing, and use, you know, cough or
+
+499
+00:16:24,959 --> 00:16:28,800
+sneeze once to make it a little bit more
+
+500
+00:16:26,639 --> 00:16:31,360
+realistic once and then maybe say,
+
+501
+00:16:28,800 --> 00:16:34,079
+"Excuse me." Okay, another thing I like
+
+502
+00:16:31,360 --> 00:16:36,320
+to do is go through the guardrails. Make
+
+503
+00:16:34,079 --> 00:16:38,399
+sure that the agent knows not to
+
+504
+00:16:36,320 --> 00:16:40,160
+hallucinate information. I'll say this.
+
+505
+00:16:38,399 --> 00:16:41,680
+When asked a question, answer it
+
+506
+00:16:40,160 --> 00:16:43,920
+according to the knowledge base and
+
+507
+00:16:41,680 --> 00:16:46,800
+system prompt. If information does not
+
+508
+00:16:43,920 --> 00:16:48,480
+exist in either, simply professionally
+
+509
+00:16:46,800 --> 00:16:51,279
+say, "I don't know." Without this line,
+
+510
+00:16:48,480 --> 00:16:53,279
+the agent is more inclined to make up or
+
+511
+00:16:51,279 --> 00:16:55,199
+hallucinate information when it can't
+
+512
+00:16:53,279 --> 00:16:56,720
+find said information. Notice as I'm
+
+513
+00:16:55,199 --> 00:16:58,000
+reading through this prompt, I recognize
+
+514
+00:16:56,720 --> 00:17:00,000
+there's a few things I'd actually like
+
+515
+00:16:58,000 --> 00:17:01,680
+to change. For instance, tag rules. It
+
+516
+00:17:00,000 --> 00:17:04,000
+says use tags sparingly. I don't like
+
+517
+00:17:01,680 --> 00:17:06,720
+that. I like to use tags frequently.
+
+518
+00:17:04,000 --> 00:17:10,000
+I'll say use tags to keep the
+
+519
+00:17:06,720 --> 00:17:12,000
+conversation human. Laugh when possible.
+
+520
+00:17:10,000 --> 00:17:13,199
+Giggle. Sigh. The other thing I
+
+521
+00:17:12,000 --> 00:17:15,600
+mentioned that I'd be showing you how to
+
+522
+00:17:13,199 --> 00:17:17,520
+use multilingual. Say that this agent is
+
+523
+00:17:15,600 --> 00:17:19,120
+deployed in California. So maybe there's
+
+524
+00:17:17,520 --> 00:17:21,520
+some Spanish speakers in the area. I can
+
+525
+00:17:19,120 --> 00:17:23,439
+just type in Spanish right here. Assign.
+
+526
+00:17:21,520 --> 00:17:25,039
+Got it. I can either assign an
+
+527
+00:17:23,439 --> 00:17:26,880
+additional separate voice to speak the
+
+528
+00:17:25,039 --> 00:17:28,480
+Spanish. Maybe this voice doesn't work
+
+529
+00:17:26,880 --> 00:17:30,160
+great with the accent. In this case,
+
+530
+00:17:28,480 --> 00:17:31,919
+I'll just leave it to be the same voice.
+
+531
+00:17:30,160 --> 00:17:34,000
+Add it here. I can add as many as I
+
+532
+00:17:31,919 --> 00:17:36,320
+want, by the way. And what I can do is
+
+533
+00:17:34,000 --> 00:17:38,559
+go and change the introductory message
+
+534
+00:17:36,320 --> 00:17:40,160
+even to Spanish. Translate from English.
+
+535
+00:17:38,559 --> 00:17:42,400
+Notice how it just changed right here.
+
+536
+00:17:40,160 --> 00:17:44,240
+And the other thing I'll do is go back
+
+537
+00:17:42,400 --> 00:17:46,559
+over here to the tool sections and just
+
+538
+00:17:44,240 --> 00:17:48,240
+turn on detect language. This means if
+
+539
+00:17:46,559 --> 00:17:50,080
+I'm speaking with the agent in English
+
+540
+00:17:48,240 --> 00:17:51,520
+and then I say I want to speak Spanish
+
+541
+00:17:50,080 --> 00:17:53,840
+or I start speaking Spanish, then it can
+
+542
+00:17:51,520 --> 00:17:55,440
+detect that language and transition is
+
+543
+00:17:53,840 --> 00:17:57,120
+needed. Keep in mind, this is where 11
+
+544
+00:17:55,440 --> 00:17:58,960
+Labs really shines because they are the
+
+545
+00:17:57,120 --> 00:18:01,280
+de facto voice AI provider. I mean, they
+
+546
+00:17:58,960 --> 00:18:03,600
+they have all the voices that you could
+
+547
+00:18:01,280 --> 00:18:06,480
+ever want. Say I wanted to add Armenian
+
+548
+00:18:03,600 --> 00:18:08,640
+or Greek, Japanese. The list goes on and
+
+549
+00:18:06,480 --> 00:18:11,039
+on. Out of all the Voice AI providers,
+
+550
+00:18:08,640 --> 00:18:12,640
+I'd say 11 Labs does the best with
+
+551
+00:18:11,039 --> 00:18:14,480
+languages. And after I've added these
+
+552
+00:18:12,640 --> 00:18:17,360
+languages, I can go into the prompt and
+
+553
+00:18:14,480 --> 00:18:19,679
+say, "You are fluent in Chinese,
+
+554
+00:18:17,360 --> 00:18:21,679
+Armenian, it's a weird combination,
+
+555
+00:18:19,679 --> 00:18:23,440
+Greek, and Spanish." Just give an idea.
+
+556
+00:18:21,679 --> 00:18:25,200
+I mean, there's quite a bit of Armenians
+
+557
+00:18:23,440 --> 00:18:26,000
+in LA. It makes sense to have. I don't
+
+558
+00:18:25,200 --> 00:18:27,679
+know about the Greeks.
+
+559
+00:18:26,000 --> 00:18:29,200
+>> Thanks for calling Victory. I'm Amy. How
+
+560
+00:18:27,679 --> 00:18:33,640
+can I help you today?
+
+561
+00:18:29,200 --> 00:18:33,640
+>> Hola. [clears throat] No English.
+
+562
+00:18:39,679 --> 00:18:42,679
+Armenian.
+
+563
+00:18:48,080 --> 00:18:51,080
+says,
+
+564
+00:18:51,280 --> 00:18:55,400
+"Do you speak Greek?"
+
+565
+00:18:58,559 --> 00:19:02,039
+Do you speak Japanese?
+
+566
+00:19:05,679 --> 00:19:08,559
+Still impresses me to be honest with
+
+567
+00:19:06,960 --> 00:19:10,400
+you. And of course, alternatively, we
+
+568
+00:19:08,559 --> 00:19:12,559
+can always test the agent directly over
+
+569
+00:19:10,400 --> 00:19:14,799
+text by going up here to preview, switch
+
+570
+00:19:12,559 --> 00:19:16,960
+to chat mode, start chatting. And what's
+
+571
+00:19:14,799 --> 00:19:19,039
+nice about text is we can see as the
+
+572
+00:19:16,960 --> 00:19:21,840
+agent's responding, how it's invoking
+
+573
+00:19:19,039 --> 00:19:23,760
+any tools, if there are any. In this
+
+574
+00:19:21,840 --> 00:19:25,520
+case, there's not. You'd simply go back
+
+575
+00:19:23,760 --> 00:19:26,960
+and forth with the agent right here. And
+
+576
+00:19:25,520 --> 00:19:28,880
+so, the last thing we want to do before
+
+577
+00:19:26,960 --> 00:19:30,400
+we connect this agent to make.com is
+
+578
+00:19:28,880 --> 00:19:31,360
+actually connect our agent to a phone
+
+579
+00:19:30,400 --> 00:19:32,960
+number. Right now, it lives in the
+
+580
+00:19:31,360 --> 00:19:34,400
+browser, but if we're going to use it
+
+581
+00:19:32,960 --> 00:19:35,440
+for the purposes I've outlined, we need
+
+582
+00:19:34,400 --> 00:19:36,720
+to connect it to a phone number. In
+
+583
+00:19:35,440 --> 00:19:38,880
+order to connect the phone number, we'll
+
+584
+00:19:36,720 --> 00:19:40,480
+go over here to phone numbers tab, hit
+
+585
+00:19:38,880 --> 00:19:42,000
+import a number, and essentially, if
+
+586
+00:19:40,480 --> 00:19:43,360
+you've never heard of Twilio before,
+
+587
+00:19:42,000 --> 00:19:45,120
+you'll need to go set up an account with
+
+588
+00:19:43,360 --> 00:19:46,720
+them. I'll link a video below outlining
+
+589
+00:19:45,120 --> 00:19:48,160
+how to do that. This process is pretty
+
+590
+00:19:46,720 --> 00:19:49,840
+straightforward. You'll have to put in
+
+591
+00:19:48,160 --> 00:19:51,360
+20 or so dollars. Alternatively, you can
+
+592
+00:19:49,840 --> 00:19:52,799
+also sip trunk in. If you know what that
+
+593
+00:19:51,360 --> 00:19:53,760
+means, then you know how to use this.
+
+594
+00:19:52,799 --> 00:19:55,360
+But I'm going to go ahead and do this
+
+595
+00:19:53,760 --> 00:19:57,039
+here off camera because it reveals some
+
+596
+00:19:55,360 --> 00:19:58,320
+of my personal information. And so, as
+
+597
+00:19:57,039 --> 00:19:59,919
+you can see here, my phone number is all
+
+598
+00:19:58,320 --> 00:20:02,240
+set up. And I've just taken the number
+
+599
+00:19:59,919 --> 00:20:04,000
+and assigned it to my JIB agent right
+
+600
+00:20:02,240 --> 00:20:06,000
+over here. I'll go back over to the
+
+601
+00:20:04,000 --> 00:20:07,440
+assistant and we'll set up the make.com
+
+602
+00:20:06,000 --> 00:20:09,440
+integration. So, we just want to go over
+
+603
+00:20:07,440 --> 00:20:11,280
+to our security settings right here and
+
+604
+00:20:09,440 --> 00:20:13,280
+scroll down to where we had previously
+
+605
+00:20:11,280 --> 00:20:14,960
+visited the post call web hook. Select
+
+606
+00:20:13,280 --> 00:20:16,559
+web hook. We'll create a web hook right
+
+607
+00:20:14,960 --> 00:20:18,720
+here. And then what I'll do is go over
+
+608
+00:20:16,559 --> 00:20:19,840
+to make.com. You can use any as well,
+
+609
+00:20:18,720 --> 00:20:21,520
+but I'll just use make because it's
+
+610
+00:20:19,840 --> 00:20:23,840
+easiest. And we'll create a web hook
+
+611
+00:20:21,520 --> 00:20:25,919
+that we can then insert over here into
+
+612
+00:20:23,840 --> 00:20:28,159
+11 laps. If you're completely unfamiliar
+
+613
+00:20:25,919 --> 00:20:29,919
+with this process, this is basically the
+
+614
+00:20:28,159 --> 00:20:31,440
+best way to connect two separate
+
+615
+00:20:29,919 --> 00:20:33,679
+platforms. Obviously, if I was building
+
+616
+00:20:31,440 --> 00:20:36,240
+this at production grade, I would
+
+617
+00:20:33,679 --> 00:20:38,000
+transition from make.com and any over to
+
+618
+00:20:36,240 --> 00:20:39,440
+cloud code and hardcode these. I'll
+
+619
+00:20:38,000 --> 00:20:41,440
+create a new scenario. It's completely
+
+620
+00:20:39,440 --> 00:20:42,799
+free to create a make.com account. Just
+
+621
+00:20:41,440 --> 00:20:45,039
+go right over here. What you want to do
+
+622
+00:20:42,799 --> 00:20:47,120
+is hit web hook, custom web hook. Click,
+
+623
+00:20:45,039 --> 00:20:48,960
+we'll just call it 11 Labs for now.
+
+624
+00:20:47,120 --> 00:20:50,400
+That's perfectly fine. Save it. Copy
+
+625
+00:20:48,960 --> 00:20:52,320
+address to clipboard. Bring that right
+
+626
+00:20:50,400 --> 00:20:54,960
+back over here. And excuse me, let me
+
+627
+00:20:52,320 --> 00:20:57,760
+paste that in there and put in make.com.
+
+628
+00:20:54,960 --> 00:20:59,679
+Okay. Create. Now, if we were trying to
+
+629
+00:20:57,760 --> 00:21:01,280
+configure web hook secret, we could copy
+
+630
+00:20:59,679 --> 00:21:03,360
+this to clipboard. But for now, you can
+
+631
+00:21:01,280 --> 00:21:05,760
+just ignore this. Close it. Go back over
+
+632
+00:21:03,360 --> 00:21:07,280
+to make. And I'll actually hit
+
+633
+00:21:05,760 --> 00:21:09,200
+redetermine data structure, which is
+
+634
+00:21:07,280 --> 00:21:10,559
+running by default. Here, we can toggle
+
+635
+00:21:09,200 --> 00:21:12,559
+the different web hook events.
+
+636
+00:21:10,559 --> 00:21:14,400
+Essentially for our use case all we're
+
+637
+00:21:12,559 --> 00:21:16,159
+going to be doing is sending a post call
+
+638
+00:21:14,400 --> 00:21:18,480
+email that is and so I don't need to
+
+639
+00:21:16,159 --> 00:21:20,640
+configure also the audio but if I were
+
+640
+00:21:18,480 --> 00:21:22,880
+say storing this information in Google
+
+641
+00:21:20,640 --> 00:21:24,799
+Sheets after the call I'd probably want
+
+642
+00:21:22,880 --> 00:21:27,120
+that audio packet as well and I'd
+
+643
+00:21:24,799 --> 00:21:29,440
+include this in there but for now the
+
+644
+00:21:27,120 --> 00:21:31,440
+transcript is perfect. Also I am sending
+
+645
+00:21:29,440 --> 00:21:33,039
+this email after the call and not during
+
+646
+00:21:31,440 --> 00:21:35,360
+the call. You might be wondering Mark
+
+647
+00:21:33,039 --> 00:21:37,760
+why not use a tool call function to send
+
+648
+00:21:35,360 --> 00:21:39,760
+the email during the call. The reason
+
+649
+00:21:37,760 --> 00:21:41,840
+for that is because I wanted to take
+
+650
+00:21:39,760 --> 00:21:43,760
+advantage of this LLM. If I was doing a
+
+651
+00:21:41,840 --> 00:21:45,760
+tool call during the call, I wouldn't be
+
+652
+00:21:43,760 --> 00:21:47,440
+able to take advantage of this LLM since
+
+653
+00:21:45,760 --> 00:21:48,799
+it's not reliable for that kind of
+
+654
+00:21:47,440 --> 00:21:50,640
+function calling. I'll show you how to
+
+655
+00:21:48,799 --> 00:21:52,400
+also configure the tool to basically do
+
+656
+00:21:50,640 --> 00:21:54,240
+the same thing if you are interested in
+
+657
+00:21:52,400 --> 00:21:56,000
+that configuration. Make sure you call
+
+658
+00:21:54,240 --> 00:21:58,080
+it using your actual phone number. The
+
+659
+00:21:56,000 --> 00:21:59,440
+last thing I'll do is simply define the
+
+660
+00:21:58,080 --> 00:22:01,280
+information that we're looking to
+
+661
+00:21:59,440 --> 00:22:04,559
+extract from the call. So, under
+
+662
+00:22:01,280 --> 00:22:06,400
+analysis, we can extract a key data
+
+663
+00:22:04,559 --> 00:22:08,080
+point. So, I'll only be interested in
+
+664
+00:22:06,400 --> 00:22:09,520
+extracting the caller name. And I'll
+
+665
+00:22:08,080 --> 00:22:12,559
+just put in a brief description of what
+
+666
+00:22:09,520 --> 00:22:16,640
+I'm looking to extract. This extract the
+
+667
+00:22:12,559 --> 00:22:19,120
+caller's full name. Essentially, this is
+
+668
+00:22:16,640 --> 00:22:21,280
+another AI that goes in after the call
+
+669
+00:22:19,120 --> 00:22:23,039
+very quickly and analyzes the entire
+
+670
+00:22:21,280 --> 00:22:24,799
+transcript to extract this salient
+
+671
+00:22:23,039 --> 00:22:26,080
+information. Okay, I'll hit add data
+
+672
+00:22:24,799 --> 00:22:28,960
+point and then add another one right
+
+673
+00:22:26,080 --> 00:22:30,559
+here. Email. Extract the exact caller
+
+674
+00:22:28,960 --> 00:22:32,400
+email data point. Okay, I'm going to hit
+
+675
+00:22:30,559 --> 00:22:34,559
+publish. Just make sure that before you
+
+676
+00:22:32,400 --> 00:22:36,720
+call it that you have predetermined data
+
+677
+00:22:34,559 --> 00:22:38,159
+structure running as so. That way when
+
+678
+00:22:36,720 --> 00:22:38,480
+it comes through we'll collect that
+
+679
+00:22:38,159 --> 00:22:39,600
+information.
+
+680
+00:22:38,480 --> 00:22:40,720
+>> Thanks for calling Victory Fitness. This
+
+681
+00:22:39,600 --> 00:22:43,200
+is Amy. How can I help you?
+
+682
+00:22:40,720 --> 00:22:44,640
+>> Hey my email is mark tomllet@gmail.com.
+
+683
+00:22:43,200 --> 00:22:47,039
+>> Okay Mark I've got your email
+
+684
+00:22:44,640 --> 00:22:47,919
+mark.tomlin@gmail.com.
+
+685
+00:22:47,039 --> 00:22:50,320
+Is that correct?
+
+686
+00:22:47,919 --> 00:22:51,600
+>> Yeah. And then also my full name is Mark
+
+687
+00:22:50,320 --> 00:22:52,799
+Tomlin. Just testing it.
+
+688
+00:22:51,600 --> 00:22:54,559
+>> Got it. Mark and your email.
+
+689
+00:22:52,799 --> 00:22:56,000
+>> All right. Perfect. So it should come
+
+690
+00:22:54,559 --> 00:22:57,440
+through after I hit the hangup button.
+
+691
+00:22:56,000 --> 00:22:59,120
+If you've done this by before with
+
+692
+00:22:57,440 --> 00:23:00,640
+retail guy, you could see it's pretty
+
+693
+00:22:59,120 --> 00:23:02,080
+much the same functionality. Right.
+
+694
+00:23:00,640 --> 00:23:03,440
+Save. Great. And now, since we're
+
+695
+00:23:02,080 --> 00:23:05,440
+sending an email, I'll just add the
+
+696
+00:23:03,440 --> 00:23:07,200
+Gmail send an email function right here.
+
+697
+00:23:05,440 --> 00:23:09,039
+If you've never done this, just add your
+
+698
+00:23:07,200 --> 00:23:11,280
+email by hitting add. And then we'll put
+
+699
+00:23:09,039 --> 00:23:12,960
+in the recipient's email address. In
+
+700
+00:23:11,280 --> 00:23:15,840
+this case, for me, it'll let's say it's
+
+701
+00:23:12,960 --> 00:23:17,919
+the front desk's email. Subject say new
+
+702
+00:23:15,840 --> 00:23:19,840
+membership request. All right. And if we
+
+703
+00:23:17,919 --> 00:23:22,320
+look through the body content, we can
+
+704
+00:23:19,840 --> 00:23:24,720
+see under the analysis section, data
+
+705
+00:23:22,320 --> 00:23:26,400
+collection results, name and email. And
+
+706
+00:23:24,720 --> 00:23:28,240
+that's what we're interested in right
+
+707
+00:23:26,400 --> 00:23:30,960
+here, which is perfect. So, I'll simply
+
+708
+00:23:28,240 --> 00:23:34,000
+write something like, "Hi, you have a
+
+709
+00:23:30,960 --> 00:23:36,720
+new membership request." I'll even go up
+
+710
+00:23:34,000 --> 00:23:38,960
+back to the subject line, put dash the
+
+711
+00:23:36,720 --> 00:23:40,720
+name of the caller. Make sure that you
+
+712
+00:23:38,960 --> 00:23:42,880
+hit this button and you want to hit
+
+713
+00:23:40,720 --> 00:23:44,720
+value, not just name. So, go like this.
+
+714
+00:23:42,880 --> 00:23:45,840
+Value. If you hit name, it'll include
+
+715
+00:23:44,720 --> 00:23:47,120
+everything under name, and you don't
+
+716
+00:23:45,840 --> 00:23:49,039
+want that. All right. Then you have a
+
+717
+00:23:47,120 --> 00:23:50,720
+new membership request, and I'll list
+
+718
+00:23:49,039 --> 00:23:52,960
+caller name. Just give it a static
+
+719
+00:23:50,720 --> 00:23:54,799
+template to follow. Value caller email.
+
+720
+00:23:52,960 --> 00:23:56,720
+This is bare bones as it gets, but it
+
+721
+00:23:54,799 --> 00:23:59,679
+works, man. All right. Caller email all
+
+722
+00:23:56,720 --> 00:24:01,600
+set up. And now say just please follow
+
+723
+00:23:59,679 --> 00:24:03,360
+up as needed. There's a small finicky
+
+724
+00:24:01,600 --> 00:24:04,799
+thing about make where if you don't add
+
+725
+00:24:03,360 --> 00:24:07,360
+line breaks everything will be
+
+726
+00:24:04,799 --> 00:24:09,919
+conjungled up into one big mess. So just
+
+727
+00:24:07,360 --> 00:24:11,840
+make sure that you add in BRBR before
+
+728
+00:24:09,919 --> 00:24:13,760
+each section. That way your email will
+
+729
+00:24:11,840 --> 00:24:15,760
+be formatted correctly. We must not
+
+730
+00:24:13,760 --> 00:24:17,760
+forget to add in the caller's phone
+
+731
+00:24:15,760 --> 00:24:20,000
+number right here. The way I do this is
+
+732
+00:24:17,760 --> 00:24:21,919
+by default 11Lab sends this over as the
+
+733
+00:24:20,000 --> 00:24:23,760
+user ID. And so I'll just paste in user
+
+734
+00:24:21,919 --> 00:24:25,679
+ID. I'm not even extracting that from
+
+735
+00:24:23,760 --> 00:24:27,919
+the call. All right. Please follow up as
+
+736
+00:24:25,679 --> 00:24:29,520
+needed. We'll hit save. Now, as is
+
+737
+00:24:27,919 --> 00:24:31,039
+currently set up, everything's working
+
+738
+00:24:29,520 --> 00:24:32,880
+beautifully. There's just one problem.
+
+739
+00:24:31,039 --> 00:24:34,720
+This will run at the end of every single
+
+740
+00:24:32,880 --> 00:24:36,880
+call and send an email. We only want
+
+741
+00:24:34,720 --> 00:24:38,799
+this to send the email after someone's
+
+742
+00:24:36,880 --> 00:24:40,159
+actually requesting us a new membership,
+
+743
+00:24:38,799 --> 00:24:41,840
+right? So, what we need to do is add a
+
+744
+00:24:40,159 --> 00:24:43,120
+filter. It's very simple. We'll just go
+
+745
+00:24:41,840 --> 00:24:44,880
+back over here to data collection and
+
+746
+00:24:43,120 --> 00:24:48,080
+we'll add one more data point that
+
+747
+00:24:44,880 --> 00:24:49,760
+simply says yes or no. You decide, I'll
+
+748
+00:24:48,080 --> 00:24:52,080
+just say it like this, whether the
+
+749
+00:24:49,760 --> 00:24:55,919
+caller is requesting a new membership or
+
+750
+00:24:52,080 --> 00:24:58,240
+not. If they are, simply respond yes. If
+
+751
+00:24:55,919 --> 00:25:01,679
+they are not say no. Do not give any
+
+752
+00:24:58,240 --> 00:25:03,200
+more words than this. I'll say allowable
+
+753
+00:25:01,679 --> 00:25:04,960
+output.
+
+754
+00:25:03,200 --> 00:25:07,679
+Yes.
+
+755
+00:25:04,960 --> 00:25:10,080
+No. Okay.
+
+756
+00:25:07,679 --> 00:25:12,159
+I'll say yes. No.
+
+757
+00:25:10,080 --> 00:25:14,559
+Add data point. Republish the assistant.
+
+758
+00:25:12,159 --> 00:25:16,960
+Let's rerun it very quickly to see if
+
+759
+00:25:14,559 --> 00:25:18,960
+that functions. This should be set. And
+
+760
+00:25:16,960 --> 00:25:19,600
+I'll just test it. Okay. Run once. Wait
+
+761
+00:25:18,960 --> 00:25:20,720
+for new data.
+
+762
+00:25:19,600 --> 00:25:21,760
+>> This is Amy. How can I help you?
+
+763
+00:25:20,720 --> 00:25:23,679
+>> I'm not even going to talk to you. I'm
+
+764
+00:25:21,760 --> 00:25:25,039
+just going to hit hang up real quick. Go
+
+765
+00:25:23,679 --> 00:25:26,799
+back. It should send that information
+
+766
+00:25:25,039 --> 00:25:28,559
+over and we should be able to manipulate
+
+767
+00:25:26,799 --> 00:25:30,000
+it accordingly. All right, now that's
+
+768
+00:25:28,559 --> 00:25:33,039
+what we want. Let's go over here to
+
+769
+00:25:30,000 --> 00:25:35,120
+filter and I'll just put condition right
+
+770
+00:25:33,039 --> 00:25:38,240
+here. We'll call this membership check
+
+771
+00:25:35,120 --> 00:25:40,240
+under analysis custom data collection
+
+772
+00:25:38,240 --> 00:25:42,640
+results. Yes. No. And just make sure I
+
+773
+00:25:40,240 --> 00:25:45,600
+press value right here. Okay, just like
+
+774
+00:25:42,640 --> 00:25:47,039
+so. Equal to. And I'll put capital yes
+
+775
+00:25:45,600 --> 00:25:50,000
+knowing that that's what the value will
+
+776
+00:25:47,039 --> 00:25:51,840
+be as I it outputs. Hit save. Now, make
+
+777
+00:25:50,000 --> 00:25:53,440
+sure to check immediately as data
+
+778
+00:25:51,840 --> 00:25:55,600
+arrives so that this can run
+
+779
+00:25:53,440 --> 00:25:56,799
+continuously. Go back here, set to
+
+780
+00:25:55,600 --> 00:25:59,039
+active, and let's just call the
+
+781
+00:25:56,799 --> 00:26:00,000
+assistant real quick and speedrun to see
+
+782
+00:25:59,039 --> 00:26:01,520
+what this will be like.
+
+783
+00:26:00,000 --> 00:26:02,799
+>> Thanks for calling Victory Fitness. This
+
+784
+00:26:01,520 --> 00:26:04,320
+is Amy. How can I help you?
+
+785
+00:26:02,799 --> 00:26:06,559
+>> Hi, Amy. My name is Mark. My email is
+
+786
+00:26:04,320 --> 00:26:08,400
+mark@gmail.com. And I'd like to get a
+
+787
+00:26:06,559 --> 00:26:09,120
+new membership. I'd like to start a new
+
+788
+00:26:08,400 --> 00:26:10,720
+membership, please.
+
+789
+00:26:09,120 --> 00:26:11,279
+>> Great to meet you, Mark. I'd be happy to
+
+790
+00:26:10,720 --> 00:26:12,480
+help you get
+
+791
+00:26:11,279 --> 00:26:14,320
+>> I'm going to hang up. That should have
+
+792
+00:26:12,480 --> 00:26:15,760
+been enough to trigger it. Beautiful.
+
+793
+00:26:14,320 --> 00:26:17,919
+Came through. Let's go ahead and check
+
+794
+00:26:15,760 --> 00:26:19,679
+our inbox. All right, there it goes. New
+
+795
+00:26:17,919 --> 00:26:20,640
+membership request. Mark Tomlin. Okay,
+
+796
+00:26:19,679 --> 00:26:21,679
+you know, if we had taken the time,
+
+797
+00:26:20,640 --> 00:26:23,200
+probably would have spelled me right.
+
+798
+00:26:21,679 --> 00:26:25,039
+But here, caller email, mark
+
+799
+00:26:23,200 --> 00:26:27,279
+tomlin@gmail.com. Okay, we could fix
+
+800
+00:26:25,039 --> 00:26:29,120
+that. But that's pretty much exactly as
+
+801
+00:26:27,279 --> 00:26:31,200
+I'd have. So, if we wanted to fix that
+
+802
+00:26:29,120 --> 00:26:33,039
+right there, mark Tomlin.com. I'd go
+
+803
+00:26:31,200 --> 00:26:34,960
+back, set this to email, extract the
+
+804
+00:26:33,039 --> 00:26:39,039
+caller's email, and I'd just put in the
+
+805
+00:26:34,960 --> 00:26:40,880
+format, i.e. johno.com.
+
+806
+00:26:39,039 --> 00:26:42,559
+Now, the LLM knows how to extract the
+
+807
+00:26:40,880 --> 00:26:44,159
+email correctly. But other than that,
+
+808
+00:26:42,559 --> 00:26:46,159
+that's it's literally perfect. If you
+
+809
+00:26:44,159 --> 00:26:47,760
+wanted to set this up to be a tool
+
+810
+00:26:46,159 --> 00:26:49,679
+function that happens during the call
+
+811
+00:26:47,760 --> 00:26:51,200
+instead of after the call, you could go
+
+812
+00:26:49,679 --> 00:26:53,120
+over here to the add tool section, hit
+
+813
+00:26:51,200 --> 00:26:54,960
+web hook, and configure it like I've
+
+814
+00:26:53,120 --> 00:26:57,120
+done here by just adding the web hook
+
+815
+00:26:54,960 --> 00:26:58,799
+directly into the URL section. Put in
+
+816
+00:26:57,120 --> 00:27:00,880
+the description for the LM to know when
+
+817
+00:26:58,799 --> 00:27:02,159
+to invoke this tool. Then go down
+
+818
+00:27:00,880 --> 00:27:03,600
+through here over to the body
+
+819
+00:27:02,159 --> 00:27:05,520
+parameters. Put in the description like
+
+820
+00:27:03,600 --> 00:27:07,360
+please summarize the person's request
+
+821
+00:27:05,520 --> 00:27:10,080
+identifier email. Extract the caller's
+
+822
+00:27:07,360 --> 00:27:11,840
+email name. Extract the caller's full
+
+823
+00:27:10,080 --> 00:27:13,840
+name. I mean, that's pretty much it.
+
+824
+00:27:11,840 --> 00:27:15,679
+That's a fully working, super realistic
+
+825
+00:27:13,840 --> 00:27:17,600
+AI voice agent that we've built,
+
+826
+00:27:15,679 --> 00:27:20,240
+configured, connected to a real phone
+
+827
+00:27:17,600 --> 00:27:22,320
+number and wired into your business in
+
+828
+00:27:20,240 --> 00:27:23,679
+just one video. The GPT is in the
+
+829
+00:27:22,320 --> 00:27:25,679
+community if you want to get access to
+
+830
+00:27:23,679 --> 00:27:27,200
+it along with this entire agent. Comment
+
+831
+00:27:25,679 --> 00:27:28,640
+down below if you're interested in
+
+832
+00:27:27,200 --> 00:27:30,720
+seeing a part two on setting up
+
+833
+00:27:28,640 --> 00:27:32,480
+workflows, branches. There's a lot more
+
+834
+00:27:30,720 --> 00:27:34,080
+functionality here. And if you got any
+
+835
+00:27:32,480 --> 00:27:36,159
+value from this, of course, feel free to
+
+836
+00:27:34,080 --> 00:27:37,919
+subscribe to the channel. Now, if you've
+
+837
+00:27:36,159 --> 00:27:39,440
+been watching my channel for any bit of
+
+838
+00:27:37,919 --> 00:27:41,279
+time now, you know that I've actually
+
+839
+00:27:39,440 --> 00:27:42,799
+begun praying for my audience at the end
+
+840
+00:27:41,279 --> 00:27:44,080
+of my videos. Something a little bit
+
+841
+00:27:42,799 --> 00:27:45,600
+different, I know, but from my
+
+842
+00:27:44,080 --> 00:27:47,200
+background, it's something that I
+
+843
+00:27:45,600 --> 00:27:48,799
+believe is what I'm supposed to be
+
+844
+00:27:47,200 --> 00:27:50,799
+doing. If you are comfortable with that,
+
+845
+00:27:48,799 --> 00:27:53,039
+I'd love to pray for you and bless you
+
+846
+00:27:50,799 --> 00:27:54,960
+as you go throughout your day. So, that
+
+847
+00:27:53,039 --> 00:27:56,640
+being said, let's pray. Lord Jesus, I
+
+848
+00:27:54,960 --> 00:27:58,159
+thank you so much for this day. I thank
+
+849
+00:27:56,640 --> 00:28:00,399
+you, God, that we get to build voice
+
+850
+00:27:58,159 --> 00:28:02,159
+agents, God. And I just I pray for the
+
+851
+00:28:00,399 --> 00:28:03,520
+viewer at the end of the other end of
+
+852
+00:28:02,159 --> 00:28:04,880
+this screen, Lord. I just pray you'd
+
+853
+00:28:03,520 --> 00:28:06,799
+bless them. I pray that you would
+
+854
+00:28:04,880 --> 00:28:08,159
+encounter them, Lord. Encourage them if
+
+855
+00:28:06,799 --> 00:28:10,880
+they're going through anything that
+
+856
+00:28:08,159 --> 00:28:12,799
+needs help in their lives, maybe family,
+
+857
+00:28:10,880 --> 00:28:14,559
+health related, whatever it may be,
+
+858
+00:28:12,799 --> 00:28:15,919
+Lord, that you would just encourage them
+
+859
+00:28:14,559 --> 00:28:17,600
+and and meet them where they're at.
+
+860
+00:28:15,919 --> 00:28:19,520
+Lord, as you've taken care of me, thank
+
+861
+00:28:17,600 --> 00:28:20,960
+you, God, that we're able to build voice
+
+862
+00:28:19,520 --> 00:28:22,559
+agents and do cool things with
+
+863
+00:28:20,960 --> 00:28:24,799
+technology. Thank you for this earth
+
+864
+00:28:22,559 --> 00:28:26,559
+you've built and created for us. I pray
+
+865
+00:28:24,799 --> 00:28:28,399
+that we would steward it well and use
+
+866
+00:28:26,559 --> 00:28:29,919
+these tools for good and not for evil.
+
+867
+00:28:28,399 --> 00:28:32,159
+Lord, please bless this person who's
+
+868
+00:28:29,919 --> 00:28:34,799
+watching the video. Jesus name, thank
+
+869
+00:28:32,159 --> 00:28:37,120
+you, God. Amen. All right, thanks for
+
+870
+00:28:34,799 --> 00:28:40,880
+watching to the end of the video. Have
+
+871
+00:28:37,120 --> 00:28:40,880
+an incredible rest your day.
+

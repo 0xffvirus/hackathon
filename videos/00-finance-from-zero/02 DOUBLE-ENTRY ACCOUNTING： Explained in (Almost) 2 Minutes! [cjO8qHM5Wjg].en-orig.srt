@@ -1,0 +1,805 @@
+1
+00:00:00,200 --> 00:00:02,390
+ 
+In this video, I'll attempt to explain
+
+2
+00:00:02,390 --> 00:00:02,400
+In this video, I'll attempt to explain
+ 
+
+3
+00:00:02,400 --> 00:00:04,890
+In this video, I'll attempt to explain
+double entry accounting in less than two
+
+4
+00:00:04,890 --> 00:00:04,900
+double entry accounting in less than two
+ 
+
+5
+00:00:04,900 --> 00:00:08,590
+double entry accounting in less than two
+minutes. Start the clock. What is double
+
+6
+00:00:08,590 --> 00:00:08,600
+minutes. Start the clock. What is double
+ 
+
+7
+00:00:08,600 --> 00:00:10,790
+minutes. Start the clock. What is double
+entry accounting? Double entry
+
+8
+00:00:10,790 --> 00:00:10,800
+entry accounting? Double entry
+ 
+
+9
+00:00:10,800 --> 00:00:13,490
+entry accounting? Double entry
+accounting is a bookkeeping system. It
+
+10
+00:00:13,490 --> 00:00:13,500
+accounting is a bookkeeping system. It
+ 
+
+11
+00:00:13,500 --> 00:00:16,289
+accounting is a bookkeeping system. It
+says that every accounting entry must
+
+12
+00:00:16,289 --> 00:00:16,299
+says that every accounting entry must
+ 
+
+13
+00:00:16,299 --> 00:00:19,190
+says that every accounting entry must
+have an opposite corresponding entry in
+
+14
+00:00:19,190 --> 00:00:19,200
+have an opposite corresponding entry in
+ 
+
+15
+00:00:19,200 --> 00:00:21,990
+have an opposite corresponding entry in
+a different account. Debits and credits
+
+16
+00:00:21,990 --> 00:00:22,000
+a different account. Debits and credits
+ 
+
+17
+00:00:22,000 --> 00:00:24,290
+a different account. Debits and credits
+are the words we use to reflect each
+
+18
+00:00:24,290 --> 00:00:24,300
+are the words we use to reflect each
+ 
+
+19
+00:00:24,300 --> 00:00:28,190
+are the words we use to reflect each
+side. This idea is more than 500 years
+
+20
+00:00:28,190 --> 00:00:28,200
+side. This idea is more than 500 years
+ 
+
+21
+00:00:28,200 --> 00:00:30,290
+side. This idea is more than 500 years
+old. It was first documented by an
+
+22
+00:00:30,290 --> 00:00:30,300
+old. It was first documented by an
+ 
+
+23
+00:00:30,300 --> 00:00:32,290
+old. It was first documented by an
+Italian mathematician called Luca
+
+24
+00:00:32,290 --> 00:00:32,300
+Italian mathematician called Luca
+ 
+
+25
+00:00:32,300 --> 00:00:35,090
+Italian mathematician called Luca
+Pacioli in his book Summa de
+
+26
+00:00:35,090 --> 00:00:35,100
+Pacioli in his book Summa de
+ 
+
+27
+00:00:35,100 --> 00:00:37,790
+Pacioli in his book Summa de
+Arithmetica. The concepts in this book
+
+28
+00:00:37,790 --> 00:00:37,800
+Arithmetica. The concepts in this book
+ 
+
+29
+00:00:37,800 --> 00:00:39,490
+Arithmetica. The concepts in this book
+helped spark the rise of modern
+
+30
+00:00:39,490 --> 00:00:39,500
+helped spark the rise of modern
+ 
+
+31
+00:00:39,500 --> 00:00:42,690
+helped spark the rise of modern
+capitalism and earned Luca a new name,
+
+32
+00:00:42,690 --> 00:00:42,700
+capitalism and earned Luca a new name,
+ 
+
+33
+00:00:42,700 --> 00:00:45,190
+capitalism and earned Luca a new name,
+the father of accounting.
+
+34
+00:00:45,190 --> 00:00:45,200
+the father of accounting.
+ 
+
+35
+00:00:45,200 --> 00:00:47,290
+the father of accounting.
+You see, up to this point, most
+
+36
+00:00:47,290 --> 00:00:47,300
+You see, up to this point, most
+ 
+
+37
+00:00:47,300 --> 00:00:49,090
+You see, up to this point, most
+businesses had been single entry
+
+38
+00:00:49,090 --> 00:00:49,100
+businesses had been single entry
+ 
+
+39
+00:00:49,100 --> 00:00:51,690
+businesses had been single entry
+accounting. In single entry accounting,
+
+40
+00:00:51,690 --> 00:00:51,700
+accounting. In single entry accounting,
+ 
+
+41
+00:00:51,700 --> 00:00:54,390
+accounting. In single entry accounting,
+every entry is recorded once in a cash
+
+42
+00:00:54,390 --> 00:00:54,400
+every entry is recorded once in a cash
+ 
+
+43
+00:00:54,400 --> 00:00:57,090
+every entry is recorded once in a cash
+account. When a business receives cash,
+
+44
+00:00:57,090 --> 00:00:57,100
+account. When a business receives cash,
+ 
+
+45
+00:00:57,100 --> 00:00:59,490
+account. When a business receives cash,
+it records revenue, and when it pays
+
+46
+00:00:59,490 --> 00:00:59,500
+it records revenue, and when it pays
+ 
+
+47
+00:00:59,500 --> 00:01:02,190
+it records revenue, and when it pays
+cash out, it records an expense. The
+
+48
+00:01:02,190 --> 00:01:02,200
+cash out, it records an expense. The
+ 
+
+49
+00:01:02,200 --> 00:01:05,390
+cash out, it records an expense. The
+difference is a profit or a loss. This
+
+50
+00:01:05,390 --> 00:01:05,400
+difference is a profit or a loss. This
+ 
+
+51
+00:01:05,400 --> 00:01:06,890
+difference is a profit or a loss. This
+can be summarized on a financial
+
+52
+00:01:06,890 --> 00:01:06,900
+can be summarized on a financial
+ 
+
+53
+00:01:06,900 --> 00:01:09,590
+can be summarized on a financial
+statement called the income statement. I
+
+54
+00:01:09,590 --> 00:01:09,600
+statement called the income statement. I
+ 
+
+55
+00:01:09,600 --> 00:01:12,390
+statement called the income statement. I
+tell you this to highlight the problem.
+
+56
+00:01:12,390 --> 00:01:12,400
+tell you this to highlight the problem.
+ 
+
+57
+00:01:12,400 --> 00:01:14,590
+tell you this to highlight the problem.
+Large companies often buy and sell
+
+58
+00:01:14,590 --> 00:01:14,600
+Large companies often buy and sell
+ 
+
+59
+00:01:14,600 --> 00:01:17,290
+Large companies often buy and sell
+things on credit. They also own stuff
+
+60
+00:01:17,290 --> 00:01:17,300
+things on credit. They also own stuff
+ 
+
+61
+00:01:17,300 --> 00:01:19,890
+things on credit. They also own stuff
+like equipment, and they own stuff like
+
+62
+00:01:19,890 --> 00:01:19,900
+like equipment, and they own stuff like
+ 
+
+63
+00:01:19,900 --> 00:01:22,690
+like equipment, and they own stuff like
+loans. It's hard to capture all of this
+
+64
+00:01:22,690 --> 00:01:22,700
+loans. It's hard to capture all of this
+ 
+
+65
+00:01:22,700 --> 00:01:24,990
+loans. It's hard to capture all of this
+information using only the one cash
+
+66
+00:01:24,990 --> 00:01:25,000
+information using only the one cash
+ 
+
+67
+00:01:25,000 --> 00:01:26,090
+information using only the one cash
+account.
+
+68
+00:01:26,090 --> 00:01:26,100
+account.
+ 
+
+69
+00:01:26,100 --> 00:01:28,490
+account.
+What these businesses need is a balance
+
+70
+00:01:28,490 --> 00:01:28,500
+What these businesses need is a balance
+ 
+
+71
+00:01:28,500 --> 00:01:30,890
+What these businesses need is a balance
+sheet, a separate financial statement
+
+72
+00:01:30,890 --> 00:01:30,900
+sheet, a separate financial statement
+ 
+
+73
+00:01:30,900 --> 00:01:33,390
+sheet, a separate financial statement
+that gives a snapshot of their assets
+
+74
+00:01:33,390 --> 00:01:33,400
+that gives a snapshot of their assets
+ 
+
+75
+00:01:33,400 --> 00:01:36,590
+that gives a snapshot of their assets
+and liabilities at a point in time. Luca
+
+76
+00:01:36,590 --> 00:01:36,600
+and liabilities at a point in time. Luca
+ 
+
+77
+00:01:36,600 --> 00:01:38,590
+and liabilities at a point in time. Luca
+came to the rescue and solved this with
+
+78
+00:01:38,590 --> 00:01:38,600
+came to the rescue and solved this with
+ 
+
+79
+00:01:38,600 --> 00:01:41,790
+came to the rescue and solved this with
+one simple formula. He said that assets
+
+80
+00:01:41,790 --> 00:01:41,800
+one simple formula. He said that assets
+ 
+
+81
+00:01:41,800 --> 00:01:45,290
+one simple formula. He said that assets
+are equal to liabilities plus equity. A
+
+82
+00:01:45,290 --> 00:01:45,300
+are equal to liabilities plus equity. A
+ 
+
+83
+00:01:45,300 --> 00:01:47,990
+are equal to liabilities plus equity. A
+business owns assets, and it owes
+
+84
+00:01:47,990 --> 00:01:48,000
+business owns assets, and it owes
+ 
+
+85
+00:01:48,000 --> 00:01:50,790
+business owns assets, and it owes
+liabilities to third parties and equity
+
+86
+00:01:50,790 --> 00:01:50,800
+liabilities to third parties and equity
+ 
+
+87
+00:01:50,800 --> 00:01:53,390
+liabilities to third parties and equity
+to its owners. This is the accounting
+
+88
+00:01:53,390 --> 00:01:53,400
+to its owners. This is the accounting
+ 
+
+89
+00:01:53,400 --> 00:01:56,690
+to its owners. This is the accounting
+equation, and it always has to balance.
+
+90
+00:01:56,690 --> 00:01:56,700
+equation, and it always has to balance.
+ 
+
+91
+00:01:56,700 --> 00:01:58,990
+equation, and it always has to balance.
+Allow me to demonstrate. Let's say a
+
+92
+00:01:58,990 --> 00:01:59,000
+Allow me to demonstrate. Let's say a
+ 
+
+93
+00:01:59,000 --> 00:02:02,482
+Allow me to demonstrate. Let's say a
+business takes a $500 loan from a bank.
+
+94
+00:02:02,482 --> 00:02:02,492
+business takes a $500 loan from a bank.
+ 
+
+95
+00:02:02,492 --> 00:02:04,082
+business takes a $500 loan from a bank.
+What happens?
+
+96
+00:02:04,082 --> 00:02:04,092
+What happens?
+ 
+
+97
+00:02:04,092 --> 00:02:06,582
+What happens?
+Well, the business received cash, which
+
+98
+00:02:06,582 --> 00:02:06,592
+Well, the business received cash, which
+ 
+
+99
+00:02:06,592 --> 00:02:09,782
+Well, the business received cash, which
+it owns, so its assets go up, and at the
+
+100
+00:02:09,782 --> 00:02:09,792
+it owns, so its assets go up, and at the
+ 
+
+101
+00:02:09,792 --> 00:02:12,482
+it owns, so its assets go up, and at the
+same time, it records a loan payable to
+
+102
+00:02:12,482 --> 00:02:12,492
+same time, it records a loan payable to
+ 
+
+103
+00:02:12,492 --> 00:02:15,182
+same time, it records a loan payable to
+the bank. It owes this to a third party,
+
+104
+00:02:15,182 --> 00:02:15,192
+the bank. It owes this to a third party,
+ 
+
+105
+00:02:15,192 --> 00:02:18,382
+the bank. It owes this to a third party,
+so its liabilities go up, too. The
+
+106
+00:02:18,382 --> 00:02:18,392
+so its liabilities go up, too. The
+ 
+
+107
+00:02:18,392 --> 00:02:20,382
+so its liabilities go up, too. The
+accounting equation stays perfectly
+
+108
+00:02:20,382 --> 00:02:20,392
+accounting equation stays perfectly
+ 
+
+109
+00:02:20,392 --> 00:02:23,182
+accounting equation stays perfectly
+balanced. How do debits and credits come
+
+110
+00:02:23,182 --> 00:02:23,192
+balanced. How do debits and credits come
+ 
+
+111
+00:02:23,192 --> 00:02:25,682
+balanced. How do debits and credits come
+into this? In double-entry accounting,
+
+112
+00:02:25,682 --> 00:02:25,692
+into this? In double-entry accounting,
+ 
+
+113
+00:02:25,692 --> 00:02:28,282
+into this? In double-entry accounting,
+we don't only think about cash in and
+
+114
+00:02:28,282 --> 00:02:28,292
+we don't only think about cash in and
+ 
+
+115
+00:02:28,292 --> 00:02:30,982
+we don't only think about cash in and
+cash out. We think in debits and
+
+116
+00:02:30,982 --> 00:02:30,992
+cash out. We think in debits and
+ 
+
+117
+00:02:30,992 --> 00:02:33,382
+cash out. We think in debits and
+credits. These terms reflect the
+
+118
+00:02:33,382 --> 00:02:33,392
+credits. These terms reflect the
+ 
+
+119
+00:02:33,392 --> 00:02:36,682
+credits. These terms reflect the
+double-sided nature of transactions.
+
+120
+00:02:36,682 --> 00:02:36,692
+double-sided nature of transactions.
+ 
+
+121
+00:02:36,692 --> 00:02:38,582
+double-sided nature of transactions.
+Debits always go on the left side of an
+
+122
+00:02:38,582 --> 00:02:38,592
+Debits always go on the left side of an
+ 
+
+123
+00:02:38,592 --> 00:02:41,882
+Debits always go on the left side of an
+account, and credits go on the right. So
+
+124
+00:02:41,882 --> 00:02:41,892
+account, and credits go on the right. So
+ 
+
+125
+00:02:41,892 --> 00:02:44,782
+account, and credits go on the right. So
+if a business borrowed $500 from a bank,
+
+126
+00:02:44,782 --> 00:02:44,792
+if a business borrowed $500 from a bank,
+ 
+
+127
+00:02:44,792 --> 00:02:47,182
+if a business borrowed $500 from a bank,
+we debit its cash account to reflect the
+
+128
+00:02:47,182 --> 00:02:47,192
+we debit its cash account to reflect the
+ 
+
+129
+00:02:47,192 --> 00:02:49,782
+we debit its cash account to reflect the
+increase in assets, and at the same
+
+130
+00:02:49,782 --> 00:02:49,792
+increase in assets, and at the same
+ 
+
+131
+00:02:49,792 --> 00:02:52,182
+increase in assets, and at the same
+time, we credit loans payable to record
+
+132
+00:02:52,182 --> 00:02:52,192
+time, we credit loans payable to record
+ 
+
+133
+00:02:52,192 --> 00:02:55,582
+time, we credit loans payable to record
+a liability on the other side. What does
+
+134
+00:02:55,582 --> 00:02:55,592
+a liability on the other side. What does
+ 
+
+135
+00:02:55,592 --> 00:02:57,082
+a liability on the other side. What does
+this mean?
+
+136
+00:02:57,082 --> 00:02:57,092
+this mean?
+ 
+
+137
+00:02:57,092 --> 00:02:58,682
+this mean?
+By double-entry accounting, a business
+
+138
+00:02:58,682 --> 00:02:58,692
+By double-entry accounting, a business
+ 
+
+139
+00:02:58,692 --> 00:03:00,982
+By double-entry accounting, a business
+can record its assets, liabilities, and
+
+140
+00:03:00,982 --> 00:03:00,992
+can record its assets, liabilities, and
+ 
+
+141
+00:03:00,992 --> 00:03:04,282
+can record its assets, liabilities, and
+equity in different accounts. Now it can
+
+142
+00:03:04,282 --> 00:03:04,292
+equity in different accounts. Now it can
+ 
+
+143
+00:03:04,292 --> 00:03:06,682
+equity in different accounts. Now it can
+measure its revenue and expenses in an
+
+144
+00:03:06,682 --> 00:03:06,692
+measure its revenue and expenses in an
+ 
+
+145
+00:03:06,692 --> 00:03:09,182
+measure its revenue and expenses in an
+income statement and its assets,
+
+146
+00:03:09,182 --> 00:03:09,192
+income statement and its assets,
+ 
+
+147
+00:03:09,192 --> 00:03:11,682
+income statement and its assets,
+liabilities, and equity on a balance
+
+148
+00:03:11,682 --> 00:03:11,692
+liabilities, and equity on a balance
+ 
+
+149
+00:03:11,692 --> 00:03:15,182
+liabilities, and equity on a balance
+sheet, which is effectively a snapshot
+
+150
+00:03:15,182 --> 00:03:15,192
+sheet, which is effectively a snapshot
+ 
+
+151
+00:03:15,192 --> 00:03:17,582
+sheet, which is effectively a snapshot
+of the accounting equation at a point in
+
+152
+00:03:17,582 --> 00:03:17,592
+of the accounting equation at a point in
+ 
+
+153
+00:03:17,592 --> 00:03:19,482
+of the accounting equation at a point in
+time.
+
+154
+00:03:19,482 --> 00:03:19,492
+time.
+ 
+
+155
+00:03:19,492 --> 00:03:21,782
+time.
+Not even close to 2 minutes, but we'll
+
+156
+00:03:21,782 --> 00:03:21,792
+Not even close to 2 minutes, but we'll
+ 
+
+157
+00:03:21,792 --> 00:03:23,782
+Not even close to 2 minutes, but we'll
+get there. If you'd like to learn more
+
+158
+00:03:23,782 --> 00:03:23,792
+get there. If you'd like to learn more
+ 
+
+159
+00:03:23,792 --> 00:03:25,282
+get there. If you'd like to learn more
+about debits and credits, then I
+
+160
+00:03:25,282 --> 00:03:25,292
+about debits and credits, then I
+ 
+
+161
+00:03:25,292 --> 00:03:30,092
+about debits and credits, then I
+recommend watching this video next.
+

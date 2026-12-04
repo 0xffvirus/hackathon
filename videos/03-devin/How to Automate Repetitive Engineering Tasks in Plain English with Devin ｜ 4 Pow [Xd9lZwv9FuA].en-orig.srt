@@ -1,0 +1,1585 @@
+1
+00:00:00,400 --> 00:00:02,390
+ 
+Engineering teams spend too much time on
+
+2
+00:00:02,390 --> 00:00:02,400
+Engineering teams spend too much time on
+ 
+
+3
+00:00:02,400 --> 00:00:04,430
+Engineering teams spend too much time on
+repetitive maintenance. Crashes, bug
+
+4
+00:00:04,430 --> 00:00:04,440
+repetitive maintenance. Crashes, bug
+ 
+
+5
+00:00:04,440 --> 00:00:06,430
+repetitive maintenance. Crashes, bug
+fixes, and performance problems also
+
+6
+00:00:06,430 --> 00:00:06,440
+fixes, and performance problems also
+ 
+
+7
+00:00:06,440 --> 00:00:08,350
+fixes, and performance problems also
+interrupt planned work and take us out
+
+8
+00:00:08,350 --> 00:00:08,360
+interrupt planned work and take us out
+ 
+
+9
+00:00:08,360 --> 00:00:10,470
+interrupt planned work and take us out
+of focus. Devon lets you describe these
+
+10
+00:00:10,470 --> 00:00:10,480
+of focus. Devon lets you describe these
+ 
+
+11
+00:00:10,480 --> 00:00:12,150
+of focus. Devon lets you describe these
+tasks in plain English and automate
+
+12
+00:00:12,150 --> 00:00:12,160
+tasks in plain English and automate
+ 
+
+13
+00:00:12,160 --> 00:00:13,190
+tasks in plain English and automate
+them.
+
+14
+00:00:13,190 --> 00:00:13,200
+them.
+ 
+
+15
+00:00:13,200 --> 00:00:15,350
+them.
+In this video, I'll show four practical
+
+16
+00:00:15,350 --> 00:00:15,360
+In this video, I'll show four practical
+ 
+
+17
+00:00:15,360 --> 00:00:17,350
+In this video, I'll show four practical
+automations. You don't need custom
+
+18
+00:00:17,350 --> 00:00:17,360
+automations. You don't need custom
+ 
+
+19
+00:00:17,360 --> 00:00:19,070
+automations. You don't need custom
+scripts, configuration, or boilerplate
+
+20
+00:00:19,070 --> 00:00:19,080
+scripts, configuration, or boilerplate
+ 
+
+21
+00:00:19,080 --> 00:00:21,350
+scripts, configuration, or boilerplate
+code. You only need a clear description
+
+22
+00:00:21,350 --> 00:00:21,360
+code. You only need a clear description
+ 
+
+23
+00:00:21,360 --> 00:00:23,190
+code. You only need a clear description
+of what you want your agent to do.
+
+24
+00:00:23,190 --> 00:00:23,200
+of what you want your agent to do.
+ 
+
+25
+00:00:23,200 --> 00:00:25,310
+of what you want your agent to do.
+First, let's use a crash test fuzzer to
+
+26
+00:00:25,310 --> 00:00:25,320
+First, let's use a crash test fuzzer to
+ 
+
+27
+00:00:25,320 --> 00:00:27,070
+First, let's use a crash test fuzzer to
+test an iOS app.
+
+28
+00:00:27,070 --> 00:00:27,080
+test an iOS app.
+ 
+
+29
+00:00:27,080 --> 00:00:28,790
+test an iOS app.
+Use this prompt.
+
+30
+00:00:28,790 --> 00:00:28,800
+Use this prompt.
+ 
+
+31
+00:00:28,800 --> 00:00:31,070
+Use this prompt.
+Every day at 5:00 a.m., open the app in
+
+32
+00:00:31,070 --> 00:00:31,080
+Every day at 5:00 a.m., open the app in
+ 
+
+33
+00:00:31,080 --> 00:00:32,990
+Every day at 5:00 a.m., open the app in
+the simulator. Record a video of the
+
+34
+00:00:32,990 --> 00:00:33,000
+the simulator. Record a video of the
+ 
+
+35
+00:00:33,000 --> 00:00:35,110
+the simulator. Record a video of the
+complete test run. Open each major
+
+36
+00:00:35,110 --> 00:00:35,120
+complete test run. Open each major
+ 
+
+37
+00:00:35,120 --> 00:00:37,950
+complete test run. Open each major
+screen, try different actions, log each
+
+38
+00:00:37,950 --> 00:00:37,960
+screen, try different actions, log each
+ 
+
+39
+00:00:37,960 --> 00:00:41,150
+screen, try different actions, log each
+crash, annotate each crash, identify the
+
+40
+00:00:41,150 --> 00:00:41,160
+crash, annotate each crash, identify the
+ 
+
+41
+00:00:41,160 --> 00:00:43,750
+crash, annotate each crash, identify the
+cause of the crash, and fix each cause.
+
+42
+00:00:43,750 --> 00:00:43,760
+cause of the crash, and fix each cause.
+ 
+
+43
+00:00:43,760 --> 00:00:45,510
+cause of the crash, and fix each cause.
+And then I asked to open a pull request
+
+44
+00:00:45,510 --> 00:00:45,520
+And then I asked to open a pull request
+ 
+
+45
+00:00:45,520 --> 00:00:47,230
+And then I asked to open a pull request
+that contains the fixes and attach the
+
+46
+00:00:47,230 --> 00:00:47,240
+that contains the fixes and attach the
+ 
+
+47
+00:00:47,240 --> 00:00:49,510
+that contains the fixes and attach the
+video to the final response. All we need
+
+48
+00:00:49,510 --> 00:00:49,520
+video to the final response. All we need
+ 
+
+49
+00:00:49,520 --> 00:00:51,910
+video to the final response. All we need
+to do is go ahead and send this prompt,
+
+50
+00:00:51,910 --> 00:00:51,920
+to do is go ahead and send this prompt,
+ 
+
+51
+00:00:51,920 --> 00:00:53,550
+to do is go ahead and send this prompt,
+and this will kick off the automation to
+
+52
+00:00:53,550 --> 00:00:53,560
+and this will kick off the automation to
+ 
+
+53
+00:00:53,560 --> 00:00:55,710
+and this will kick off the automation to
+be configured by Devon.
+
+54
+00:00:55,710 --> 00:00:55,720
+be configured by Devon.
+ 
+
+55
+00:00:55,720 --> 00:00:57,430
+be configured by Devon.
+Devon has prepared the automation for
+
+56
+00:00:57,430 --> 00:00:57,440
+Devon has prepared the automation for
+ 
+
+57
+00:00:57,440 --> 00:00:59,270
+Devon has prepared the automation for
+us. All we need to do is click create an
+
+58
+00:00:59,270 --> 00:00:59,280
+us. All we need to do is click create an
+ 
+
+59
+00:00:59,280 --> 00:01:01,950
+us. All we need to do is click create an
+automation, and we'll be all set up.
+
+60
+00:01:01,950 --> 00:01:01,960
+automation, and we'll be all set up.
+ 
+
+61
+00:01:01,960 --> 00:01:04,150
+automation, and we'll be all set up.
+Now I can open the automation in Devon,
+
+62
+00:01:04,150 --> 00:01:04,160
+Now I can open the automation in Devon,
+ 
+
+63
+00:01:04,160 --> 00:01:05,910
+Now I can open the automation in Devon,
+and we can kind of walk through how
+
+64
+00:01:05,910 --> 00:01:05,920
+and we can kind of walk through how
+ 
+
+65
+00:01:05,920 --> 00:01:07,830
+and we can kind of walk through how
+everything has been set up. And we can
+
+66
+00:01:07,830 --> 00:01:07,840
+everything has been set up. And we can
+ 
+
+67
+00:01:07,840 --> 00:01:09,830
+everything has been set up. And we can
+even edit the automation if we'd like to
+
+68
+00:01:09,830 --> 00:01:09,840
+even edit the automation if we'd like to
+ 
+
+69
+00:01:09,840 --> 00:01:11,190
+even edit the automation if we'd like to
+go in and configure anything in the
+
+70
+00:01:11,190 --> 00:01:11,200
+go in and configure anything in the
+ 
+
+71
+00:01:11,200 --> 00:01:12,310
+go in and configure anything in the
+future.
+
+72
+00:01:12,310 --> 00:01:12,320
+future.
+ 
+
+73
+00:01:12,320 --> 00:01:14,510
+future.
+Or we can go ahead and click run
+
+74
+00:01:14,510 --> 00:01:14,520
+Or we can go ahead and click run
+ 
+
+75
+00:01:14,520 --> 00:01:16,110
+Or we can go ahead and click run
+automation to go ahead and kick this off
+
+76
+00:01:16,110 --> 00:01:16,120
+automation to go ahead and kick this off
+ 
+
+77
+00:01:16,120 --> 00:01:19,430
+automation to go ahead and kick this off
+and test it out. So, let's do that.
+
+78
+00:01:19,430 --> 00:01:19,440
+and test it out. So, let's do that.
+ 
+
+79
+00:01:19,440 --> 00:01:21,190
+and test it out. So, let's do that.
+So, here in our list of automations, we
+
+80
+00:01:21,190 --> 00:01:21,200
+So, here in our list of automations, we
+ 
+
+81
+00:01:21,200 --> 00:01:23,150
+So, here in our list of automations, we
+see our new automation. And if we scroll
+
+82
+00:01:23,150 --> 00:01:23,160
+see our new automation. And if we scroll
+ 
+
+83
+00:01:23,160 --> 00:01:25,030
+see our new automation. And if we scroll
+down to the bottom, we should see a list
+
+84
+00:01:25,030 --> 00:01:25,040
+down to the bottom, we should see a list
+ 
+
+85
+00:01:25,040 --> 00:01:26,590
+down to the bottom, we should see a list
+of the events that have happened and all
+
+86
+00:01:26,590 --> 00:01:26,600
+of the events that have happened and all
+ 
+
+87
+00:01:26,600 --> 00:01:28,110
+of the events that have happened and all
+of the different times this automation
+
+88
+00:01:28,110 --> 00:01:28,120
+of the different times this automation
+ 
+
+89
+00:01:28,120 --> 00:01:30,510
+of the different times this automation
+has run. So, let's go ahead and open the
+
+90
+00:01:30,510 --> 00:01:30,520
+has run. So, let's go ahead and open the
+ 
+
+91
+00:01:30,520 --> 00:01:32,670
+has run. So, let's go ahead and open the
+automation that is now running. And what
+
+92
+00:01:32,670 --> 00:01:32,680
+automation that is now running. And what
+ 
+
+93
+00:01:32,680 --> 00:01:34,190
+automation that is now running. And what
+I'm going to do is go ahead and kind of
+
+94
+00:01:34,190 --> 00:01:34,200
+I'm going to do is go ahead and kind of
+ 
+
+95
+00:01:34,200 --> 00:01:37,350
+I'm going to do is go ahead and kind of
+monitor this in the browser window here.
+
+96
+00:01:37,350 --> 00:01:37,360
+monitor this in the browser window here.
+ 
+
+97
+00:01:37,360 --> 00:01:38,710
+monitor this in the browser window here.
+So, we should be able to kind of like
+
+98
+00:01:38,710 --> 00:01:38,720
+So, we should be able to kind of like
+ 
+
+99
+00:01:38,720 --> 00:01:40,710
+So, we should be able to kind of like
+watch along as this goes, or we could
+
+100
+00:01:40,710 --> 00:01:40,720
+watch along as this goes, or we could
+ 
+
+101
+00:01:40,720 --> 00:01:42,310
+watch along as this goes, or we could
+step away from our laptop, close it,
+
+102
+00:01:42,310 --> 00:01:42,320
+step away from our laptop, close it,
+ 
+
+103
+00:01:42,320 --> 00:01:45,270
+step away from our laptop, close it,
+come back, and kind of see the results.
+
+104
+00:01:45,270 --> 00:01:45,280
+come back, and kind of see the results.
+ 
+
+105
+00:01:45,280 --> 00:01:46,910
+come back, and kind of see the results.
+And now we see our automation running.
+
+106
+00:01:46,910 --> 00:01:46,920
+And now we see our automation running.
+ 
+
+107
+00:01:46,920 --> 00:01:48,790
+And now we see our automation running.
+So, Devon has booted up the iOS
+
+108
+00:01:48,790 --> 00:01:48,800
+So, Devon has booted up the iOS
+ 
+
+109
+00:01:48,800 --> 00:01:50,350
+So, Devon has booted up the iOS
+simulator with our app, and it's going
+
+110
+00:01:50,350 --> 00:01:50,360
+simulator with our app, and it's going
+ 
+
+111
+00:01:50,360 --> 00:01:52,190
+simulator with our app, and it's going
+to go ahead and play it, test everything
+
+112
+00:01:52,190 --> 00:01:52,200
+to go ahead and play it, test everything
+ 
+
+113
+00:01:52,200 --> 00:01:55,270
+to go ahead and play it, test everything
+out, and send us a test report.
+
+114
+00:01:55,270 --> 00:01:55,280
+out, and send us a test report.
+ 
+
+115
+00:01:55,280 --> 00:01:56,590
+out, and send us a test report.
+So, this is going to run every day at
+
+116
+00:01:56,590 --> 00:01:56,600
+So, this is going to run every day at
+ 
+
+117
+00:01:56,600 --> 00:01:58,790
+So, this is going to run every day at
+5:00 a.m. We can also go in and change
+
+118
+00:01:58,790 --> 00:01:58,800
+5:00 a.m. We can also go in and change
+ 
+
+119
+00:01:58,800 --> 00:02:00,830
+5:00 a.m. We can also go in and change
+those settings anytime. We might say run
+
+120
+00:02:00,830 --> 00:02:00,840
+those settings anytime. We might say run
+ 
+
+121
+00:02:00,840 --> 00:02:02,790
+those settings anytime. We might say run
+once per week or run every Monday and
+
+122
+00:02:02,790 --> 00:02:02,800
+once per week or run every Monday and
+ 
+
+123
+00:02:02,800 --> 00:02:03,710
+once per week or run every Monday and
+Friday.
+
+124
+00:02:03,710 --> 00:02:03,720
+Friday.
+ 
+
+125
+00:02:03,720 --> 00:02:05,990
+Friday.
+Next, Devin will help us identify and
+
+126
+00:02:05,990 --> 00:02:06,000
+Next, Devin will help us identify and
+ 
+
+127
+00:02:06,000 --> 00:02:08,710
+Next, Devin will help us identify and
+fix slow database queries. We'll use
+
+128
+00:02:08,710 --> 00:02:08,720
+fix slow database queries. We'll use
+ 
+
+129
+00:02:08,720 --> 00:02:11,150
+fix slow database queries. We'll use
+this prompt. At 5:00 p.m. every day,
+
+130
+00:02:11,150 --> 00:02:11,160
+this prompt. At 5:00 p.m. every day,
+ 
+
+131
+00:02:11,160 --> 00:02:13,310
+this prompt. At 5:00 p.m. every day,
+connect to Datadog, get the 10 slowest
+
+132
+00:02:13,310 --> 00:02:13,320
+connect to Datadog, get the 10 slowest
+ 
+
+133
+00:02:13,320 --> 00:02:15,870
+connect to Datadog, get the 10 slowest
+queries, find related code, identify the
+
+134
+00:02:15,870 --> 00:02:15,880
+queries, find related code, identify the
+ 
+
+135
+00:02:15,880 --> 00:02:17,910
+queries, find related code, identify the
+cause of poor performance, create a
+
+136
+00:02:17,910 --> 00:02:17,920
+cause of poor performance, create a
+ 
+
+137
+00:02:17,920 --> 00:02:20,390
+cause of poor performance, create a
+ticket in Linear, and add information to
+
+138
+00:02:20,390 --> 00:02:20,400
+ticket in Linear, and add information to
+ 
+
+139
+00:02:20,400 --> 00:02:22,750
+ticket in Linear, and add information to
+the ticket and open a pull request. Now,
+
+140
+00:02:22,750 --> 00:02:22,760
+the ticket and open a pull request. Now,
+ 
+
+141
+00:02:22,760 --> 00:02:24,110
+the ticket and open a pull request. Now,
+for this to work, we'll need to go ahead
+
+142
+00:02:24,110 --> 00:02:24,120
+for this to work, we'll need to go ahead
+ 
+
+143
+00:02:24,120 --> 00:02:26,510
+for this to work, we'll need to go ahead
+and connect to both Linear and Datadog.
+
+144
+00:02:26,510 --> 00:02:26,520
+and connect to both Linear and Datadog.
+ 
+
+145
+00:02:26,520 --> 00:02:28,150
+and connect to both Linear and Datadog.
+We have a direct connection for Linear
+
+146
+00:02:28,150 --> 00:02:28,160
+We have a direct connection for Linear
+ 
+
+147
+00:02:28,160 --> 00:02:29,910
+We have a direct connection for Linear
+in our connections. So, all we need to
+
+148
+00:02:29,910 --> 00:02:29,920
+in our connections. So, all we need to
+ 
+
+149
+00:02:29,920 --> 00:02:31,710
+in our connections. So, all we need to
+do is OAuth and we'll be set up with
+
+150
+00:02:31,710 --> 00:02:31,720
+do is OAuth and we'll be set up with
+ 
+
+151
+00:02:31,720 --> 00:02:32,670
+do is OAuth and we'll be set up with
+Linear.
+
+152
+00:02:32,670 --> 00:02:32,680
+Linear.
+ 
+
+153
+00:02:32,680 --> 00:02:34,870
+Linear.
+For Datadog, we'll just go to the MCP
+
+154
+00:02:34,870 --> 00:02:34,880
+For Datadog, we'll just go to the MCP
+ 
+
+155
+00:02:34,880 --> 00:02:38,670
+For Datadog, we'll just go to the MCP
+settings and we'll look for Datadog.
+
+156
+00:02:38,670 --> 00:02:38,680
+settings and we'll look for Datadog.
+ 
+
+157
+00:02:38,680 --> 00:02:40,630
+settings and we'll look for Datadog.
+And here we can go ahead and OAuth into
+
+158
+00:02:40,630 --> 00:02:40,640
+And here we can go ahead and OAuth into
+ 
+
+159
+00:02:40,640 --> 00:02:42,070
+And here we can go ahead and OAuth into
+Datadog as well.
+
+160
+00:02:42,070 --> 00:02:42,080
+Datadog as well.
+ 
+
+161
+00:02:42,080 --> 00:02:43,590
+Datadog as well.
+Now that all of that's set up, we can
+
+162
+00:02:43,590 --> 00:02:43,600
+Now that all of that's set up, we can
+ 
+
+163
+00:02:43,600 --> 00:02:45,550
+Now that all of that's set up, we can
+just submit this prompt to Devin and
+
+164
+00:02:45,550 --> 00:02:45,560
+just submit this prompt to Devin and
+ 
+
+165
+00:02:45,560 --> 00:02:46,949
+just submit this prompt to Devin and
+Devin will go ahead and set this
+
+166
+00:02:46,949 --> 00:02:46,959
+Devin will go ahead and set this
+ 
+
+167
+00:02:46,959 --> 00:02:49,310
+Devin will go ahead and set this
+automation up for us. And that's it. Our
+
+168
+00:02:49,310 --> 00:02:49,320
+automation up for us. And that's it. Our
+ 
+
+169
+00:02:49,320 --> 00:02:50,990
+automation up for us. And that's it. Our
+automation is ready. We can go ahead and
+
+170
+00:02:50,990 --> 00:02:51,000
+automation is ready. We can go ahead and
+ 
+
+171
+00:02:51,000 --> 00:02:53,030
+automation is ready. We can go ahead and
+click create automation and we're all
+
+172
+00:02:53,030 --> 00:02:53,040
+click create automation and we're all
+ 
+
+173
+00:02:53,040 --> 00:02:55,190
+click create automation and we're all
+set up and ready to go. So, if I go to
+
+174
+00:02:55,190 --> 00:02:55,200
+set up and ready to go. So, if I go to
+ 
+
+175
+00:02:55,200 --> 00:02:58,150
+set up and ready to go. So, if I go to
+open automation, I can go here and see
+
+176
+00:02:58,150 --> 00:02:58,160
+open automation, I can go here and see
+ 
+
+177
+00:02:58,160 --> 00:02:59,750
+open automation, I can go here and see
+that everything is configured the way
+
+178
+00:02:59,750 --> 00:02:59,760
+that everything is configured the way
+ 
+
+179
+00:02:59,760 --> 00:03:01,310
+that everything is configured the way
+that we want it. We can edit the
+
+180
+00:03:01,310 --> 00:03:01,320
+that we want it. We can edit the
+ 
+
+181
+00:03:01,320 --> 00:03:03,670
+that we want it. We can edit the
+automation. We see that this is set up
+
+182
+00:03:03,670 --> 00:03:03,680
+automation. We see that this is set up
+ 
+
+183
+00:03:03,680 --> 00:03:05,509
+automation. We see that this is set up
+on the schedule that we wanted. We have
+
+184
+00:03:05,509 --> 00:03:05,519
+on the schedule that we wanted. We have
+ 
+
+185
+00:03:05,519 --> 00:03:07,710
+on the schedule that we wanted. We have
+our prompt ready to go. Our MCPs are
+
+186
+00:03:07,710 --> 00:03:07,720
+our prompt ready to go. Our MCPs are
+ 
+
+187
+00:03:07,720 --> 00:03:10,110
+our prompt ready to go. Our MCPs are
+configured and we can just step away and
+
+188
+00:03:10,110 --> 00:03:10,120
+configured and we can just step away and
+ 
+
+189
+00:03:10,120 --> 00:03:11,990
+configured and we can just step away and
+let this run every day.
+
+190
+00:03:11,990 --> 00:03:12,000
+let this run every day.
+ 
+
+191
+00:03:12,000 --> 00:03:13,710
+let this run every day.
+Next, let's have Devin keep our
+
+192
+00:03:13,710 --> 00:03:13,720
+Next, let's have Devin keep our
+ 
+
+193
+00:03:13,720 --> 00:03:16,070
+Next, let's have Devin keep our
+documentation in sync with code changes.
+
+194
+00:03:16,070 --> 00:03:16,080
+documentation in sync with code changes.
+ 
+
+195
+00:03:16,080 --> 00:03:17,670
+documentation in sync with code changes.
+The prompt that I'll use is every Sunday
+
+196
+00:03:17,670 --> 00:03:17,680
+The prompt that I'll use is every Sunday
+ 
+
+197
+00:03:17,680 --> 00:03:20,229
+The prompt that I'll use is every Sunday
+night review all PRs merged over the
+
+198
+00:03:20,229 --> 00:03:20,239
+night review all PRs merged over the
+ 
+
+199
+00:03:20,239 --> 00:03:22,670
+night review all PRs merged over the
+previous 7 days with a few instructions
+
+200
+00:03:22,670 --> 00:03:22,680
+previous 7 days with a few instructions
+ 
+
+201
+00:03:22,680 --> 00:03:24,509
+previous 7 days with a few instructions
+around what I want to make sure that
+
+202
+00:03:24,509 --> 00:03:24,519
+around what I want to make sure that
+ 
+
+203
+00:03:24,519 --> 00:03:26,110
+around what I want to make sure that
+Devin is aware of.
+
+204
+00:03:26,110 --> 00:03:26,120
+Devin is aware of.
+ 
+
+205
+00:03:26,120 --> 00:03:27,870
+Devin is aware of.
+I want to also make sure that I have the
+
+206
+00:03:27,870 --> 00:03:27,880
+I want to also make sure that I have the
+ 
+
+207
+00:03:27,880 --> 00:03:29,590
+I want to also make sure that I have the
+repository chosen that I want this
+
+208
+00:03:29,590 --> 00:03:29,600
+repository chosen that I want this
+ 
+
+209
+00:03:29,600 --> 00:03:31,830
+repository chosen that I want this
+automation to run against. And then we
+
+210
+00:03:31,830 --> 00:03:31,840
+automation to run against. And then we
+ 
+
+211
+00:03:31,840 --> 00:03:34,270
+automation to run against. And then we
+can go ahead and just send this prompt
+
+212
+00:03:34,270 --> 00:03:34,280
+can go ahead and just send this prompt
+ 
+
+213
+00:03:34,280 --> 00:03:35,830
+can go ahead and just send this prompt
+and Devin will set this up for us just
+
+214
+00:03:35,830 --> 00:03:35,840
+and Devin will set this up for us just
+ 
+
+215
+00:03:35,840 --> 00:03:38,070
+and Devin will set this up for us just
+like in the previous two examples.
+
+216
+00:03:38,070 --> 00:03:38,080
+like in the previous two examples.
+ 
+
+217
+00:03:38,080 --> 00:03:39,949
+like in the previous two examples.
+Okay, our automation is ready to go. I'm
+
+218
+00:03:39,949 --> 00:03:39,959
+Okay, our automation is ready to go. I'm
+ 
+
+219
+00:03:39,959 --> 00:03:41,509
+Okay, our automation is ready to go. I'm
+going to go ahead and click create an
+
+220
+00:03:41,509 --> 00:03:41,519
+going to go ahead and click create an
+ 
+
+221
+00:03:41,519 --> 00:03:42,750
+going to go ahead and click create an
+automation.
+
+222
+00:03:42,750 --> 00:03:42,760
+automation.
+ 
+
+223
+00:03:42,760 --> 00:03:44,670
+automation.
+And then I will go ahead and click open
+
+224
+00:03:44,670 --> 00:03:44,680
+And then I will go ahead and click open
+ 
+
+225
+00:03:44,680 --> 00:03:47,229
+And then I will go ahead and click open
+automation. So, we can kind of just dive
+
+226
+00:03:47,229 --> 00:03:47,239
+automation. So, we can kind of just dive
+ 
+
+227
+00:03:47,239 --> 00:03:49,470
+automation. So, we can kind of just dive
+in and I'll click edit just to kind of
+
+228
+00:03:49,470 --> 00:03:49,480
+in and I'll click edit just to kind of
+ 
+
+229
+00:03:49,480 --> 00:03:51,070
+in and I'll click edit just to kind of
+see what we have. So, we have a custom
+
+230
+00:03:51,070 --> 00:03:51,080
+see what we have. So, we have a custom
+ 
+
+231
+00:03:51,080 --> 00:03:54,870
+see what we have. So, we have a custom
+schedule weekly on Sunday at 10:17 p.m.
+
+232
+00:03:54,870 --> 00:03:54,880
+schedule weekly on Sunday at 10:17 p.m.
+ 
+
+233
+00:03:54,880 --> 00:03:57,230
+schedule weekly on Sunday at 10:17 p.m.
+And we have our prompt where we have our
+
+234
+00:03:57,230 --> 00:03:57,240
+And we have our prompt where we have our
+ 
+
+235
+00:03:57,240 --> 00:03:58,990
+And we have our prompt where we have our
+actual repo tagged and everything ready
+
+236
+00:03:58,990 --> 00:03:59,000
+actual repo tagged and everything ready
+ 
+
+237
+00:03:59,000 --> 00:04:01,950
+actual repo tagged and everything ready
+to go. So, now that's set up as well.
+
+238
+00:04:01,950 --> 00:04:01,960
+to go. So, now that's set up as well.
+ 
+
+239
+00:04:01,960 --> 00:04:03,630
+to go. So, now that's set up as well.
+And as you've seen, we're getting these
+
+240
+00:04:03,630 --> 00:04:03,640
+And as you've seen, we're getting these
+ 
+
+241
+00:04:03,640 --> 00:04:05,470
+And as you've seen, we're getting these
+going pretty quickly now.
+
+242
+00:04:05,470 --> 00:04:05,480
+going pretty quickly now.
+ 
+
+243
+00:04:05,480 --> 00:04:06,870
+going pretty quickly now.
+Now, for the last example, we'll just
+
+244
+00:04:06,870 --> 00:04:06,880
+Now, for the last example, we'll just
+ 
+
+245
+00:04:06,880 --> 00:04:08,350
+Now, for the last example, we'll just
+ask Devin to manage our weekly
+
+246
+00:04:08,350 --> 00:04:08,360
+ask Devin to manage our weekly
+ 
+
+247
+00:04:08,360 --> 00:04:10,710
+ask Devin to manage our weekly
+dependency updates.
+
+248
+00:04:10,710 --> 00:04:10,720
+dependency updates.
+ 
+
+249
+00:04:10,720 --> 00:04:12,710
+dependency updates.
+We'll say, every Sunday night, identify
+
+250
+00:04:12,710 --> 00:04:12,720
+We'll say, every Sunday night, identify
+ 
+
+251
+00:04:12,720 --> 00:04:14,949
+We'll say, every Sunday night, identify
+all outdated dependencies, group the
+
+252
+00:04:14,949 --> 00:04:14,959
+all outdated dependencies, group the
+ 
+
+253
+00:04:14,959 --> 00:04:17,630
+all outdated dependencies, group the
+updates by version type, update the
+
+254
+00:04:17,630 --> 00:04:17,640
+updates by version type, update the
+ 
+
+255
+00:04:17,640 --> 00:04:19,590
+updates by version type, update the
+dependencies, and essentially submit a
+
+256
+00:04:19,590 --> 00:04:19,600
+dependencies, and essentially submit a
+ 
+
+257
+00:04:19,600 --> 00:04:21,390
+dependencies, and essentially submit a
+pull request. And for this, we'll also
+
+258
+00:04:21,390 --> 00:04:21,400
+pull request. And for this, we'll also
+ 
+
+259
+00:04:21,400 --> 00:04:23,030
+pull request. And for this, we'll also
+need to choose the repository that we
+
+260
+00:04:23,030 --> 00:04:23,040
+need to choose the repository that we
+ 
+
+261
+00:04:23,040 --> 00:04:24,190
+need to choose the repository that we
+like. So, I'll just stick with the
+
+262
+00:04:24,190 --> 00:04:24,200
+like. So, I'll just stick with the
+ 
+
+263
+00:04:24,200 --> 00:04:26,230
+like. So, I'll just stick with the
+previous one that I chose. And we'll go
+
+264
+00:04:26,230 --> 00:04:26,240
+previous one that I chose. And we'll go
+ 
+
+265
+00:04:26,240 --> 00:04:27,950
+previous one that I chose. And we'll go
+ahead and drop this in and let Devin
+
+266
+00:04:27,950 --> 00:04:27,960
+ahead and drop this in and let Devin
+ 
+
+267
+00:04:27,960 --> 00:04:29,550
+ahead and drop this in and let Devin
+work.
+
+268
+00:04:29,550 --> 00:04:29,560
+work.
+ 
+
+269
+00:04:29,560 --> 00:04:31,150
+work.
+Our automation is ready. We'll go ahead
+
+270
+00:04:31,150 --> 00:04:31,160
+Our automation is ready. We'll go ahead
+ 
+
+271
+00:04:31,160 --> 00:04:33,670
+Our automation is ready. We'll go ahead
+and click create an automation.
+
+272
+00:04:33,670 --> 00:04:33,680
+and click create an automation.
+ 
+
+273
+00:04:33,680 --> 00:04:35,390
+and click create an automation.
+And again, we'll go ahead and open up
+
+274
+00:04:35,390 --> 00:04:35,400
+And again, we'll go ahead and open up
+ 
+
+275
+00:04:35,400 --> 00:04:38,790
+And again, we'll go ahead and open up
+this automation and have a look.
+
+276
+00:04:38,790 --> 00:04:38,800
+this automation and have a look.
+ 
+
+277
+00:04:38,800 --> 00:04:40,710
+this automation and have a look.
+And if I go to edit, we'll see that this
+
+278
+00:04:40,710 --> 00:04:40,720
+And if I go to edit, we'll see that this
+ 
+
+279
+00:04:40,720 --> 00:04:42,950
+And if I go to edit, we'll see that this
+is set up on a schedule.
+
+280
+00:04:42,950 --> 00:04:42,960
+is set up on a schedule.
+ 
+
+281
+00:04:42,960 --> 00:04:45,790
+is set up on a schedule.
+We have our repo tagged. We have the
+
+282
+00:04:45,790 --> 00:04:45,800
+We have our repo tagged. We have the
+ 
+
+283
+00:04:45,800 --> 00:04:47,470
+We have our repo tagged. We have the
+prompt ready to go.
+
+284
+00:04:47,470 --> 00:04:47,480
+prompt ready to go.
+ 
+
+285
+00:04:47,480 --> 00:04:50,110
+prompt ready to go.
+And we have our options here as well.
+
+286
+00:04:50,110 --> 00:04:50,120
+And we have our options here as well.
+ 
+
+287
+00:04:50,120 --> 00:04:51,430
+And we have our options here as well.
+Now, what we've done is really just
+
+288
+00:04:51,430 --> 00:04:51,440
+Now, what we've done is really just
+ 
+
+289
+00:04:51,440 --> 00:04:53,030
+Now, what we've done is really just
+scratching the surface because with all
+
+290
+00:04:53,030 --> 00:04:53,040
+scratching the surface because with all
+ 
+
+291
+00:04:53,040 --> 00:04:54,150
+scratching the surface because with all
+the different connections that are
+
+292
+00:04:54,150 --> 00:04:54,160
+the different connections that are
+ 
+
+293
+00:04:54,160 --> 00:04:56,510
+the different connections that are
+available, either Slack, Jira, Linear,
+
+294
+00:04:56,510 --> 00:04:56,520
+available, either Slack, Jira, Linear,
+ 
+
+295
+00:04:56,520 --> 00:04:59,310
+available, either Slack, Jira, Linear,
+or Teams, or all the different MCPs, you
+
+296
+00:04:59,310 --> 00:04:59,320
+or Teams, or all the different MCPs, you
+ 
+
+297
+00:04:59,320 --> 00:05:00,909
+or Teams, or all the different MCPs, you
+can really connect to any data source
+
+298
+00:05:00,909 --> 00:05:00,919
+can really connect to any data source
+ 
+
+299
+00:05:00,919 --> 00:05:02,630
+can really connect to any data source
+that you can imagine, either through an
+
+300
+00:05:02,630 --> 00:05:02,640
+that you can imagine, either through an
+ 
+
+301
+00:05:02,640 --> 00:05:05,750
+that you can imagine, either through an
+existing NCP or a custom NCP.
+
+302
+00:05:05,750 --> 00:05:05,760
+existing NCP or a custom NCP.
+ 
+
+303
+00:05:05,760 --> 00:05:07,110
+existing NCP or a custom NCP.
+If you want more ideas on what you can
+
+304
+00:05:07,110 --> 00:05:07,120
+If you want more ideas on what you can
+ 
+
+305
+00:05:07,120 --> 00:05:09,190
+If you want more ideas on what you can
+do, click create automation, choose
+
+306
+00:05:09,190 --> 00:05:09,200
+do, click create automation, choose
+ 
+
+307
+00:05:09,200 --> 00:05:10,909
+do, click create automation, choose
+template, and you can see a bunch of
+
+308
+00:05:10,909 --> 00:05:10,919
+template, and you can see a bunch of
+ 
+
+309
+00:05:10,919 --> 00:05:12,390
+template, and you can see a bunch of
+templates that are available for you to
+
+310
+00:05:12,390 --> 00:05:12,400
+templates that are available for you to
+ 
+
+311
+00:05:12,400 --> 00:05:15,030
+templates that are available for you to
+get started with just a single click.
+
+312
+00:05:15,030 --> 00:05:15,040
+get started with just a single click.
+ 
+
+313
+00:05:15,040 --> 00:05:16,030
+get started with just a single click.
+And that's it. If you have any
+
+314
+00:05:16,030 --> 00:05:16,040
+And that's it. If you have any
+ 
+
+315
+00:05:16,040 --> 00:05:17,310
+And that's it. If you have any
+questions, please drop them in the
+
+316
+00:05:17,310 --> 00:05:17,320
+questions, please drop them in the
+ 
+
+317
+00:05:17,320 --> 00:05:19,880
+questions, please drop them in the
+comments.
+

@@ -1,0 +1,4960 @@
+1
+00:00:00,736 --> 00:00:02,373
+ 
+Guys, have you ever thought about
+
+2
+00:00:02,373 --> 00:00:02,422
+Guys, have you ever thought about
+ 
+
+3
+00:00:02,422 --> 00:00:04,158
+Guys, have you ever thought about
+ having an AI bot that talks to your
+
+4
+00:00:04,158 --> 00:00:04,208
+having an AI bot that talks to your
+ 
+
+5
+00:00:04,208 --> 00:00:05,994
+ having an AI bot that talks to your
+ business clients over the phone just
+
+6
+00:00:05,994 --> 00:00:06,044
+business clients over the phone just
+ 
+
+7
+00:00:06,044 --> 00:00:08,736
+ business clients over the phone just
+ like a real human? Don't believe it?
+
+8
+00:00:08,736 --> 00:00:08,919
+like a real human? Don't believe it?
+ 
+
+9
+00:00:08,919 --> 00:00:11,071
+ like a real human? Don't believe it?
+ Let me show you a real demo. So guys,
+
+10
+00:00:11,071 --> 00:00:11,122
+Let me show you a real demo. So guys,
+ 
+
+11
+00:00:11,122 --> 00:00:13,133
+ Let me show you a real demo. So guys,
+ this is a coaching center named Edunova
+
+12
+00:00:13,133 --> 00:00:13,184
+this is a coaching center named Edunova
+ 
+
+13
+00:00:13,184 --> 00:00:15,143
+ this is a coaching center named Edunova
+ for which I have created a super smart
+
+14
+00:00:15,143 --> 00:00:15,195
+for which I have created a super smart
+ 
+
+15
+00:00:15,195 --> 00:00:17,157
+ for which I have created a super smart
+ AI agent. Now, I am simply going to
+
+16
+00:00:17,157 --> 00:00:17,209
+AI agent. Now, I am simply going to
+ 
+
+17
+00:00:17,209 --> 00:00:19,766
+ AI agent. Now, I am simply going to
+ place a live call. See for yourself how
+
+18
+00:00:19,766 --> 00:00:19,831
+place a live call. See for yourself how
+ 
+
+19
+00:00:19,831 --> 00:00:21,119
+ place a live call. See for yourself how
+ naturally it speaks.
+
+20
+00:00:21,119 --> 00:00:23,139
+naturally it speaks.
+ 
+
+21
+00:00:23,139 --> 00:00:26,005
+ 
+ Welcome to Edunova. I am your AI
+
+22
+00:00:26,005 --> 00:00:26,083
+Welcome to Edunova. I am your AI
+ 
+
+23
+00:00:26,083 --> 00:00:29,628
+ Welcome to Edunova. I am your AI
+ education assistant. How can I help you
+
+24
+00:00:29,628 --> 00:00:29,720
+education assistant. How can I help you
+ 
+
+25
+00:00:29,720 --> 00:00:30,276
+ education assistant. How can I help you
+ today?
+
+26
+00:00:30,276 --> 00:00:31,280
+today?
+ 
+
+27
+00:00:31,280 --> 00:00:33,656
+ 
+ Hello, I want to learn some digital
+
+28
+00:00:33,656 --> 00:00:33,724
+Hello, I want to learn some digital
+ 
+
+29
+00:00:33,724 --> 00:00:36,237
+ Hello, I want to learn some digital
+ skills, so can you help me with which
+
+30
+00:00:36,237 --> 00:00:36,305
+skills, so can you help me with which
+ 
+
+31
+00:00:36,305 --> 00:00:38,478
+ skills, so can you help me with which
+ courses are available right now?
+
+32
+00:00:38,478 --> 00:00:39,099
+courses are available right now?
+ 
+
+33
+00:00:39,099 --> 00:00:42,136
+ courses are available right now?
+ Hello. I am happy that you want to
+
+34
+00:00:42,136 --> 00:00:42,207
+Hello. I am happy that you want to
+ 
+
+35
+00:00:42,207 --> 00:00:45,005
+ Hello. I am happy that you want to
+ learn digital skills. Edunova has many
+
+36
+00:00:45,005 --> 00:00:45,072
+learn digital skills. Edunova has many
+ 
+
+37
+00:00:45,072 --> 00:00:47,694
+ learn digital skills. Edunova has many
+ excellent courses available. Are you
+
+38
+00:00:47,694 --> 00:00:47,762
+excellent courses available. Are you
+ 
+
+39
+00:00:47,762 --> 00:00:50,139
+ excellent courses available. Are you
+ interested in any particular field?
+
+40
+00:00:50,139 --> 00:00:51,099
+interested in any particular field?
+ 
+
+41
+00:00:51,099 --> 00:00:53,205
+ interested in any particular field?
+ Like web development, data science, or
+
+42
+00:00:53,205 --> 00:00:53,261
+Like web development, data science, or
+ 
+
+43
+00:00:53,261 --> 00:00:57,049
+ Like web development, data science, or
+ digital marketing? Yes, yes, yes, I am
+
+44
+00:00:57,049 --> 00:00:57,101
+digital marketing? Yes, yes, yes, I am
+ 
+
+45
+00:00:57,101 --> 00:01:00,256
+ digital marketing? Yes, yes, yes, I am
+ a bit interested in web development. So
+
+46
+00:01:00,256 --> 00:01:00,335
+a bit interested in web development. So
+ 
+
+47
+00:01:00,335 --> 00:01:03,546
+ a bit interested in web development. So
+ tell me some details about it. It's
+
+48
+00:01:03,546 --> 00:01:03,602
+tell me some details about it. It's
+ 
+
+49
+00:01:03,602 --> 00:01:05,638
+ tell me some details about it. It's
+ great to hear about your interest in
+
+50
+00:01:05,638 --> 00:01:05,695
+great to hear about your interest in
+ 
+
+51
+00:01:05,695 --> 00:01:09,045
+ great to hear about your interest in
+ web development. At Edunova, we have a
+
+52
+00:01:09,045 --> 00:01:09,112
+web development. At Edunova, we have a
+ 
+
+53
+00:01:09,112 --> 00:01:12,544
+ web development. At Edunova, we have a
+ Full Stack Web Development course. It
+
+54
+00:01:12,544 --> 00:01:12,616
+Full Stack Web Development course. It
+ 
+
+55
+00:01:12,616 --> 00:01:15,373
+ Full Stack Web Development course. It
+ is a six-month course and is available
+
+56
+00:01:15,373 --> 00:01:15,445
+is a six-month course and is available
+ 
+
+57
+00:01:15,445 --> 00:01:18,659
+ is a six-month course and is available
+ in both offline and online modes. Its
+
+58
+00:01:18,659 --> 00:01:18,745
+in both offline and online modes. Its
+ 
+
+59
+00:01:18,745 --> 00:01:22,039
+ in both offline and online modes. Its
+ fee is ₹ 45,000 and the registration
+
+60
+00:01:22,039 --> 00:01:22,125
+fee is ₹ 45,000 and the registration
+ 
+
+61
+00:01:22,125 --> 00:01:25,346
+ fee is ₹ 45,000 and the registration
+ fee is ₹ 2,000. Would you like to
+
+62
+00:01:25,346 --> 00:01:25,408
+fee is ₹ 2,000. Would you like to
+ 
+
+63
+00:01:25,408 --> 00:01:26,579
+ fee is ₹ 2,000. Would you like to
+ know more about it?
+
+64
+00:01:26,579 --> 00:01:27,140
+know more about it?
+ 
+
+65
+00:01:27,140 --> 00:01:29,777
+ know more about it?
+ Okay, that's fine. Is an EMI option
+
+66
+00:01:29,777 --> 00:01:29,848
+Okay, that's fine. Is an EMI option
+ 
+
+67
+00:01:29,848 --> 00:01:31,200
+ Okay, that's fine. Is an EMI option
+ available for this?
+
+68
+00:01:31,200 --> 00:01:31,939
+available for this?
+ 
+
+69
+00:01:31,939 --> 00:01:34,975
+ available for this?
+ Yes, absolutely. An EMI option is
+
+70
+00:01:34,975 --> 00:01:35,026
+Yes, absolutely. An EMI option is
+ 
+
+71
+00:01:35,026 --> 00:01:36,658
+ Yes, absolutely. An EMI option is
+ available for the Full Stack Web
+
+72
+00:01:36,658 --> 00:01:36,709
+available for the Full Stack Web
+ 
+
+73
+00:01:36,709 --> 00:01:37,679
+ available for the Full Stack Web
+ Development course.
+
+74
+00:01:37,679 --> 00:01:38,679
+Development course.
+ 
+
+75
+00:01:38,679 --> 00:01:40,426
+ Development course.
+ Okay, thank you for giving this
+
+76
+00:01:40,426 --> 00:01:40,482
+Okay, thank you for giving this
+ 
+
+77
+00:01:40,482 --> 00:01:42,749
+ Okay, thank you for giving this
+ information. Okay, bye.
+
+78
+00:01:42,749 --> 00:01:42,849
+information. Okay, bye.
+ 
+
+79
+00:01:42,849 --> 00:01:46,212
+ information. Okay, bye.
+ I am glad I could help you. Thank you
+
+80
+00:01:46,212 --> 00:01:46,287
+I am glad I could help you. Thank you
+ 
+
+81
+00:01:46,287 --> 00:01:49,208
+ I am glad I could help you. Thank you
+ for your interest in Edunova. Have a
+
+82
+00:01:49,208 --> 00:01:49,316
+for your interest in Edunova. Have a
+ 
+
+83
+00:01:49,316 --> 00:01:50,399
+ for your interest in Edunova. Have a
+ great day.
+
+84
+00:01:50,399 --> 00:01:54,066
+great day.
+ 
+
+85
+00:01:54,066 --> 00:01:56,066
+ 
+ So you saw that, right? As soon as I
+
+86
+00:01:56,066 --> 00:01:56,116
+So you saw that, right? As soon as I
+ 
+
+87
+00:01:56,116 --> 00:01:57,402
+ So you saw that, right? As soon as I
+ said thank you and bye, it
+
+88
+00:01:57,402 --> 00:01:57,451
+said thank you and bye, it
+ 
+
+89
+00:01:57,451 --> 00:01:59,233
+ said thank you and bye, it
+ automatically disconnected the call.
+
+90
+00:01:59,233 --> 00:01:59,419
+automatically disconnected the call.
+ 
+
+91
+00:01:59,419 --> 00:02:00,921
+ automatically disconnected the call.
+ And guys, it doesn't just end with
+
+92
+00:02:00,921 --> 00:02:00,965
+And guys, it doesn't just end with
+ 
+
+93
+00:02:00,965 --> 00:02:03,867
+ And guys, it doesn't just end with
+ making calls. If you want to perform
+
+94
+00:02:03,867 --> 00:02:03,920
+making calls. If you want to perform
+ 
+
+95
+00:02:03,920 --> 00:02:05,618
+ making calls. If you want to perform
+ actions based on this call, like
+
+96
+00:02:05,618 --> 00:02:05,671
+actions based on this call, like
+ 
+
+97
+00:02:05,671 --> 00:02:07,741
+ actions based on this call, like
+ booking an appointment for the customer
+
+98
+00:02:07,741 --> 00:02:09,810
+ booking an appointment for the customer
+, sending automated messages, or taking
+
+99
+00:02:09,810 --> 00:02:09,863
+, sending automated messages, or taking
+ 
+
+100
+00:02:09,863 --> 00:02:13,039
+, sending automated messages, or taking
+ payments directly. You can automate all
+
+101
+00:02:13,039 --> 00:02:13,095
+payments directly. You can automate all
+ 
+
+102
+00:02:13,095 --> 00:02:15,801
+ payments directly. You can automate all
+ of this in a very simple way. Let's
+
+103
+00:02:15,801 --> 00:02:15,850
+of this in a very simple way. Let's
+ 
+
+104
+00:02:15,850 --> 00:02:17,736
+ of this in a very simple way. Let's
+ head straight to the screen without any
+
+105
+00:02:17,736 --> 00:02:17,784
+head straight to the screen without any
+ 
+
+106
+00:02:17,784 --> 00:02:19,670
+ head straight to the screen without any
+ delay and build this agent from scratch
+
+107
+00:02:19,670 --> 00:02:22,899
+ delay and build this agent from scratch
+. Guys, I will show you the process.
+
+108
+00:02:22,899 --> 00:02:22,999
+. Guys, I will show you the process.
+ 
+
+109
+00:02:22,999 --> 00:02:24,372
+. Guys, I will show you the process.
+ But before that, let me tell you one
+
+110
+00:02:24,372 --> 00:02:24,410
+But before that, let me tell you one
+ 
+
+111
+00:02:24,410 --> 00:02:26,264
+ But before that, let me tell you one
+ thing. Normally, there is a simple
+
+112
+00:02:26,264 --> 00:02:26,317
+thing. Normally, there is a simple
+ 
+
+113
+00:02:26,317 --> 00:02:28,098
+ thing. Normally, there is a simple
+ difference in calling. One is an
+
+114
+00:02:28,098 --> 00:02:28,140
+difference in calling. One is an
+ 
+
+115
+00:02:28,140 --> 00:02:29,487
+ difference in calling. One is an
+ inbound call and the other is an
+
+116
+00:02:29,487 --> 00:02:29,529
+inbound call and the other is an
+ 
+
+117
+00:02:29,529 --> 00:02:31,719
+ inbound call and the other is an
+ outbound call. Inbound calls are when
+
+118
+00:02:31,719 --> 00:02:31,771
+outbound call. Inbound calls are when
+ 
+
+119
+00:02:31,771 --> 00:02:33,739
+ outbound call. Inbound calls are when
+ the customer calls your business phone
+
+120
+00:02:33,739 --> 00:02:33,791
+the customer calls your business phone
+ 
+
+121
+00:02:33,791 --> 00:02:36,305
+ the customer calls your business phone
+ number directly. Just like we saw in
+
+122
+00:02:36,305 --> 00:02:36,367
+number directly. Just like we saw in
+ 
+
+123
+00:02:36,367 --> 00:02:38,639
+ number directly. Just like we saw in
+ the demo, the customer called and the
+
+124
+00:02:38,639 --> 00:02:38,700
+the demo, the customer called and the
+ 
+
+125
+00:02:38,700 --> 00:02:41,033
+ the demo, the customer called and the
+ AI agent received the call and cleared
+
+126
+00:02:41,033 --> 00:02:41,095
+AI agent received the call and cleared
+ 
+
+127
+00:02:41,095 --> 00:02:43,191
+ AI agent received the call and cleared
+ all their doubts. And the second call
+
+128
+00:02:43,191 --> 00:02:43,239
+all their doubts. And the second call
+ 
+
+129
+00:02:43,239 --> 00:02:45,453
+ all their doubts. And the second call
+ is an outbound call. What if you want
+
+130
+00:02:45,453 --> 00:02:45,518
+is an outbound call. What if you want
+ 
+
+131
+00:02:45,518 --> 00:02:47,975
+ is an outbound call. What if you want
+ your AI agent to call customers on its
+
+132
+00:02:47,975 --> 00:02:48,040
+your AI agent to call customers on its
+ 
+
+133
+00:02:48,040 --> 00:02:51,136
+ your AI agent to call customers on its
+ own? Like, if someone fills out a form
+
+134
+00:02:51,136 --> 00:02:51,186
+own? Like, if someone fills out a form
+ 
+
+135
+00:02:51,186 --> 00:02:53,043
+ own? Like, if someone fills out a form
+ on your website and the AI calls them
+
+136
+00:02:53,043 --> 00:02:53,093
+on your website and the AI calls them
+ 
+
+137
+00:02:53,093 --> 00:02:55,051
+ on your website and the AI calls them
+ to offer a discount or collect feedback
+
+138
+00:02:55,051 --> 00:02:56,707
+ to offer a discount or collect feedback
+; this process is called outbound
+
+139
+00:02:56,707 --> 00:02:56,757
+; this process is called outbound
+ 
+
+140
+00:02:56,757 --> 00:02:59,323
+; this process is called outbound
+ calling. So, in today's video, we will
+
+141
+00:02:59,323 --> 00:02:59,361
+calling. So, in today's video, we will
+ 
+
+142
+00:02:59,361 --> 00:03:00,707
+ calling. So, in today's video, we will
+ build an inbound calling agent, just
+
+143
+00:03:00,707 --> 00:03:00,744
+build an inbound calling agent, just
+ 
+
+144
+00:03:00,744 --> 00:03:02,381
+ build an inbound calling agent, just
+ like you saw in the demo. The goal for
+
+145
+00:03:02,381 --> 00:03:02,430
+like you saw in the demo. The goal for
+ 
+
+146
+00:03:02,430 --> 00:03:04,357
+ like you saw in the demo. The goal for
+ today's video is simple: 2k views. If
+
+147
+00:03:04,357 --> 00:03:04,431
+today's video is simple: 2k views. If
+ 
+
+148
+00:03:04,431 --> 00:03:07,329
+ today's video is simple: 2k views. If
+ we reach that, I will release part two.
+
+149
+00:03:07,329 --> 00:03:07,500
+we reach that, I will release part two.
+ 
+
+150
+00:03:07,500 --> 00:03:09,020
+ we reach that, I will release part two.
+ Where I will teach you the process of
+
+151
+00:03:09,020 --> 00:03:09,061
+Where I will teach you the process of
+ 
+
+152
+00:03:09,061 --> 00:03:10,499
+ Where I will teach you the process of
+ creating an outbound calling agent.
+
+153
+00:03:10,499 --> 00:03:11,659
+creating an outbound calling agent.
+ 
+
+154
+00:03:11,659 --> 00:03:13,857
+ 
+ Where you can send offers to customers,
+
+155
+00:03:13,857 --> 00:03:13,913
+Where you can send offers to customers,
+ 
+
+156
+00:03:13,913 --> 00:03:17,302
+ Where you can send offers to customers,
+ follow up, or do outreach. A lot can be
+
+157
+00:03:17,302 --> 00:03:17,353
+follow up, or do outreach. A lot can be
+ 
+
+158
+00:03:17,353 --> 00:03:19,760
+ follow up, or do outreach. A lot can be
+ done. So, let's simply start the
+
+159
+00:03:19,760 --> 00:03:19,839
+done. So, let's simply start the
+ 
+
+160
+00:03:19,839 --> 00:03:23,087
+ done. So, let's simply start the
+ tutorial. Friends, first we will create
+
+161
+00:03:23,087 --> 00:03:23,150
+tutorial. Friends, first we will create
+ 
+
+162
+00:03:23,150 --> 00:03:25,464
+ tutorial. Friends, first we will create
+ an agent, which is very easy. We just
+
+163
+00:03:25,464 --> 00:03:25,519
+an agent, which is very easy. We just
+ 
+
+164
+00:03:25,519 --> 00:03:27,449
+ an agent, which is very easy. We just
+ need to go to Google and search for
+
+165
+00:03:27,449 --> 00:03:27,504
+need to go to Google and search for
+ 
+
+166
+00:03:27,504 --> 00:03:29,543
+ need to go to Google and search for
+ ElevenLabs and then head to the first
+
+167
+00:03:29,543 --> 00:03:29,599
+ElevenLabs and then head to the first
+ 
+
+168
+00:03:29,599 --> 00:03:32,180
+ ElevenLabs and then head to the first
+ website. If you don't have an account
+
+169
+00:03:32,180 --> 00:03:32,252
+website. If you don't have an account
+ 
+
+170
+00:03:32,252 --> 00:03:34,777
+ website. If you don't have an account
+ here, simply create one, and if you
+
+171
+00:03:34,777 --> 00:03:34,849
+here, simply create one, and if you
+ 
+
+172
+00:03:34,849 --> 00:03:37,519
+ here, simply create one, and if you
+ already have an account, just log in.
+
+173
+00:03:37,519 --> 00:03:38,219
+already have an account, just log in.
+ 
+
+174
+00:03:38,219 --> 00:03:39,704
+ already have an account, just log in.
+ Once you log in and open it, the
+
+175
+00:03:39,704 --> 00:03:39,751
+Once you log in and open it, the
+ 
+
+176
+00:03:39,751 --> 00:03:41,469
+ Once you log in and open it, the
+ ElevenLabs creative space will appear
+
+177
+00:03:41,469 --> 00:03:41,516
+ElevenLabs creative space will appear
+ 
+
+178
+00:03:41,516 --> 00:03:43,923
+ ElevenLabs creative space will appear
+ in front of you. But we need to build
+
+179
+00:03:43,923 --> 00:03:43,974
+in front of you. But we need to build
+ 
+
+180
+00:03:43,974 --> 00:03:47,371
+ in front of you. But we need to build
+ an agent. Right? So, simply click on
+
+181
+00:03:47,371 --> 00:03:47,447
+an agent. Right? So, simply click on
+ 
+
+182
+00:03:47,447 --> 00:03:50,199
+ an agent. Right? So, simply click on
+ the dropdown menu at the top, select
+
+183
+00:03:50,199 --> 00:03:50,275
+the dropdown menu at the top, select
+ 
+
+184
+00:03:50,275 --> 00:03:53,026
+ the dropdown menu at the top, select
+ Eleven Agents, and an interface like
+
+185
+00:03:53,026 --> 00:03:53,103
+Eleven Agents, and an interface like
+ 
+
+186
+00:03:53,103 --> 00:03:57,684
+ Eleven Agents, and an interface like
+ this will open up. Now, you can simply
+
+187
+00:03:57,684 --> 00:03:57,749
+this will open up. Now, you can simply
+ 
+
+188
+00:03:57,749 --> 00:04:00,240
+ this will open up. Now, you can simply
+ chat to build an agent, or you can use
+
+189
+00:04:00,240 --> 00:04:00,305
+chat to build an agent, or you can use
+ 
+
+190
+00:04:00,305 --> 00:04:03,824
+ chat to build an agent, or you can use
+ pre-made templates here. But we won't
+
+191
+00:04:03,824 --> 00:04:03,891
+pre-made templates here. But we won't
+ 
+
+192
+00:04:03,891 --> 00:04:06,481
+ pre-made templates here. But we won't
+ make it that complex. I will show you a
+
+193
+00:04:06,481 --> 00:04:06,540
+make it that complex. I will show you a
+ 
+
+194
+00:04:06,540 --> 00:04:08,762
+ make it that complex. I will show you a
+ simple and easy way. So, there is no
+
+195
+00:04:08,762 --> 00:04:08,819
+simple and easy way. So, there is no
+ 
+
+196
+00:04:08,819 --> 00:04:11,023
+ simple and easy way. So, there is no
+ need to worry at all. So, what we will
+
+197
+00:04:11,023 --> 00:04:11,076
+need to worry at all. So, what we will
+ 
+
+198
+00:04:11,076 --> 00:04:13,134
+ need to worry at all. So, what we will
+ simply do is: There is a "Create Agent"
+
+199
+00:04:13,134 --> 00:04:13,186
+simply do is: There is a "Create Agent"
+ 
+
+200
+00:04:13,186 --> 00:04:15,789
+ simply do is: There is a "Create Agent"
+ option here. We will click on it, and
+
+201
+00:04:15,789 --> 00:04:15,850
+option here. We will click on it, and
+ 
+
+202
+00:04:15,850 --> 00:04:17,784
+ option here. We will click on it, and
+ as soon as we click, the "Browse
+
+203
+00:04:17,784 --> 00:04:17,845
+as soon as we click, the "Browse
+ 
+
+204
+00:04:17,845 --> 00:04:20,497
+ as soon as we click, the "Browse
+ Templates" option will appear. You can
+
+205
+00:04:20,497 --> 00:04:20,566
+Templates" option will appear. You can
+ 
+
+206
+00:04:20,566 --> 00:04:23,204
+ Templates" option will appear. You can
+ use ready-made templates here. But we
+
+207
+00:04:23,204 --> 00:04:23,275
+use ready-made templates here. But we
+ 
+
+208
+00:04:23,275 --> 00:04:25,683
+ use ready-made templates here. But we
+ will start with a completely blank
+
+209
+00:04:25,683 --> 00:04:25,754
+will start with a completely blank
+ 
+
+210
+00:04:25,754 --> 00:04:28,866
+ will start with a completely blank
+ agent. As soon as you click on "Blank
+
+211
+00:04:28,866 --> 00:04:28,931
+agent. As soon as you click on "Blank
+ 
+
+212
+00:04:28,931 --> 00:04:31,399
+ agent. As soon as you click on "Blank
+ Agent," it will ask for an agent name.
+
+213
+00:04:31,399 --> 00:04:32,799
+Agent," it will ask for an agent name.
+ 
+
+214
+00:04:32,799 --> 00:04:35,470
+ 
+ Let's give it a nice name like "
+
+215
+00:04:35,470 --> 00:04:39,470
+ Let's give it a nice name like "
+EduAssist AI." After entering the name,
+
+216
+00:04:39,470 --> 00:04:39,531
+EduAssist AI." After entering the name,
+ 
+
+217
+00:04:39,531 --> 00:04:41,646
+EduAssist AI." After entering the name,
+ simply click on "Create Agent," and
+
+218
+00:04:41,646 --> 00:04:41,707
+simply click on "Create Agent," and
+ 
+
+219
+00:04:41,707 --> 00:04:45,112
+ simply click on "Create Agent," and
+ done, our agent is created. Now we will
+
+220
+00:04:45,112 --> 00:04:45,159
+done, our agent is created. Now we will
+ 
+
+221
+00:04:45,159 --> 00:04:48,070
+ done, our agent is created. Now we will
+ configure it and do everything else. So
+
+222
+00:04:48,070 --> 00:04:49,828
+ configure it and do everything else. So
+, friends, now we will put the agent to
+
+223
+00:04:49,828 --> 00:04:49,873
+, friends, now we will put the agent to
+ 
+
+224
+00:04:49,873 --> 00:04:52,612
+, friends, now we will put the agent to
+ work. Once the agent is created, this
+
+225
+00:04:52,612 --> 00:04:52,665
+work. Once the agent is created, this
+ 
+
+226
+00:04:52,665 --> 00:04:54,639
+ work. Once the agent is created, this
+ space will open up, and look here, we
+
+227
+00:04:54,639 --> 00:04:54,693
+space will open up, and look here, we
+ 
+
+228
+00:04:54,693 --> 00:04:57,464
+ space will open up, and look here, we
+ need to provide a system prompt. Now,
+
+229
+00:04:57,464 --> 00:04:57,515
+need to provide a system prompt. Now,
+ 
+
+230
+00:04:57,515 --> 00:05:00,363
+ need to provide a system prompt. Now,
+ what is this system prompt? Basically,
+
+231
+00:05:00,363 --> 00:05:00,420
+what is this system prompt? Basically,
+ 
+
+232
+00:05:00,420 --> 00:05:02,622
+ what is this system prompt? Basically,
+ it means how your voice agent will talk
+
+233
+00:05:02,622 --> 00:05:05,059
+ it means how your voice agent will talk
+. What will be its context and
+
+234
+00:05:05,059 --> 00:05:05,110
+. What will be its context and
+ 
+
+235
+00:05:05,110 --> 00:05:07,355
+. What will be its context and
+ personality? Like you can give
+
+236
+00:05:07,355 --> 00:05:07,405
+personality? Like you can give
+ 
+
+237
+00:05:07,405 --> 00:05:09,369
+ personality? Like you can give
+ instructions here to be cut-to-cut with
+
+238
+00:05:09,369 --> 00:05:09,420
+instructions here to be cut-to-cut with
+ 
+
+239
+00:05:09,420 --> 00:05:10,931
+ instructions here to be cut-to-cut with
+ the customer and not engage in
+
+240
+00:05:10,931 --> 00:05:10,981
+the customer and not engage in
+ 
+
+241
+00:05:10,981 --> 00:05:13,260
+ the customer and not engage in
+ unnecessary small talk. You can give
+
+242
+00:05:13,260 --> 00:05:13,305
+unnecessary small talk. You can give
+ 
+
+243
+00:05:13,305 --> 00:05:14,928
+ unnecessary small talk. You can give
+ whatever instructions you want right
+
+244
+00:05:14,928 --> 00:05:14,973
+whatever instructions you want right
+ 
+
+245
+00:05:14,973 --> 00:05:16,556
+ whatever instructions you want right
+ here. Now, you can also write this
+
+246
+00:05:16,556 --> 00:05:16,601
+here. Now, you can also write this
+ 
+
+247
+00:05:16,601 --> 00:05:19,476
+ here. Now, you can also write this
+ manually. But let me show you an easier
+
+248
+00:05:19,476 --> 00:05:19,553
+manually. But let me show you an easier
+ 
+
+249
+00:05:19,553 --> 00:05:21,421
+ manually. But let me show you an easier
+ way. We will take the help of AI
+
+250
+00:05:21,421 --> 00:05:21,471
+way. We will take the help of AI
+ 
+
+251
+00:05:21,471 --> 00:05:23,553
+ way. We will take the help of AI
+ directly. Look here, there is an AI
+
+252
+00:05:23,553 --> 00:05:23,609
+directly. Look here, there is an AI
+ 
+
+253
+00:05:23,609 --> 00:05:27,071
+ directly. Look here, there is an AI
+ option. We will simply click on it and
+
+254
+00:05:27,071 --> 00:05:27,143
+option. We will simply click on it and
+ 
+
+255
+00:05:27,143 --> 00:05:29,868
+ option. We will simply click on it and
+ type "for coaching center Adnova," and
+
+256
+00:05:29,868 --> 00:05:29,940
+type "for coaching center Adnova," and
+ 
+
+257
+00:05:29,940 --> 00:05:32,379
+ type "for coaching center Adnova," and
+ as soon as we hit enter, it starts
+
+258
+00:05:32,379 --> 00:05:32,451
+as soon as we hit enter, it starts
+ 
+
+259
+00:05:32,451 --> 00:05:35,772
+ as soon as we hit enter, it starts
+ generating. Now look, it has quickly
+
+260
+00:05:35,772 --> 00:05:35,831
+generating. Now look, it has quickly
+ 
+
+261
+00:05:35,831 --> 00:05:37,980
+ generating. Now look, it has quickly
+ generated all the parameters for us.
+
+262
+00:05:37,980 --> 00:05:38,420
+generated all the parameters for us.
+ 
+
+263
+00:05:38,420 --> 00:05:40,670
+ generated all the parameters for us.
+ Personality, environment, tone—it has
+
+264
+00:05:40,670 --> 00:05:40,728
+Personality, environment, tone—it has
+ 
+
+265
+00:05:40,728 --> 00:05:42,932
+ Personality, environment, tone—it has
+ written everything on its own. If you
+
+266
+00:05:42,932 --> 00:05:42,978
+written everything on its own. If you
+ 
+
+267
+00:05:42,978 --> 00:05:44,438
+ written everything on its own. If you
+ want, you can change it manually
+
+268
+00:05:44,438 --> 00:05:44,484
+want, you can change it manually
+ 
+
+269
+00:05:44,484 --> 00:05:46,077
+ want, you can change it manually
+ according to your needs. Whatever
+
+270
+00:05:46,077 --> 00:05:46,119
+according to your needs. Whatever
+ 
+
+271
+00:05:46,119 --> 00:05:47,601
+ according to your needs. Whatever
+ details you want to change, you can
+
+272
+00:05:47,601 --> 00:05:47,643
+details you want to change, you can
+ 
+
+273
+00:05:47,643 --> 00:05:49,627
+ details you want to change, you can
+ change. Now, once this is done, we will
+
+274
+00:05:49,627 --> 00:05:49,674
+change. Now, once this is done, we will
+ 
+
+275
+00:05:49,674 --> 00:05:52,230
+ change. Now, once this is done, we will
+ select the voice. If you go to the
+
+276
+00:05:52,230 --> 00:05:52,293
+select the voice. If you go to the
+ 
+
+277
+00:05:52,293 --> 00:05:54,691
+ select the voice. If you go to the
+ voice section here, you will find many
+
+278
+00:05:54,691 --> 00:05:54,755
+voice section here, you will find many
+ 
+
+279
+00:05:54,755 --> 00:05:57,708
+ voice section here, you will find many
+ options. For instance, here is a voice
+
+280
+00:05:57,708 --> 00:05:57,767
+options. For instance, here is a voice
+ 
+
+281
+00:05:57,767 --> 00:06:00,410
+ options. For instance, here is a voice
+ called Monica Soga. This voice really
+
+282
+00:06:00,410 --> 00:06:00,463
+called Monica Soga. This voice really
+ 
+
+283
+00:06:00,463 --> 00:06:02,499
+ called Monica Soga. This voice really
+ sounds very realistic and interesting.
+
+284
+00:06:02,499 --> 00:06:02,839
+sounds very realistic and interesting.
+ 
+
+285
+00:06:02,839 --> 00:06:05,283
+ sounds very realistic and interesting.
+ So, I will choose this one. You can
+
+286
+00:06:05,283 --> 00:06:05,335
+So, I will choose this one. You can
+ 
+
+287
+00:06:05,335 --> 00:06:07,471
+ So, I will choose this one. You can
+ explore more voices if you want. There
+
+288
+00:06:07,471 --> 00:06:07,517
+explore more voices if you want. There
+ 
+
+289
+00:06:07,517 --> 00:06:09,237
+ explore more voices if you want. There
+ are many options available here based
+
+290
+00:06:09,237 --> 00:06:09,283
+are many options available here based
+ 
+
+291
+00:06:09,283 --> 00:06:11,096
+ are many options available here based
+ on boys, girls, different personalities
+
+292
+00:06:11,096 --> 00:06:13,806
+ on boys, girls, different personalities
+, and different tones. After this, if I
+
+293
+00:06:13,806 --> 00:06:13,871
+, and different tones. After this, if I
+ 
+
+294
+00:06:13,871 --> 00:06:15,991
+, and different tones. After this, if I
+ scroll down a bit, you will see a
+
+295
+00:06:15,991 --> 00:06:16,055
+scroll down a bit, you will see a
+ 
+
+296
+00:06:16,055 --> 00:06:18,175
+ scroll down a bit, you will see a
+ language option, and it is set to
+
+297
+00:06:18,175 --> 00:06:18,239
+language option, and it is set to
+ 
+
+298
+00:06:18,239 --> 00:06:21,269
+ language option, and it is set to
+ English by default. But you can change
+
+299
+00:06:21,269 --> 00:06:21,321
+English by default. But you can change
+ 
+
+300
+00:06:21,321 --> 00:06:23,479
+ English by default. But you can change
+ this to Hindi as well. But do you know
+
+301
+00:06:23,479 --> 00:06:23,533
+this to Hindi as well. But do you know
+ 
+
+302
+00:06:23,533 --> 00:06:25,361
+ this to Hindi as well. But do you know
+ the best part? You can also turn on
+
+303
+00:06:25,361 --> 00:06:25,408
+the best part? You can also turn on
+ 
+
+304
+00:06:25,408 --> 00:06:27,309
+ the best part? You can also turn on
+ language detection here. I will show
+
+305
+00:06:27,309 --> 00:06:27,348
+language detection here. I will show
+ 
+
+306
+00:06:27,348 --> 00:06:28,719
+ language detection here. I will show
+ you that process in a little while.
+
+307
+00:06:28,719 --> 00:06:29,259
+you that process in a little while.
+ 
+
+308
+00:06:29,259 --> 00:06:30,704
+ you that process in a little while.
+ This means whatever language the
+
+309
+00:06:30,704 --> 00:06:30,749
+This means whatever language the
+ 
+
+310
+00:06:30,749 --> 00:06:32,329
+ This means whatever language the
+ customer speaks, this AI agent will
+
+311
+00:06:32,329 --> 00:06:32,375
+customer speaks, this AI agent will
+ 
+
+312
+00:06:32,375 --> 00:06:34,501
+ customer speaks, this AI agent will
+ automatically detect it. Now let's come
+
+313
+00:06:34,501 --> 00:06:34,552
+automatically detect it. Now let's come
+ 
+
+314
+00:06:34,552 --> 00:06:36,264
+ automatically detect it. Now let's come
+ down to the LLM option. This is
+
+315
+00:06:36,264 --> 00:06:36,313
+down to the LLM option. This is
+ 
+
+316
+00:06:36,313 --> 00:06:38,239
+ down to the LLM option. This is
+ basically the brain of our voice agent.
+
+317
+00:06:38,239 --> 00:06:38,519
+basically the brain of our voice agent.
+ 
+
+318
+00:06:38,519 --> 00:06:41,179
+ basically the brain of our voice agent.
+ Meaning, you can select which AI model
+
+319
+00:06:41,179 --> 00:06:41,249
+Meaning, you can select which AI model
+ 
+
+320
+00:06:41,249 --> 00:06:43,489
+ Meaning, you can select which AI model
+ your agent will use to think and
+
+321
+00:06:43,489 --> 00:06:43,559
+your agent will use to think and
+ 
+
+322
+00:06:43,559 --> 00:06:46,644
+ your agent will use to think and
+ respond. As you can see here, you will
+
+323
+00:06:46,644 --> 00:06:46,706
+respond. As you can see here, you will
+ 
+
+324
+00:06:46,706 --> 00:06:49,133
+ respond. As you can see here, you will
+ find many options like Gemini, ChatGPT,
+
+325
+00:06:49,133 --> 00:06:49,195
+find many options like Gemini, ChatGPT,
+ 
+
+326
+00:06:49,195 --> 00:06:51,688
+ find many options like Gemini, ChatGPT,
+ and Claude. Gemini is selected by
+
+327
+00:06:51,688 --> 00:06:51,758
+and Claude. Gemini is selected by
+ 
+
+328
+00:06:51,758 --> 00:06:54,414
+ and Claude. Gemini is selected by
+ default, and I would recommend keeping
+
+329
+00:06:54,414 --> 00:06:54,484
+default, and I would recommend keeping
+ 
+
+330
+00:06:54,484 --> 00:06:56,861
+ default, and I would recommend keeping
+ it as Gemini because this platform
+
+331
+00:06:56,861 --> 00:06:56,931
+it as Gemini because this platform
+ 
+
+332
+00:06:56,931 --> 00:06:59,479
+ it as Gemini because this platform
+ charges per minute. So, the cheaper and
+
+333
+00:06:59,479 --> 00:06:59,535
+charges per minute. So, the cheaper and
+ 
+
+334
+00:06:59,535 --> 00:07:01,543
+ charges per minute. So, the cheaper and
+ more efficient model you choose, the
+
+335
+00:07:01,543 --> 00:07:01,599
+more efficient model you choose, the
+ 
+
+336
+00:07:01,599 --> 00:07:03,841
+ more efficient model you choose, the
+ lower your cost will be. So, Gemini is
+
+337
+00:07:03,841 --> 00:07:03,892
+lower your cost will be. So, Gemini is
+ 
+
+338
+00:07:03,892 --> 00:07:06,020
+ lower your cost will be. So, Gemini is
+ perfect and budget-friendly for this. I
+
+339
+00:07:06,020 --> 00:07:06,061
+perfect and budget-friendly for this. I
+ 
+
+340
+00:07:06,061 --> 00:07:07,571
+ perfect and budget-friendly for this. I
+ will leave the rest of the options as
+
+341
+00:07:07,571 --> 00:07:07,612
+will leave the rest of the options as
+ 
+
+342
+00:07:07,612 --> 00:07:09,257
+ will leave the rest of the options as
+ default. Now comes the turn for the
+
+343
+00:07:09,257 --> 00:07:09,304
+default. Now comes the turn for the
+ 
+
+344
+00:07:09,304 --> 00:07:11,542
+ default. Now comes the turn for the
+ first message. Meaning, what will the
+
+345
+00:07:11,542 --> 00:07:11,595
+first message. Meaning, what will the
+ 
+
+346
+00:07:11,595 --> 00:07:13,655
+ first message. Meaning, what will the
+ AI agent say to the customer as soon as
+
+347
+00:07:13,655 --> 00:07:13,708
+AI agent say to the customer as soon as
+ 
+
+348
+00:07:13,708 --> 00:07:15,459
+ AI agent say to the customer as soon as
+ the call connects? Look at what is
+
+349
+00:07:15,459 --> 00:07:15,495
+the call connects? Look at what is
+ 
+
+350
+00:07:15,495 --> 00:07:16,990
+ the call connects? Look at what is
+ written here by default. "Hello, how
+
+351
+00:07:16,990 --> 00:07:17,038
+written here by default. "Hello, how
+ 
+
+352
+00:07:17,038 --> 00:07:18,826
+ written here by default. "Hello, how
+ can I help you today?" But we can
+
+353
+00:07:18,826 --> 00:07:18,887
+can I help you today?" But we can
+ 
+
+354
+00:07:18,887 --> 00:07:21,010
+ can I help you today?" But we can
+ change this too. Like, I will write
+
+355
+00:07:21,010 --> 00:07:21,066
+change this too. Like, I will write
+ 
+
+356
+00:07:21,066 --> 00:07:23,113
+ change this too. Like, I will write
+ here, "Welcome to Adnova." I am your
+
+357
+00:07:23,113 --> 00:07:23,165
+here, "Welcome to Adnova." I am your
+ 
+
+358
+00:07:23,165 --> 00:07:25,169
+ here, "Welcome to Adnova." I am your
+ education assistant. How can I help you
+
+359
+00:07:25,169 --> 00:07:25,217
+education assistant. How can I help you
+ 
+
+360
+00:07:25,217 --> 00:07:27,891
+ education assistant. How can I help you
+ today? And friends, make sure to turn
+
+361
+00:07:27,891 --> 00:07:27,966
+today? And friends, make sure to turn
+ 
+
+362
+00:07:27,966 --> 00:07:30,764
+ today? And friends, make sure to turn
+ on the interruptible option below. Do
+
+363
+00:07:30,764 --> 00:07:30,806
+on the interruptible option below. Do
+ 
+
+364
+00:07:30,806 --> 00:07:33,693
+ on the interruptible option below. Do
+ you know what its benefit is? If the AI
+
+365
+00:07:33,693 --> 00:07:33,760
+you know what its benefit is? If the AI
+ 
+
+366
+00:07:33,760 --> 00:07:35,941
+ you know what its benefit is? If the AI
+ agent is talking and the customer
+
+367
+00:07:35,941 --> 00:07:36,007
+agent is talking and the customer
+ 
+
+368
+00:07:36,007 --> 00:07:38,255
+ agent is talking and the customer
+ interrupts, the AI agent will stop
+
+369
+00:07:38,255 --> 00:07:38,321
+interrupts, the AI agent will stop
+ 
+
+370
+00:07:38,321 --> 00:07:40,767
+ interrupts, the AI agent will stop
+ immediately and reply to the customer
+
+371
+00:07:40,767 --> 00:07:40,833
+immediately and reply to the customer
+ 
+
+372
+00:07:40,833 --> 00:07:44,133
+ immediately and reply to the customer
+ after listening to them. It will feel
+
+373
+00:07:44,133 --> 00:07:44,184
+after listening to them. It will feel
+ 
+
+374
+00:07:44,184 --> 00:07:46,152
+ after listening to them. It will feel
+ just like a real human. Now let's move
+
+375
+00:07:46,152 --> 00:07:46,197
+just like a real human. Now let's move
+ 
+
+376
+00:07:46,197 --> 00:07:48,176
+ just like a real human. Now let's move
+ directly to the Knowledge Base. You can
+
+377
+00:07:48,176 --> 00:07:48,229
+directly to the Knowledge Base. You can
+ 
+
+378
+00:07:48,229 --> 00:07:50,276
+ directly to the Knowledge Base. You can
+ upload files directly to the Knowledge
+
+379
+00:07:50,276 --> 00:07:50,330
+upload files directly to the Knowledge
+ 
+
+380
+00:07:50,330 --> 00:07:52,952
+ upload files directly to the Knowledge
+ Base. You can provide a link or URL, or
+
+381
+00:07:52,952 --> 00:07:53,018
+Base. You can provide a link or URL, or
+ 
+
+382
+00:07:53,018 --> 00:07:56,297
+ Base. You can provide a link or URL, or
+ even write text directly. Its purpose
+
+383
+00:07:56,297 --> 00:07:56,346
+even write text directly. Its purpose
+ 
+
+384
+00:07:56,346 --> 00:07:58,156
+ even write text directly. Its purpose
+ is to ensure our AI agent has all the
+
+385
+00:07:58,156 --> 00:07:58,205
+is to ensure our AI agent has all the
+ 
+
+386
+00:07:58,205 --> 00:08:00,113
+ is to ensure our AI agent has all the
+ details about our coaching center so it
+
+387
+00:08:00,113 --> 00:08:00,162
+details about our coaching center so it
+ 
+
+388
+00:08:00,162 --> 00:08:03,129
+ details about our coaching center so it
+ can answer customers correctly. So, we
+
+389
+00:08:03,129 --> 00:08:03,217
+can answer customers correctly. So, we
+ 
+
+390
+00:08:03,217 --> 00:08:06,439
+ can answer customers correctly. So, we
+ simply create a text file here. And
+
+391
+00:08:06,439 --> 00:08:06,499
+simply create a text file here. And
+ 
+
+392
+00:08:06,499 --> 00:08:08,779
+ simply create a text file here. And
+ here, I will paste the content for the
+
+393
+00:08:08,779 --> 00:08:08,839
+here, I will paste the content for the
+ 
+
+394
+00:08:08,839 --> 00:08:11,157
+ here, I will paste the content for the
+ Knowledge Base. I will also add the
+
+395
+00:08:11,157 --> 00:08:11,218
+Knowledge Base. I will also add the
+ 
+
+396
+00:08:11,218 --> 00:08:13,562
+ Knowledge Base. I will also add the
+ title or label for it. And the
+
+397
+00:08:13,562 --> 00:08:13,614
+title or label for it. And the
+ 
+
+398
+00:08:13,614 --> 00:08:15,429
+ title or label for it. And the
+ information I have provided here is
+
+399
+00:08:15,429 --> 00:08:15,481
+information I have provided here is
+ 
+
+400
+00:08:15,481 --> 00:08:17,141
+ information I have provided here is
+ basically about the company, the
+
+401
+00:08:17,141 --> 00:08:17,193
+basically about the company, the
+ 
+
+402
+00:08:17,193 --> 00:08:18,853
+ basically about the company, the
+ courses, the facilities, and the
+
+403
+00:08:18,853 --> 00:08:18,905
+courses, the facilities, and the
+ 
+
+404
+00:08:18,905 --> 00:08:21,394
+ courses, the facilities, and the
+ placement records. I have provided all
+
+405
+00:08:21,394 --> 00:08:21,441
+placement records. I have provided all
+ 
+
+406
+00:08:21,441 --> 00:08:24,254
+ placement records. I have provided all
+ of this information here. You can write
+
+407
+00:08:24,254 --> 00:08:24,303
+of this information here. You can write
+ 
+
+408
+00:08:24,303 --> 00:08:25,967
+ of this information here. You can write
+ this yourself or get it written by
+
+409
+00:08:25,967 --> 00:08:26,016
+this yourself or get it written by
+ 
+
+410
+00:08:26,016 --> 00:08:27,826
+ this yourself or get it written by
+ instructing ChatGPT and then paste it
+
+411
+00:08:27,826 --> 00:08:27,874
+instructing ChatGPT and then paste it
+ 
+
+412
+00:08:27,874 --> 00:08:29,782
+ instructing ChatGPT and then paste it
+ here, and to be honest, I got this from
+
+413
+00:08:29,782 --> 00:08:29,831
+here, and to be honest, I got this from
+ 
+
+414
+00:08:29,831 --> 00:08:32,689
+ here, and to be honest, I got this from
+ ChatGPT for the demo. Now simply click
+
+415
+00:08:32,689 --> 00:08:32,757
+ChatGPT for the demo. Now simply click
+ 
+
+416
+00:08:32,757 --> 00:08:34,914
+ ChatGPT for the demo. Now simply click
+ on create. There you go, our AI agent
+
+417
+00:08:34,914 --> 00:08:34,966
+on create. There you go, our AI agent
+ 
+
+418
+00:08:34,966 --> 00:08:37,015
+ on create. There you go, our AI agent
+ is almost ready. Now we will go to the
+
+419
+00:08:37,015 --> 00:08:37,065
+is almost ready. Now we will go to the
+ 
+
+420
+00:08:37,065 --> 00:08:38,998
+ is almost ready. Now we will go to the
+ tool section. Now look, first we come
+
+421
+00:08:38,998 --> 00:08:39,047
+tool section. Now look, first we come
+ 
+
+422
+00:08:39,047 --> 00:08:41,067
+ tool section. Now look, first we come
+ to the Detect Language option here. I
+
+423
+00:08:41,067 --> 00:08:41,135
+to the Detect Language option here. I
+ 
+
+424
+00:08:41,135 --> 00:08:43,678
+ to the Detect Language option here. I
+ will turn this on. If I turn this on,
+
+425
+00:08:43,678 --> 00:08:43,745
+will turn this on. If I turn this on,
+ 
+
+426
+00:08:43,745 --> 00:08:45,933
+ will turn this on. If I turn this on,
+ what will happen? Suppose a customer is
+
+427
+00:08:45,933 --> 00:08:45,978
+what will happen? Suppose a customer is
+ 
+
+428
+00:08:45,978 --> 00:08:47,736
+ what will happen? Suppose a customer is
+ talking in Bengali. Then the AI agent
+
+429
+00:08:47,736 --> 00:08:47,784
+talking in Bengali. Then the AI agent
+ 
+
+430
+00:08:47,784 --> 00:08:49,356
+ talking in Bengali. Then the AI agent
+ will not reply in English, but in
+
+431
+00:08:49,356 --> 00:08:49,403
+will not reply in English, but in
+ 
+
+432
+00:08:49,403 --> 00:08:50,957
+ will not reply in English, but in
+ Bengali. If they speak in Hindi, it
+
+433
+00:08:50,957 --> 00:08:50,998
+Bengali. If they speak in Hindi, it
+ 
+
+434
+00:08:50,998 --> 00:08:52,471
+ Bengali. If they speak in Hindi, it
+ will reply in Hindi. If they speak in
+
+435
+00:08:52,471 --> 00:08:52,506
+will reply in Hindi. If they speak in
+ 
+
+436
+00:08:52,506 --> 00:08:53,672
+ will reply in Hindi. If they speak in
+ English, it will reply in English.
+
+437
+00:08:53,672 --> 00:08:53,799
+English, it will reply in English.
+ 
+
+438
+00:08:53,799 --> 00:08:55,256
+ English, it will reply in English.
+ After this, you will find the End
+
+439
+00:08:55,256 --> 00:08:55,301
+After this, you will find the End
+ 
+
+440
+00:08:55,301 --> 00:08:57,359
+ After this, you will find the End
+ Conversation option here as well. Turn
+
+441
+00:08:57,359 --> 00:08:57,439
+Conversation option here as well. Turn
+ 
+
+442
+00:08:57,439 --> 00:08:59,999
+ Conversation option here as well. Turn
+ this on too. If you turn this on, your
+
+443
+00:08:59,999 --> 00:09:00,055
+this on too. If you turn this on, your
+ 
+
+444
+00:09:00,055 --> 00:09:01,903
+ this on too. If you turn this on, your
+ agent will also have the power to
+
+445
+00:09:01,903 --> 00:09:01,959
+agent will also have the power to
+ 
+
+446
+00:09:01,959 --> 00:09:04,069
+ agent will also have the power to
+ disconnect the call. There are other
+
+447
+00:09:04,069 --> 00:09:04,112
+disconnect the call. There are other
+ 
+
+448
+00:09:04,112 --> 00:09:05,585
+ disconnect the call. There are other
+ options here as well, such as call
+
+449
+00:09:05,585 --> 00:09:05,629
+options here as well, such as call
+ 
+
+450
+00:09:05,629 --> 00:09:07,944
+ options here as well, such as call
+ transfer. So you will find many options
+
+451
+00:09:07,944 --> 00:09:08,001
+transfer. So you will find many options
+ 
+
+452
+00:09:08,001 --> 00:09:11,227
+ transfer. So you will find many options
+ here. You can explore them a bit. Okay.
+
+453
+00:09:11,227 --> 00:09:11,327
+here. You can explore them a bit. Okay.
+ 
+
+454
+00:09:11,327 --> 00:09:14,593
+ here. You can explore them a bit. Okay.
+ Now our agent is fully ready. Now our
+
+455
+00:09:14,593 --> 00:09:14,658
+Now our agent is fully ready. Now our
+ 
+
+456
+00:09:14,658 --> 00:09:17,125
+ Now our agent is fully ready. Now our
+ next step is to connect a phone number
+
+457
+00:09:17,125 --> 00:09:17,190
+next step is to connect a phone number
+ 
+
+458
+00:09:17,190 --> 00:09:20,700
+ next step is to connect a phone number
+ to this agent. So friends, connecting a
+
+459
+00:09:20,700 --> 00:09:20,748
+to this agent. So friends, connecting a
+ 
+
+460
+00:09:20,748 --> 00:09:22,569
+ to this agent. So friends, connecting a
+ phone number is no big deal. This is
+
+461
+00:09:22,569 --> 00:09:22,622
+phone number is no big deal. This is
+ 
+
+462
+00:09:22,622 --> 00:09:25,336
+ phone number is no big deal. This is
+ also very simple. Let me show you. So,
+
+463
+00:09:25,336 --> 00:09:25,381
+also very simple. Let me show you. So,
+ 
+
+464
+00:09:25,381 --> 00:09:26,799
+ also very simple. Let me show you. So,
+ we will simply come back to the
+
+465
+00:09:26,799 --> 00:09:26,844
+we will simply come back to the
+ 
+
+466
+00:09:26,844 --> 00:09:28,581
+ we will simply come back to the
+ dashboard and look, here in the deploy
+
+467
+00:09:28,581 --> 00:09:28,627
+dashboard and look, here in the deploy
+ 
+
+468
+00:09:28,627 --> 00:09:30,273
+ dashboard and look, here in the deploy
+ section you will find a phone number
+
+469
+00:09:30,273 --> 00:09:30,319
+section you will find a phone number
+ 
+
+470
+00:09:30,319 --> 00:09:33,181
+ section you will find a phone number
+ option. I will click on this. Now here
+
+471
+00:09:33,181 --> 00:09:33,223
+option. I will click on this. Now here
+ 
+
+472
+00:09:33,223 --> 00:09:34,721
+ option. I will click on this. Now here
+ you will get the option to import a
+
+473
+00:09:34,721 --> 00:09:34,763
+you will get the option to import a
+ 
+
+474
+00:09:34,763 --> 00:09:36,535
+ you will get the option to import a
+ phone number. So here look, you will
+
+475
+00:09:36,535 --> 00:09:36,583
+phone number. So here look, you will
+ 
+
+476
+00:09:36,583 --> 00:09:39,154
+ phone number. So here look, you will
+ get different options. Like Twilio,
+
+477
+00:09:39,154 --> 00:09:39,215
+get different options. Like Twilio,
+ 
+
+478
+00:09:39,215 --> 00:09:41,422
+ get different options. Like Twilio,
+ then SIP trunk, etc. We will use the
+
+479
+00:09:41,422 --> 00:09:41,484
+then SIP trunk, etc. We will use the
+ 
+
+480
+00:09:41,484 --> 00:09:43,568
+ then SIP trunk, etc. We will use the
+ simplest and best option, which is
+
+481
+00:09:43,568 --> 00:09:43,629
+simplest and best option, which is
+ 
+
+482
+00:09:43,629 --> 00:09:46,970
+ simplest and best option, which is
+ Twilio. So let's search for Twilio on
+
+483
+00:09:46,970 --> 00:09:47,040
+Twilio. So let's search for Twilio on
+ 
+
+484
+00:09:47,040 --> 00:09:49,799
+ Twilio. So let's search for Twilio on
+ Google and open their official website.
+
+485
+00:09:49,799 --> 00:09:49,980
+Google and open their official website.
+ 
+
+486
+00:09:49,980 --> 00:09:51,931
+ Google and open their official website.
+ If you have an account here, then
+
+487
+00:09:51,931 --> 00:09:51,990
+If you have an account here, then
+ 
+
+488
+00:09:51,990 --> 00:09:54,203
+ If you have an account here, then
+ simply log in. If not, then quickly
+
+489
+00:09:54,203 --> 00:09:54,254
+simply log in. If not, then quickly
+ 
+
+490
+00:09:54,254 --> 00:09:56,161
+ simply log in. If not, then quickly
+ create an account and once the account
+
+491
+00:09:56,161 --> 00:09:56,211
+create an account and once the account
+ 
+
+492
+00:09:56,211 --> 00:09:57,918
+ create an account and once the account
+ is done, verify it with your phone
+
+493
+00:09:57,918 --> 00:09:57,968
+is done, verify it with your phone
+ 
+
+494
+00:09:57,968 --> 00:10:00,524
+ is done, verify it with your phone
+ number. And this platform gives you a
+
+495
+00:10:00,524 --> 00:10:00,588
+number. And this platform gives you a
+ 
+
+496
+00:10:00,588 --> 00:10:02,751
+ number. And this platform gives you a
+ free credit of $ 15 as soon as you
+
+497
+00:10:02,751 --> 00:10:02,814
+free credit of $ 15 as soon as you
+ 
+
+498
+00:10:02,814 --> 00:10:05,162
+ free credit of $ 15 as soon as you
+ create an account. Now you can use this
+
+499
+00:10:05,162 --> 00:10:05,215
+create an account. Now you can use this
+ 
+
+500
+00:10:05,215 --> 00:10:07,160
+ create an account. Now you can use this
+ to do trials and so on. Yes, if you
+
+501
+00:10:07,160 --> 00:10:07,217
+to do trials and so on. Yes, if you
+ 
+
+502
+00:10:07,217 --> 00:10:09,229
+ to do trials and so on. Yes, if you
+ have a real business, then you will
+
+503
+00:10:09,229 --> 00:10:09,287
+have a real business, then you will
+ 
+
+504
+00:10:09,287 --> 00:10:12,026
+ have a real business, then you will
+ have to spend some money here. So
+
+505
+00:10:12,026 --> 00:10:12,070
+have to spend some money here. So
+ 
+
+506
+00:10:12,070 --> 00:10:13,677
+ have to spend some money here. So
+ simply we will go to Manage on Twilio
+
+507
+00:10:13,677 --> 00:10:13,720
+simply we will go to Manage on Twilio
+ 
+
+508
+00:10:13,720 --> 00:10:15,284
+ simply we will go to Manage on Twilio
+ and here look, you will find an "Act
+
+509
+00:10:15,284 --> 00:10:15,327
+and here look, you will find an "Act
+ 
+
+510
+00:10:15,327 --> 00:10:19,078
+ and here look, you will find an "Act
+ Number" option. So let's click on this,
+
+511
+00:10:19,078 --> 00:10:19,144
+Number" option. So let's click on this,
+ 
+
+512
+00:10:19,144 --> 00:10:21,720
+ Number" option. So let's click on this,
+ and right now we don't have any number.
+
+513
+00:10:21,720 --> 00:10:22,480
+and right now we don't have any number.
+ 
+
+514
+00:10:22,480 --> 00:10:24,742
+ and right now we don't have any number.
+ So here we will click on "Buy a Number.
+
+515
+00:10:24,742 --> 00:10:27,256
+ So here we will click on "Buy a Number.
+" Here you can choose your preferred
+
+516
+00:10:27,256 --> 00:10:27,319
+" Here you can choose your preferred
+ 
+
+517
+00:10:27,319 --> 00:10:29,774
+" Here you can choose your preferred
+ number for different country codes. I
+
+518
+00:10:29,774 --> 00:10:29,830
+number for different country codes. I
+ 
+
+519
+00:10:29,830 --> 00:10:32,351
+ number for different country codes. I
+ will simply select this number. And
+
+520
+00:10:32,351 --> 00:10:32,422
+will simply select this number. And
+ 
+
+521
+00:10:32,422 --> 00:10:35,186
+ will simply select this number. And
+ look, its monthly charge is only $ 1.15
+
+522
+00:10:35,186 --> 00:10:37,595
+ look, its monthly charge is only $ 1.15
+, which we will buy using our free
+
+523
+00:10:37,595 --> 00:10:37,666
+, which we will buy using our free
+ 
+
+524
+00:10:37,666 --> 00:10:40,227
+, which we will buy using our free
+ trial balance. So I will simply click
+
+525
+00:10:40,227 --> 00:10:40,276
+trial balance. So I will simply click
+ 
+
+526
+00:10:40,276 --> 00:10:42,500
+ trial balance. So I will simply click
+ here. On Buy, and boom, our phone
+
+527
+00:10:42,500 --> 00:10:42,568
+here. On Buy, and boom, our phone
+ 
+
+528
+00:10:42,568 --> 00:10:45,021
+ here. On Buy, and boom, our phone
+ number has been bought. Now look below,
+
+529
+00:10:45,021 --> 00:10:45,069
+number has been bought. Now look below,
+ 
+
+530
+00:10:45,069 --> 00:10:47,086
+ number has been bought. Now look below,
+ there is a Configure option here. So I
+
+531
+00:10:47,086 --> 00:10:47,148
+there is a Configure option here. So I
+ 
+
+532
+00:10:47,148 --> 00:10:49,457
+ there is a Configure option here. So I
+ will simply click on this. Okay, now as
+
+533
+00:10:49,457 --> 00:10:49,495
+will simply click on this. Okay, now as
+ 
+
+534
+00:10:49,495 --> 00:10:50,908
+ will simply click on this. Okay, now as
+ soon as you open this, look, there is
+
+535
+00:10:50,908 --> 00:10:50,946
+soon as you open this, look, there is
+ 
+
+536
+00:10:50,946 --> 00:10:52,359
+ soon as you open this, look, there is
+ also a Properties option on the side.
+
+537
+00:10:52,359 --> 00:10:52,599
+also a Properties option on the side.
+ 
+
+538
+00:10:52,599 --> 00:10:54,595
+ also a Properties option on the side.
+ So you will find some details here as
+
+539
+00:10:54,595 --> 00:10:54,649
+So you will find some details here as
+ 
+
+540
+00:10:54,649 --> 00:10:57,562
+ So you will find some details here as
+ well. But for the credentials we need,
+
+541
+00:10:57,562 --> 00:10:57,616
+well. But for the credentials we need,
+ 
+
+542
+00:10:57,616 --> 00:10:59,716
+ well. But for the credentials we need,
+ we will simply go to the Twilio account
+
+543
+00:10:59,716 --> 00:10:59,770
+we will simply go to the Twilio account
+ 
+
+544
+00:10:59,770 --> 00:11:01,547
+ we will simply go to the Twilio account
+ dashboard, and here under Account
+
+545
+00:11:01,547 --> 00:11:01,601
+dashboard, and here under Account
+ 
+
+546
+00:11:01,601 --> 00:11:03,378
+ dashboard, and here under Account
+ Information you will find all the
+
+547
+00:11:03,378 --> 00:11:03,432
+Information you will find all the
+ 
+
+548
+00:11:03,432 --> 00:11:07,060
+ Information you will find all the
+ credentials. Like Account SID, then
+
+549
+00:11:07,060 --> 00:11:07,110
+credentials. Like Account SID, then
+ 
+
+550
+00:11:07,110 --> 00:11:09,063
+ credentials. Like Account SID, then
+ Auth Token, and you paste the 12 pieces
+
+551
+00:11:09,063 --> 00:11:09,113
+Auth Token, and you paste the 12 pieces
+ 
+
+552
+00:11:09,113 --> 00:11:11,066
+ Auth Token, and you paste the 12 pieces
+ of information required here one by one
+
+553
+00:11:11,066 --> 00:11:12,919
+ of information required here one by one
+, and you will also have to label it.
+
+554
+00:11:12,919 --> 00:11:13,919
+, and you will also have to label it.
+ 
+
+555
+00:11:13,919 --> 00:11:16,676
+, and you will also have to label it.
+ So I will simply write this number
+
+556
+00:11:16,676 --> 00:11:16,757
+So I will simply write this number
+ 
+
+557
+00:11:16,757 --> 00:11:19,759
+ So I will simply write this number
+ itself as the label here and save it.
+
+558
+00:11:19,759 --> 00:11:20,739
+itself as the label here and save it.
+ 
+
+559
+00:11:20,739 --> 00:11:22,406
+ itself as the label here and save it.
+ Now after the import is done, our very
+
+560
+00:11:22,406 --> 00:11:22,450
+Now after the import is done, our very
+ 
+
+561
+00:11:22,450 --> 00:11:23,899
+ Now after the import is done, our very
+ first step is to select an agent.
+
+562
+00:11:23,899 --> 00:11:24,800
+first step is to select an agent.
+ 
+
+563
+00:11:24,800 --> 00:11:26,752
+ first step is to select an agent.
+ Meaning, which voice agent will this
+
+564
+00:11:26,752 --> 00:11:26,806
+Meaning, which voice agent will this
+ 
+
+565
+00:11:26,806 --> 00:11:29,924
+ Meaning, which voice agent will this
+ phone number work for? So I will simply
+
+566
+00:11:29,924 --> 00:11:29,996
+phone number work for? So I will simply
+ 
+
+567
+00:11:29,996 --> 00:11:32,645
+ phone number work for? So I will simply
+ click on this dropdown and select the
+
+568
+00:11:32,645 --> 00:11:32,717
+click on this dropdown and select the
+ 
+
+569
+00:11:32,717 --> 00:11:35,981
+ click on this dropdown and select the
+ agent we created, EduSSTI. So now our
+
+570
+00:11:35,981 --> 00:11:36,047
+agent we created, EduSSTI. So now our
+ 
+
+571
+00:11:36,047 --> 00:11:38,229
+ agent we created, EduSSTI. So now our
+ call to the agent is successfully
+
+572
+00:11:38,229 --> 00:11:38,295
+call to the agent is successfully
+ 
+
+573
+00:11:38,295 --> 00:11:40,873
+ call to the agent is successfully
+ connected, and if we simply set this to
+
+574
+00:11:40,873 --> 00:11:40,939
+connected, and if we simply set this to
+ 
+
+575
+00:11:40,939 --> 00:11:43,320
+ connected, and if we simply set this to
+ live or public, then if anyone calls
+
+576
+00:11:43,320 --> 00:11:43,386
+live or public, then if anyone calls
+ 
+
+577
+00:11:43,386 --> 00:11:45,964
+ live or public, then if anyone calls
+ this number, the agent will reply based
+
+578
+00:11:45,964 --> 00:11:46,031
+this number, the agent will reply based
+ 
+
+579
+00:11:46,031 --> 00:11:48,723
+ this number, the agent will reply based
+ on our knowledge and instructions. But
+
+580
+00:11:48,723 --> 00:11:48,777
+on our knowledge and instructions. But
+ 
+
+581
+00:11:48,777 --> 00:11:51,036
+ on our knowledge and instructions. But
+ friends, it doesn't just end here. I am
+
+582
+00:11:51,036 --> 00:11:51,086
+friends, it doesn't just end here. I am
+ 
+
+583
+00:11:51,086 --> 00:11:52,916
+ friends, it doesn't just end here. I am
+ going to show you something even more
+
+584
+00:11:52,916 --> 00:11:52,965
+going to show you something even more
+ 
+
+585
+00:11:52,965 --> 00:11:55,357
+ going to show you something even more
+ interesting. So friends, we will simply
+
+586
+00:11:55,357 --> 00:11:55,412
+interesting. So friends, we will simply
+ 
+
+587
+00:11:55,412 --> 00:11:58,714
+ interesting. So friends, we will simply
+ go back to our agent option. There,
+
+588
+00:11:58,714 --> 00:11:58,779
+go back to our agent option. There,
+ 
+
+589
+00:11:58,779 --> 00:12:01,347
+ go back to our agent option. There,
+ where we provided the system prompt, if
+
+590
+00:12:01,347 --> 00:12:01,413
+where we provided the system prompt, if
+ 
+
+591
+00:12:01,413 --> 00:12:03,915
+ where we provided the system prompt, if
+ you look to the side, you will find an
+
+592
+00:12:03,915 --> 00:12:03,981
+you look to the side, you will find an
+ 
+
+593
+00:12:03,981 --> 00:12:07,614
+ you look to the side, you will find an
+ option for expressive mode. So we will
+
+594
+00:12:07,614 --> 00:12:07,682
+option for expressive mode. So we will
+ 
+
+595
+00:12:07,682 --> 00:12:10,132
+ option for expressive mode. So we will
+ simply turn it on. What will happen by
+
+596
+00:12:10,132 --> 00:12:10,185
+simply turn it on. What will happen by
+ 
+
+597
+00:12:10,185 --> 00:12:12,444
+ simply turn it on. What will happen by
+ turning this on? Like in our first
+
+598
+00:12:12,444 --> 00:12:12,517
+turning this on? Like in our first
+ 
+
+599
+00:12:12,517 --> 00:12:14,934
+ turning this on? Like in our first
+ message, I will write "warmly" in
+
+600
+00:12:14,934 --> 00:12:15,007
+message, I will write "warmly" in
+ 
+
+601
+00:12:15,007 --> 00:12:18,039
+ message, I will write "warmly" in
+ brackets before it. As soon as I write
+
+602
+00:12:18,039 --> 00:12:18,085
+brackets before it. As soon as I write
+ 
+
+603
+00:12:18,085 --> 00:12:19,579
+ brackets before it. As soon as I write
+ this, our agent will talk to our
+
+604
+00:12:19,579 --> 00:12:19,625
+this, our agent will talk to our
+ 
+
+605
+00:12:19,625 --> 00:12:21,305
+ this, our agent will talk to our
+ customer in a very warm and friendly
+
+606
+00:12:21,305 --> 00:12:21,352
+customer in a very warm and friendly
+ 
+
+607
+00:12:21,352 --> 00:12:24,494
+ customer in a very warm and friendly
+ manner. And not just the first message,
+
+608
+00:12:24,494 --> 00:12:24,554
+manner. And not just the first message,
+ 
+
+609
+00:12:24,554 --> 00:12:26,649
+ manner. And not just the first message,
+ throughout the entire conversation,
+
+610
+00:12:26,649 --> 00:12:26,709
+throughout the entire conversation,
+ 
+
+611
+00:12:26,709 --> 00:12:29,044
+ throughout the entire conversation,
+ this AI agent will talk to the customer
+
+612
+00:12:29,044 --> 00:12:29,104
+this AI agent will talk to the customer
+ 
+
+613
+00:12:29,104 --> 00:12:31,439
+ this AI agent will talk to the customer
+ with realistic human emotions and tone.
+
+614
+00:12:31,439 --> 00:12:31,859
+with realistic human emotions and tone.
+ 
+
+615
+00:12:31,859 --> 00:12:34,204
+ with realistic human emotions and tone.
+ Now our work is completely done, so I
+
+616
+00:12:34,204 --> 00:12:34,267
+Now our work is completely done, so I
+ 
+
+617
+00:12:34,267 --> 00:12:37,084
+ Now our work is completely done, so I
+ will simply make it public. Now friends
+
+618
+00:12:37,084 --> 00:12:39,326
+ will simply make it public. Now friends
+, if anyone calls this number, our
+
+619
+00:12:39,326 --> 00:12:39,392
+, if anyone calls this number, our
+ 
+
+620
+00:12:39,392 --> 00:12:41,546
+, if anyone calls this number, our
+ agent will handle that call. But
+
+621
+00:12:41,546 --> 00:12:41,588
+agent will handle that call. But
+ 
+
+622
+00:12:41,588 --> 00:12:43,030
+ agent will handle that call. But
+ friends, do you know the best part
+
+623
+00:12:43,030 --> 00:12:43,072
+friends, do you know the best part
+ 
+
+624
+00:12:43,072 --> 00:12:45,765
+ friends, do you know the best part
+ about this? If you want to see what the
+
+625
+00:12:45,765 --> 00:12:45,807
+about this? If you want to see what the
+ 
+
+626
+00:12:45,807 --> 00:12:47,308
+ about this? If you want to see what the
+ customer talked about after the call
+
+627
+00:12:47,308 --> 00:12:47,350
+customer talked about after the call
+ 
+
+628
+00:12:47,350 --> 00:12:48,935
+ customer talked about after the call
+ ends, there is an option in ElevenLabs
+
+629
+00:12:48,935 --> 00:12:48,977
+ends, there is an option in ElevenLabs
+ 
+
+630
+00:12:48,977 --> 00:12:50,479
+ ends, there is an option in ElevenLabs
+ called spotlight, which is analysis.
+
+631
+00:12:50,479 --> 00:12:51,960
+called spotlight, which is analysis.
+ 
+
+632
+00:12:51,960 --> 00:12:53,448
+ 
+ Coming here, you can see a deep
+
+633
+00:12:53,448 --> 00:12:53,496
+Coming here, you can see a deep
+ 
+
+634
+00:12:53,496 --> 00:12:55,939
+ Coming here, you can see a deep
+ analysis of the entire call. Like, a
+
+635
+00:12:55,939 --> 00:12:55,985
+analysis of the entire call. Like, a
+ 
+
+636
+00:12:55,985 --> 00:12:57,679
+ analysis of the entire call. Like, a
+ little while ago, I called off-camera
+
+637
+00:12:57,679 --> 00:12:57,725
+little while ago, I called off-camera
+ 
+
+638
+00:12:57,725 --> 00:12:59,144
+ little while ago, I called off-camera
+ for testing and asked about web
+
+639
+00:12:59,144 --> 00:12:59,190
+for testing and asked about web
+ 
+
+640
+00:12:59,190 --> 00:13:02,027
+ for testing and asked about web
+ development. Then, for testing purposes
+
+641
+00:13:02,027 --> 00:13:04,339
+ development. Then, for testing purposes
+, I just cut the call. So, look here on
+
+642
+00:13:04,339 --> 00:13:04,383
+, I just cut the call. So, look here on
+ 
+
+643
+00:13:04,383 --> 00:13:06,003
+, I just cut the call. So, look here on
+ the screen, the entire transcript and
+
+644
+00:13:06,003 --> 00:13:06,047
+the screen, the entire transcript and
+ 
+
+645
+00:13:06,047 --> 00:13:07,755
+ the screen, the entire transcript and
+ query are being analyzed and shown here
+
+646
+00:13:07,755 --> 00:13:09,728
+ query are being analyzed and shown here
+. These features are perfect for
+
+647
+00:13:09,728 --> 00:13:09,780
+. These features are perfect for
+ 
+
+648
+00:13:09,780 --> 00:13:11,774
+. These features are perfect for
+ monitoring customer satisfaction. And
+
+649
+00:13:11,774 --> 00:13:11,828
+monitoring customer satisfaction. And
+ 
+
+650
+00:13:11,828 --> 00:13:13,875
+ monitoring customer satisfaction. And
+ yes friends, here on the side, you can
+
+651
+00:13:13,875 --> 00:13:13,929
+yes friends, here on the side, you can
+ 
+
+652
+00:13:13,929 --> 00:13:15,869
+ yes friends, here on the side, you can
+ go to the tool section and turn on "
+
+653
+00:13:15,869 --> 00:13:17,534
+ go to the tool section and turn on "
+skip turn" as well. So what is the
+
+654
+00:13:17,534 --> 00:13:17,572
+skip turn" as well. So what is the
+ 
+
+655
+00:13:17,572 --> 00:13:19,927
+skip turn" as well. So what is the
+ benefit of this? Suppose, while on a
+
+656
+00:13:19,927 --> 00:13:19,989
+benefit of this? Suppose, while on a
+ 
+
+657
+00:13:19,989 --> 00:13:22,428
+ benefit of this? Suppose, while on a
+ call, the customer says "wait a second"
+
+658
+00:13:22,428 --> 00:13:22,490
+call, the customer says "wait a second"
+ 
+
+659
+00:13:22,490 --> 00:13:24,804
+ call, the customer says "wait a second"
+ or "hold on, give me some time," then
+
+660
+00:13:24,804 --> 00:13:24,867
+or "hold on, give me some time," then
+ 
+
+661
+00:13:24,867 --> 00:13:27,243
+ or "hold on, give me some time," then
+ the AI agent will understand and won't
+
+662
+00:13:27,243 --> 00:13:27,305
+the AI agent will understand and won't
+ 
+
+663
+00:13:27,305 --> 00:13:29,796
+ the AI agent will understand and won't
+ interrupt in between. This is also a
+
+664
+00:13:29,796 --> 00:13:29,845
+interrupt in between. This is also a
+ 
+
+665
+00:13:29,845 --> 00:13:31,734
+ interrupt in between. This is also a
+ very practical feature. So I will
+
+666
+00:13:31,734 --> 00:13:31,796
+very practical feature. So I will
+ 
+
+667
+00:13:31,796 --> 00:13:34,080
+ very practical feature. So I will
+ simply turn this on as well and let's
+
+668
+00:13:34,080 --> 00:13:34,141
+simply turn this on as well and let's
+ 
+
+669
+00:13:34,141 --> 00:13:36,556
+ simply turn this on as well and let's
+ save it and make it public again. So
+
+670
+00:13:36,556 --> 00:13:36,605
+save it and make it public again. So
+ 
+
+671
+00:13:36,605 --> 00:13:38,512
+ save it and make it public again. So
+ friends, now our AI agent is completely
+
+672
+00:13:38,512 --> 00:13:38,561
+friends, now our AI agent is completely
+ 
+
+673
+00:13:38,561 --> 00:13:40,755
+ friends, now our AI agent is completely
+ ready to take calls. But here, a very
+
+674
+00:13:40,755 --> 00:13:40,806
+ready to take calls. But here, a very
+ 
+
+675
+00:13:40,806 --> 00:13:42,539
+ ready to take calls. But here, a very
+ big and important question arises.
+
+676
+00:13:42,539 --> 00:13:43,079
+big and important question arises.
+ 
+
+677
+00:13:43,079 --> 00:13:45,359
+ big and important question arises.
+ Suppose someone calls this agent, then
+
+678
+00:13:45,359 --> 00:13:45,419
+Suppose someone calls this agent, then
+ 
+
+679
+00:13:45,419 --> 00:13:48,000
+ Suppose someone calls this agent, then
+ how will you know who called? What do
+
+680
+00:13:48,000 --> 00:13:48,049
+how will you know who called? What do
+ 
+
+681
+00:13:48,049 --> 00:13:49,934
+ how will you know who called? What do
+ they want to know about? In what thing
+
+682
+00:13:49,934 --> 00:13:49,981
+they want to know about? In what thing
+ 
+
+683
+00:13:49,981 --> 00:13:51,884
+ they want to know about? In what thing
+ are they showing the most interest? If
+
+684
+00:13:51,884 --> 00:13:51,936
+are they showing the most interest? If
+ 
+
+685
+00:13:51,936 --> 00:13:53,984
+ are they showing the most interest? If
+ that's the case, you can also call them
+
+686
+00:13:53,984 --> 00:13:54,036
+that's the case, you can also call them
+ 
+
+687
+00:13:54,036 --> 00:13:56,903
+ that's the case, you can also call them
+ back. Like, you could tell them that
+
+688
+00:13:56,903 --> 00:13:56,956
+back. Like, you could tell them that
+ 
+
+689
+00:13:56,956 --> 00:13:58,677
+ back. Like, you could tell them that
+ since they showed interest in our
+
+690
+00:13:58,677 --> 00:13:58,729
+since they showed interest in our
+ 
+
+691
+00:13:58,729 --> 00:14:00,764
+ since they showed interest in our
+ course, I'm calling to inform you about
+
+692
+00:14:00,764 --> 00:14:00,816
+course, I'm calling to inform you about
+ 
+
+693
+00:14:00,816 --> 00:14:02,746
+ course, I'm calling to inform you about
+ a specific discount available on this
+
+694
+00:14:02,746 --> 00:14:02,798
+a specific discount available on this
+ 
+
+695
+00:14:02,798 --> 00:14:05,690
+ a specific discount available on this
+ course, so you can avail it. Or, you
+
+696
+00:14:05,690 --> 00:14:05,740
+course, so you can avail it. Or, you
+ 
+
+697
+00:14:05,740 --> 00:14:07,696
+ course, so you can avail it. Or, you
+ can even set up direct automation based
+
+698
+00:14:07,696 --> 00:14:07,746
+can even set up direct automation based
+ 
+
+699
+00:14:07,746 --> 00:14:10,554
+ can even set up direct automation based
+ on their reply. As I mentioned earlier,
+
+700
+00:14:10,554 --> 00:14:10,603
+on their reply. As I mentioned earlier,
+ 
+
+701
+00:14:10,603 --> 00:14:12,204
+ on their reply. As I mentioned earlier,
+ as soon as the call ends, you can
+
+702
+00:14:12,204 --> 00:14:12,252
+as soon as the call ends, you can
+ 
+
+703
+00:14:12,252 --> 00:14:13,805
+ as soon as the call ends, you can
+ enable features like appointment
+
+704
+00:14:13,805 --> 00:14:13,853
+enable features like appointment
+ 
+
+705
+00:14:13,853 --> 00:14:15,746
+ enable features like appointment
+ booking or directly send a payment link
+
+706
+00:14:15,746 --> 00:14:15,794
+booking or directly send a payment link
+ 
+
+707
+00:14:15,794 --> 00:14:18,447
+ booking or directly send a payment link
+ to the customer's phone. This means the
+
+708
+00:14:18,447 --> 00:14:18,499
+to the customer's phone. This means the
+ 
+
+709
+00:14:18,499 --> 00:14:20,683
+ to the customer's phone. This means the
+ options here are endless. So, let's set
+
+710
+00:14:20,683 --> 00:14:20,739
+options here are endless. So, let's set
+ 
+
+711
+00:14:20,739 --> 00:14:23,797
+ options here are endless. So, let's set
+ up this automation. To set up the
+
+712
+00:14:23,797 --> 00:14:23,869
+up this automation. To set up the
+ 
+
+713
+00:14:23,869 --> 00:14:26,323
+ up this automation. To set up the
+ automation, we need to connect our
+
+714
+00:14:26,323 --> 00:14:26,396
+automation, we need to connect our
+ 
+
+715
+00:14:26,396 --> 00:14:29,139
+ automation, we need to connect our
+ popular AI tool, n8n, with ElevenLabs.
+
+716
+00:14:29,139 --> 00:14:31,099
+popular AI tool, n8n, with ElevenLabs.
+ 
+
+717
+00:14:31,099 --> 00:14:32,776
+ 
+ So friends, first we will search for
+
+718
+00:14:32,776 --> 00:14:32,823
+So friends, first we will search for
+ 
+
+719
+00:14:32,823 --> 00:14:34,641
+ So friends, first we will search for
+ n8n on Google, and if you don't have an
+
+720
+00:14:34,641 --> 00:14:34,687
+n8n on Google, and if you don't have an
+ 
+
+721
+00:14:34,687 --> 00:14:37,413
+ n8n on Google, and if you don't have an
+ account here, simply create one. I
+
+722
+00:14:37,413 --> 00:14:37,468
+account here, simply create one. I
+ 
+
+723
+00:14:37,468 --> 00:14:39,616
+ account here, simply create one. I
+ already have an account set up. So, I
+
+724
+00:14:39,616 --> 00:14:39,688
+already have an account set up. So, I
+ 
+
+725
+00:14:39,688 --> 00:14:41,837
+ already have an account set up. So, I
+ will open it. And you can use this
+
+726
+00:14:41,837 --> 00:14:41,891
+will open it. And you can use this
+ 
+
+727
+00:14:41,891 --> 00:14:44,288
+ will open it. And you can use this
+ trial for free initially. Here, you get
+
+728
+00:14:44,288 --> 00:14:44,346
+trial for free initially. Here, you get
+ 
+
+729
+00:14:44,346 --> 00:14:46,669
+ trial for free initially. Here, you get
+ a 14-day free trial. After creating the
+
+730
+00:14:46,669 --> 00:14:46,722
+a 14-day free trial. After creating the
+ 
+
+731
+00:14:46,722 --> 00:14:48,770
+ a 14-day free trial. After creating the
+ account, you will simply arrive at the
+
+732
+00:14:48,770 --> 00:14:48,824
+account, you will simply arrive at the
+ 
+
+733
+00:14:48,824 --> 00:14:51,181
+ account, you will simply arrive at the
+ n8n dashboard. Look here at the top,
+
+734
+00:14:51,181 --> 00:14:51,243
+n8n dashboard. Look here at the top,
+ 
+
+735
+00:14:51,243 --> 00:14:53,662
+ n8n dashboard. Look here at the top,
+ you will see a plus button, and we will
+
+736
+00:14:53,662 --> 00:14:53,724
+you will see a plus button, and we will
+ 
+
+737
+00:14:53,724 --> 00:14:55,930
+ you will see a plus button, and we will
+ create a new workflow here. Now, we
+
+738
+00:14:55,930 --> 00:14:55,991
+create a new workflow here. Now, we
+ 
+
+739
+00:14:55,991 --> 00:14:58,425
+ create a new workflow here. Now, we
+ will search for Webhook here. With the
+
+740
+00:14:58,425 --> 00:14:58,493
+will search for Webhook here. With the
+ 
+
+741
+00:14:58,493 --> 00:15:01,019
+ will search for Webhook here. With the
+ help of this Webhook, we will connect
+
+742
+00:15:01,019 --> 00:15:01,087
+help of this Webhook, we will connect
+ 
+
+743
+00:15:01,087 --> 00:15:03,622
+ help of this Webhook, we will connect
+ ElevenLabs and n8n together. Here, we
+
+744
+00:15:03,622 --> 00:15:03,680
+ElevenLabs and n8n together. Here, we
+ 
+
+745
+00:15:03,680 --> 00:15:06,074
+ ElevenLabs and n8n together. Here, we
+ will get a test URL. We will simply
+
+746
+00:15:06,074 --> 00:15:06,152
+will get a test URL. We will simply
+ 
+
+747
+00:15:06,152 --> 00:15:09,180
+ will get a test URL. We will simply
+ copy it. Now, let's go back to the
+
+748
+00:15:09,180 --> 00:15:09,244
+copy it. Now, let's go back to the
+ 
+
+749
+00:15:09,244 --> 00:15:11,615
+ copy it. Now, let's go back to the
+ ElevenLabs portal; if you come to the
+
+750
+00:15:11,615 --> 00:15:11,679
+ElevenLabs portal; if you come to the
+ 
+
+751
+00:15:11,679 --> 00:15:14,177
+ ElevenLabs portal; if you come to the
+ settings here, you will find a security
+
+752
+00:15:14,177 --> 00:15:14,241
+settings here, you will find a security
+ 
+
+753
+00:15:14,241 --> 00:15:17,623
+ settings here, you will find a security
+ option on the side. If you scroll down
+
+754
+00:15:17,623 --> 00:15:17,692
+option on the side. If you scroll down
+ 
+
+755
+00:15:17,692 --> 00:15:20,043
+ option on the side. If you scroll down
+ a bit, you will find the option to
+
+756
+00:15:20,043 --> 00:15:20,112
+a bit, you will find the option to
+ 
+
+757
+00:15:20,112 --> 00:15:22,405
+ a bit, you will find the option to
+ select Webhooks. I had created some
+
+758
+00:15:22,405 --> 00:15:22,459
+select Webhooks. I had created some
+ 
+
+759
+00:15:22,459 --> 00:15:24,554
+ select Webhooks. I had created some
+ Webhooks here before, which is why they
+
+760
+00:15:24,554 --> 00:15:24,608
+Webhooks here before, which is why they
+ 
+
+761
+00:15:24,608 --> 00:15:26,746
+ Webhooks here before, which is why they
+ are appearing. But you just need to
+
+762
+00:15:26,746 --> 00:15:26,795
+are appearing. But you just need to
+ 
+
+763
+00:15:26,795 --> 00:15:28,994
+ are appearing. But you just need to
+ click on "Create Webhook." Add a name
+
+764
+00:15:28,994 --> 00:15:29,061
+click on "Create Webhook." Add a name
+ 
+
+765
+00:15:29,061 --> 00:15:31,297
+ click on "Create Webhook." Add a name
+ for the Webhook here. Like "Calling
+
+766
+00:15:31,297 --> 00:15:31,352
+for the Webhook here. Like "Calling
+ 
+
+767
+00:15:31,352 --> 00:15:33,465
+ for the Webhook here. Like "Calling
+ Agent." Now friends, a very important
+
+768
+00:15:33,465 --> 00:15:33,519
+Agent." Now friends, a very important
+ 
+
+769
+00:15:33,519 --> 00:15:35,599
+ Agent." Now friends, a very important
+ point: this is the ElevenLabs post-call
+
+770
+00:15:35,599 --> 00:15:35,652
+point: this is the ElevenLabs post-call
+ 
+
+771
+00:15:35,652 --> 00:15:38,161
+ point: this is the ElevenLabs post-call
+ Webhook. Meaning, it triggers after the
+
+772
+00:15:38,161 --> 00:15:38,224
+Webhook. Meaning, it triggers after the
+ 
+
+773
+00:15:38,224 --> 00:15:41,660
+ Webhook. Meaning, it triggers after the
+ call ends. So, I will go back to n8n
+
+774
+00:15:41,660 --> 00:15:41,744
+call ends. So, I will go back to n8n
+ 
+
+775
+00:15:41,744 --> 00:15:44,659
+ call ends. So, I will go back to n8n
+ and change the HTTP method to POST.
+
+776
+00:15:44,659 --> 00:15:46,139
+and change the HTTP method to POST.
+ 
+
+777
+00:15:46,139 --> 00:15:48,579
+ 
+ Then, I will simply paste the copied
+
+778
+00:15:48,579 --> 00:15:48,647
+Then, I will simply paste the copied
+ 
+
+779
+00:15:48,647 --> 00:15:51,156
+ Then, I will simply paste the copied
+ test URL into ElevenLabs and click on
+
+780
+00:15:51,156 --> 00:15:51,224
+test URL into ElevenLabs and click on
+ 
+
+781
+00:15:51,224 --> 00:15:54,221
+ test URL into ElevenLabs and click on
+ Create. Now, our Webhook has been set
+
+782
+00:15:54,221 --> 00:15:54,272
+Create. Now, our Webhook has been set
+ 
+
+783
+00:15:54,272 --> 00:15:57,331
+ Create. Now, our Webhook has been set
+ up successfully. Now, where will we
+
+784
+00:15:57,331 --> 00:15:57,417
+up successfully. Now, where will we
+ 
+
+785
+00:15:57,417 --> 00:16:00,932
+ up successfully. Now, where will we
+ store the data we receive? For this, we
+
+786
+00:16:00,932 --> 00:16:00,983
+store the data we receive? For this, we
+ 
+
+787
+00:16:00,983 --> 00:16:03,274
+ store the data we receive? For this, we
+ will use Google Sheets. So, I will
+
+788
+00:16:03,274 --> 00:16:03,331
+will use Google Sheets. So, I will
+ 
+
+789
+00:16:03,331 --> 00:16:05,403
+ will use Google Sheets. So, I will
+ simply click on the plus button here
+
+790
+00:16:05,403 --> 00:16:05,460
+simply click on the plus button here
+ 
+
+791
+00:16:05,460 --> 00:16:07,997
+ simply click on the plus button here
+ and select Google Sheets. So here, I
+
+792
+00:16:07,997 --> 00:16:08,055
+and select Google Sheets. So here, I
+ 
+
+793
+00:16:08,055 --> 00:16:10,196
+ and select Google Sheets. So here, I
+ will select the append and update row
+
+794
+00:16:10,196 --> 00:16:10,254
+will select the append and update row
+ 
+
+795
+00:16:10,254 --> 00:16:14,018
+ will select the append and update row
+ option. Now look, here you will have to
+
+796
+00:16:14,018 --> 00:16:14,090
+option. Now look, here you will have to
+ 
+
+797
+00:16:14,090 --> 00:16:17,868
+ option. Now look, here you will have to
+ connect your Google Sheets account. So
+
+798
+00:16:17,868 --> 00:16:17,943
+connect your Google Sheets account. So
+ 
+
+799
+00:16:17,943 --> 00:16:20,481
+ connect your Google Sheets account. So
+ I will simply sign in, and it will
+
+800
+00:16:20,481 --> 00:16:20,556
+I will simply sign in, and it will
+ 
+
+801
+00:16:20,556 --> 00:16:23,392
+ I will simply sign in, and it will
+ connect automatically. Now we will
+
+802
+00:16:23,392 --> 00:16:23,441
+connect automatically. Now we will
+ 
+
+803
+00:16:23,441 --> 00:16:25,237
+ connect automatically. Now we will
+ search for Google Sheets in a new tab
+
+804
+00:16:25,237 --> 00:16:25,285
+search for Google Sheets in a new tab
+ 
+
+805
+00:16:25,285 --> 00:16:29,340
+ search for Google Sheets in a new tab
+ and create a blank sheet. Let's name it
+
+806
+00:16:29,340 --> 00:16:29,426
+and create a blank sheet. Let's name it
+ 
+
+807
+00:16:29,426 --> 00:16:32,533
+ and create a blank sheet. Let's name it
+ "Calling Agent Details," and we will
+
+808
+00:16:32,533 --> 00:16:32,619
+"Calling Agent Details," and we will
+ 
+
+809
+00:16:32,619 --> 00:16:35,639
+ "Calling Agent Details," and we will
+ create three header columns: Mobile
+
+810
+00:16:35,639 --> 00:16:35,725
+create three header columns: Mobile
+ 
+
+811
+00:16:35,725 --> 00:16:40,072
+ create three header columns: Mobile
+ Number, Calling Time, and Summary. Now,
+
+812
+00:16:40,072 --> 00:16:40,136
+Number, Calling Time, and Summary. Now,
+ 
+
+813
+00:16:40,136 --> 00:16:42,421
+ Number, Calling Time, and Summary. Now,
+ let's connect this Google Sheet with
+
+814
+00:16:42,421 --> 00:16:42,485
+let's connect this Google Sheet with
+ 
+
+815
+00:16:42,485 --> 00:16:46,007
+ let's connect this Google Sheet with
+ n8n. So first, let's try to connect it
+
+816
+00:16:46,007 --> 00:16:46,103
+n8n. So first, let's try to connect it
+ 
+
+817
+00:16:46,103 --> 00:16:49,661
+ n8n. So first, let's try to connect it
+ by ID. Simply look, this URL, the last
+
+818
+00:16:49,661 --> 00:16:49,724
+by ID. Simply look, this URL, the last
+ 
+
+819
+00:16:49,724 --> 00:16:54,155
+ by ID. Simply look, this URL, the last
+ part of it is called the ID. So I will
+
+820
+00:16:54,155 --> 00:16:54,236
+part of it is called the ID. So I will
+ 
+
+821
+00:16:54,236 --> 00:16:57,181
+ part of it is called the ID. So I will
+ simply copy this part, paste it into
+
+822
+00:16:57,181 --> 00:16:57,263
+simply copy this part, paste it into
+ 
+
+823
+00:16:57,263 --> 00:17:00,561
+ simply copy this part, paste it into
+ n8n, and try it out. Well, I don't know
+
+824
+00:17:00,561 --> 00:17:00,598
+n8n, and try it out. Well, I don't know
+ 
+
+825
+00:17:00,598 --> 00:17:03,277
+ n8n, and try it out. Well, I don't know
+ what is happening. It is not connecting
+
+826
+00:17:03,277 --> 00:17:03,373
+what is happening. It is not connecting
+ 
+
+827
+00:17:03,373 --> 00:17:05,668
+ what is happening. It is not connecting
+ by ID. So, I will do one thing. I will
+
+828
+00:17:05,668 --> 00:17:05,717
+by ID. So, I will do one thing. I will
+ 
+
+829
+00:17:05,717 --> 00:17:07,312
+ by ID. So, I will do one thing. I will
+ set it to connect by URL instead.
+
+830
+00:17:07,312 --> 00:17:07,412
+set it to connect by URL instead.
+ 
+
+831
+00:17:07,412 --> 00:17:10,019
+ set it to connect by URL instead.
+ Alright? So, I will simply copy this
+
+832
+00:17:10,019 --> 00:17:10,077
+Alright? So, I will simply copy this
+ 
+
+833
+00:17:10,077 --> 00:17:12,359
+ Alright? So, I will simply copy this
+ URL from the browser and paste it here.
+
+834
+00:17:12,359 --> 00:17:13,492
+URL from the browser and paste it here.
+ 
+
+835
+00:17:13,492 --> 00:17:16,569
+ 
+ And if I click here, look, our sheet is
+
+836
+00:17:16,569 --> 00:17:16,648
+And if I click here, look, our sheet is
+ 
+
+837
+00:17:16,648 --> 00:17:18,720
+ And if I click here, look, our sheet is
+ opening up. This means the sheet has
+
+838
+00:17:18,720 --> 00:17:18,766
+opening up. This means the sheet has
+ 
+
+839
+00:17:18,766 --> 00:17:20,599
+ opening up. This means the sheet has
+ been connected. Now, as soon as the
+
+840
+00:17:20,599 --> 00:17:20,649
+been connected. Now, as soon as the
+ 
+
+841
+00:17:20,649 --> 00:17:22,366
+ been connected. Now, as soon as the
+ sheet is connected, our columns—
+
+842
+00:17:22,366 --> 00:17:23,982
+ sheet is connected, our columns—
+Mobile Number, Calling Time, and
+
+843
+00:17:23,982 --> 00:17:24,033
+Mobile Number, Calling Time, and
+ 
+
+844
+00:17:24,033 --> 00:17:25,952
+Mobile Number, Calling Time, and
+ Summary—are automatically showing on
+
+845
+00:17:25,952 --> 00:17:26,002
+Summary—are automatically showing on
+ 
+
+846
+00:17:26,002 --> 00:17:29,204
+ Summary—are automatically showing on
+ the n8n screen. Now, we have one more
+
+847
+00:17:29,204 --> 00:17:29,265
+the n8n screen. Now, we have one more
+ 
+
+848
+00:17:29,265 --> 00:17:31,588
+ the n8n screen. Now, we have one more
+ thing to do: go back to the ElevenLabs
+
+849
+00:17:31,588 --> 00:17:31,649
+thing to do: go back to the ElevenLabs
+ 
+
+850
+00:17:31,649 --> 00:17:34,034
+ thing to do: go back to the ElevenLabs
+ dashboard and finally publish our Voice
+
+851
+00:17:34,034 --> 00:17:34,095
+dashboard and finally publish our Voice
+ 
+
+852
+00:17:34,095 --> 00:17:36,418
+ dashboard and finally publish our Voice
+ Agent so that our new changes, meaning
+
+853
+00:17:36,418 --> 00:17:36,480
+Agent so that our new changes, meaning
+ 
+
+854
+00:17:36,480 --> 00:17:39,836
+ Agent so that our new changes, meaning
+ the web connection, become public. So,
+
+855
+00:17:39,836 --> 00:17:39,889
+the web connection, become public. So,
+ 
+
+856
+00:17:39,889 --> 00:17:42,268
+ the web connection, become public. So,
+ I will simply run it and check. I will
+
+857
+00:17:42,268 --> 00:17:42,323
+I will simply run it and check. I will
+ 
+
+858
+00:17:42,323 --> 00:17:44,688
+ I will simply run it and check. I will
+ click on the n8n webhook to test it. I
+
+859
+00:17:44,688 --> 00:17:44,797
+click on the n8n webhook to test it. I
+ 
+
+860
+00:17:44,797 --> 00:17:48,939
+ click on the n8n webhook to test it. I
+ will activate "Listen for Test Event."
+
+861
+00:17:48,939 --> 00:17:49,339
+will activate "Listen for Test Event."
+ 
+
+862
+00:17:49,339 --> 00:17:51,279
+ will activate "Listen for Test Event."
+ Now, I will simply make a live call to
+
+863
+00:17:51,279 --> 00:17:51,331
+Now, I will simply make a live call to
+ 
+
+864
+00:17:51,331 --> 00:17:52,659
+ Now, I will simply make a live call to
+ this agent from my mobile.
+
+865
+00:17:52,659 --> 00:17:52,860
+this agent from my mobile.
+ 
+
+866
+00:17:52,860 --> 00:17:55,606
+ this agent from my mobile.
+ Education Assistant, how can I help you
+
+867
+00:17:55,606 --> 00:17:55,676
+Education Assistant, how can I help you
+ 
+
+868
+00:17:55,676 --> 00:17:56,099
+ Education Assistant, how can I help you
+ today?
+
+869
+00:17:56,099 --> 00:17:56,219
+today?
+ 
+
+870
+00:17:56,219 --> 00:17:58,774
+ today?
+ Nothing much, this is only for testing
+
+871
+00:17:58,774 --> 00:17:58,841
+Nothing much, this is only for testing
+ 
+
+872
+00:17:58,841 --> 00:18:00,499
+ Nothing much, this is only for testing
+ account. Thank you.
+
+873
+00:18:00,499 --> 00:18:02,649
+account. Thank you.
+ 
+
+874
+00:18:02,649 --> 00:18:07,124
+ 
+ I understand. Pleasure to assist. If
+
+875
+00:18:07,124 --> 00:18:07,180
+I understand. Pleasure to assist. If
+ 
+
+876
+00:18:07,180 --> 00:18:09,048
+ I understand. Pleasure to assist. If
+ you ever have any questions about
+
+877
+00:18:09,048 --> 00:18:09,104
+you ever have any questions about
+ 
+
+878
+00:18:09,104 --> 00:18:11,028
+ you ever have any questions about
+ courses or programs in the future,
+
+879
+00:18:11,028 --> 00:18:11,085
+courses or programs in the future,
+ 
+
+880
+00:18:11,085 --> 00:18:13,868
+ courses or programs in the future,
+ please don't hesitate. Have a wonderful
+
+881
+00:18:13,868 --> 00:18:13,927
+please don't hesitate. Have a wonderful
+ 
+
+882
+00:18:13,927 --> 00:18:18,480
+ please don't hesitate. Have a wonderful
+ day. So, as soon as the call
+
+883
+00:18:18,480 --> 00:18:18,530
+day. So, as soon as the call
+ 
+
+884
+00:18:18,530 --> 00:18:20,446
+ day. So, as soon as the call
+ disconnects, look, this whole call has
+
+885
+00:18:20,446 --> 00:18:20,497
+disconnects, look, this whole call has
+ 
+
+886
+00:18:20,497 --> 00:18:22,694
+ disconnects, look, this whole call has
+ appeared in n8n in real-time. Now
+
+887
+00:18:22,694 --> 00:18:22,753
+appeared in n8n in real-time. Now
+ 
+
+888
+00:18:22,753 --> 00:18:24,967
+ appeared in n8n in real-time. Now
+ friends, to bring the data into Google
+
+889
+00:18:24,967 --> 00:18:25,025
+friends, to bring the data into Google
+ 
+
+890
+00:18:25,025 --> 00:18:27,240
+ friends, to bring the data into Google
+ Sheets, we just need to drag and drop.
+
+891
+00:18:27,240 --> 00:18:28,620
+Sheets, we just need to drag and drop.
+ 
+
+892
+00:18:28,620 --> 00:18:31,025
+ 
+ So, we will find the customer's number,
+
+893
+00:18:31,025 --> 00:18:31,086
+So, we will find the customer's number,
+ 
+
+894
+00:18:31,086 --> 00:18:33,430
+ So, we will find the customer's number,
+ and this parameter, I will simply drag
+
+895
+00:18:33,430 --> 00:18:33,491
+and this parameter, I will simply drag
+ 
+
+896
+00:18:33,491 --> 00:18:35,588
+ and this parameter, I will simply drag
+ and drop it onto the Mobile Number
+
+897
+00:18:35,588 --> 00:18:35,650
+and drop it onto the Mobile Number
+ 
+
+898
+00:18:35,650 --> 00:18:38,651
+ and drop it onto the Mobile Number
+ field. Then, I will drag and drop the
+
+899
+00:18:38,651 --> 00:18:38,707
+field. Then, I will drag and drop the
+ 
+
+900
+00:18:38,707 --> 00:18:40,712
+ field. Then, I will drag and drop the
+ conversation timing, transcript, and
+
+901
+00:18:40,712 --> 00:18:40,768
+conversation timing, transcript, and
+ 
+
+902
+00:18:40,768 --> 00:18:42,982
+ conversation timing, transcript, and
+ summary as well. So friends, this drag
+
+903
+00:18:42,982 --> 00:18:43,029
+summary as well. So friends, this drag
+ 
+
+904
+00:18:43,029 --> 00:18:44,701
+ summary as well. So friends, this drag
+ and drop I'm talking about, you can
+
+905
+00:18:44,701 --> 00:18:44,749
+and drop I'm talking about, you can
+ 
+
+906
+00:18:44,749 --> 00:18:46,516
+ and drop I'm talking about, you can
+ actually see all that data on the N8N
+
+907
+00:18:46,516 --> 00:18:46,564
+actually see all that data on the N8N
+ 
+
+908
+00:18:46,564 --> 00:18:49,855
+ actually see all that data on the N8N
+ screen. You just have to scroll down a
+
+909
+00:18:49,855 --> 00:18:49,934
+screen. You just have to scroll down a
+ 
+
+910
+00:18:49,934 --> 00:18:52,785
+ screen. You just have to scroll down a
+ bit, find the data you need, and you
+
+911
+00:18:52,785 --> 00:18:52,865
+bit, find the data you need, and you
+ 
+
+912
+00:18:52,865 --> 00:18:56,079
+ bit, find the data you need, and you
+ can simply drag and drop it here. So
+
+913
+00:18:56,079 --> 00:18:56,129
+can simply drag and drop it here. So
+ 
+
+914
+00:18:56,129 --> 00:18:58,037
+ can simply drag and drop it here. So
+ let's go ahead and simply execute this
+
+915
+00:18:58,037 --> 00:18:58,087
+let's go ahead and simply execute this
+ 
+
+916
+00:18:58,087 --> 00:19:00,532
+ let's go ahead and simply execute this
+ node. Oh, there's a validation error
+
+917
+00:19:00,532 --> 00:19:00,600
+node. Oh, there's a validation error
+ 
+
+918
+00:19:00,600 --> 00:19:03,268
+ node. Oh, there's a validation error
+ here. Ah, we didn't select the matching
+
+919
+00:19:03,268 --> 00:19:03,335
+here. Ah, we didn't select the matching
+ 
+
+920
+00:19:03,335 --> 00:19:05,665
+ here. Ah, we didn't select the matching
+ key. So I will simply click on this.
+
+921
+00:19:05,665 --> 00:19:06,960
+key. So I will simply click on this.
+ 
+
+922
+00:19:06,960 --> 00:19:09,037
+ 
+ And for the column to match on, I'll
+
+923
+00:19:09,037 --> 00:19:09,095
+And for the column to match on, I'll
+ 
+
+924
+00:19:09,095 --> 00:19:11,115
+ And for the column to match on, I'll
+ select mobile number and execute it
+
+925
+00:19:11,115 --> 00:19:11,172
+select mobile number and execute it
+ 
+
+926
+00:19:11,172 --> 00:19:14,267
+ select mobile number and execute it
+ again. Now look, the calling details
+
+927
+00:19:14,267 --> 00:19:14,312
+again. Now look, the calling details
+ 
+
+928
+00:19:14,312 --> 00:19:16,043
+ again. Now look, the calling details
+ and timing summary have been updated in
+
+929
+00:19:16,043 --> 00:19:16,088
+and timing summary have been updated in
+ 
+
+930
+00:19:16,088 --> 00:19:18,476
+ and timing summary have been updated in
+ our Google Sheet in real-time. So now,
+
+931
+00:19:18,476 --> 00:19:18,533
+our Google Sheet in real-time. So now,
+ 
+
+932
+00:19:18,533 --> 00:19:20,775
+ our Google Sheet in real-time. So now,
+ if you simply publish this N8N, it will
+
+933
+00:19:20,775 --> 00:19:20,832
+if you simply publish this N8N, it will
+ 
+
+934
+00:19:20,832 --> 00:19:23,074
+ if you simply publish this N8N, it will
+ keep filling in the data automatically.
+
+935
+00:19:23,074 --> 00:19:23,174
+keep filling in the data automatically.
+ 
+
+936
+00:19:23,174 --> 00:19:24,487
+ keep filling in the data automatically.
+ It will keep doing it. There won't be
+
+937
+00:19:24,487 --> 00:19:24,525
+It will keep doing it. There won't be
+ 
+
+938
+00:19:24,525 --> 00:19:26,593
+ It will keep doing it. There won't be
+ any problems. Now, based on this data,
+
+939
+00:19:26,593 --> 00:19:26,654
+any problems. Now, based on this data,
+ 
+
+940
+00:19:26,654 --> 00:19:28,796
+ any problems. Now, based on this data,
+ you can send WhatsApp messages from
+
+941
+00:19:28,796 --> 00:19:28,857
+you can send WhatsApp messages from
+ 
+
+942
+00:19:28,857 --> 00:19:31,065
+ you can send WhatsApp messages from
+ here. By clicking on the plus sign here
+
+943
+00:19:31,065 --> 00:19:33,907
+ here. By clicking on the plus sign here
+, you can connect WhatsApp. Where you
+
+944
+00:19:33,907 --> 00:19:33,972
+, you can connect WhatsApp. Where you
+ 
+
+945
+00:19:33,972 --> 00:19:36,192
+, you can connect WhatsApp. Where you
+ can send discount payment links to
+
+946
+00:19:36,192 --> 00:19:36,257
+can send discount payment links to
+ 
+
+947
+00:19:36,257 --> 00:19:38,477
+ can send discount payment links to
+ customers, trigger direct feedback
+
+948
+00:19:38,477 --> 00:19:38,542
+customers, trigger direct feedback
+ 
+
+949
+00:19:38,542 --> 00:19:41,088
+ customers, trigger direct feedback
+ automation, or even connect an AI agent
+
+950
+00:19:41,088 --> 00:19:41,153
+automation, or even connect an AI agent
+ 
+
+951
+00:19:41,153 --> 00:19:44,390
+ automation, or even connect an AI agent
+ here. By the way, I discussed these
+
+952
+00:19:44,390 --> 00:19:44,465
+here. By the way, I discussed these
+ 
+
+953
+00:19:44,465 --> 00:19:47,385
+ here. By the way, I discussed these
+ automation features in a separate video
+
+954
+00:19:47,385 --> 00:19:48,893
+ automation features in a separate video
+. I will provide the link to that in
+
+955
+00:19:48,893 --> 00:19:48,932
+. I will provide the link to that in
+ 
+
+956
+00:19:48,932 --> 00:19:51,032
+. I will provide the link to that in
+ the description. Now, you have endless
+
+957
+00:19:51,032 --> 00:19:51,098
+the description. Now, you have endless
+ 
+
+958
+00:19:51,098 --> 00:19:53,143
+ the description. Now, you have endless
+ opportunities here. You can build
+
+959
+00:19:53,143 --> 00:19:53,190
+opportunities here. You can build
+ 
+
+960
+00:19:53,190 --> 00:19:54,861
+ opportunities here. You can build
+ custom automations in many different
+
+961
+00:19:54,861 --> 00:19:54,907
+custom automations in many different
+ 
+
+962
+00:19:54,907 --> 00:19:56,849
+ custom automations in many different
+ ways. Actually, building this isn't a
+
+963
+00:19:56,849 --> 00:19:56,899
+ways. Actually, building this isn't a
+ 
+
+964
+00:19:56,899 --> 00:19:58,774
+ ways. Actually, building this isn't a
+ very difficult task. You just need to
+
+965
+00:19:58,774 --> 00:19:58,821
+very difficult task. You just need to
+ 
+
+966
+00:19:58,821 --> 00:20:00,378
+ very difficult task. You just need to
+ have a clear understanding of the
+
+967
+00:20:00,378 --> 00:20:00,425
+have a clear understanding of the
+ 
+
+968
+00:20:00,425 --> 00:20:02,392
+ have a clear understanding of the
+ simple concepts. So if you are truly
+
+969
+00:20:02,392 --> 00:20:02,442
+simple concepts. So if you are truly
+ 
+
+970
+00:20:02,442 --> 00:20:04,297
+ simple concepts. So if you are truly
+ interested, definitely check out that
+
+971
+00:20:04,297 --> 00:20:04,347
+interested, definitely check out that
+ 
+
+972
+00:20:04,347 --> 00:20:06,048
+ interested, definitely check out that
+ automation video. You will also find
+
+973
+00:20:06,048 --> 00:20:06,086
+automation video. You will also find
+ 
+
+974
+00:20:06,086 --> 00:20:07,781
+ automation video. You will also find
+ the link in the 'i' button. Now, let me
+
+975
+00:20:07,781 --> 00:20:07,829
+the link in the 'i' button. Now, let me
+ 
+
+976
+00:20:07,829 --> 00:20:09,397
+ the link in the 'i' button. Now, let me
+ know in the comments what kind of
+
+977
+00:20:09,397 --> 00:20:09,445
+know in the comments what kind of
+ 
+
+978
+00:20:09,445 --> 00:20:11,299
+ know in the comments what kind of
+ automation you want to build with this.
+
+979
+00:20:11,299 --> 00:20:11,520
+automation you want to build with this.
+ 
+
+980
+00:20:11,520 --> 00:20:13,346
+ automation you want to build with this.
+ I will create tutorials based on your
+
+981
+00:20:13,346 --> 00:20:13,395
+I will create tutorials based on your
+ 
+
+982
+00:20:13,395 --> 00:20:15,568
+ I will create tutorials based on your
+ comments. And yes, get 2K views for
+
+983
+00:20:15,568 --> 00:20:15,627
+comments. And yes, get 2K views for
+ 
+
+984
+00:20:15,627 --> 00:20:18,321
+ comments. And yes, get 2K views for
+ part two of this. I will simply bring a
+
+985
+00:20:18,321 --> 00:20:18,369
+part two of this. I will simply bring a
+ 
+
+986
+00:20:18,369 --> 00:20:20,024
+ part two of this. I will simply bring a
+ video on the promotion automation,
+
+987
+00:20:20,024 --> 00:20:20,073
+video on the promotion automation,
+ 
+
+988
+00:20:20,073 --> 00:20:22,273
+ video on the promotion automation,
+ which is outbound calling. Until then,
+
+989
+00:20:22,273 --> 00:20:22,308
+which is outbound calling. Until then,
+ 
+
+990
+00:20:22,308 --> 00:20:23,643
+ which is outbound calling. Until then,
+ see you in the next video. Take care,
+
+991
+00:20:23,643 --> 00:20:23,673
+see you in the next video. Take care,
+ 
+
+992
+00:20:23,673 --> 00:20:25,099
+ see you in the next video. Take care,
+ bye-bye, tata.
+

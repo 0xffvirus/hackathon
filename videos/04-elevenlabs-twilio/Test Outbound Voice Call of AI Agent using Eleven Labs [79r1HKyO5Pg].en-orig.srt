@@ -1,0 +1,536 @@
+1
+00:00:00,654 --> 00:00:03,800
+[music]
+
+2
+00:00:01,840 --> 00:00:06,920
+>> Hello friends. In this video I'm going
+
+3
+00:00:03,800 --> 00:00:11,320
+to tell you how you can create a test
+
+4
+00:00:06,920 --> 00:00:13,100
+call using [music] 11 Labs AI agent that
+
+5
+00:00:11,320 --> 00:00:13,320
+you have created earlier
+
+6
+00:00:13,100 --> 00:00:16,200
+>> [music]
+
+7
+00:00:13,320 --> 00:00:19,600
+>> for the telecalling purpose for your
+
+8
+00:00:16,200 --> 00:00:23,080
+business. How you can place a test call
+
+9
+00:00:19,600 --> 00:00:25,520
+on your own number or on your family uh
+
+10
+00:00:23,080 --> 00:00:27,040
+number, mobile number, right? So that
+
+11
+00:00:25,520 --> 00:00:29,720
+you can come to know whether it is
+
+12
+00:00:27,040 --> 00:00:33,160
+working fine or not, right? This is the
+
+13
+00:00:29,720 --> 00:00:36,480
+next step. Now let me reiterate the
+
+14
+00:00:33,160 --> 00:00:39,160
+whole process that we have undergone.
+
+15
+00:00:36,480 --> 00:00:42,160
+First of all, we have learned how to
+
+16
+00:00:39,160 --> 00:00:45,640
+create an account on 11 Labs. Then we
+
+17
+00:00:42,160 --> 00:00:48,040
+have learned how to create an AI agent
+
+18
+00:00:45,640 --> 00:00:51,000
+for telecalling or telecommunication
+
+19
+00:00:48,040 --> 00:00:54,520
+purpose for your business. Then we have
+
+20
+00:00:51,000 --> 00:00:56,640
+learned how to train that AI agent using
+
+21
+00:00:54,520 --> 00:00:59,880
+knowledge base. How you can create a new
+
+22
+00:00:56,640 --> 00:01:02,920
+knowledge base for that AI agent so that
+
+23
+00:00:59,880 --> 00:01:06,880
+he or she can easily [music] answer or
+
+24
+00:01:02,920 --> 00:01:08,800
+give replies to the leads queries. And
+
+25
+00:01:06,880 --> 00:01:11,640
+then we have learned how to create an
+
+26
+00:01:08,800 --> 00:01:13,960
+account on Twilio. Then we have learned
+
+27
+00:01:11,640 --> 00:01:17,080
+how to generate a phone number on
+
+28
+00:01:13,960 --> 00:01:19,480
+Twilio. And then we have learned how to
+
+29
+00:01:17,080 --> 00:01:21,720
+integrate the Twilio phone number with
+
+30
+00:01:19,480 --> 00:01:24,960
+the 11 Labs [music]
+
+31
+00:01:21,720 --> 00:01:27,640
+account, right? And then we have learned
+
+32
+00:01:24,960 --> 00:01:30,840
+how to assign that phone number which
+
+33
+00:01:27,640 --> 00:01:34,320
+you have integrated with Twilio to 11
+
+34
+00:01:30,840 --> 00:01:37,880
+Labs to any agent, right? Now we are
+
+35
+00:01:34,320 --> 00:01:42,400
+going to learn how to create or make a
+
+36
+00:01:37,880 --> 00:01:44,640
+test call of this this particular 11
+
+37
+00:01:42,400 --> 00:01:47,360
+Labs account which you have created,
+
+38
+00:01:44,640 --> 00:01:49,560
+right? So here [music] we are just going
+
+39
+00:01:47,360 --> 00:01:52,200
+to the As you can see, we are into the
+
+40
+00:01:49,560 --> 00:01:53,960
+test mode and here there is an option of
+
+41
+00:01:52,200 --> 00:01:56,200
+outbound. [music] You just need to go to
+
+42
+00:01:53,960 --> 00:01:58,520
+the outbound, right? And here there is
+
+43
+00:01:56,200 --> 00:02:01,560
+an option of create a batch call, so you
+
+44
+00:01:58,520 --> 00:02:02,880
+can simply click on this and here it is
+
+45
+00:02:01,560 --> 00:02:03,840
+asking us
+
+46
+00:02:02,880 --> 00:02:06,160
+about [music]
+
+47
+00:02:03,840 --> 00:02:08,640
+whether you want telephony batch call or
+
+48
+00:02:06,160 --> 00:02:12,520
+a WhatsApp batch call. So, I've selected
+
+49
+00:02:08,640 --> 00:02:16,280
+telephony and here I will simply add the
+
+50
+00:02:12,520 --> 00:02:18,959
+batch name, trial one, right? Right now
+
+51
+00:02:16,280 --> 00:02:21,400
+we are just making a single test call.
+
+52
+00:02:18,959 --> 00:02:23,680
+We are not creating a batch call, right?
+
+53
+00:02:21,400 --> 00:02:26,040
+So, you just need to select the phone
+
+54
+00:02:23,680 --> 00:02:27,480
+number, right? So, I've selected the
+
+55
+00:02:26,040 --> 00:02:31,240
+Twilio number [music] which I have
+
+56
+00:02:27,480 --> 00:02:32,616
+already attached with this particular
+
+57
+00:02:31,240 --> 00:02:32,760
+account, right?
+
+58
+00:02:32,616 --> 00:02:35,200
+>> [music]
+
+59
+00:02:32,760 --> 00:02:38,320
+>> The ringing time out would be of 60
+
+60
+00:02:35,200 --> 00:02:40,880
+seconds and the concurrency limit is by
+
+61
+00:02:38,320 --> 00:02:43,480
+default auto, right? Now, what is
+
+62
+00:02:40,880 --> 00:02:46,480
+concurrency limit? Basically, how many
+
+63
+00:02:43,480 --> 00:02:48,680
+concurrent calls an agent can handle,
+
+64
+00:02:46,480 --> 00:02:51,680
+right? If you are on a free plan, then
+
+65
+00:02:48,680 --> 00:02:52,720
+it can handle lower concurrent calls,
+
+66
+00:02:51,680 --> 00:02:54,920
+right?
+
+67
+00:02:52,720 --> 00:02:57,000
+Uh it would have lower concurrency
+
+68
+00:02:54,920 --> 00:02:59,519
+limit, but if you go with the premium
+
+69
+00:02:57,000 --> 00:03:01,560
+plans, then it would automatically
+
+70
+00:02:59,519 --> 00:03:03,560
+increase. So, here it [music] is asking
+
+71
+00:03:01,560 --> 00:03:05,680
+whether you want to select an agent. No,
+
+72
+00:03:03,560 --> 00:03:08,040
+we just want to create a test call. So,
+
+73
+00:03:05,680 --> 00:03:09,952
+I'm going to click on test call and then
+
+74
+00:03:08,040 --> 00:03:10,040
+select the agent, right?
+
+75
+00:03:09,952 --> 00:03:13,000
+>> [music]
+
+76
+00:03:10,040 --> 00:03:15,680
+>> File is the agent and here it is asking
+
+77
+00:03:13,000 --> 00:03:18,160
+whether you want want to select brands.
+
+78
+00:03:15,680 --> 00:03:20,280
+Yeah, I would select the main brands,
+
+79
+00:03:18,160 --> 00:03:23,080
+right? [music] And here you can simply
+
+80
+00:03:20,280 --> 00:03:25,840
+enter the phone number on which you want
+
+81
+00:03:23,080 --> 00:03:28,000
+to make a call. So, first of all, you
+
+82
+00:03:25,840 --> 00:03:30,200
+just need to select [music] the country
+
+83
+00:03:28,000 --> 00:03:32,200
+code, right? So, let me select the
+
+84
+00:03:30,200 --> 00:03:35,000
+country code.
+
+85
+00:03:32,200 --> 00:03:36,120
+Okay, scrolling.
+
+86
+00:03:35,000 --> 00:03:39,239
+Okay. [music]
+
+87
+00:03:36,120 --> 00:03:42,080
+Now, we just need to enter the phone
+
+88
+00:03:39,239 --> 00:03:44,080
+number, right? So, let me enter the
+
+89
+00:03:42,080 --> 00:03:47,800
+phone number
+
+90
+00:03:44,080 --> 00:03:49,440
+on which [music] I want to make a
+
+91
+00:03:47,800 --> 00:03:51,040
+test call,
+
+92
+00:03:49,440 --> 00:03:54,480
+right?
+
+93
+00:03:51,040 --> 00:03:57,320
+Now, I'm going to send the test call on
+
+94
+00:03:54,480 --> 00:04:01,600
+this number and I will [music] tell you
+
+95
+00:03:57,320 --> 00:04:04,560
+how this test call works. So now I am
+
+96
+00:04:01,600 --> 00:04:07,560
+just going to click on the send test
+
+97
+00:04:04,560 --> 00:04:10,480
+call button, right? And I have clicked
+
+98
+00:04:07,560 --> 00:04:13,840
+on send test call. Okay, the call
+
+99
+00:04:10,480 --> 00:04:16,880
+initiated successfully and as you can
+
+100
+00:04:13,840 --> 00:04:18,440
+see, the call is coming right now,
+
+101
+00:04:16,880 --> 00:04:21,840
+right? So [music] I'm just going to
+
+102
+00:04:18,440 --> 00:04:25,680
+answer this. And let me put it on
+
+103
+00:04:21,840 --> 00:04:25,680
+speaker, right?
+
+104
+00:04:27,440 --> 00:04:33,320
+Initially, Twilio will advertise his or
+
+105
+00:04:30,160 --> 00:04:36,000
+her business, right? So you need not to
+
+106
+00:04:33,320 --> 00:04:38,919
+worry, right? Because initially what
+
+107
+00:04:36,000 --> 00:04:41,040
+happened is Twilio advertise their
+
+108
+00:04:38,919 --> 00:04:43,000
+business because right now you are not
+
+109
+00:04:41,040 --> 00:04:46,893
+on a premium
+
+110
+00:04:43,000 --> 00:04:47,480
+plan, right? So as soon as you receive a
+
+111
+00:04:46,893 --> 00:04:49,800
+>> [music]
+
+112
+00:04:47,480 --> 00:04:52,360
+>> phone call on your test number, you just
+
+113
+00:04:49,800 --> 00:04:55,080
+need to press any key on [music] the
+
+114
+00:04:52,360 --> 00:04:57,160
+dialer. So I'm again clicking on send
+
+115
+00:04:55,080 --> 00:04:59,200
+test call, else what would happen? The
+
+116
+00:04:57,160 --> 00:05:01,080
+call would get disconnected
+
+117
+00:04:59,200 --> 00:05:03,000
+automatically, right? So as you can see
+
+118
+00:05:01,080 --> 00:05:05,240
+again, the call is coming and now I'm
+
+119
+00:05:03,000 --> 00:05:08,480
+going to click on answer [music] and
+
+120
+00:05:05,240 --> 00:05:10,960
+then in the keypad, I'm just going to
+
+121
+00:05:08,480 --> 00:05:13,120
+enter any number. I'm just going to
+
+122
+00:05:10,960 --> 00:05:15,320
+press
+
+123
+00:05:13,120 --> 00:05:19,160
+Okay, so as you can see, the call is
+
+124
+00:05:15,320 --> 00:05:21,400
+working, right? And you can similarly
+
+125
+00:05:19,160 --> 00:05:24,320
+create an [music] AI agent and then you
+
+126
+00:05:21,400 --> 00:05:26,240
+can discuss with the AI agent
+
+127
+00:05:24,320 --> 00:05:29,240
+whatever you want to discuss, [music]
+
+128
+00:05:26,240 --> 00:05:32,320
+right? As a customer point of view. So
+
+129
+00:05:29,240 --> 00:05:35,680
+this is how you can simply place a test
+
+130
+00:05:32,320 --> 00:05:37,640
+call using ElevenLabs account. Thank you
+
+131
+00:05:35,680 --> 00:05:39,600
+so much. If you want to learn digital
+
+132
+00:05:37,640 --> 00:05:41,520
+marketing for free, then subscribe
+
+133
+00:05:39,600 --> 00:05:43,960
+Digital Bikaner YouTube channel right
+
+134
+00:05:41,520 --> 00:05:43,960
+now.
+

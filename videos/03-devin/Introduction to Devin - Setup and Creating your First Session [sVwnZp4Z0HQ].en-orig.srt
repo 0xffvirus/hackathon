@@ -1,0 +1,252 @@
+1
+00:00:00,000 --> 00:00:04,040
+In this video, we'll connect Devin to
+
+2
+00:00:01,960 --> 00:00:06,040
+GitHub, configure our first repo, and
+
+3
+00:00:04,040 --> 00:00:08,000
+create our first session. To connect
+
+4
+00:00:06,040 --> 00:00:11,800
+Devin to GitHub, we'll go to settings
+
+5
+00:00:08,000 --> 00:00:11,800
+and then search for integrations.
+
+6
+00:00:12,480 --> 00:00:17,440
+Here, we'll click GitHub.
+
+7
+00:00:14,720 --> 00:00:19,000
+We'll go ahead and connect to GitHub.
+
+8
+00:00:17,440 --> 00:00:21,040
+Now that we're connected to GitHub,
+
+9
+00:00:19,000 --> 00:00:22,520
+let's configure our first repo. To do
+
+10
+00:00:21,040 --> 00:00:25,200
+so, we'll go to settings and we'll
+
+11
+00:00:22,520 --> 00:00:27,240
+search for environment.
+
+12
+00:00:25,200 --> 00:00:30,440
+Here, we'll click blueprints and then
+
+13
+00:00:27,240 --> 00:00:32,040
+under repositories, we'll click add.
+
+14
+00:00:30,440 --> 00:00:34,880
+And we'll search for the repository that
+
+15
+00:00:32,040 --> 00:00:34,880
+we'd like to add.
+
+16
+00:00:39,760 --> 00:00:43,880
+Once we've added our repository, we can
+
+17
+00:00:41,960 --> 00:00:46,360
+click into the repository to configure
+
+18
+00:00:43,880 --> 00:00:48,080
+any environment variables or special
+
+19
+00:00:46,360 --> 00:00:50,560
+setup scripts that are not already
+
+20
+00:00:48,080 --> 00:00:53,120
+configured in our package.json or other
+
+21
+00:00:50,560 --> 00:00:55,200
+configuration files. So, in this repo,
+
+22
+00:00:53,120 --> 00:00:57,120
+you can see that I've set a database URL
+
+23
+00:00:55,200 --> 00:00:59,000
+secret that will be available in my
+
+24
+00:00:57,120 --> 00:01:00,680
+environment. Now that we've added and
+
+25
+00:00:59,000 --> 00:01:02,600
+configured our repository, we can go
+
+26
+00:01:00,680 --> 00:01:04,440
+ahead and choose that from the drop-down
+
+27
+00:01:02,600 --> 00:01:06,760
+list.
+
+28
+00:01:04,440 --> 00:01:08,840
+You can also configure repo settings by
+
+29
+00:01:06,760 --> 00:01:10,480
+chatting directly with the Devin agent.
+
+30
+00:01:08,840 --> 00:01:12,160
+Now that we're set up, let's kick off
+
+31
+00:01:10,480 --> 00:01:13,920
+our first session. The example
+
+32
+00:01:12,160 --> 00:01:15,960
+application we'll be working on is a
+
+33
+00:01:13,920 --> 00:01:18,120
+customer issue tracker. When we go to
+
+34
+00:01:15,960 --> 00:01:20,320
+tickets, we'll notice that search only
+
+35
+00:01:18,120 --> 00:01:23,960
+searches across the title fields and not
+
+36
+00:01:20,320 --> 00:01:23,960
+the customer or the description.
+
+37
+00:01:24,160 --> 00:01:27,400
+What we'd like to have is the ability to
+
+38
+00:01:25,840 --> 00:01:29,200
+not only search through the title, but
+
+39
+00:01:27,400 --> 00:01:31,360
+also the customer name and the
+
+40
+00:01:29,200 --> 00:01:34,160
+description. So, now we can ask Devin to
+
+41
+00:01:31,360 --> 00:01:34,160
+add this feature.
+
+42
+00:01:44,880 --> 00:01:49,720
+All we need to do is create the prompt
+
+43
+00:01:46,520 --> 00:01:51,440
+and Devin will kick off the session.
+
+44
+00:01:49,720 --> 00:01:54,640
+As the session runs, we can see the
+
+45
+00:01:51,440 --> 00:01:54,640
+updates in the work log.
+
+46
+00:01:56,040 --> 00:01:59,880
+Now that the session is complete, Devin
+
+47
+00:01:58,080 --> 00:02:02,960
+has created a pull request and we can go
+
+48
+00:01:59,880 --> 00:02:02,960
+ahead and check it out now.
+
+49
+00:02:04,360 --> 00:02:08,119
+Here in the pull request, Devin has
+
+50
+00:02:06,000 --> 00:02:09,920
+provided a summary for us to understand
+
+51
+00:02:08,119 --> 00:02:11,560
+what's just happened. There's also a
+
+52
+00:02:09,920 --> 00:02:13,080
+link to the Devin session, so anyone
+
+53
+00:02:11,560 --> 00:02:14,880
+that can view the pull request can also
+
+54
+00:02:13,080 --> 00:02:16,280
+dive directly into the Devin session.
+
+55
+00:02:14,880 --> 00:02:19,480
+Now let's look at the deployment and
+
+56
+00:02:16,280 --> 00:02:20,640
+test out this new feature.
+
+57
+00:02:19,480 --> 00:02:24,120
+Here in tickets, I'm going to go ahead
+
+58
+00:02:20,640 --> 00:02:24,120
+and search for a customer name.
+
+59
+00:02:25,959 --> 00:02:29,080
+It looks like the customer name search
+
+60
+00:02:27,440 --> 00:02:31,800
+is working. Let's now test out the
+
+61
+00:02:29,080 --> 00:02:31,800
+description.
+
+62
+00:02:37,640 --> 00:02:41,840
+It looks like the description search
+
+63
+00:02:39,080 --> 00:02:41,840
+works as well.
+

@@ -1,0 +1,1305 @@
+1
+00:00:00,120 --> 00:00:01,790
+ 
+over the past year I've seen kids drop
+
+2
+00:00:01,790 --> 00:00:01,800
+over the past year I've seen kids drop
+ 
+
+3
+00:00:01,800 --> 00:00:03,510
+over the past year I've seen kids drop
+out of college get funded by silicon
+
+4
+00:00:03,510 --> 00:00:03,520
+out of college get funded by silicon
+ 
+
+5
+00:00:03,520 --> 00:00:06,389
+out of college get funded by silicon
+Valley's biggest VCS and build million
+
+6
+00:00:06,389 --> 00:00:06,399
+Valley's biggest VCS and build million
+ 
+
+7
+00:00:06,399 --> 00:00:08,430
+Valley's biggest VCS and build million
+dooll startups and they did this all at
+
+8
+00:00:08,430 --> 00:00:08,440
+dooll startups and they did this all at
+ 
+
+9
+00:00:08,440 --> 00:00:10,509
+dooll startups and they did this all at
+the events that we run called hackathons
+
+10
+00:00:10,509 --> 00:00:10,519
+the events that we run called hackathons
+ 
+
+11
+00:00:10,519 --> 00:00:12,310
+the events that we run called hackathons
+but I've personally given away over a
+
+12
+00:00:12,310 --> 00:00:12,320
+but I've personally given away over a
+ 
+
+13
+00:00:12,320 --> 00:00:14,110
+but I've personally given away over a
+million dollars to contestants and in
+
+14
+00:00:14,110 --> 00:00:14,120
+million dollars to contestants and in
+ 
+
+15
+00:00:14,120 --> 00:00:15,589
+million dollars to contestants and in
+this video I'm going to give you the
+
+16
+00:00:15,589 --> 00:00:15,599
+this video I'm going to give you the
+ 
+
+17
+00:00:15,599 --> 00:00:18,109
+this video I'm going to give you the
+five top tips to win a hackathon and I'm
+
+18
+00:00:18,109 --> 00:00:18,119
+five top tips to win a hackathon and I'm
+ 
+
+19
+00:00:18,119 --> 00:00:19,950
+five top tips to win a hackathon and I'm
+afraid that if you can't spend 5 minutes
+
+20
+00:00:19,950 --> 00:00:19,960
+afraid that if you can't spend 5 minutes
+ 
+
+21
+00:00:19,960 --> 00:00:22,910
+afraid that if you can't spend 5 minutes
+to get $50,000 worth of free advice then
+
+22
+00:00:22,910 --> 00:00:22,920
+to get $50,000 worth of free advice then
+ 
+
+23
+00:00:22,920 --> 00:00:24,790
+to get $50,000 worth of free advice then
+I've got news for you you're not going
+
+24
+00:00:24,790 --> 00:00:24,800
+I've got news for you you're not going
+ 
+
+25
+00:00:24,800 --> 00:00:26,910
+I've got news for you you're not going
+to make it tip number one is what I like
+
+26
+00:00:26,910 --> 00:00:26,920
+to make it tip number one is what I like
+ 
+
+27
+00:00:26,920 --> 00:00:29,109
+to make it tip number one is what I like
+to call the lockbox method reason it's
+
+28
+00:00:29,109 --> 00:00:29,119
+to call the lockbox method reason it's
+ 
+
+29
+00:00:29,119 --> 00:00:30,550
+to call the lockbox method reason it's
+called that is cuz it's named after a
+
+30
+00:00:30,550 --> 00:00:30,560
+called that is cuz it's named after a
+ 
+
+31
+00:00:30,560 --> 00:00:32,670
+called that is cuz it's named after a
+team that used this method to win three
+
+32
+00:00:32,670 --> 00:00:32,680
+team that used this method to win three
+ 
+
+33
+00:00:32,680 --> 00:00:34,750
+team that used this method to win three
+hackathons in a row some people are just
+
+34
+00:00:34,750 --> 00:00:34,760
+hackathons in a row some people are just
+ 
+
+35
+00:00:34,760 --> 00:00:36,590
+hackathons in a row some people are just
+at hackathons for the free food I'm here
+
+36
+00:00:36,590 --> 00:00:36,600
+at hackathons for the free food I'm here
+ 
+
+37
+00:00:36,600 --> 00:00:38,190
+at hackathons for the free food I'm here
+for the free food that's a common joke
+
+38
+00:00:38,190 --> 00:00:38,200
+for the free food that's a common joke
+ 
+
+39
+00:00:38,200 --> 00:00:39,750
+for the free food that's a common joke
+that people often make you've got to
+
+40
+00:00:39,750 --> 00:00:39,760
+that people often make you've got to
+ 
+
+41
+00:00:39,760 --> 00:00:40,709
+that people often make you've got to
+show that you're actually there for
+
+42
+00:00:40,709 --> 00:00:40,719
+show that you're actually there for
+ 
+
+43
+00:00:40,719 --> 00:00:42,190
+show that you're actually there for
+their technology and that you want to
+
+44
+00:00:42,190 --> 00:00:42,200
+their technology and that you want to
+ 
+
+45
+00:00:42,200 --> 00:00:43,950
+their technology and that you want to
+build this into a real startup you have
+
+46
+00:00:43,950 --> 00:00:43,960
+build this into a real startup you have
+ 
+
+47
+00:00:43,960 --> 00:00:45,389
+build this into a real startup you have
+to make sure that the judges know who
+
+48
+00:00:45,389 --> 00:00:45,399
+to make sure that the judges know who
+ 
+
+49
+00:00:45,399 --> 00:00:47,630
+to make sure that the judges know who
+you are and that you're in it to win it
+
+50
+00:00:47,630 --> 00:00:47,640
+you are and that you're in it to win it
+ 
+
+51
+00:00:47,640 --> 00:00:50,590
+you are and that you're in it to win it
+tip number two is called the AA method I
+
+52
+00:00:50,590 --> 00:00:50,600
+tip number two is called the AA method I
+ 
+
+53
+00:00:50,600 --> 00:00:52,430
+tip number two is called the AA method I
+call it the AA method because it's named
+
+54
+00:00:52,430 --> 00:00:52,440
+call it the AA method because it's named
+ 
+
+55
+00:00:52,440 --> 00:00:54,709
+call it the AA method because it's named
+after two hackathon winners who won five
+
+56
+00:00:54,709 --> 00:00:54,719
+after two hackathon winners who won five
+ 
+
+57
+00:00:54,719 --> 00:00:57,150
+after two hackathon winners who won five
+hackathons in a row and have taken away
+
+58
+00:00:57,150 --> 00:00:57,160
+hackathons in a row and have taken away
+ 
+
+59
+00:00:57,160 --> 00:00:59,990
+hackathons in a row and have taken away
+over $100,000 from these hackathons so
+
+60
+00:00:59,990 --> 00:01:00,000
+over $100,000 from these hackathons so
+ 
+
+61
+00:01:00,000 --> 00:01:01,750
+over $100,000 from these hackathons so
+what did they do they created something
+
+62
+00:01:01,750 --> 00:01:01,760
+what did they do they created something
+ 
+
+63
+00:01:01,760 --> 00:01:03,470
+what did they do they created something
+visually impressive and something that
+
+64
+00:01:03,470 --> 00:01:03,480
+visually impressive and something that
+ 
+
+65
+00:01:03,480 --> 00:01:05,229
+visually impressive and something that
+stood out every time that they came to a
+
+66
+00:01:05,229 --> 00:01:05,239
+stood out every time that they came to a
+ 
+
+67
+00:01:05,239 --> 00:01:06,750
+stood out every time that they came to a
+hackthon they built something that was
+
+68
+00:01:06,750 --> 00:01:06,760
+hackthon they built something that was
+ 
+
+69
+00:01:06,760 --> 00:01:08,670
+hackthon they built something that was
+tangible something that you could see
+
+70
+00:01:08,670 --> 00:01:08,680
+tangible something that you could see
+ 
+
+71
+00:01:08,680 --> 00:01:10,910
+tangible something that you could see
+they used mobile apps and showed what
+
+72
+00:01:10,910 --> 00:01:10,920
+they used mobile apps and showed what
+ 
+
+73
+00:01:10,920 --> 00:01:12,950
+they used mobile apps and showed what
+they'd actually done physically there so
+
+74
+00:01:12,950 --> 00:01:12,960
+they'd actually done physically there so
+ 
+
+75
+00:01:12,960 --> 00:01:14,390
+they'd actually done physically there so
+that people could play with it it just
+
+76
+00:01:14,390 --> 00:01:14,400
+that people could play with it it just
+ 
+
+77
+00:01:14,400 --> 00:01:15,990
+that people could play with it it just
+made a massive massive difference and
+
+78
+00:01:15,990 --> 00:01:16,000
+made a massive massive difference and
+ 
+
+79
+00:01:16,000 --> 00:01:17,550
+made a massive massive difference and
+stood out from everybody else when you
+
+80
+00:01:17,550 --> 00:01:17,560
+stood out from everybody else when you
+ 
+
+81
+00:01:17,560 --> 00:01:18,910
+stood out from everybody else when you
+go up on stage you're going to be
+
+82
+00:01:18,910 --> 00:01:18,920
+go up on stage you're going to be
+ 
+
+83
+00:01:18,920 --> 00:01:20,789
+go up on stage you're going to be
+pitching up against at least 15 other
+
+84
+00:01:20,789 --> 00:01:20,799
+pitching up against at least 15 other
+ 
+
+85
+00:01:20,799 --> 00:01:22,429
+pitching up against at least 15 other
+teams so you've got to do something that
+
+86
+00:01:22,429 --> 00:01:22,439
+teams so you've got to do something that
+ 
+
+87
+00:01:22,439 --> 00:01:25,630
+teams so you've got to do something that
+will make you stand out tip number three
+
+88
+00:01:25,630 --> 00:01:25,640
+will make you stand out tip number three
+ 
+
+89
+00:01:25,640 --> 00:01:27,310
+will make you stand out tip number three
+is to come up with the idea before the
+
+90
+00:01:27,310 --> 00:01:27,320
+is to come up with the idea before the
+ 
+
+91
+00:01:27,320 --> 00:01:29,469
+is to come up with the idea before the
+hackathon hackathon is only about 36
+
+92
+00:01:29,469 --> 00:01:29,479
+hackathon hackathon is only about 36
+ 
+
+93
+00:01:29,479 --> 00:01:32,310
+hackathon hackathon is only about 36
+hours long maybe 48 so you've got to do
+
+94
+00:01:32,310 --> 00:01:32,320
+hours long maybe 48 so you've got to do
+ 
+
+95
+00:01:32,320 --> 00:01:34,109
+hours long maybe 48 so you've got to do
+yourself a favor and come up with your
+
+96
+00:01:34,109 --> 00:01:34,119
+yourself a favor and come up with your
+ 
+
+97
+00:01:34,119 --> 00:01:35,749
+yourself a favor and come up with your
+idea before you actually turn up at the
+
+98
+00:01:35,749 --> 00:01:35,759
+idea before you actually turn up at the
+ 
+
+99
+00:01:35,759 --> 00:01:37,710
+idea before you actually turn up at the
+hackathon itself every hackathon judge
+
+100
+00:01:37,710 --> 00:01:37,720
+hackathon itself every hackathon judge
+ 
+
+101
+00:01:37,720 --> 00:01:39,310
+hackathon itself every hackathon judge
+is going to love it if before the
+
+102
+00:01:39,310 --> 00:01:39,320
+is going to love it if before the
+ 
+
+103
+00:01:39,320 --> 00:01:40,830
+is going to love it if before the
+hackthon you've actually invested your
+
+104
+00:01:40,830 --> 00:01:40,840
+hackthon you've actually invested your
+ 
+
+105
+00:01:40,840 --> 00:01:42,749
+hackthon you've actually invested your
+own time in figuring out what the
+
+106
+00:01:42,749 --> 00:01:42,759
+own time in figuring out what the
+ 
+
+107
+00:01:42,759 --> 00:01:45,149
+own time in figuring out what the
+technology is all about what it can do
+
+108
+00:01:45,149 --> 00:01:45,159
+technology is all about what it can do
+ 
+
+109
+00:01:45,159 --> 00:01:46,950
+technology is all about what it can do
+and what problem am I going to solve in
+
+110
+00:01:46,950 --> 00:01:46,960
+and what problem am I going to solve in
+ 
+
+111
+00:01:46,960 --> 00:01:48,550
+and what problem am I going to solve in
+doing so you're going to finalize your
+
+112
+00:01:48,550 --> 00:01:48,560
+doing so you're going to finalize your
+ 
+
+113
+00:01:48,560 --> 00:01:50,590
+doing so you're going to finalize your
+idea within the first hour as opposed to
+
+114
+00:01:50,590 --> 00:01:50,600
+idea within the first hour as opposed to
+ 
+
+115
+00:01:50,600 --> 00:01:52,550
+idea within the first hour as opposed to
+spending the first 10 hours actually
+
+116
+00:01:52,550 --> 00:01:52,560
+spending the first 10 hours actually
+ 
+
+117
+00:01:52,560 --> 00:01:53,990
+spending the first 10 hours actually
+figuring out what an earth you even
+
+118
+00:01:53,990 --> 00:01:54,000
+figuring out what an earth you even
+ 
+
+119
+00:01:54,000 --> 00:01:55,590
+figuring out what an earth you even
+going to build in the first place tip
+
+120
+00:01:55,590 --> 00:01:55,600
+going to build in the first place tip
+ 
+
+121
+00:01:55,600 --> 00:01:57,190
+going to build in the first place tip
+number four is to start coding as soon
+
+122
+00:01:57,190 --> 00:01:57,200
+number four is to start coding as soon
+ 
+
+123
+00:01:57,200 --> 00:01:59,310
+number four is to start coding as soon
+as possible obviously you already know
+
+124
+00:01:59,310 --> 00:01:59,320
+as possible obviously you already know
+ 
+
+125
+00:01:59,320 --> 00:02:01,029
+as possible obviously you already know
+that but it's ties back to my previous
+
+126
+00:02:01,029 --> 00:02:01,039
+that but it's ties back to my previous
+ 
+
+127
+00:02:01,039 --> 00:02:03,109
+that but it's ties back to my previous
+point if you've already got your idea
+
+128
+00:02:03,109 --> 00:02:03,119
+point if you've already got your idea
+ 
+
+129
+00:02:03,119 --> 00:02:05,069
+point if you've already got your idea
+and you've come to the hackthon prepared
+
+130
+00:02:05,069 --> 00:02:05,079
+and you've come to the hackthon prepared
+ 
+
+131
+00:02:05,079 --> 00:02:06,550
+and you've come to the hackthon prepared
+you're going to be so far ahead of
+
+132
+00:02:06,550 --> 00:02:06,560
+you're going to be so far ahead of
+ 
+
+133
+00:02:06,560 --> 00:02:08,990
+you're going to be so far ahead of
+everybody else take these guys Emy and
+
+134
+00:02:08,990 --> 00:02:09,000
+everybody else take these guys Emy and
+ 
+
+135
+00:02:09,000 --> 00:02:11,710
+everybody else take these guys Emy and
+JJ they're absolute hackthon pros and
+
+136
+00:02:11,710 --> 00:02:11,720
+JJ they're absolute hackthon pros and
+ 
+
+137
+00:02:11,720 --> 00:02:13,390
+JJ they're absolute hackthon pros and
+they've just got into YC whenever
+
+138
+00:02:13,390 --> 00:02:13,400
+they've just got into YC whenever
+ 
+
+139
+00:02:13,400 --> 00:02:14,630
+they've just got into YC whenever
+they've come to hackthon they've just
+
+140
+00:02:14,630 --> 00:02:14,640
+they've come to hackthon they've just
+ 
+
+141
+00:02:14,640 --> 00:02:16,030
+they've come to hackthon they've just
+sat down at their desks and known
+
+142
+00:02:16,030 --> 00:02:16,040
+sat down at their desks and known
+ 
+
+143
+00:02:16,040 --> 00:02:18,030
+sat down at their desks and known
+exactly what to do they've come with the
+
+144
+00:02:18,030 --> 00:02:18,040
+exactly what to do they've come with the
+ 
+
+145
+00:02:18,040 --> 00:02:19,589
+exactly what to do they've come with the
+idea and all they had to do was start
+
+146
+00:02:19,589 --> 00:02:19,599
+idea and all they had to do was start
+ 
+
+147
+00:02:19,599 --> 00:02:21,030
+idea and all they had to do was start
+coding they didn't even need an hour to
+
+148
+00:02:21,030 --> 00:02:21,040
+coding they didn't even need an hour to
+ 
+
+149
+00:02:21,040 --> 00:02:22,270
+coding they didn't even need an hour to
+come up with the idea you don't
+
+150
+00:02:22,270 --> 00:02:22,280
+come up with the idea you don't
+ 
+
+151
+00:02:22,280 --> 00:02:23,869
+come up with the idea you don't
+necessarily need to be coding you could
+
+152
+00:02:23,869 --> 00:02:23,879
+necessarily need to be coding you could
+ 
+
+153
+00:02:23,879 --> 00:02:25,229
+necessarily need to be coding you could
+be making a presentation you could be
+
+154
+00:02:25,229 --> 00:02:25,239
+be making a presentation you could be
+ 
+
+155
+00:02:25,239 --> 00:02:27,190
+be making a presentation you could be
+doing one of the no code tracks but if
+
+156
+00:02:27,190 --> 00:02:27,200
+doing one of the no code tracks but if
+ 
+
+157
+00:02:27,200 --> 00:02:29,550
+doing one of the no code tracks but if
+you are coding please just start as soon
+
+158
+00:02:29,550 --> 00:02:29,560
+you are coding please just start as soon
+ 
+
+159
+00:02:29,560 --> 00:02:30,509
+you are coding please just start as soon
+as possible
+
+160
+00:02:30,509 --> 00:02:30,519
+as possible
+ 
+
+161
+00:02:30,519 --> 00:02:31,990
+as possible
+last point I'm going to make is the
+
+162
+00:02:31,990 --> 00:02:32,000
+last point I'm going to make is the
+ 
+
+163
+00:02:32,000 --> 00:02:34,949
+last point I'm going to make is the
+fifth and final Point don't miss the
+
+164
+00:02:34,949 --> 00:02:34,959
+fifth and final Point don't miss the
+ 
+
+165
+00:02:34,959 --> 00:02:36,790
+fifth and final Point don't miss the
+deadline I've seen so many talented
+
+166
+00:02:36,790 --> 00:02:36,800
+deadline I've seen so many talented
+ 
+
+167
+00:02:36,800 --> 00:02:38,589
+deadline I've seen so many talented
+teams who submit late because they're
+
+168
+00:02:38,589 --> 00:02:38,599
+teams who submit late because they're
+ 
+
+169
+00:02:38,599 --> 00:02:40,550
+teams who submit late because they're
+just trying to perfect that one thing in
+
+170
+00:02:40,550 --> 00:02:40,560
+just trying to perfect that one thing in
+ 
+
+171
+00:02:40,560 --> 00:02:42,030
+just trying to perfect that one thing in
+reality they probably could have even
+
+172
+00:02:42,030 --> 00:02:42,040
+reality they probably could have even
+ 
+
+173
+00:02:42,040 --> 00:02:43,630
+reality they probably could have even
+won the whole hackathon but because they
+
+174
+00:02:43,630 --> 00:02:43,640
+won the whole hackathon but because they
+ 
+
+175
+00:02:43,640 --> 00:02:45,309
+won the whole hackathon but because they
+were perfectionists and they wanted to
+
+176
+00:02:45,309 --> 00:02:45,319
+were perfectionists and they wanted to
+ 
+
+177
+00:02:45,319 --> 00:02:47,470
+were perfectionists and they wanted to
+get every single thing absolutely right
+
+178
+00:02:47,470 --> 00:02:47,480
+get every single thing absolutely right
+ 
+
+179
+00:02:47,480 --> 00:02:49,030
+get every single thing absolutely right
+they submitted late or didn't even
+
+180
+00:02:49,030 --> 00:02:49,040
+they submitted late or didn't even
+ 
+
+181
+00:02:49,040 --> 00:02:50,790
+they submitted late or didn't even
+submit at all there are teams that every
+
+182
+00:02:50,790 --> 00:02:50,800
+submit at all there are teams that every
+ 
+
+183
+00:02:50,800 --> 00:02:54,110
+submit at all there are teams that every
+hackathon who submitted 12:01 1205
+
+184
+00:02:54,110 --> 00:02:54,120
+hackathon who submitted 12:01 1205
+ 
+
+185
+00:02:54,120 --> 00:02:56,070
+hackathon who submitted 12:01 1205
+sometimes even at 12:30 when the
+
+186
+00:02:56,070 --> 00:02:56,080
+sometimes even at 12:30 when the
+ 
+
+187
+00:02:56,080 --> 00:02:58,509
+sometimes even at 12:30 when the
+deadline was at 12 look we're not trying
+
+188
+00:02:58,509 --> 00:02:58,519
+deadline was at 12 look we're not trying
+ 
+
+189
+00:02:58,519 --> 00:03:00,110
+deadline was at 12 look we're not trying
+to be super harsh for the sake of being
+
+190
+00:03:00,110 --> 00:03:00,120
+to be super harsh for the sake of being
+ 
+
+191
+00:03:00,120 --> 00:03:02,149
+to be super harsh for the sake of being
+harsh it just makes it really really
+
+192
+00:03:02,149 --> 00:03:02,159
+harsh it just makes it really really
+ 
+
+193
+00:03:02,159 --> 00:03:03,430
+harsh it just makes it really really
+difficult for us to judge if people are
+
+194
+00:03:03,430 --> 00:03:03,440
+difficult for us to judge if people are
+ 
+
+195
+00:03:03,440 --> 00:03:04,949
+difficult for us to judge if people are
+submitting at different times plus
+
+196
+00:03:04,949 --> 00:03:04,959
+submitting at different times plus
+ 
+
+197
+00:03:04,959 --> 00:03:06,630
+submitting at different times plus
+taking that extra 5 minutes to submit at
+
+198
+00:03:06,630 --> 00:03:06,640
+taking that extra 5 minutes to submit at
+ 
+
+199
+00:03:06,640 --> 00:03:08,789
+taking that extra 5 minutes to submit at
+12:05 is probably not going to make the
+
+200
+00:03:08,789 --> 00:03:08,799
+12:05 is probably not going to make the
+ 
+
+201
+00:03:08,799 --> 00:03:10,710
+12:05 is probably not going to make the
+difference between winning and losing
+
+202
+00:03:10,710 --> 00:03:10,720
+difference between winning and losing
+ 
+
+203
+00:03:10,720 --> 00:03:12,070
+difference between winning and losing
+part of the point that I'm trying to
+
+204
+00:03:12,070 --> 00:03:12,080
+part of the point that I'm trying to
+ 
+
+205
+00:03:12,080 --> 00:03:14,070
+part of the point that I'm trying to
+make is that a hackathon is not about
+
+206
+00:03:14,070 --> 00:03:14,080
+make is that a hackathon is not about
+ 
+
+207
+00:03:14,080 --> 00:03:15,949
+make is that a hackathon is not about
+perfection it's not about creating a
+
+208
+00:03:15,949 --> 00:03:15,959
+perfection it's not about creating a
+ 
+
+209
+00:03:15,959 --> 00:03:18,030
+perfection it's not about creating a
+perfect product a hackthon is about
+
+210
+00:03:18,030 --> 00:03:18,040
+perfect product a hackthon is about
+ 
+
+211
+00:03:18,040 --> 00:03:19,670
+perfect product a hackthon is about
+hacking something together within the
+
+212
+00:03:19,670 --> 00:03:19,680
+hacking something together within the
+ 
+
+213
+00:03:19,680 --> 00:03:22,110
+hacking something together within the
+time constraints that you have the 36
+
+214
+00:03:22,110 --> 00:03:22,120
+time constraints that you have the 36
+ 
+
+215
+00:03:22,120 --> 00:03:25,509
+time constraints that you have the 36
+hours or sometimes maybe 48 hours I like
+
+216
+00:03:25,509 --> 00:03:25,519
+hours or sometimes maybe 48 hours I like
+ 
+
+217
+00:03:25,519 --> 00:03:27,710
+hours or sometimes maybe 48 hours I like
+to explain this in terms of 10 steps
+
+218
+00:03:27,710 --> 00:03:27,720
+to explain this in terms of 10 steps
+ 
+
+219
+00:03:27,720 --> 00:03:29,309
+to explain this in terms of 10 steps
+let's say that there are 10 steps
+
+220
+00:03:29,309 --> 00:03:29,319
+let's say that there are 10 steps
+ 
+
+221
+00:03:29,319 --> 00:03:31,670
+let's say that there are 10 steps
+towards build building a perfect product
+
+222
+00:03:31,670 --> 00:03:31,680
+towards build building a perfect product
+ 
+
+223
+00:03:31,680 --> 00:03:34,030
+towards build building a perfect product
+at a hackathon you can maybe do steps
+
+224
+00:03:34,030 --> 00:03:34,040
+at a hackathon you can maybe do steps
+ 
+
+225
+00:03:34,040 --> 00:03:37,350
+at a hackathon you can maybe do steps
+one and two maybe just about step three
+
+226
+00:03:37,350 --> 00:03:37,360
+one and two maybe just about step three
+ 
+
+227
+00:03:37,360 --> 00:03:38,589
+one and two maybe just about step three
+but there's no way you're getting
+
+228
+00:03:38,589 --> 00:03:38,599
+but there's no way you're getting
+ 
+
+229
+00:03:38,599 --> 00:03:40,670
+but there's no way you're getting
+anywhere near step 10 so get that out of
+
+230
+00:03:40,670 --> 00:03:40,680
+anywhere near step 10 so get that out of
+ 
+
+231
+00:03:40,680 --> 00:03:42,670
+anywhere near step 10 so get that out of
+your mind when the time comes for the
+
+232
+00:03:42,670 --> 00:03:42,680
+your mind when the time comes for the
+ 
+
+233
+00:03:42,680 --> 00:03:44,350
+your mind when the time comes for the
+deadline even if you've only got the
+
+234
+00:03:44,350 --> 00:03:44,360
+deadline even if you've only got the
+ 
+
+235
+00:03:44,360 --> 00:03:47,110
+deadline even if you've only got the
+first one to two steps ready that's fine
+
+236
+00:03:47,110 --> 00:03:47,120
+first one to two steps ready that's fine
+ 
+
+237
+00:03:47,120 --> 00:03:48,750
+first one to two steps ready that's fine
+just submit it and that's all that you
+
+238
+00:03:48,750 --> 00:03:48,760
+just submit it and that's all that you
+ 
+
+239
+00:03:48,760 --> 00:03:50,509
+just submit it and that's all that you
+need to do at a hack Bon for those of
+
+240
+00:03:50,509 --> 00:03:50,519
+need to do at a hack Bon for those of
+ 
+
+241
+00:03:50,519 --> 00:03:51,789
+need to do at a hack Bon for those of
+you who've made it to the end
+
+242
+00:03:51,789 --> 00:03:51,799
+you who've made it to the end
+ 
+
+243
+00:03:51,799 --> 00:03:54,229
+you who've made it to the end
+congratulations you're ahead of 99% of
+
+244
+00:03:54,229 --> 00:03:54,239
+congratulations you're ahead of 99% of
+ 
+
+245
+00:03:54,239 --> 00:03:56,630
+congratulations you're ahead of 99% of
+people who won't have watched this far
+
+246
+00:03:56,630 --> 00:03:56,640
+people who won't have watched this far
+ 
+
+247
+00:03:56,640 --> 00:03:58,710
+people who won't have watched this far
+I've honestly seen people take these
+
+248
+00:03:58,710 --> 00:03:58,720
+I've honestly seen people take these
+ 
+
+249
+00:03:58,720 --> 00:04:01,110
+I've honestly seen people take these
+five tips and apply them to go from
+
+250
+00:04:01,110 --> 00:04:01,120
+five tips and apply them to go from
+ 
+
+251
+00:04:01,120 --> 00:04:03,429
+five tips and apply them to go from
+knowing nothing and raising millions of
+
+252
+00:04:03,429 --> 00:04:03,439
+knowing nothing and raising millions of
+ 
+
+253
+00:04:03,439 --> 00:04:05,949
+knowing nothing and raising millions of
+dollars for their first startup it
+
+254
+00:04:05,949 --> 00:04:05,959
+dollars for their first startup it
+ 
+
+255
+00:04:05,959 --> 00:04:08,550
+dollars for their first startup it
+really is that simple so if you want to
+
+256
+00:04:08,550 --> 00:04:08,560
+really is that simple so if you want to
+ 
+
+257
+00:04:08,560 --> 00:04:10,190
+really is that simple so if you want to
+come and apply these principles at our
+
+258
+00:04:10,190 --> 00:04:10,200
+come and apply these principles at our
+ 
+
+259
+00:04:10,200 --> 00:04:12,069
+come and apply these principles at our
+next haon sign up by the link in the
+
+260
+00:04:12,069 --> 00:04:12,079
+next haon sign up by the link in the
+ 
+
+261
+00:04:12,079 --> 00:04:16,319
+next haon sign up by the link in the
+description and I'll see you there
+

@@ -1,0 +1,1665 @@
+1
+00:00:00,320 --> 00:00:02,149
+ 
+In this video, I'm going to be showing
+
+2
+00:00:02,149 --> 00:00:02,159
+In this video, I'm going to be showing
+ 
+
+3
+00:00:02,159 --> 00:00:04,789
+In this video, I'm going to be showing
+you how you can use AI in Excel to
+
+4
+00:00:04,789 --> 00:00:04,799
+you how you can use AI in Excel to
+ 
+
+5
+00:00:04,799 --> 00:00:07,749
+you how you can use AI in Excel to
+reconcile two transaction lists. This is
+
+6
+00:00:07,749 --> 00:00:07,759
+reconcile two transaction lists. This is
+ 
+
+7
+00:00:07,759 --> 00:00:10,390
+reconcile two transaction lists. This is
+a video in our boring is best series,
+
+8
+00:00:10,390 --> 00:00:10,400
+a video in our boring is best series,
+ 
+
+9
+00:00:10,400 --> 00:00:12,790
+a video in our boring is best series,
+which I see is the antidote to flashy,
+
+10
+00:00:12,790 --> 00:00:12,800
+which I see is the antidote to flashy,
+ 
+
+11
+00:00:12,800 --> 00:00:16,630
+which I see is the antidote to flashy,
+complicated AI demos. Each video I'll
+
+12
+00:00:16,630 --> 00:00:16,640
+complicated AI demos. Each video I'll
+ 
+
+13
+00:00:16,640 --> 00:00:18,390
+complicated AI demos. Each video I'll
+take you through a super simple way to
+
+14
+00:00:18,390 --> 00:00:18,400
+take you through a super simple way to
+ 
+
+15
+00:00:18,400 --> 00:00:21,349
+take you through a super simple way to
+save hours in your day that you can use
+
+16
+00:00:21,349 --> 00:00:21,359
+save hours in your day that you can use
+ 
+
+17
+00:00:21,359 --> 00:00:24,550
+save hours in your day that you can use
+straight away. I'm Dylan Humphre. I'm
+
+18
+00:00:24,550 --> 00:00:24,560
+straight away. I'm Dylan Humphre. I'm
+ 
+
+19
+00:00:24,560 --> 00:00:26,950
+straight away. I'm Dylan Humphre. I'm
+founder of First Frontier AI and we help
+
+20
+00:00:26,950 --> 00:00:26,960
+founder of First Frontier AI and we help
+ 
+
+21
+00:00:26,960 --> 00:00:29,830
+founder of First Frontier AI and we help
+organizations turn AI into measurable
+
+22
+00:00:29,830 --> 00:00:29,840
+organizations turn AI into measurable
+ 
+
+23
+00:00:29,840 --> 00:00:32,630
+organizations turn AI into measurable
+commercial success. So without further
+
+24
+00:00:32,630 --> 00:00:32,640
+commercial success. So without further
+ 
+
+25
+00:00:32,640 --> 00:00:35,830
+commercial success. So without further
+ado, let's get started.
+
+26
+00:00:35,830 --> 00:00:35,840
+ado, let's get started.
+ 
+
+27
+00:00:35,840 --> 00:00:38,549
+ado, let's get started.
+So what we have here is essentially two
+
+28
+00:00:38,549 --> 00:00:38,559
+So what we have here is essentially two
+ 
+
+29
+00:00:38,559 --> 00:00:42,310
+So what we have here is essentially two
+lists in two separate sheets. Um so I've
+
+30
+00:00:42,310 --> 00:00:42,320
+lists in two separate sheets. Um so I've
+ 
+
+31
+00:00:42,320 --> 00:00:45,430
+lists in two separate sheets. Um so I've
+got invoices in one, which is just a
+
+32
+00:00:45,430 --> 00:00:45,440
+got invoices in one, which is just a
+ 
+
+33
+00:00:45,440 --> 00:00:48,869
+got invoices in one, which is just a
+list of invoices, um 100 or so, all with
+
+34
+00:00:48,869 --> 00:00:48,879
+list of invoices, um 100 or so, all with
+ 
+
+35
+00:00:48,879 --> 00:00:50,150
+list of invoices, um 100 or so, all with
+different invoice numbers, all with
+
+36
+00:00:50,150 --> 00:00:50,160
+different invoice numbers, all with
+ 
+
+37
+00:00:50,160 --> 00:00:52,229
+different invoice numbers, all with
+different references. And then we've got
+
+38
+00:00:52,229 --> 00:00:52,239
+different references. And then we've got
+ 
+
+39
+00:00:52,239 --> 00:00:54,389
+different references. And then we've got
+the goods total. We've got the tax total
+
+40
+00:00:54,389 --> 00:00:54,399
+the goods total. We've got the tax total
+ 
+
+41
+00:00:54,399 --> 00:00:57,029
+the goods total. We've got the tax total
+and the invoice uh total which is really
+
+42
+00:00:57,029 --> 00:00:57,039
+and the invoice uh total which is really
+ 
+
+43
+00:00:57,039 --> 00:00:59,990
+and the invoice uh total which is really
+just those two added together in the
+
+44
+00:00:59,990 --> 00:01:00,000
+just those two added together in the
+ 
+
+45
+00:01:00,000 --> 00:01:02,389
+just those two added together in the
+transactions. Um this could come from
+
+46
+00:01:02,389 --> 00:01:02,399
+transactions. Um this could come from
+ 
+
+47
+00:01:02,399 --> 00:01:04,950
+transactions. Um this could come from
+like your bank or whatever this might
+
+48
+00:01:04,950 --> 00:01:04,960
+like your bank or whatever this might
+ 
+
+49
+00:01:04,960 --> 00:01:06,710
+like your bank or whatever this might
+be. You know, you're trying to reconcile
+
+50
+00:01:06,710 --> 00:01:06,720
+be. You know, you're trying to reconcile
+ 
+
+51
+00:01:06,720 --> 00:01:08,870
+be. You know, you're trying to reconcile
+the things that are in this list with
+
+52
+00:01:08,870 --> 00:01:08,880
+the things that are in this list with
+ 
+
+53
+00:01:08,880 --> 00:01:11,030
+the things that are in this list with
+this list. So, this is a very common
+
+54
+00:01:11,030 --> 00:01:11,040
+this list. So, this is a very common
+ 
+
+55
+00:01:11,040 --> 00:01:14,070
+this list. So, this is a very common
+pattern. Um it's something that a lot of
+
+56
+00:01:14,070 --> 00:01:14,080
+pattern. Um it's something that a lot of
+ 
+
+57
+00:01:14,080 --> 00:01:15,670
+pattern. Um it's something that a lot of
+people have to do and spend a lot of
+
+58
+00:01:15,670 --> 00:01:15,680
+people have to do and spend a lot of
+ 
+
+59
+00:01:15,680 --> 00:01:17,270
+people have to do and spend a lot of
+time figuring out where things have gone
+
+60
+00:01:17,270 --> 00:01:17,280
+time figuring out where things have gone
+ 
+
+61
+00:01:17,280 --> 00:01:19,510
+time figuring out where things have gone
+wrong. Okay. And what we're going to do
+
+62
+00:01:19,510 --> 00:01:19,520
+wrong. Okay. And what we're going to do
+ 
+
+63
+00:01:19,520 --> 00:01:21,990
+wrong. Okay. And what we're going to do
+is we're going to basically get AI to
+
+64
+00:01:21,990 --> 00:01:22,000
+is we're going to basically get AI to
+ 
+
+65
+00:01:22,000 --> 00:01:23,749
+is we're going to basically get AI to
+help us do it a lot quicker than we
+
+66
+00:01:23,749 --> 00:01:23,759
+help us do it a lot quicker than we
+ 
+
+67
+00:01:23,759 --> 00:01:26,070
+help us do it a lot quicker than we
+could normally. So these could have come
+
+68
+00:01:26,070 --> 00:01:26,080
+could normally. So these could have come
+ 
+
+69
+00:01:26,080 --> 00:01:28,950
+could normally. So these could have come
+from say your uh your sales order
+
+70
+00:01:28,950 --> 00:01:28,960
+from say your uh your sales order
+ 
+
+71
+00:01:28,960 --> 00:01:30,950
+from say your uh your sales order
+processing system. Maybe you've imported
+
+72
+00:01:30,950 --> 00:01:30,960
+processing system. Maybe you've imported
+ 
+
+73
+00:01:30,960 --> 00:01:33,350
+processing system. Maybe you've imported
+them via CSV. That's a common pattern.
+
+74
+00:01:33,350 --> 00:01:33,360
+them via CSV. That's a common pattern.
+ 
+
+75
+00:01:33,360 --> 00:01:34,870
+them via CSV. That's a common pattern.
+And the same for the transactions. It's
+
+76
+00:01:34,870 --> 00:01:34,880
+And the same for the transactions. It's
+ 
+
+77
+00:01:34,880 --> 00:01:36,630
+And the same for the transactions. It's
+just you've exported them from from the
+
+78
+00:01:36,630 --> 00:01:36,640
+just you've exported them from from the
+ 
+
+79
+00:01:36,640 --> 00:01:38,950
+just you've exported them from from the
+bank transactions.
+
+80
+00:01:38,950 --> 00:01:38,960
+bank transactions.
+ 
+
+81
+00:01:38,960 --> 00:01:41,590
+bank transactions.
+So what I want to do is find out which
+
+82
+00:01:41,590 --> 00:01:41,600
+So what I want to do is find out which
+ 
+
+83
+00:01:41,600 --> 00:01:43,749
+So what I want to do is find out which
+of these invoices do not have a
+
+84
+00:01:43,749 --> 00:01:43,759
+of these invoices do not have a
+ 
+
+85
+00:01:43,759 --> 00:01:46,149
+of these invoices do not have a
+corresponding transaction here in our in
+
+86
+00:01:46,149 --> 00:01:46,159
+corresponding transaction here in our in
+ 
+
+87
+00:01:46,159 --> 00:01:48,469
+corresponding transaction here in our in
+our bank transactions.
+
+88
+00:01:48,469 --> 00:01:48,479
+our bank transactions.
+ 
+
+89
+00:01:48,479 --> 00:01:50,469
+our bank transactions.
+In order to do that, I'm not going to
+
+90
+00:01:50,469 --> 00:01:50,479
+In order to do that, I'm not going to
+ 
+
+91
+00:01:50,479 --> 00:01:54,950
+In order to do that, I'm not going to
+use Copilot. Um, I tried this and my
+
+92
+00:01:54,950 --> 00:01:54,960
+use Copilot. Um, I tried this and my
+ 
+
+93
+00:01:54,960 --> 00:01:57,510
+use Copilot. Um, I tried this and my
+tests showed that it did a pretty bad
+
+94
+00:01:57,510 --> 00:01:57,520
+tests showed that it did a pretty bad
+ 
+
+95
+00:01:57,520 --> 00:02:00,630
+tests showed that it did a pretty bad
+job. This is all test data. I've
+
+96
+00:02:00,630 --> 00:02:00,640
+job. This is all test data. I've
+ 
+
+97
+00:02:00,640 --> 00:02:02,389
+job. This is all test data. I've
+generated it specifically for this
+
+98
+00:02:02,389 --> 00:02:02,399
+generated it specifically for this
+ 
+
+99
+00:02:02,399 --> 00:02:05,270
+generated it specifically for this
+video. However, I've made sure that I've
+
+100
+00:02:05,270 --> 00:02:05,280
+video. However, I've made sure that I've
+ 
+
+101
+00:02:05,280 --> 00:02:07,990
+video. However, I've made sure that I've
+injected some transactions which exist
+
+102
+00:02:07,990 --> 00:02:08,000
+injected some transactions which exist
+ 
+
+103
+00:02:08,000 --> 00:02:09,990
+injected some transactions which exist
+in one but don't exist in the other to
+
+104
+00:02:09,990 --> 00:02:10,000
+in one but don't exist in the other to
+ 
+
+105
+00:02:10,000 --> 00:02:12,229
+in one but don't exist in the other to
+sort of highlight how this works. So, I
+
+106
+00:02:12,229 --> 00:02:12,239
+sort of highlight how this works. So, I
+ 
+
+107
+00:02:12,239 --> 00:02:14,150
+sort of highlight how this works. So, I
+know where the errors are. In your
+
+108
+00:02:14,150 --> 00:02:14,160
+know where the errors are. In your
+ 
+
+109
+00:02:14,160 --> 00:02:16,070
+know where the errors are. In your
+situation, you're probably you you don't
+
+110
+00:02:16,070 --> 00:02:16,080
+situation, you're probably you you don't
+ 
+
+111
+00:02:16,080 --> 00:02:17,350
+situation, you're probably you you don't
+know where the errors are. you need to
+
+112
+00:02:17,350 --> 00:02:17,360
+know where the errors are. you need to
+ 
+
+113
+00:02:17,360 --> 00:02:19,430
+know where the errors are. you need to
+find them. So, what I wanted to be sure
+
+114
+00:02:19,430 --> 00:02:19,440
+find them. So, what I wanted to be sure
+ 
+
+115
+00:02:19,440 --> 00:02:21,670
+find them. So, what I wanted to be sure
+of is that if I used Codeilot that I
+
+116
+00:02:21,670 --> 00:02:21,680
+of is that if I used Codeilot that I
+ 
+
+117
+00:02:21,680 --> 00:02:23,670
+of is that if I used Codeilot that I
+could actually see that it had picked up
+
+118
+00:02:23,670 --> 00:02:23,680
+could actually see that it had picked up
+ 
+
+119
+00:02:23,680 --> 00:02:25,030
+could actually see that it had picked up
+all the mistakes that I knew were in
+
+120
+00:02:25,030 --> 00:02:25,040
+all the mistakes that I knew were in
+ 
+
+121
+00:02:25,040 --> 00:02:28,070
+all the mistakes that I knew were in
+there. So, I did try that. Didn't do a
+
+122
+00:02:28,070 --> 00:02:28,080
+there. So, I did try that. Didn't do a
+ 
+
+123
+00:02:28,080 --> 00:02:30,390
+there. So, I did try that. Didn't do a
+very good job. Um, hopefully that will
+
+124
+00:02:30,390 --> 00:02:30,400
+very good job. Um, hopefully that will
+ 
+
+125
+00:02:30,400 --> 00:02:34,630
+very good job. Um, hopefully that will
+change. But then I tried using Claude.
+
+126
+00:02:34,630 --> 00:02:34,640
+change. But then I tried using Claude.
+ 
+
+127
+00:02:34,640 --> 00:02:36,390
+change. But then I tried using Claude.
+So the way I added this in, I can click
+
+128
+00:02:36,390 --> 00:02:36,400
+So the way I added this in, I can click
+ 
+
+129
+00:02:36,400 --> 00:02:38,150
+So the way I added this in, I can click
+on add-ins
+
+130
+00:02:38,150 --> 00:02:38,160
+on add-ins
+ 
+
+131
+00:02:38,160 --> 00:02:41,190
+on add-ins
+and if you search in here for Claude, it
+
+132
+00:02:41,190 --> 00:02:41,200
+and if you search in here for Claude, it
+ 
+
+133
+00:02:41,200 --> 00:02:43,830
+and if you search in here for Claude, it
+will come up down here and you can just
+
+134
+00:02:43,830 --> 00:02:43,840
+will come up down here and you can just
+ 
+
+135
+00:02:43,840 --> 00:02:46,229
+will come up down here and you can just
+go and click on add and it will take you
+
+136
+00:02:46,229 --> 00:02:46,239
+go and click on add and it will take you
+ 
+
+137
+00:02:46,239 --> 00:02:48,550
+go and click on add and it will take you
+through a short process like less than a
+
+138
+00:02:48,550 --> 00:02:48,560
+through a short process like less than a
+ 
+
+139
+00:02:48,560 --> 00:02:50,070
+through a short process like less than a
+minute where it will ask you to log into
+
+140
+00:02:50,070 --> 00:02:50,080
+minute where it will ask you to log into
+ 
+
+141
+00:02:50,080 --> 00:02:52,550
+minute where it will ask you to log into
+your Claude account and uh and connect
+
+142
+00:02:52,550 --> 00:02:52,560
+your Claude account and uh and connect
+ 
+
+143
+00:02:52,560 --> 00:02:55,190
+your Claude account and uh and connect
+you up. Once that's done, you will end
+
+144
+00:02:55,190 --> 00:02:55,200
+you up. Once that's done, you will end
+ 
+
+145
+00:02:55,200 --> 00:02:59,110
+you up. Once that's done, you will end
+up with this uh this icon here and I can
+
+146
+00:02:59,110 --> 00:02:59,120
+up with this uh this icon here and I can
+ 
+
+147
+00:02:59,120 --> 00:03:01,030
+up with this uh this icon here and I can
+open this up.
+
+148
+00:03:01,030 --> 00:03:01,040
+open this up.
+ 
+
+149
+00:03:01,040 --> 00:03:04,630
+open this up.
+Okay. So from here I can simply give it
+
+150
+00:03:04,630 --> 00:03:04,640
+Okay. So from here I can simply give it
+ 
+
+151
+00:03:04,640 --> 00:03:09,589
+Okay. So from here I can simply give it
+this prompt. I can say I want you to
+
+152
+00:03:09,589 --> 00:03:09,599
+this prompt. I can say I want you to
+ 
+
+153
+00:03:09,599 --> 00:03:13,589
+this prompt. I can say I want you to
+find the invoices
+
+154
+00:03:13,589 --> 00:03:13,599
+find the invoices
+ 
+
+155
+00:03:13,599 --> 00:03:17,110
+find the invoices
+in the invoice sheet
+
+156
+00:03:17,110 --> 00:03:17,120
+in the invoice sheet
+ 
+
+157
+00:03:17,120 --> 00:03:21,509
+in the invoice sheet
+which does not have a corresponding
+
+158
+00:03:21,509 --> 00:03:21,519
+
+ 
+
+159
+00:03:21,519 --> 00:03:24,710
+
+transaction
+
+160
+00:03:24,710 --> 00:03:24,720
+
+ 
+
+161
+00:03:24,720 --> 00:03:27,830
+ 
+the transaction sheet. And then we're
+
+162
+00:03:27,830 --> 00:03:27,840
+the transaction sheet. And then we're
+ 
+
+163
+00:03:27,840 --> 00:03:29,990
+the transaction sheet. And then we're
+going to hit go on that. You can see
+
+164
+00:03:29,990 --> 00:03:30,000
+going to hit go on that. You can see
+ 
+
+165
+00:03:30,000 --> 00:03:31,750
+going to hit go on that. You can see
+here that it's decided to try and match
+
+166
+00:03:31,750 --> 00:03:31,760
+here that it's decided to try and match
+ 
+
+167
+00:03:31,760 --> 00:03:33,750
+here that it's decided to try and match
+on the invoice total amount and the
+
+168
+00:03:33,750 --> 00:03:33,760
+on the invoice total amount and the
+ 
+
+169
+00:03:33,760 --> 00:03:37,110
+on the invoice total amount and the
+customer reference, which it's decided
+
+170
+00:03:37,110 --> 00:03:37,120
+customer reference, which it's decided
+ 
+
+171
+00:03:37,120 --> 00:03:38,630
+customer reference, which it's decided
+that's for itself, and I think that's
+
+172
+00:03:38,630 --> 00:03:38,640
+that's for itself, and I think that's
+ 
+
+173
+00:03:38,640 --> 00:03:40,470
+that's for itself, and I think that's
+very sensible given that the customer
+
+174
+00:03:40,470 --> 00:03:40,480
+very sensible given that the customer
+ 
+
+175
+00:03:40,480 --> 00:03:44,309
+very sensible given that the customer
+reference here should match up with this
+
+176
+00:03:44,309 --> 00:03:44,319
+reference here should match up with this
+ 
+
+177
+00:03:44,319 --> 00:03:46,949
+reference here should match up with this
+column here. You'll also notice that I
+
+178
+00:03:46,949 --> 00:03:46,959
+column here. You'll also notice that I
+ 
+
+179
+00:03:46,959 --> 00:03:48,309
+column here. You'll also notice that I
+haven't had to turn these into pivot
+
+180
+00:03:48,309 --> 00:03:48,319
+haven't had to turn these into pivot
+ 
+
+181
+00:03:48,319 --> 00:03:50,149
+haven't had to turn these into pivot
+tables or anything along those lines.
+
+182
+00:03:50,149 --> 00:03:50,159
+tables or anything along those lines.
+ 
+
+183
+00:03:50,159 --> 00:03:53,350
+tables or anything along those lines.
+It's literally just been import the CSV,
+
+184
+00:03:53,350 --> 00:03:53,360
+It's literally just been import the CSV,
+ 
+
+185
+00:03:53,360 --> 00:03:56,630
+It's literally just been import the CSV,
+dump it into this sheet. Okay, so it's
+
+186
+00:03:56,630 --> 00:03:56,640
+dump it into this sheet. Okay, so it's
+ 
+
+187
+00:03:56,640 --> 00:03:58,789
+dump it into this sheet. Okay, so it's
+found 14 unmatched invoices which is
+
+188
+00:03:58,789 --> 00:03:58,799
+found 14 unmatched invoices which is
+ 
+
+189
+00:03:58,799 --> 00:04:01,030
+found 14 unmatched invoices which is
+correct. That is the number which I I
+
+190
+00:04:01,030 --> 00:04:01,040
+correct. That is the number which I I
+ 
+
+191
+00:04:01,040 --> 00:04:02,949
+correct. That is the number which I I
+know the number of mismatches which are
+
+192
+00:04:02,949 --> 00:04:02,959
+know the number of mismatches which are
+ 
+
+193
+00:04:02,959 --> 00:04:04,949
+know the number of mismatches which are
+in there. Now this is all well and good.
+
+194
+00:04:04,949 --> 00:04:04,959
+in there. Now this is all well and good.
+ 
+
+195
+00:04:04,959 --> 00:04:07,030
+in there. Now this is all well and good.
+It gives it to me here and I can
+
+196
+00:04:07,030 --> 00:04:07,040
+It gives it to me here and I can
+ 
+
+197
+00:04:07,040 --> 00:04:08,630
+It gives it to me here and I can
+potentially go through search for the
+
+198
+00:04:08,630 --> 00:04:08,640
+potentially go through search for the
+ 
+
+199
+00:04:08,640 --> 00:04:10,789
+potentially go through search for the
+invoice number for example and kind of
+
+200
+00:04:10,789 --> 00:04:10,799
+invoice number for example and kind of
+ 
+
+201
+00:04:10,799 --> 00:04:12,309
+invoice number for example and kind of
+manually go through and figure these
+
+202
+00:04:12,309 --> 00:04:12,319
+manually go through and figure these
+ 
+
+203
+00:04:12,319 --> 00:04:14,869
+manually go through and figure these
+out. Um
+
+204
+00:04:14,869 --> 00:04:14,879
+out. Um
+ 
+
+205
+00:04:14,879 --> 00:04:19,590
+out. Um
+but what I can do is I can say
+
+206
+00:04:19,590 --> 00:04:19,600
+but what I can do is I can say
+ 
+
+207
+00:04:19,600 --> 00:04:22,390
+but what I can do is I can say
+I would like you to
+
+208
+00:04:22,390 --> 00:04:22,400
+I would like you to
+ 
+
+209
+00:04:22,400 --> 00:04:26,150
+I would like you to
+highlight the invoices
+
+210
+00:04:26,150 --> 00:04:26,160
+highlight the invoices
+ 
+
+211
+00:04:26,160 --> 00:04:30,710
+highlight the invoices
+in yellow which do not
+
+212
+00:04:30,710 --> 00:04:30,720
+in yellow which do not
+ 
+
+213
+00:04:30,720 --> 00:04:33,670
+in yellow which do not
+have a corresponding
+
+214
+00:04:33,670 --> 00:04:33,680
+have a corresponding
+ 
+
+215
+00:04:33,680 --> 00:04:35,189
+have a corresponding
+transaction.
+
+216
+00:04:35,189 --> 00:04:35,199
+transaction.
+ 
+
+217
+00:04:35,199 --> 00:04:36,310
+transaction.
+So you can see there that it's
+
+218
+00:04:36,310 --> 00:04:36,320
+So you can see there that it's
+ 
+
+219
+00:04:36,320 --> 00:04:37,990
+So you can see there that it's
+highlighted them. So we've got 14
+
+220
+00:04:37,990 --> 00:04:38,000
+highlighted them. So we've got 14
+ 
+
+221
+00:04:38,000 --> 00:04:41,830
+highlighted them. So we've got 14
+highlights which uh matches um how many
+
+222
+00:04:41,830 --> 00:04:41,840
+highlights which uh matches um how many
+ 
+
+223
+00:04:41,840 --> 00:04:45,110
+highlights which uh matches um how many
+anomalies it identified and indeed as I
+
+224
+00:04:45,110 --> 00:04:45,120
+anomalies it identified and indeed as I
+ 
+
+225
+00:04:45,120 --> 00:04:47,749
+anomalies it identified and indeed as I
+as I mentioned the number that I know um
+
+226
+00:04:47,749 --> 00:04:47,759
+as I mentioned the number that I know um
+ 
+
+227
+00:04:47,759 --> 00:04:50,310
+as I mentioned the number that I know um
+do not have a corresponding reference.
+
+228
+00:04:50,310 --> 00:04:50,320
+do not have a corresponding reference.
+ 
+
+229
+00:04:50,320 --> 00:04:52,710
+do not have a corresponding reference.
+Okay. However, there are a couple of
+
+230
+00:04:52,710 --> 00:04:52,720
+Okay. However, there are a couple of
+ 
+
+231
+00:04:52,720 --> 00:04:54,550
+Okay. However, there are a couple of
+little gotchas which I threw in there on
+
+232
+00:04:54,550 --> 00:04:54,560
+little gotchas which I threw in there on
+ 
+
+233
+00:04:54,560 --> 00:04:57,990
+little gotchas which I threw in there on
+purpose and specifically
+
+234
+00:04:57,990 --> 00:04:58,000
+purpose and specifically
+ 
+
+235
+00:04:58,000 --> 00:05:00,070
+purpose and specifically
+this one here.
+
+236
+00:05:00,070 --> 00:05:00,080
+this one here.
+ 
+
+237
+00:05:00,080 --> 00:05:01,749
+this one here.
+This does exist but the amount is
+
+238
+00:05:01,749 --> 00:05:01,759
+This does exist but the amount is
+ 
+
+239
+00:05:01,759 --> 00:05:04,150
+This does exist but the amount is
+slightly different. And on this one
+
+240
+00:05:04,150 --> 00:05:04,160
+slightly different. And on this one
+ 
+
+241
+00:05:04,160 --> 00:05:06,310
+slightly different. And on this one
+there's been a typo in the reference. So
+
+242
+00:05:06,310 --> 00:05:06,320
+there's been a typo in the reference. So
+ 
+
+243
+00:05:06,320 --> 00:05:09,909
+there's been a typo in the reference. So
+instead of the correct uh so the correct
+
+244
+00:05:09,909 --> 00:05:09,919
+instead of the correct uh so the correct
+ 
+
+245
+00:05:09,919 --> 00:05:12,710
+instead of the correct uh so the correct
+one is MCR08 but there is one in
+
+246
+00:05:12,710 --> 00:05:12,720
+one is MCR08 but there is one in
+ 
+
+247
+00:05:12,720 --> 00:05:16,870
+one is MCR08 but there is one in
+transactions which is MRC08.
+
+248
+00:05:16,870 --> 00:05:16,880
+transactions which is MRC08.
+ 
+
+249
+00:05:16,880 --> 00:05:18,629
+transactions which is MRC08.
+So we can take this a little bit a
+
+250
+00:05:18,629 --> 00:05:18,639
+So we can take this a little bit a
+ 
+
+251
+00:05:18,639 --> 00:05:20,550
+So we can take this a little bit a
+little step further and we can say of
+
+252
+00:05:20,550 --> 00:05:20,560
+little step further and we can say of
+ 
+
+253
+00:05:20,560 --> 00:05:23,670
+little step further and we can say of
+the transactions you have highlighted
+
+254
+00:05:23,670 --> 00:05:23,680
+the transactions you have highlighted
+ 
+
+255
+00:05:23,680 --> 00:05:26,150
+the transactions you have highlighted
+use fuzzy matching to guess which
+
+256
+00:05:26,150 --> 00:05:26,160
+use fuzzy matching to guess which
+ 
+
+257
+00:05:26,160 --> 00:05:29,510
+use fuzzy matching to guess which
+transaction they might relate to. Okay,
+
+258
+00:05:29,510 --> 00:05:29,520
+transaction they might relate to. Okay,
+ 
+
+259
+00:05:29,520 --> 00:05:32,230
+transaction they might relate to. Okay,
+I'm just going to ask it to output the
+
+260
+00:05:32,230 --> 00:05:32,240
+I'm just going to ask it to output the
+ 
+
+261
+00:05:32,240 --> 00:05:36,150
+I'm just going to ask it to output the
+list here for now and see what it comes
+
+262
+00:05:36,150 --> 00:05:36,160
+list here for now and see what it comes
+ 
+
+263
+00:05:36,160 --> 00:05:39,510
+list here for now and see what it comes
+back with. So, we check here the high
+
+264
+00:05:39,510 --> 00:05:39,520
+back with. So, we check here the high
+ 
+
+265
+00:05:39,520 --> 00:05:41,590
+back with. So, we check here the high
+confidence matches likely data entry
+
+266
+00:05:41,590 --> 00:05:41,600
+confidence matches likely data entry
+ 
+
+267
+00:05:41,600 --> 00:05:43,749
+confidence matches likely data entry
+errors. You can see here that the amount
+
+268
+00:05:43,749 --> 00:05:43,759
+errors. You can see here that the amount
+ 
+
+269
+00:05:43,759 --> 00:05:47,430
+errors. You can see here that the amount
+was $84. Okay. And it has correctly
+
+270
+00:05:47,430 --> 00:05:47,440
+was $84. Okay. And it has correctly
+ 
+
+271
+00:05:47,440 --> 00:05:50,390
+was $84. Okay. And it has correctly
+matched it to row 78, which has the same
+
+272
+00:05:50,390 --> 00:05:50,400
+matched it to row 78, which has the same
+ 
+
+273
+00:05:50,400 --> 00:05:52,150
+matched it to row 78, which has the same
+reference, the same customer reference,
+
+274
+00:05:52,150 --> 00:05:52,160
+reference, the same customer reference,
+ 
+
+275
+00:05:52,160 --> 00:05:55,830
+reference, the same customer reference,
+but a slightly different uh amount.
+
+276
+00:05:55,830 --> 00:05:55,840
+but a slightly different uh amount.
+ 
+
+277
+00:05:55,840 --> 00:05:59,670
+but a slightly different uh amount.
+Okay. Um the other one which is the typo
+
+278
+00:05:59,670 --> 00:05:59,680
+Okay. Um the other one which is the typo
+ 
+
+279
+00:05:59,680 --> 00:06:01,830
+Okay. Um the other one which is the typo
+I mentioned. You can see here the
+
+280
+00:06:01,830 --> 00:06:01,840
+I mentioned. You can see here the
+ 
+
+281
+00:06:01,840 --> 00:06:07,350
+I mentioned. You can see here the
+amounts match but we simulated a a typo
+
+282
+00:06:07,350 --> 00:06:07,360
+amounts match but we simulated a a typo
+ 
+
+283
+00:06:07,360 --> 00:06:09,670
+amounts match but we simulated a a typo
+when the the reference was put in. So it
+
+284
+00:06:09,670 --> 00:06:09,680
+when the the reference was put in. So it
+ 
+
+285
+00:06:09,680 --> 00:06:13,189
+when the the reference was put in. So it
+was MRC versus MCR and it's found both
+
+286
+00:06:13,189 --> 00:06:13,199
+was MRC versus MCR and it's found both
+ 
+
+287
+00:06:13,199 --> 00:06:18,230
+was MRC versus MCR and it's found both
+of those two. So what I'll now do is ask
+
+288
+00:06:18,230 --> 00:06:18,240
+of those two. So what I'll now do is ask
+ 
+
+289
+00:06:18,240 --> 00:06:21,830
+of those two. So what I'll now do is ask
+it to two invoices with high confidence.
+
+290
+00:06:21,830 --> 00:06:21,840
+it to two invoices with high confidence.
+ 
+
+291
+00:06:21,840 --> 00:06:26,629
+it to two invoices with high confidence.
+Please highlight these rows
+
+292
+00:06:26,629 --> 00:06:26,639
+Please highlight these rows
+ 
+
+293
+00:06:26,639 --> 00:06:31,830
+Please highlight these rows
+in orange
+
+294
+00:06:31,830 --> 00:06:31,840
+
+ 
+
+295
+00:06:31,840 --> 00:06:34,230
+ 
+and we should see these two here turn
+
+296
+00:06:34,230 --> 00:06:34,240
+and we should see these two here turn
+ 
+
+297
+00:06:34,240 --> 00:06:38,629
+and we should see these two here turn
+orange in a moment.
+
+298
+00:06:38,629 --> 00:06:38,639
+
+ 
+
+299
+00:06:38,639 --> 00:06:40,710
+ 
+There we go.
+
+300
+00:06:40,710 --> 00:06:40,720
+There we go.
+ 
+
+301
+00:06:40,720 --> 00:06:45,029
+There we go.
+earlier. Um, we did see that
+
+302
+00:06:45,029 --> 00:06:45,039
+earlier. Um, we did see that
+ 
+
+303
+00:06:45,039 --> 00:06:47,110
+earlier. Um, we did see that
+for these invoices down here, at least
+
+304
+00:06:47,110 --> 00:06:47,120
+for these invoices down here, at least
+ 
+
+305
+00:06:47,120 --> 00:06:50,230
+for these invoices down here, at least
+as far as the, uh, this scenario goes,
+
+306
+00:06:50,230 --> 00:06:50,240
+as far as the, uh, this scenario goes,
+ 
+
+307
+00:06:50,240 --> 00:06:52,469
+as far as the, uh, this scenario goes,
+it correctly incl concluded that these
+
+308
+00:06:52,469 --> 00:06:52,479
+it correctly incl concluded that these
+ 
+
+309
+00:06:52,479 --> 00:06:54,390
+it correctly incl concluded that these
+haven't yet been paid. But it has
+
+310
+00:06:54,390 --> 00:06:54,400
+haven't yet been paid. But it has
+ 
+
+311
+00:06:54,400 --> 00:06:56,790
+haven't yet been paid. But it has
+highlighted these two in orange here,
+
+312
+00:06:56,790 --> 00:06:56,800
+highlighted these two in orange here,
+ 
+
+313
+00:06:56,800 --> 00:06:59,510
+highlighted these two in orange here,
+which are anomalies. Quick one. If
+
+314
+00:06:59,510 --> 00:06:59,520
+which are anomalies. Quick one. If
+ 
+
+315
+00:06:59,520 --> 00:07:01,110
+which are anomalies. Quick one. If
+you're a business owner and you want to
+
+316
+00:07:01,110 --> 00:07:01,120
+you're a business owner and you want to
+ 
+
+317
+00:07:01,120 --> 00:07:03,430
+you're a business owner and you want to
+see how AI can help your business grow
+
+318
+00:07:03,430 --> 00:07:03,440
+see how AI can help your business grow
+ 
+
+319
+00:07:03,440 --> 00:07:05,909
+see how AI can help your business grow
+and be more profitable, we can handle
+
+320
+00:07:05,909 --> 00:07:05,919
+and be more profitable, we can handle
+ 
+
+321
+00:07:05,919 --> 00:07:07,670
+and be more profitable, we can handle
+everything from training up your staff
+
+322
+00:07:07,670 --> 00:07:07,680
+everything from training up your staff
+ 
+
+323
+00:07:07,680 --> 00:07:10,469
+everything from training up your staff
+to implementing systems like this one.
+
+324
+00:07:10,469 --> 00:07:10,479
+to implementing systems like this one.
+ 
+
+325
+00:07:10,479 --> 00:07:12,550
+to implementing systems like this one.
+which reduce your costs and free up your
+
+326
+00:07:12,550 --> 00:07:12,560
+which reduce your costs and free up your
+ 
+
+327
+00:07:12,560 --> 00:07:14,710
+which reduce your costs and free up your
+time. If you want to join the hundreds
+
+328
+00:07:14,710 --> 00:07:14,720
+time. If you want to join the hundreds
+ 
+
+329
+00:07:14,720 --> 00:07:17,189
+time. If you want to join the hundreds
+of companies that we've helped so far,
+
+330
+00:07:17,189 --> 00:07:17,199
+of companies that we've helped so far,
+ 
+
+331
+00:07:17,199 --> 00:07:18,469
+of companies that we've helped so far,
+click on the link below in the
+
+332
+00:07:18,469 --> 00:07:18,479
+click on the link below in the
+ 
+
+333
+00:07:18,479 --> 00:07:23,240
+click on the link below in the
+description for a free discovery call.
+

@@ -1,0 +1,2085 @@
+1
+00:00:00,280 --> 00:00:02,490
+Want to learn how to do a
+Bank Reconciliation?
+
+2
+00:00:02,490 --> 00:00:05,150
+In this video I'll show you
+how to reconcile the
+
+3
+00:00:05,150 --> 00:00:06,790
+Bank Statement
+to the Cash Book
+
+4
+00:00:06,790 --> 00:00:08,440
+in 7 simple steps...
+
+5
+00:00:08,440 --> 00:00:12,480
+[Music]
+
+6
+00:00:12,480 --> 00:00:14,940
+Hey viewers,
+I'm James and welcome to
+
+7
+00:00:14,940 --> 00:00:16,620
+Accounting Stuff.
+The channel that teaches
+
+8
+00:00:16,620 --> 00:00:19,240
+you all there is to know about
+Accounting Basics
+
+9
+00:00:19,240 --> 00:00:22,300
+and Bookkeeping Software.
+In this video you'll learn how to
+
+10
+00:00:22,300 --> 00:00:24,380
+prepare a full
+Bank Reconciliation
+
+11
+00:00:24,380 --> 00:00:26,340
+like this one
+by yourself
+
+12
+00:00:26,340 --> 00:00:29,060
+from scratch.
+Looks a bit scary doesn't it?
+
+13
+00:00:29,060 --> 00:00:32,300
+But don't worry I'm going to
+break down the process for you
+
+14
+00:00:32,300 --> 00:00:35,109
+into seven easy steps that'll
+make this whole Bank Rec
+
+15
+00:00:35,109 --> 00:00:36,980
+business seem like
+a piece of cake.
+
+16
+00:00:36,980 --> 00:00:39,829
+I've had to review my fair
+share of bank reconciliations
+
+17
+00:00:39,829 --> 00:00:43,219
+in my previous life as an
+Auditor and today I'd like to
+
+18
+00:00:43,219 --> 00:00:46,359
+share with you the approach
+that I find easiest to follow.
+
+19
+00:00:46,359 --> 00:00:48,870
+And before I forget…
+this video is a continuation of
+
+20
+00:00:48,870 --> 00:00:52,030
+our series on Accounting Basics,
+so if you'd like to see more videos
+
+21
+00:00:52,030 --> 00:00:54,499
+just like this then check out the
+playlist up here
+
+22
+00:00:54,499 --> 00:00:57,239
+and don't forget to subscribe.
+Let's do this...
+
+23
+00:00:57,239 --> 00:00:59,089
+First off..
+There are a couple of definitions
+
+24
+00:00:59,089 --> 00:01:01,660
+that we need to clarify...
+A Bank Statement...
+
+25
+00:01:02,440 --> 00:01:04,379
+A Bank Statement is a list of all of
+
+26
+00:01:04,379 --> 00:01:07,780
+the cash receipts and withdrawals
+that a business thinks it has made over
+
+27
+00:01:07,780 --> 00:01:10,560
+a period of time.
+And it's managed as you would expect
+
+28
+00:01:10,560 --> 00:01:11,860
+by the Bank.
+
+29
+00:01:13,900 --> 00:01:14,479
+A Cash Book
+
+30
+00:01:14,479 --> 00:01:17,240
+is an Accounting record of what
+a business thinks it has in
+
+31
+00:01:17,240 --> 00:01:21,070
+the bank along with all the
+cash inflows (debits) and
+
+32
+00:01:21,070 --> 00:01:23,579
+cash outflows (credits).
+It's managed
+
+33
+00:01:23,579 --> 00:01:26,149
+by the Business itself,
+usually by an Accountant
+
+34
+00:01:26,149 --> 00:01:28,691
+or Bookkeeper.
+So on the one hand the Bank
+
+35
+00:01:28,691 --> 00:01:31,250
+produces a Bank Statement
+and on the other
+
+36
+00:01:31,250 --> 00:01:33,250
+the Business maintains
+a Cash Book.
+
+37
+00:01:33,250 --> 00:01:35,870
+In an ideal world
+the closing balances of both
+
+38
+00:01:35,870 --> 00:01:38,869
+of these should equal
+each other exactly.
+
+39
+00:01:38,869 --> 00:01:41,270
+However in reality
+that's not the case...
+
+40
+00:01:41,270 --> 00:01:44,149
+and it's actually the reason
+why the Bank Reconciliation exists…
+
+41
+00:01:44,149 --> 00:01:46,929
+To make sure that these
+reports agree on what's been
+
+42
+00:01:46,929 --> 00:01:50,159
+going down in the bank.
+I'll show you how that works
+
+43
+00:01:50,159 --> 00:01:51,369
+in the moment,
+but first,
+
+44
+00:01:51,369 --> 00:01:54,369
+let me explain why the
+Bank Statement and Cash Book
+
+45
+00:01:54,369 --> 00:01:56,189
+might disagree with each other
+in the first place...
+
+46
+00:01:56,189 --> 00:01:59,380
+There are three ways that these
+differences can come about...
+
+47
+00:01:59,380 --> 00:02:00,340
+Reason Number 1…
+
+48
+00:02:00,340 --> 00:02:00,950
+Omissions.
+
+49
+00:02:00,950 --> 00:02:03,969
+Omissions relate to transactions
+that appear on the
+
+50
+00:02:03,969 --> 00:02:06,299
+Bank Statement but haven't
+yet been recorded by the
+
+51
+00:02:06,299 --> 00:02:09,080
+Business in the Cash Book.
+These include things like
+
+52
+00:02:09,080 --> 00:02:11,480
+Missing Receipts,
+Interest Received,
+
+53
+00:02:11,480 --> 00:02:12,120
+Bank Fees
+
+54
+00:02:12,120 --> 00:02:13,990
+and Bounced Cheques.
+
+55
+00:02:13,990 --> 00:02:16,290
+A business might not know that
+these transactions have
+
+56
+00:02:16,290 --> 00:02:18,650
+hit their bank account
+until they receive their
+
+57
+00:02:18,650 --> 00:02:21,110
+Bank Statement at
+the end of the month.
+
+58
+00:02:21,110 --> 00:02:22,220
+Reason Number Two…
+
+59
+00:02:22,220 --> 00:02:23,580
+Timing Differences.
+
+60
+00:02:23,580 --> 00:02:25,800
+These are transactions that
+are recorded in the
+
+61
+00:02:25,800 --> 00:02:27,950
+Bank Statement
+and the Cash Book in
+
+62
+00:02:27,950 --> 00:02:30,060
+different periods.
+The two most common
+
+63
+00:02:30,060 --> 00:02:32,980
+Timing Differences are
+Deposits in Transit
+
+64
+00:02:32,980 --> 00:02:35,870
+and Outstanding Cheques...
+A Deposit in Transit
+
+65
+00:02:35,870 --> 00:02:37,580
+or as some people
+like to call it...
+
+66
+00:02:37,580 --> 00:02:40,459
+an Unrecorded Deposit.
+Relates to cash that a
+
+67
+00:02:40,459 --> 00:02:42,860
+business receives and
+records in it's cash book
+
+68
+00:02:42,860 --> 00:02:45,459
+during one period but that
+doesn't appear in it's
+
+69
+00:02:45,459 --> 00:02:47,150
+bank statement until
+the following period.
+
+70
+00:02:47,150 --> 00:02:50,173
+Typically these are cheques
+or Electronic Fund Transfers
+
+71
+00:02:50,173 --> 00:02:51,091
+that the business
+
+72
+00:02:51,091 --> 00:02:53,450
+receives from customers
+towards the end of the month
+
+73
+00:02:53,450 --> 00:02:56,019
+that the bank doesn't
+process immediately.
+
+74
+00:02:56,019 --> 00:02:58,770
+An Outstanding Cheque is
+a cheque that a business sends
+
+75
+00:02:58,770 --> 00:03:01,400
+to a supplier in one month,
+that might just sit on their desk
+
+76
+00:03:01,400 --> 00:03:04,580
+for a while and not actually get
+cashed in until the following month.
+
+77
+00:03:04,580 --> 00:03:06,519
+So again we have that
+timing difference between
+
+78
+00:03:06,519 --> 00:03:08,470
+when the transaction is
+recorded in the
+
+79
+00:03:08,470 --> 00:03:10,340
+Bank Statement
+and the Cash Book.
+
+80
+00:03:10,340 --> 00:03:12,410
+The third way that we get
+differences between the
+
+81
+00:03:12,410 --> 00:03:14,370
+Bank Statement
+and the Cash Book
+
+82
+00:03:14,370 --> 00:03:15,660
+is because of Errors.
+
+83
+00:03:15,660 --> 00:03:17,120
+Someone has messed up.
+
+84
+00:03:17,120 --> 00:03:19,880
+Now these errors can be made
+by the Bank or the Accountant
+
+85
+00:03:19,880 --> 00:03:22,180
+preparing the Cash Book.
+But more often than not,
+
+86
+00:03:22,180 --> 00:03:23,549
+it's these guys...
+
+87
+00:03:23,549 --> 00:03:24,220
+Shhh…
+
+88
+00:03:24,220 --> 00:03:25,459
+So we first look for errors
+
+89
+00:03:25,459 --> 00:03:28,209
+in the Cash Book,
+not the Bank Statement.
+
+90
+00:03:28,209 --> 00:03:30,480
+Although that is also possible...
+
+91
+00:03:30,480 --> 00:03:31,349
+Make sense?
+
+92
+00:03:31,349 --> 00:03:34,060
+Good, so we've identified
+Omissions,
+
+93
+00:03:34,060 --> 00:03:36,129
+Timing Differences
+and Errors which can all
+
+94
+00:03:36,129 --> 00:03:38,379
+cause differences between
+the Bank Statement
+
+95
+00:03:38,379 --> 00:03:40,390
+and the Cash Book.
+The purpose of the
+
+96
+00:03:40,390 --> 00:03:43,459
+Bank Reconciliation is to
+identify every single one
+
+97
+00:03:43,459 --> 00:03:45,980
+of these errors so we
+know what the heck is going on.
+
+98
+00:03:45,980 --> 00:03:49,799
+It then tees us up nicely to post a
+journal into the General Ledger
+
+99
+00:03:49,799 --> 00:03:51,709
+and bring that Cash Book
+up to date
+
+100
+00:03:51,709 --> 00:03:54,680
+by accounting for Omissions
+and correcting for Errors.
+
+101
+00:03:54,680 --> 00:03:56,470
+Those Timing Differences
+in the Bank Statement...
+
+102
+00:03:56,470 --> 00:03:58,610
+well there's not much we
+accountants can do about those
+
+103
+00:03:58,610 --> 00:04:00,771
+except identify them and let
+them sort them sort
+
+104
+00:04:00,771 --> 00:04:03,060
+themselves out
+in a future periods.
+
+105
+00:04:03,060 --> 00:04:05,080
+That's all well and good
+but why is this useful?
+
+106
+00:04:05,080 --> 00:04:07,470
+Why is it necessary?
+Well I touched on it
+
+107
+00:04:07,470 --> 00:04:09,459
+a moment ago,
+but the Bank Reconciliation
+
+108
+00:04:09,459 --> 00:04:11,879
+is essential if you want to
+ensure that your books are
+
+109
+00:04:11,879 --> 00:04:15,110
+up to date and give
+an accurate picture of the business.
+
+110
+00:04:15,110 --> 00:04:18,060
+It also allows you to calculate
+the 'True Cash Balance'
+
+111
+00:04:18,060 --> 00:04:19,910
+of the business.
+That's how much money you've
+
+112
+00:04:19,910 --> 00:04:22,250
+got after all of the
+outstanding cheques and
+
+113
+00:04:22,250 --> 00:04:24,710
+deposits have cleared the bank.
+So when do these
+
+114
+00:04:24,710 --> 00:04:27,560
+Bank Reconciliations
+actually happen?
+
+115
+00:04:27,560 --> 00:04:30,870
+Most businesses prepare their
+Bank Recs on a monthly basis
+
+116
+00:04:30,870 --> 00:04:33,480
+after they receive their
+bank statements at the end of the month
+
+117
+00:04:33,480 --> 00:04:35,060
+Large companies with many
+
+118
+00:04:35,060 --> 00:04:37,650
+transactions might reconcile
+on a weekly,
+
+119
+00:04:37,650 --> 00:04:40,370
+or even a daily basis.
+Whereas smaller companies
+
+120
+00:04:40,370 --> 00:04:42,530
+with very few transactions
+might only reconcile
+
+121
+00:04:42,530 --> 00:04:44,639
+their cash account once
+every six months.
+
+122
+00:04:44,639 --> 00:04:46,930
+Right, I know what
+you're probably thinking at this point...
+
+123
+00:04:46,930 --> 00:04:50,430
+James you promised me
+7 Steps at the start of this video,
+
+124
+00:04:50,430 --> 00:04:51,880
+where's my 7 Steps?
+
+125
+00:04:51,880 --> 00:04:53,360
+Hold tight, they're coming.
+
+126
+00:04:53,360 --> 00:04:54,400
+We've dealt with what,
+
+127
+00:04:54,400 --> 00:04:55,960
+why and when,
+and now I'm going to show
+
+128
+00:04:55,960 --> 00:04:58,320
+you how to prepare
+a Bank Reconciliation.
+
+129
+00:04:58,320 --> 00:04:59,720
+About time!
+
+130
+00:04:59,720 --> 00:05:02,750
+To help you visualise these steps,
+we are going to walk through them
+
+131
+00:05:02,750 --> 00:05:04,490
+With an
+example company...
+
+132
+00:05:04,490 --> 00:05:06,640
+Chudley Cannons Inc.
+
+133
+00:05:06,640 --> 00:05:07,470
+If your a Harry Potter
+
+134
+00:05:07,470 --> 00:05:09,460
+nerd like I am…
+then your probably aware
+
+135
+00:05:09,460 --> 00:05:11,460
+that that's Rons
+favourite Quidditch Team.
+
+136
+00:05:11,500 --> 00:05:12,000
+Trivia
+
+137
+00:05:12,040 --> 00:05:13,960
+Or, if you've been following
+Accounting Stuff for
+
+138
+00:05:13,960 --> 00:05:15,710
+a while now...
+you might also remember
+
+139
+00:05:15,710 --> 00:05:18,550
+the Cannons from my videos
+on the Cash Flow Statement.
+
+140
+00:05:18,550 --> 00:05:19,681
+Which are up here.
+For this example,
+
+141
+00:05:19,681 --> 00:05:21,921
+we are going to reconcile
+the Chudley Cannon's
+
+142
+00:05:21,921 --> 00:05:25,260
+Cash Account for the
+month ended 30th June.
+
+143
+00:05:25,260 --> 00:05:25,960
+And now...
+
+144
+00:05:25,960 --> 00:05:27,860
+The moment we've
+all been waiting for…
+
+145
+00:05:27,860 --> 00:05:29,960
+Bring on those steps...
+
+146
+00:05:29,970 --> 00:05:31,860
+Step 1
+Get copies of the
+
+147
+00:05:31,860 --> 00:05:33,120
+Bank Statement
+and Cash Book
+
+148
+00:05:33,120 --> 00:05:35,180
+for the period that you want
+to reconcile...
+
+149
+00:05:35,180 --> 00:05:37,000
+So let's grab those then...
+
+150
+00:05:38,260 --> 00:05:39,630
+On the left side of the screen
+
+151
+00:05:39,630 --> 00:05:41,350
+we've got a copy of the
+Chudley Cannon's
+
+152
+00:05:41,350 --> 00:05:43,460
+Bank Statement
+from Gringotts.
+
+153
+00:05:43,460 --> 00:05:47,210
+This lists out all of the amounts
+deducted and added to the
+
+154
+00:05:47,210 --> 00:05:49,960
+Cannon's Cash Account
+in June along with descriptions
+
+155
+00:05:49,960 --> 00:05:52,460
+and the Opening
+and Closing Balances.
+
+156
+00:05:52,460 --> 00:05:54,820
+And beneath me we have a
+Transaction Listing for the
+
+157
+00:05:54,820 --> 00:05:57,650
+Unadjusted Cash Account.
+This comes straight from
+
+158
+00:05:57,650 --> 00:06:00,830
+the General Ledger and details
+all of the transactions affecting
+
+159
+00:06:00,830 --> 00:06:01,660
+the Cash Book.
+
+160
+00:06:01,660 --> 00:06:03,580
+Along with dates,
+descriptions,
+
+161
+00:06:03,580 --> 00:06:04,860
+Debits and Credits,
+
+162
+00:06:04,860 --> 00:06:08,069
+Opening and Closing Balances.
+You'll notice that both of
+
+163
+00:06:08,069 --> 00:06:11,169
+these reports are for the
+period ended 30th June.
+
+164
+00:06:11,169 --> 00:06:13,750
+They both have a very
+similar layout and we do not
+
+165
+00:06:13,750 --> 00:06:15,789
+want to confuse things.
+So let's jot down
+
+166
+00:06:15,789 --> 00:06:17,599
+Bank Statement
+and Cash Book
+
+167
+00:06:17,599 --> 00:06:18,920
+to make things clearer.
+
+168
+00:06:18,920 --> 00:06:19,420
+Perfect…
+
+169
+00:06:19,420 --> 00:06:21,759
+It's time for Step 2.
+Set up the
+
+170
+00:06:21,759 --> 00:06:24,639
+Bank Reconciliation Template.
+So open a spreadsheet
+
+171
+00:06:24,639 --> 00:06:28,069
+or grab some paper
+and let's give this Bank Reconciliation
+
+172
+00:06:28,069 --> 00:06:29,639
+a header.
+Beneath that,
+
+173
+00:06:29,639 --> 00:06:31,669
+we want to divide the page
+in two,
+
+174
+00:06:31,669 --> 00:06:33,520
+with the Bank Statement
+on the left and the
+
+175
+00:06:33,520 --> 00:06:36,819
+Cash Book on the right.
+The reconciliation begins with
+
+176
+00:06:36,819 --> 00:06:40,690
+the Unadjusted Closing Balances
+from each report.
+
+177
+00:06:40,690 --> 00:06:43,370
+These are our starting points
+and the aim is to calculate
+
+178
+00:06:43,370 --> 00:06:46,190
+the Adjusted Closing Balances
+for each side
+
+179
+00:06:46,190 --> 00:06:49,510
+to reconcile these numbers.
+To help us with that...
+
+180
+00:06:49,510 --> 00:06:52,419
+It's useful to note down
+the unreconciled amount
+
+181
+00:06:52,419 --> 00:06:55,389
+at the bottom of the page.
+The aim of the game here
+
+182
+00:06:55,389 --> 00:06:57,759
+is to get this to zero.
+So what's going on
+
+183
+00:06:57,759 --> 00:07:00,180
+in the middle here?
+We've got a lot of blank space.
+
+184
+00:07:00,180 --> 00:07:02,320
+This is where all
+of our adjustment go.
+
+185
+00:07:02,320 --> 00:07:03,949
+Remember the Omissions,
+Timing Differences
+
+186
+00:07:03,949 --> 00:07:05,789
+and Errors that we
+talked about earlier?
+
+187
+00:07:05,789 --> 00:07:07,110
+We adjust the
+Bank Statement
+
+188
+00:07:07,110 --> 00:07:10,099
+for Timing Differences
+and Errors that are caused by the Bank.
+
+189
+00:07:10,099 --> 00:07:12,139
+And we adjust the
+Cash Book for Omissions
+
+190
+00:07:12,139 --> 00:07:15,449
+and Errors made by the
+Accountant or Bookkeeper.
+
+191
+00:07:15,449 --> 00:07:18,560
+Timing Differences are made up
+of Deposits in Transit,
+
+192
+00:07:18,560 --> 00:07:21,819
+which we need to add to the
+closing Bank Statement balance.
+
+193
+00:07:21,819 --> 00:07:24,540
+And Outstanding Cheques
+that we need to deduct.
+
+194
+00:07:24,540 --> 00:07:25,400
+Bank Errors
+
+195
+00:07:25,400 --> 00:07:28,130
+they can go either way...It depends
+on the situation.
+
+196
+00:07:28,130 --> 00:07:30,720
+On the Cash Book side...
+Some common Omissions
+
+197
+00:07:30,720 --> 00:07:32,981
+are the Missing Receipts
+and Interest that we
+
+198
+00:07:32,981 --> 00:07:35,289
+need to add.
+Along with Bank Fees
+
+199
+00:07:35,289 --> 00:07:37,919
+and Bounced Cheques
+that we need to deduct.
+
+200
+00:07:37,919 --> 00:07:40,270
+The Errors in the
+Cash Book also depend
+
+201
+00:07:40,270 --> 00:07:42,509
+on the circumstances.
+There we go...
+
+202
+00:07:42,509 --> 00:07:44,890
+the full
+Bank Reconciliation template.
+
+203
+00:07:44,890 --> 00:07:46,130
+We'll enter the numbers
+in a moment.
+
+204
+00:07:46,130 --> 00:07:49,750
+But before that we've got Step 3.
+Tick all of the matching
+
+205
+00:07:49,750 --> 00:07:51,830
+transactions in
+the Bank Statement
+
+206
+00:07:51,830 --> 00:07:54,009
+and Cash Book.
+These all agree with each other
+
+207
+00:07:54,009 --> 00:07:56,110
+already so we're going to tick
+them off so that we don't
+
+208
+00:07:56,110 --> 00:07:57,750
+include them in the
+Bank Reconciliation.
+
+209
+00:07:57,750 --> 00:07:59,830
+A quick glance over
+the Statements
+
+210
+00:07:59,830 --> 00:08:01,759
+shows us that...
+We can see a deposit
+
+211
+00:08:01,759 --> 00:08:05,759
+of $3,592 in the
+Bank Statement and
+
+212
+00:08:05,759 --> 00:08:09,539
+Cash Book.
+Cheque 104 for $235
+
+213
+00:08:09,539 --> 00:08:12,980
+also appears in both reports.
+As does the EFT payment
+
+214
+00:08:12,980 --> 00:08:16,069
+for $545 dollars.
+And last but not least
+
+215
+00:08:16,069 --> 00:08:20,819
+we have the EFT receipt
+for $15,982.
+
+216
+00:08:20,819 --> 00:08:24,230
+Cheque number 106
+also appears in both statements but
+
+217
+00:08:24,230 --> 00:08:25,140
+the amounts are different
+
+218
+00:08:25,140 --> 00:08:26,080
+Hmm...
+
+219
+00:08:26,080 --> 00:08:27,200
+We'll revisit that one.
+
+220
+00:08:27,200 --> 00:08:28,130
+Moving swiftly on to
+
+221
+00:08:28,130 --> 00:08:30,639
+Step Number 4.
+Here we need to calculate
+
+222
+00:08:30,639 --> 00:08:32,610
+the adjusted Bank Statement
+balance.
+
+223
+00:08:32,610 --> 00:08:35,140
+Let's go...
+Our template is telling us
+
+224
+00:08:35,140 --> 00:08:38,060
+that we need to
+add Deposits in Transit.
+
+225
+00:08:38,060 --> 00:08:40,620
+Deposits in Transit relate to
+Receipts that a business receives
+
+226
+00:08:40,620 --> 00:08:42,740
+in one period,
+and that the Bank deposits
+
+227
+00:08:42,740 --> 00:08:44,270
+in another.
+So we are looking for
+
+228
+00:08:44,270 --> 00:08:46,790
+a debit that increases
+our cash in the Cash Book
+
+229
+00:08:46,790 --> 00:08:48,620
+and that doesn't appear
+in the Bank Statement.
+
+230
+00:08:48,620 --> 00:08:50,910
+On the 30th June,
+we can see a transaction
+
+231
+00:08:50,910 --> 00:08:54,910
+for $2,220 that seems
+to fit the bill because
+
+232
+00:08:54,910 --> 00:08:56,080
+there is no sign of it
+over here.
+
+233
+00:08:56,080 --> 00:08:57,890
+So we need to give that
+one a reference,
+
+234
+00:08:57,890 --> 00:09:00,050
+let's say 'a' and add it to
+the Bank Statement side
+
+235
+00:09:00,050 --> 00:09:02,680
+of our Bank Rec.
+It goes here because that
+
+236
+00:09:02,680 --> 00:09:04,630
+transaction already exists
+in our Cash Book,
+
+237
+00:09:04,630 --> 00:09:06,570
+making up part of the
+unadjusted balance.
+
+238
+00:09:06,570 --> 00:09:09,410
+Next, we want to find
+any Outstanding Cheques.
+
+239
+00:09:09,410 --> 00:09:10,700
+These are the cheques
+that the Cannon's have
+
+240
+00:09:10,700 --> 00:09:12,770
+sent out to a customer
+this month,
+
+241
+00:09:12,770 --> 00:09:14,220
+that haven't been
+cashed in yet.
+
+242
+00:09:14,220 --> 00:09:16,710
+They will appear as a
+credit or reduction to
+
+243
+00:09:16,710 --> 00:09:18,980
+cash in the Cash Book
+because the payment has
+
+244
+00:09:18,980 --> 00:09:20,970
+been recognised in the
+General Ledger but there
+
+245
+00:09:20,970 --> 00:09:23,090
+will be no sign of them in
+the Bank Statement because
+
+246
+00:09:23,090 --> 00:09:24,420
+they haven't been
+cashed in yet.
+
+247
+00:09:24,420 --> 00:09:26,020
+Hmmm...
+
+248
+00:09:26,020 --> 00:09:27,960
+Cheque 105
+jumps out at me.
+
+249
+00:09:27,960 --> 00:09:31,320
+The Cannon's have recorded
+the payment of $910
+
+250
+00:09:31,320 --> 00:09:33,250
+on the 12th June
+and it doesn't appear
+
+251
+00:09:33,250 --> 00:09:35,420
+in the Bank Statement.
+Let's identify this as
+
+252
+00:09:35,420 --> 00:09:38,221
+transaction 'b' and deduct it
+from the Bank Statement
+
+253
+00:09:38,221 --> 00:09:40,370
+side of our
+Bank Reconciliation.
+
+254
+00:09:40,370 --> 00:09:43,170
+Remember this transaction
+already appears in the Cash Book
+
+255
+00:09:43,170 --> 00:09:45,190
+and we expect this customer
+to cash the cheque
+
+256
+00:09:45,190 --> 00:09:47,160
+the following month
+which is when it will appear
+
+257
+00:09:47,160 --> 00:09:48,790
+the Bank Statement.
+So for now we
+
+258
+00:09:48,790 --> 00:09:51,270
+adjust the Bank Statement.
+The final adjustment to
+
+259
+00:09:51,270 --> 00:09:52,990
+include on the
+Bank Statement side
+
+260
+00:09:52,990 --> 00:09:55,210
+of the Bank Rec
+would be any Bank Errors
+
+261
+00:09:55,210 --> 00:09:57,090
+that exist.
+We don't appear to have any
+
+262
+00:09:57,090 --> 00:09:59,780
+here and more often than not,
+that's the case.
+
+263
+00:09:59,780 --> 00:10:01,430
+If you happen to come across
+any in your
+
+264
+00:10:01,430 --> 00:10:04,180
+Bank Reconciliations
+then it's best to identify the
+
+265
+00:10:04,180 --> 00:10:06,840
+adjustment and contact the bank
+so that they can
+
+266
+00:10:06,840 --> 00:10:08,260
+fix the error ASAP.
+
+267
+00:10:08,260 --> 00:10:09,560
+Look I don't know, it's your problem.
+
+268
+00:10:09,560 --> 00:10:10,750
+Sort it out…
+
+269
+00:10:10,750 --> 00:10:12,870
+Now that we've worked out
+the adjusted closing
+
+270
+00:10:12,870 --> 00:10:15,280
+Bank balance we should
+be feeling pretty confident
+
+271
+00:10:15,280 --> 00:10:17,120
+that we've worked out the
+'True Cash Balance'
+
+272
+00:10:17,120 --> 00:10:17,760
+of the business...
+
+273
+00:10:17,760 --> 00:10:21,880
+$53,498.
+
+274
+00:10:21,890 --> 00:10:24,321
+That's the Cash balance after
+all Outstanding Cheques
+
+275
+00:10:24,321 --> 00:10:25,970
+and Deposits have
+cleared the Bank.
+
+276
+00:10:25,970 --> 00:10:29,260
+But we won't know for sure
+until we have finished Step 5....
+
+277
+00:10:29,260 --> 00:10:32,760
+Which is where we calculate
+the adjusted Cash Book Balance.
+
+278
+00:10:32,760 --> 00:10:34,990
+That means we're on the
+look out for Omissions
+
+279
+00:10:34,990 --> 00:10:38,260
+or stuff that's in here…
+that we haven't recorded in here...
+
+280
+00:10:38,260 --> 00:10:40,880
+We've already written down
+some of the common Omissions in our
+
+281
+00:10:40,880 --> 00:10:44,540
+Bank Reconciliation template
+so let's work through these.
+
+282
+00:10:44,540 --> 00:10:46,910
+Missing receipts are amounts
+that have been added to
+
+283
+00:10:46,910 --> 00:10:50,070
+our Bank Account that we
+haven't recorded in our Cash Book.
+
+284
+00:10:50,070 --> 00:10:52,420
+In this Bank Statement
+we can see that the Cannon's
+
+285
+00:10:52,420 --> 00:10:54,570
+received an
+Electronic Funds Transfer
+
+286
+00:10:54,570 --> 00:10:58,510
+for $1,000 on the 29th June
+and I can't see that anywhere
+
+287
+00:10:58,510 --> 00:11:01,270
+in the Cash Book so we must have
+missed this one out.
+
+288
+00:11:01,270 --> 00:11:03,790
+Let's reference that as
+transaction 'c' and add it
+
+289
+00:11:03,790 --> 00:11:06,730
+to our Cash Book balance
+in our Bank Reconciliation.
+
+290
+00:11:06,730 --> 00:11:08,290
+Right, what's next?
+
+291
+00:11:08,290 --> 00:11:09,380
+Interest Received.
+
+292
+00:11:09,380 --> 00:11:11,960
+We are looking for amounts
+added to our Bank account
+
+293
+00:11:11,960 --> 00:11:13,480
+that have ‘interest’
+in the description.
+
+294
+00:11:13,480 --> 00:11:18,420
+On the 30th June we can
+see Interest Received of $107.
+
+295
+00:11:18,420 --> 00:11:20,890
+Has it been recorded in
+the Cash Book already?
+
+296
+00:11:20,890 --> 00:11:21,620
+Nah…
+
+297
+00:11:21,620 --> 00:11:22,810
+So we reference it as
+
+298
+00:11:22,810 --> 00:11:25,761
+transaction 'd' and add it to
+our Cash Book balance
+
+299
+00:11:25,761 --> 00:11:26,980
+in our Bank Rec.
+
+300
+00:11:26,980 --> 00:11:28,150
+Bank fees.
+
+301
+00:11:28,150 --> 00:11:30,010
+These are costs that the
+Bank charges us for
+
+302
+00:11:30,010 --> 00:11:32,520
+keeping our account open.
+
+303
+00:11:32,520 --> 00:11:34,170
+I can see that $50
+
+304
+00:11:34,170 --> 00:11:37,330
+was deducted from our account
+on the 17th June
+
+305
+00:11:37,330 --> 00:11:39,420
+and we haven't included it in
+our Cash Book.
+
+306
+00:11:39,420 --> 00:11:42,250
+We're going to label this one as transaction 'e'
+and this time we are going to
+
+307
+00:11:42,250 --> 00:11:44,020
+deduct it from our
+Cash Book balance
+
+308
+00:11:44,020 --> 00:11:45,880
+in our Bank Rec
+because we need to
+
+309
+00:11:45,880 --> 00:11:47,890
+recognise the payment.
+The last Omission that we're
+
+310
+00:11:47,890 --> 00:11:51,090
+looking for is Bounced Cheques.
+These are cheques that
+
+311
+00:11:51,090 --> 00:11:54,540
+customers have mailed to us,
+and that we've deposited in the bank.
+
+312
+00:11:54,540 --> 00:11:56,830
+Only to find that these have
+been rejected because the
+
+313
+00:11:56,830 --> 00:11:58,800
+customer didn't have
+sufficient funds to
+
+314
+00:11:58,800 --> 00:12:00,790
+honour the cheque.
+This kind of cheque
+
+315
+00:12:00,790 --> 00:12:03,990
+is normally labelled as
+an NSF cheque.
+
+316
+00:12:03,990 --> 00:12:06,960
+NSF stands for
+'Not Sufficient Funds'.
+
+317
+00:12:06,960 --> 00:12:09,170
+We can see one in the
+Bank Statement here...
+
+318
+00:12:09,170 --> 00:12:12,650
+NSF Cheque 2748
+and the Bank has deducted
+
+319
+00:12:12,650 --> 00:12:15,310
+$6,000 from our account.
+We need to reference this
+
+320
+00:12:15,310 --> 00:12:17,840
+as transaction 'f' and deduct
+it from our
+
+321
+00:12:17,840 --> 00:12:20,350
+Cash Book Balance
+in our Bank Reconciliation.
+
+322
+00:12:20,350 --> 00:12:21,600
+I smell the finish line.
+
+323
+00:12:21,600 --> 00:12:22,860
+The Unreconciled
+Amount is
+
+324
+00:12:22,860 --> 00:12:25,860
+now just $45
+and all that's left do is to
+
+325
+00:12:25,860 --> 00:12:28,170
+find errors in the Cash Book.
+This is going to be easy
+
+326
+00:12:28,170 --> 00:12:31,330
+to spot because we've followed
+all of the steps and have ticked
+
+327
+00:12:31,330 --> 00:12:34,070
+and referenced all of the
+other transactions already.
+
+328
+00:12:34,070 --> 00:12:36,880
+And as if that wasn't enough,
+we've got a note beneath the
+
+329
+00:12:36,880 --> 00:12:38,750
+Cash Account
+Transaction Listing that explains
+
+330
+00:12:38,750 --> 00:12:42,900
+what the error is.
+Cheque number 106 is for $7,050.
+
+331
+00:12:42,900 --> 00:12:46,380
+And it's been incorrectly entered
+into the General Ledger.
+
+332
+00:12:46,380 --> 00:12:48,440
+It looks as though the
+Bookkeeper or Accountant
+
+333
+00:12:48,440 --> 00:12:50,580
+that entered this cheque
+made a typo or something
+
+334
+00:12:50,580 --> 00:12:53,350
+because it's been correctly
+recorded in our Bank Statement.
+
+335
+00:12:53,350 --> 00:12:54,980
+No worries,
+we will reference that as
+
+336
+00:12:54,980 --> 00:12:56,910
+transaction (g)
+and deduct the
+
+337
+00:12:56,910 --> 00:12:59,820
+difference of $45
+from the Cash Book Balance
+
+338
+00:12:59,820 --> 00:13:00,740
+in our Bank Rec.
+
+339
+00:13:00,740 --> 00:13:02,060
+Tad Daaaa!
+
+340
+00:13:02,060 --> 00:13:04,320
+Our Unreconciled Amount
+is now zero!
+
+341
+00:13:04,320 --> 00:13:07,340
+And that also means that we have
+completed Step 6.
+
+342
+00:13:07,340 --> 00:13:08,461
+Check that the adjusted
+
+343
+00:13:08,461 --> 00:13:10,060
+totals
+match each other.
+
+344
+00:13:10,060 --> 00:13:12,350
+In order to complete
+the Bank Reconciliation
+
+345
+00:13:12,350 --> 00:13:14,710
+it's critical that the
+adjusted Bank Balance
+
+346
+00:13:14,710 --> 00:13:16,910
+matches the
+adjusted Cash Book Balance
+
+347
+00:13:16,910 --> 00:13:18,940
+exactly.
+That proves that we have
+
+348
+00:13:18,940 --> 00:13:20,920
+recorded all of the
+Cash Transactions in the
+
+349
+00:13:20,920 --> 00:13:23,350
+General Ledger and what we've
+worked out here is our
+
+350
+00:13:23,350 --> 00:13:29,010
+'True Cash Balance' of $53,498.
+If you are still getting a difference
+
+351
+00:13:29,010 --> 00:13:31,780
+in your Bank Reconciliation
+then unfortunately there is an
+
+352
+00:13:31,780 --> 00:13:34,040
+error somewhere in your workings
+so you'll need to go back
+
+353
+00:13:34,040 --> 00:13:35,720
+over all those steps and
+make sure that you've
+
+354
+00:13:35,720 --> 00:13:39,220
+done them correctly.
+But today not my friend, not today...
+
+355
+00:13:39,220 --> 00:13:41,270
+We've crushed this Bank Rec
+so we can move on to
+
+356
+00:13:41,270 --> 00:13:44,120
+the last part of the process.
+Step 7.
+
+357
+00:13:44,120 --> 00:13:46,080
+Prepare the necessary
+Journal Entries.
+
+358
+00:13:46,080 --> 00:13:48,670
+This is very important because
+if we don't post these journals
+
+359
+00:13:48,670 --> 00:13:50,980
+to correct the Cash balance
+in the current month,
+
+360
+00:13:50,980 --> 00:13:53,420
+then all of these Cash Book
+adjustments will just appear again
+
+361
+00:13:53,420 --> 00:13:54,920
+next time we do the Bank Rec.
+
+362
+00:13:54,920 --> 00:13:57,000
+So let's do our future-selves a solid.
+
+363
+00:13:57,000 --> 00:13:57,860
+And prepare the journals.
+
+364
+00:13:57,860 --> 00:13:59,520
+We'll be thanking ourselves later.
+
+365
+00:13:59,520 --> 00:14:00,820
+Just to be clear..
+
+366
+00:14:00,820 --> 00:14:02,760
+the adjustments that we
+have identified in the
+
+367
+00:14:02,760 --> 00:14:05,250
+Bank Statement side
+are all Timing Differences.
+
+368
+00:14:05,250 --> 00:14:06,640
+We can leave these be
+and they will correct
+
+369
+00:14:06,640 --> 00:14:08,630
+themselves in the future
+when the Bank records
+
+370
+00:14:08,630 --> 00:14:10,330
+our Deposit
+and when that Customer
+
+371
+00:14:10,330 --> 00:14:12,350
+cashes that cheque.
+We are only posting
+
+372
+00:14:12,350 --> 00:14:14,260
+Journal Entries for the
+adjustments that affect
+
+373
+00:14:14,260 --> 00:14:16,550
+our Cash Book.
+So let's do it...
+
+374
+00:14:16,550 --> 00:14:18,870
+If your feeling kind of unsure
+about Journal Entries
+
+375
+00:14:18,870 --> 00:14:20,020
+then that's ok...
+
+376
+00:14:20,020 --> 00:14:22,320
+Pause this video and
+check out this one up here
+
+377
+00:14:22,320 --> 00:14:23,340
+that I made explaining them.
+
+378
+00:14:23,340 --> 00:14:24,290
+We need to lay out our
+
+379
+00:14:24,290 --> 00:14:26,900
+Journal Entry Template
+with the Date,
+
+380
+00:14:26,900 --> 00:14:29,100
+Account,
+Debit and Credit columns.
+
+381
+00:14:29,100 --> 00:14:31,390
+For the Date, we're going
+to pick the 30th June
+
+382
+00:14:31,390 --> 00:14:34,330
+for all these entries because
+it's the last day of the month
+
+383
+00:14:34,330 --> 00:14:36,260
+and it makes
+month-end correcting journals
+
+384
+00:14:36,260 --> 00:14:40,130
+like this one easy for us spot
+when reviewing the general ledger.
+
+385
+00:14:40,130 --> 00:14:42,130
+Going into this,
+we also know that one side
+
+386
+00:14:42,130 --> 00:14:44,040
+of each transaction
+has to hit
+
+387
+00:14:44,040 --> 00:14:47,120
+the Cash account because
+these are all Cash Book adjustments.
+
+388
+00:14:47,120 --> 00:14:48,400
+Let's take it from the top...
+
+389
+00:14:48,400 --> 00:14:49,920
+Transaction 'c'
+was for
+
+390
+00:14:49,930 --> 00:14:54,370
+Missing Receipts of $1,000.
+We are adding this to our
+
+391
+00:14:54,370 --> 00:14:57,930
+Cash account so we need
+to debit cash by $1,000
+
+392
+00:14:57,930 --> 00:15:00,360
+and the other side of the
+journal is a credit to
+
+393
+00:15:00,360 --> 00:15:02,960
+decrease Accounts Receivables
+because one of our
+
+394
+00:15:02,960 --> 00:15:07,230
+customers has paid us.
+Next we have transaction 'd'.
+
+395
+00:15:07,230 --> 00:15:12,160
+Interest received of $107.
+Again this is a debit to Cash
+
+396
+00:15:12,160 --> 00:15:14,760
+because the Cannon's have
+earned that Interest
+
+397
+00:15:14,760 --> 00:15:18,130
+and the other side is
+a credit to Interest Income
+
+398
+00:15:18,130 --> 00:15:21,230
+which is a form of Revenue.
+In Transaction 'e' we were
+
+399
+00:15:21,230 --> 00:15:25,430
+charged Bank Fees so we
+need to credit Cash by $50
+
+400
+00:15:25,430 --> 00:15:28,450
+to decrease them and
+debit Bank Fees to
+
+401
+00:15:28,450 --> 00:15:31,060
+recognise the expense.
+Then we have Transaction 'f'
+
+402
+00:15:31,060 --> 00:15:33,970
+which was for a $6,000
+Bounced Cheque.
+
+403
+00:15:33,970 --> 00:15:37,550
+We credit Cash for this too
+to reduce our Cash balance
+
+404
+00:15:37,550 --> 00:15:40,930
+and we debit Accounts Receivable
+to increase it because the
+
+405
+00:15:40,930 --> 00:15:43,050
+customer still owes us
+that $6,000.
+
+406
+00:15:43,050 --> 00:15:47,110
+And on to the final journal.
+This one is for Transaction 'g'
+
+407
+00:15:47,110 --> 00:15:49,130
+which is an error that
+we need to correct.
+
+408
+00:15:49,130 --> 00:15:51,620
+We had mistakenly recorded
+a cheque payment in
+
+409
+00:15:51,620 --> 00:15:55,750
+our Cash Book at $7,005
+which was actually
+
+410
+00:15:55,750 --> 00:15:59,150
+meant for $7,050.
+So we need to credit Cash
+
+411
+00:15:59,150 --> 00:16:01,710
+to recognise the higher
+payment value and
+
+412
+00:16:01,710 --> 00:16:04,460
+debit Accounts Payable
+to bring those down.
+
+413
+00:16:04,460 --> 00:16:05,160
+Oh yeah..
+
+414
+00:16:05,160 --> 00:16:07,900
+That's the full Steps 1-7 complete.
+
+415
+00:16:07,910 --> 00:16:10,390
+All that's left to do is to
+post this journal and the
+
+416
+00:16:10,390 --> 00:16:13,310
+General Ledger will be updated
+for the June period to reflect
+
+417
+00:16:13,310 --> 00:16:15,550
+the 'True Cash Balance'
+of our business.
+
+418
+00:16:15,550 --> 00:16:16,600
+Our work here is done.
+
+419
+00:16:16,600 --> 00:16:17,520
+That's how to prepare
+
+420
+00:16:17,520 --> 00:16:20,210
+a Bank Reconciliation
+from start to finish.
+
+421
+00:16:20,210 --> 00:16:22,380
+I hope you find those
+7 Steps useful
+
+422
+00:16:22,380 --> 00:16:24,050
+and start putting them
+into practice in
+
+423
+00:16:24,050 --> 00:16:25,640
+your real life Bank Recs.
+
+424
+00:16:25,640 --> 00:16:26,360
+Thanks for watching this video
+
+425
+00:16:26,360 --> 00:16:28,600
+if you found it useful,
+give it a like,
+
+426
+00:16:28,600 --> 00:16:29,600
+share it,
+comment,
+
+427
+00:16:29,600 --> 00:16:31,900
+subscribe if you haven’t already!
+There are new videos
+
+428
+00:16:31,900 --> 00:16:33,960
+every week here on
+Accounting Stuff.
+
+429
+00:16:33,960 --> 00:16:36,120
+Best of luck with those
+Bank Reconciliations.
+
+430
+00:16:36,120 --> 00:16:39,900
+If you keep to these Seven Steps
+you'll smash them every time no problem.
+
+431
+00:16:39,900 --> 00:16:41,080
+See ya next time!
+
+432
+00:16:41,080 --> 00:16:43,080
+[Music]
+

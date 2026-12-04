@@ -1,0 +1,516 @@
+1
+00:00:00,160 --> 00:00:04,880
+let's get straight to the point there
+
+2
+00:00:01,839 --> 00:00:07,319
+are two types of web hooks in na10 test
+
+3
+00:00:04,880 --> 00:00:09,679
+web hooks are used to recognize data
+
+4
+00:00:07,319 --> 00:00:12,440
+structure and production web hooks are
+
+5
+00:00:09,679 --> 00:00:14,320
+used to activate the workflow right now
+
+6
+00:00:12,440 --> 00:00:17,039
+I'm going to change the path of my web
+
+7
+00:00:14,320 --> 00:00:21,000
+hook copy the address and paste it in
+
+8
+00:00:17,039 --> 00:00:22,800
+the new card of my browser so right now
+
+9
+00:00:21,000 --> 00:00:25,960
+I've got the message that workflow was
+
+10
+00:00:22,800 --> 00:00:29,119
+started and there we go we received the
+
+11
+00:00:25,960 --> 00:00:31,320
+data from our web hook call now it's
+
+12
+00:00:29,119 --> 00:00:34,160
+time to pass some parameters to this
+
+13
+00:00:31,320 --> 00:00:36,360
+workflow I'm going to add two parameters
+
+14
+00:00:34,160 --> 00:00:39,360
+the first one is brand which has the
+
+15
+00:00:36,360 --> 00:00:41,320
+value workflows and the second one is
+
+16
+00:00:39,360 --> 00:00:44,440
+parameter action which has the value
+
+17
+00:00:41,320 --> 00:00:47,879
+subscribe I'm going to click listen for
+
+18
+00:00:44,440 --> 00:00:51,199
+the event and activate the address now
+
+19
+00:00:47,879 --> 00:00:53,960
+the parameters should be passed to the
+
+20
+00:00:51,199 --> 00:00:56,359
+web hook note in my na10 workflow now
+
+21
+00:00:53,960 --> 00:00:58,239
+let's make a use of those parameters and
+
+22
+00:00:56,359 --> 00:01:00,879
+build something around them so I'm going
+
+23
+00:00:58,239 --> 00:01:03,160
+to pin the data and add the next steps
+
+24
+00:01:00,879 --> 00:01:05,840
+of the workflow depending on the values
+
+25
+00:01:03,160 --> 00:01:08,080
+of web hook parameters I want to
+
+26
+00:01:05,840 --> 00:01:10,759
+redirect the user to the very specific
+
+27
+00:01:08,080 --> 00:01:14,159
+websites so I'm going to use if note
+
+28
+00:01:10,759 --> 00:01:18,360
+from na10 library to check if action
+
+29
+00:01:14,159 --> 00:01:20,960
+parameter from my URL is equal to Value
+
+30
+00:01:18,360 --> 00:01:23,960
+subscribe or not for this purpose I'm
+
+31
+00:01:20,960 --> 00:01:27,360
+adding new string condition in my if
+
+32
+00:01:23,960 --> 00:01:30,119
+note and as a value one I point to the
+
+33
+00:01:27,360 --> 00:01:32,840
+action parameter from web hook and and
+
+34
+00:01:30,119 --> 00:01:35,840
+as a value two I simply type in
+
+35
+00:01:32,840 --> 00:01:38,399
+subscribe now it's also necessary to
+
+36
+00:01:35,840 --> 00:01:41,240
+change the respond mode from immediately
+
+37
+00:01:38,399 --> 00:01:43,520
+to using respond to web hook node
+
+38
+00:01:41,240 --> 00:01:45,600
+because we are going to add one to our
+
+39
+00:01:43,520 --> 00:01:48,520
+canvas so let's search now for the
+
+40
+00:01:45,600 --> 00:01:51,600
+respond to web hook node in N1 and
+
+41
+00:01:48,520 --> 00:01:53,759
+connect it with true branch of if note
+
+42
+00:01:51,600 --> 00:01:56,280
+I'm going also to add some options here
+
+43
+00:01:53,759 --> 00:01:59,159
+the first one is change the value of
+
+44
+00:01:56,280 --> 00:02:02,240
+respond withd to no data and as a
+
+45
+00:01:59,159 --> 00:02:06,079
+respond code I'm going to point to
+
+46
+00:02:02,240 --> 00:02:08,160
+308 now we just need to point to the URL
+
+47
+00:02:06,079 --> 00:02:10,599
+of our website so add the response
+
+48
+00:02:08,160 --> 00:02:14,360
+header and as a name type in location
+
+49
+00:02:10,599 --> 00:02:16,959
+and as a value type in the URL of your
+
+50
+00:02:14,360 --> 00:02:20,280
+website because I like to keep my
+
+51
+00:02:16,959 --> 00:02:23,560
+workflow organized I just want to rename
+
+52
+00:02:20,280 --> 00:02:26,120
+the node to redirect to workflows I'm
+
+53
+00:02:23,560 --> 00:02:28,519
+going right now to close this window and
+
+54
+00:02:26,120 --> 00:02:31,360
+add the last one note which is no
+
+55
+00:02:28,519 --> 00:02:34,440
+operation note so basically when the
+
+56
+00:02:31,360 --> 00:02:36,800
+value of action parameter is equal to
+
+57
+00:02:34,440 --> 00:02:40,040
+subscribe the workflow is going to
+
+58
+00:02:36,800 --> 00:02:42,000
+redirect the user to my website but in
+
+59
+00:02:40,040 --> 00:02:44,959
+any other case for example when the
+
+60
+00:02:42,000 --> 00:02:47,680
+value of this parameter is unsubscribed
+
+61
+00:02:44,959 --> 00:02:50,120
+nothing will happen so now I want to
+
+62
+00:02:47,680 --> 00:02:53,360
+test my workflow so I will copy the
+
+63
+00:02:50,120 --> 00:02:56,879
+production URL but to make it work I
+
+64
+00:02:53,360 --> 00:02:59,840
+need to activate the workflow now I just
+
+65
+00:02:56,879 --> 00:03:02,640
+need to open new browser tab paste my
+
+66
+00:02:59,840 --> 00:03:04,879
+web hook URL and add the parameter
+
+67
+00:03:02,640 --> 00:03:08,200
+action and let's set the value to
+
+68
+00:03:04,879 --> 00:03:11,480
+subscribe now I should be redirected to
+
+69
+00:03:08,200 --> 00:03:14,599
+my homepage and yes this is what happens
+
+70
+00:03:11,480 --> 00:03:17,120
+but when I modify the URL and change the
+
+71
+00:03:14,599 --> 00:03:19,640
+parameter for example to Value
+
+72
+00:03:17,120 --> 00:03:21,159
+unsubscribe nothing will happen actually
+
+73
+00:03:19,640 --> 00:03:24,879
+we are just going to receive the
+
+74
+00:03:21,159 --> 00:03:27,239
+message. workflow executed sucessfully
+
+75
+00:03:24,879 --> 00:03:30,120
+now I'm going to modify this workflow to
+
+76
+00:03:27,239 --> 00:03:33,200
+return the actual HTML page so as you
+
+77
+00:03:30,120 --> 00:03:36,599
+can see there are already two HTML nodes
+
+78
+00:03:33,200 --> 00:03:39,680
+in my workflow I've also prepared simple
+
+79
+00:03:36,599 --> 00:03:42,439
+HTML notification page and added the
+
+80
+00:03:39,680 --> 00:03:45,799
+brand parameter to display it to the
+
+81
+00:03:42,439 --> 00:03:48,200
+user if he subscribed or unsubscribed
+
+82
+00:03:45,799 --> 00:03:51,280
+for example to the newsletter so this
+
+83
+00:03:48,200 --> 00:03:53,799
+workflow according to the values of
+
+84
+00:03:51,280 --> 00:03:57,680
+parameters should generate and return to
+
+85
+00:03:53,799 --> 00:04:00,879
+the user actual HTML Pages now I want to
+
+86
+00:03:57,680 --> 00:04:03,439
+test my workflow again but make a little
+
+87
+00:04:00,879 --> 00:04:06,680
+difference I will add also the parameter
+
+88
+00:04:03,439 --> 00:04:10,360
+brand and type in workflows and as a
+
+89
+00:04:06,680 --> 00:04:12,280
+action I want to type subscribe and just
+
+90
+00:04:10,360 --> 00:04:14,319
+after a few seconds we should see a
+
+91
+00:04:12,280 --> 00:04:16,359
+notification page fully generated
+
+92
+00:04:14,319 --> 00:04:18,120
+according to the parameters when I
+
+93
+00:04:16,359 --> 00:04:20,919
+change right now the value of brand
+
+94
+00:04:18,120 --> 00:04:23,240
+parameter HTML page should be generated
+
+95
+00:04:20,919 --> 00:04:24,919
+once again similar thing should happen
+
+96
+00:04:23,240 --> 00:04:27,360
+when I change the value of action
+
+97
+00:04:24,919 --> 00:04:30,639
+parameter to unsubscribe we should see
+
+98
+00:04:27,360 --> 00:04:33,240
+in a second the red window with text
+
+99
+00:04:30,639 --> 00:04:35,840
+unsubscribed web hooks are used also to
+
+100
+00:04:33,240 --> 00:04:38,800
+trigger other workflows so I'm going to
+
+101
+00:04:35,840 --> 00:04:41,840
+add the first workflow called action and
+
+102
+00:04:38,800 --> 00:04:44,600
+add the web hook which has the puth
+
+103
+00:04:41,840 --> 00:04:47,280
+trigger now I want to copy the
+
+104
+00:04:44,600 --> 00:04:50,120
+production web hook and activate this
+
+105
+00:04:47,280 --> 00:04:53,000
+workflow the next step is to create an
+
+106
+00:04:50,120 --> 00:04:55,400
+another workflow which is the trigger
+
+107
+00:04:53,000 --> 00:04:58,479
+for the action workflow so I'm going to
+
+108
+00:04:55,400 --> 00:05:00,639
+create it and rename it to trigger in
+
+109
+00:04:58,479 --> 00:05:04,000
+this example I'm going to take the
+
+110
+00:05:00,639 --> 00:05:06,800
+schedule note and set the value to 15
+
+111
+00:05:04,000 --> 00:05:09,440
+seconds basically in order to execute
+
+112
+00:05:06,800 --> 00:05:11,919
+the other workflow we can use execute
+
+113
+00:05:09,440 --> 00:05:14,680
+workflow node from na10 which is a
+
+114
+00:05:11,919 --> 00:05:16,919
+really cool option but today we want to
+
+115
+00:05:14,680 --> 00:05:20,560
+use web hooks for this purpose so I'm
+
+116
+00:05:16,919 --> 00:05:23,440
+going to search for HTTP request Noe and
+
+117
+00:05:20,560 --> 00:05:25,759
+paste the address of the web Hook from
+
+118
+00:05:23,440 --> 00:05:28,319
+the second workflow right now we just
+
+119
+00:05:25,759 --> 00:05:31,560
+need to save the workflow activate it
+
+120
+00:05:28,319 --> 00:05:34,240
+and go to the ex ution stop right now we
+
+121
+00:05:31,560 --> 00:05:37,680
+should see that trigger workflow
+
+122
+00:05:34,240 --> 00:05:40,479
+executes the action workflow and it
+
+123
+00:05:37,680 --> 00:05:42,840
+happens in some kind of loop every 15
+
+124
+00:05:40,479 --> 00:05:44,919
+seconds and that's all for today thank
+
+125
+00:05:42,840 --> 00:05:47,000
+you very much for watching if you like
+
+126
+00:05:44,919 --> 00:05:49,319
+this video give a thumbs up subscribe to
+
+127
+00:05:47,000 --> 00:05:51,400
+my channel and to my newsletter Link in
+
+128
+00:05:49,319 --> 00:05:55,080
+the description and see you in the next
+
+129
+00:05:51,400 --> 00:05:55,080
+video bye
+

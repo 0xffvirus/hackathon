@@ -1,0 +1,285 @@
+1
+00:00:00,030 --> 00:00:04,740
+hey it's patti scharf CPA and co-founder
+catching clouds the leader in e-commerce
+
+2
+00:00:04,740 --> 00:00:09,179
+accounting today I'm gonna help you
+demystify accounts payable and accounts
+
+3
+00:00:09,179 --> 00:00:17,889
+receivable so let's just jump in with an
+example and get started
+
+4
+00:00:18,949 --> 00:00:24,510
+all right so we've got Bob here Bob is
+selling some stuff okay in order for him
+
+5
+00:00:24,510 --> 00:00:29,070
+to sell some stuff he needs a buyer so
+we've got Tom over here who's buying
+
+6
+00:00:29,070 --> 00:00:34,710
+some stuff okay Tom has some cash
+sitting in the bank or wherever he
+
+7
+00:00:34,710 --> 00:00:40,170
+doesn't want to just trade cash for the
+stuff or he doesn't want to write a
+
+8
+00:00:40,170 --> 00:00:46,950
+check or something like that he wants to
+actually pay on account or on terms so
+
+9
+00:00:46,950 --> 00:00:53,010
+what this means is he's gonna set up an
+account with the seller Bob and Bob and
+
+10
+00:00:53,010 --> 00:00:57,800
+Tom are just gonna agree hey I'm gonna
+pay you in 30 days instead of today and
+
+11
+00:00:57,800 --> 00:01:04,140
+bob is like cool that's cool with me in
+fact what I'm gonna do is I'm going to
+
+12
+00:01:04,140 --> 00:01:08,670
+sell it not just net 30 which means he
+would have to pay in 30 days I'm gonna
+
+13
+00:01:08,670 --> 00:01:14,939
+sell it to 10 net 30 and that means he
+will get a 2 percent discount on the
+
+14
+00:01:14,939 --> 00:01:19,740
+purchase if he pays within 10 days
+otherwise if he doesn't pay in 10 days
+
+15
+00:01:19,740 --> 00:01:25,530
+he just pays the full amount by 30 days
+okay so Bob sells the stuff to Tom see
+
+16
+00:01:25,530 --> 00:01:30,689
+now Tom's got this stuff in his hot
+little hands and Bob has a sales invoice
+
+17
+00:01:30,689 --> 00:01:35,460
+so the invoice is basically the same
+document whether you are the seller or
+
+18
+00:01:35,460 --> 00:01:40,470
+the buyer it just kind of depends on its
+interpretation depends on who you are
+
+19
+00:01:40,470 --> 00:01:46,590
+so for Bob it's a sales invoice he
+records a sale and he has this asset on
+
+20
+00:01:46,590 --> 00:01:51,990
+his books called accounts receivable
+it's because it's an account and he's
+
+21
+00:01:51,990 --> 00:01:59,579
+expecting to receive some money okay so
+not so crazy and then for Tom he has a
+
+22
+00:01:59,579 --> 00:02:06,299
+bill also called an account payable
+because he is supposed to pay it to Bob
+
+23
+00:02:06,299 --> 00:02:12,030
+and he works so he records it as
+supplies and now he has this liability
+
+24
+00:02:12,030 --> 00:02:15,990
+on
+books that he will need to pay so it's a
+
+25
+00:02:15,990 --> 00:02:25,830
+debt to pay okay
+now Tom decides to pay Bob so he takes
+
+26
+00:02:25,830 --> 00:02:33,510
+some of his cash and the bill becomes no
+more he sent some cash over to Bob Bob
+
+27
+00:02:33,510 --> 00:02:38,100
+gets paid in full and voila there's no
+more account payable no more account
+
+28
+00:02:38,100 --> 00:02:45,270
+receivable because they have been paid
+off and at the end of the day Bob's got
+
+29
+00:02:45,270 --> 00:02:50,940
+got sales on his books and Tom's got
+stuff in his hands supplies that he's
+
+30
+00:02:50,940 --> 00:02:54,540
+going to use in his business and he has
+a little bit less cash because he gave
+
+31
+00:02:54,540 --> 00:02:59,910
+that to Bob okay that's all it is it's
+it's nothing crazy it's pretty
+
+32
+00:02:59,910 --> 00:03:04,530
+straightforward so if you have accounts
+receivable it means your customers owe
+
+33
+00:03:04,530 --> 00:03:07,709
+you money if you have accounts payable
+it means you owe some other people money
+
+34
+00:03:07,709 --> 00:03:12,480
+let me give you a little example at the
+end of every month what we'll do for our
+
+35
+00:03:12,480 --> 00:03:17,579
+clients is we will send them a list of
+what's called the aged payables this is
+
+36
+00:03:17,579 --> 00:03:22,170
+basically just a list of any of the
+payables that have not yet been paid
+
+37
+00:03:22,170 --> 00:03:25,470
+okay
+and this report this just came out of
+
+38
+00:03:25,470 --> 00:03:31,170
+zero shows a list of all of their
+different vendors that they owe money to
+
+39
+00:03:31,170 --> 00:03:36,750
+so ABC furniture they owe eleven fifty
+smart agency they owe forty five hundred
+
+40
+00:03:36,750 --> 00:03:41,160
+of this forty five hundred two thousand
+came from April twenty five hundred came
+
+41
+00:03:41,160 --> 00:03:46,590
+from May so on and so forth so you can
+see how much money is still owing to all
+
+42
+00:03:46,590 --> 00:03:50,670
+the different vendors and specifically
+who they owe money to so we actually
+
+43
+00:03:50,670 --> 00:03:54,269
+will send this to our clients at the end
+of each month and ask them to review
+
+44
+00:03:54,269 --> 00:03:57,450
+this and just make sure that it makes
+sense because we're not the ones who are
+
+45
+00:03:57,450 --> 00:04:03,570
+actually engaging the smart agency so we
+don't know what bills should necessarily
+
+46
+00:04:03,570 --> 00:04:07,320
+be on there we only know what we've got
+and we only know what we've recorded so
+
+47
+00:04:07,320 --> 00:04:12,570
+if there's something drastic that might
+be missing or something that is on here
+
+48
+00:04:12,570 --> 00:04:16,229
+that they know they've paid that can
+open up a dialogue between our
+
+49
+00:04:16,229 --> 00:04:21,330
+accountants and our clients and just go
+wait no something went wrong somewhere
+
+50
+00:04:21,330 --> 00:04:24,990
+and we can troubleshoot that and fix it
+and then here's an example for aged
+
+51
+00:04:24,990 --> 00:04:29,110
+receivables so say
+thing we send a list and this is a list
+
+52
+00:04:29,110 --> 00:04:34,900
+of all the customers who haven't paid
+yet so we can see hey you know city
+
+53
+00:04:34,900 --> 00:04:41,500
+limousines they have not paid since
+March or earlier so maybe don't loan
+
+54
+00:04:41,500 --> 00:04:46,480
+them any more money maybe cut off their
+terms don't give them credit anymore so
+
+55
+00:04:46,480 --> 00:04:49,750
+that's the whole point of accounts
+payable and accounts receivable I hope
+
+56
+00:04:49,750 --> 00:04:54,160
+this helped if you like this video
+please like comment and share if you
+
+57
+00:04:54,160 --> 00:05:08,790
+haven't already please subscribe and
+we'll catch you later
+

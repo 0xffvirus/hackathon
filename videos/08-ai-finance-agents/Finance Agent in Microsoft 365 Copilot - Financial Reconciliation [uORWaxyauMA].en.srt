@@ -1,0 +1,151 @@
+1
+00:00:04,700 --> 00:00:08,200
+Zava launched a new product line
+requiring a major investment,
+
+2
+00:00:08,300 --> 00:00:11,983
+and leadership needs to know quickly
+whether it is profitable for the quarter,
+
+3
+00:00:12,316 --> 00:00:14,150
+but closing the books can take weeks
+
+4
+00:00:14,150 --> 00:00:17,266
+of manual work
+and late nights for finance teams.
+
+5
+00:00:17,950 --> 00:00:22,700
+Instead of spending days manually
+reconciling data in Excel, Zava uses
+
+6
+00:00:22,700 --> 00:00:27,583
+the financial reconciliation capability
+in Finance Agent to get to insight faster.
+
+7
+00:00:27,916 --> 00:00:31,183
+With sample intercompany
+invoice data loaded into the worksheet,
+
+8
+00:00:31,400 --> 00:00:35,933
+the agent quickly analyzes the accounts
+using deep finance domain skills.
+
+9
+00:00:36,616 --> 00:00:40,250
+Zava's accountant Katri reviews
+the agent's suggested
+
+10
+00:00:40,250 --> 00:00:43,933
+mappings, adds
+a few rules, and starts the process.
+
+11
+00:00:44,266 --> 00:00:45,833
+The agent immediately compares
+
+12
+00:00:45,833 --> 00:00:49,550
+transactions, finds matches, and flags
+discrepancies.
+
+13
+00:00:50,233 --> 00:00:54,200
+In under a minute, Finance Agent produces
+a reconciliation report
+
+14
+00:00:54,433 --> 00:00:57,833
+that is accurate
+and delivered faster than manual work.
+
+15
+00:00:58,216 --> 00:01:01,666
+It groups transactions into unmatched
+potential matches
+
+16
+00:01:01,666 --> 00:01:05,116
+and full matches across
+both sets of account detail.
+
+17
+00:01:05,900 --> 00:01:08,150
+Once validated, the setup becomes
+
+18
+00:01:08,150 --> 00:01:11,233
+a reusable template
+for other reconciliation use cases,
+
+19
+00:01:11,500 --> 00:01:15,083
+including intercompany
+bank, vendor and more.
+
+20
+00:01:15,466 --> 00:01:19,333
+Teams can even run Finance
+Agent autonomously during close.
+
+21
+00:01:20,000 --> 00:01:24,250
+Finance Agent works in the background
+and only brings people in when needed.
+
+22
+00:01:24,650 --> 00:01:28,633
+Katri gets an email when the latest
+reconciliation is ready to review.
+
+23
+00:01:29,300 --> 00:01:32,833
+Microsoft purview detects
+sensitive financial data in the report
+
+24
+00:01:32,833 --> 00:01:35,833
+and automatically applies
+the right sensitivity label,
+
+25
+00:01:35,866 --> 00:01:38,833
+keeping access
+limited to approved audiences.
+
+26
+00:01:38,833 --> 00:01:42,133
+The report also shows
+the agent has already reconciled
+
+27
+00:01:42,166 --> 00:01:44,333
+hundreds of transactions.
+
+28
+00:01:44,333 --> 00:01:48,050
+That leaves only a small number
+of exceptions for Katri to resolve, such
+
+29
+00:01:48,050 --> 00:01:51,616
+as transactions showing in one account
+but missing in the other.
+
+30
+00:01:52,216 --> 00:01:55,900
+Using Finance Agent in Microsoft
+365 Copilot,
+
+31
+00:01:56,233 --> 00:02:01,016
+Zava’s finance can use AI to close
+faster scale and deliver insights.
+

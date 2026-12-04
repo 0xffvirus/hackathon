@@ -1,0 +1,765 @@
+1
+00:00:00,140 --> 00:00:02,370
+ 
+In 2019, I led a team of three
+
+2
+00:00:02,370 --> 00:00:02,380
+In 2019, I led a team of three
+ 
+
+3
+00:00:02,380 --> 00:00:04,450
+In 2019, I led a team of three
+first-semester computer science students
+
+4
+00:00:04,450 --> 00:00:04,460
+first-semester computer science students
+ 
+
+5
+00:00:04,460 --> 00:00:06,570
+first-semester computer science students
+to win the United Nations World Summit
+
+6
+00:00:06,570 --> 00:00:06,580
+to win the United Nations World Summit
+ 
+
+7
+00:00:06,580 --> 00:00:08,730
+to win the United Nations World Summit
+on the Information Society Hack for
+
+8
+00:00:08,730 --> 00:00:08,740
+on the Information Society Hack for
+ 
+
+9
+00:00:08,740 --> 00:00:11,010
+on the Information Society Hack for
+Education. And these are my top three
+
+10
+00:00:11,010 --> 00:00:11,020
+Education. And these are my top three
+ 
+
+11
+00:00:11,020 --> 00:00:12,690
+Education. And these are my top three
+tips for how to pitch a winning
+
+12
+00:00:12,690 --> 00:00:12,700
+tips for how to pitch a winning
+ 
+
+13
+00:00:12,700 --> 00:00:14,450
+tips for how to pitch a winning
+solution. And these tips are inspired by
+
+14
+00:00:14,450 --> 00:00:14,460
+solution. And these tips are inspired by
+ 
+
+15
+00:00:14,460 --> 00:00:17,050
+solution. And these tips are inspired by
+Simon Sinek's Start With Why. And that's
+
+16
+00:00:17,050 --> 00:00:17,060
+Simon Sinek's Start With Why. And that's
+ 
+
+17
+00:00:17,060 --> 00:00:19,290
+Simon Sinek's Start With Why. And that's
+our first tip. Number one, start with
+
+18
+00:00:19,290 --> 00:00:19,300
+our first tip. Number one, start with
+ 
+
+19
+00:00:19,300 --> 00:00:22,410
+our first tip. Number one, start with
+why. Why is your solution relevant,
+
+20
+00:00:22,410 --> 00:00:22,420
+why. Why is your solution relevant,
+ 
+
+21
+00:00:22,420 --> 00:00:24,450
+why. Why is your solution relevant,
+either from a technical perspective or
+
+22
+00:00:24,450 --> 00:00:24,460
+either from a technical perspective or
+ 
+
+23
+00:00:24,460 --> 00:00:26,490
+either from a technical perspective or
+from a societal perspective? Now,
+
+24
+00:00:26,490 --> 00:00:26,500
+from a societal perspective? Now,
+ 
+
+25
+00:00:26,500 --> 00:00:28,490
+from a societal perspective? Now,
+usually a hackathon will start with a
+
+26
+00:00:28,490 --> 00:00:28,500
+usually a hackathon will start with a
+ 
+
+27
+00:00:28,500 --> 00:00:30,570
+usually a hackathon will start with a
+problem. And so the temptation may be
+
+28
+00:00:30,570 --> 00:00:30,580
+problem. And so the temptation may be
+ 
+
+29
+00:00:30,580 --> 00:00:32,170
+problem. And so the temptation may be
+just to restate the problem that you
+
+30
+00:00:32,170 --> 00:00:32,180
+just to restate the problem that you
+ 
+
+31
+00:00:32,180 --> 00:00:33,730
+just to restate the problem that you
+were given. But I think this is super
+
+32
+00:00:33,730 --> 00:00:33,740
+were given. But I think this is super
+ 
+
+33
+00:00:33,740 --> 00:00:35,450
+were given. But I think this is super
+lame because often the jury already
+
+34
+00:00:35,450 --> 00:00:35,460
+lame because often the jury already
+ 
+
+35
+00:00:35,460 --> 00:00:37,430
+lame because often the jury already
+knows what problem you've been given.
+
+36
+00:00:37,430 --> 00:00:37,440
+knows what problem you've been given.
+ 
+
+37
+00:00:37,440 --> 00:00:39,270
+knows what problem you've been given.
+What they want to see from you is how
+
+38
+00:00:39,270 --> 00:00:39,280
+What they want to see from you is how
+ 
+
+39
+00:00:39,280 --> 00:00:41,350
+What they want to see from you is how
+you interpret that problem, how you
+
+40
+00:00:41,350 --> 00:00:41,360
+you interpret that problem, how you
+ 
+
+41
+00:00:41,360 --> 00:00:42,830
+you interpret that problem, how you
+understand the problem from your own
+
+42
+00:00:42,830 --> 00:00:42,840
+understand the problem from your own
+ 
+
+43
+00:00:42,840 --> 00:00:44,670
+understand the problem from your own
+perspective and from the perspective of
+
+44
+00:00:44,670 --> 00:00:44,680
+perspective and from the perspective of
+ 
+
+45
+00:00:44,680 --> 00:00:46,710
+perspective and from the perspective of
+your team. So don't restate the problem
+
+46
+00:00:46,710 --> 00:00:46,720
+your team. So don't restate the problem
+ 
+
+47
+00:00:46,720 --> 00:00:48,830
+your team. So don't restate the problem
+that you were given, but reinterpret it
+
+48
+00:00:48,830 --> 00:00:48,840
+that you were given, but reinterpret it
+ 
+
+49
+00:00:48,840 --> 00:00:52,070
+that you were given, but reinterpret it
+in your own imagination and explain why
+
+50
+00:00:52,070 --> 00:00:52,080
+in your own imagination and explain why
+ 
+
+51
+00:00:52,080 --> 00:00:54,550
+in your own imagination and explain why
+your solution is relevant for that
+
+52
+00:00:54,550 --> 00:00:54,560
+your solution is relevant for that
+ 
+
+53
+00:00:54,560 --> 00:00:56,710
+your solution is relevant for that
+specific technical problem or social
+
+54
+00:00:56,710 --> 00:00:56,720
+specific technical problem or social
+ 
+
+55
+00:00:56,720 --> 00:00:59,070
+specific technical problem or social
+issue. Tip number two, how will your
+
+56
+00:00:59,070 --> 00:00:59,080
+issue. Tip number two, how will your
+ 
+
+57
+00:00:59,080 --> 00:01:01,270
+issue. Tip number two, how will your
+solution solve the problem? Now, the
+
+58
+00:01:01,270 --> 00:01:01,280
+solution solve the problem? Now, the
+ 
+
+59
+00:01:01,280 --> 00:01:03,070
+solution solve the problem? Now, the
+tendency here is to go right into the
+
+60
+00:01:03,070 --> 00:01:03,080
+tendency here is to go right into the
+ 
+
+61
+00:01:03,080 --> 00:01:05,110
+tendency here is to go right into the
+functions of your solution and try to
+
+62
+00:01:05,110 --> 00:01:05,120
+functions of your solution and try to
+ 
+
+63
+00:01:05,120 --> 00:01:06,550
+functions of your solution and try to
+explain what it is that your solution
+
+64
+00:01:06,550 --> 00:01:06,560
+explain what it is that your solution
+ 
+
+65
+00:01:06,560 --> 00:01:07,950
+explain what it is that your solution
+does. But it's really important for the
+
+66
+00:01:07,950 --> 00:01:07,960
+does. But it's really important for the
+ 
+
+67
+00:01:07,960 --> 00:01:10,070
+does. But it's really important for the
+jury that you connect the ways in which
+
+68
+00:01:10,070 --> 00:01:10,080
+jury that you connect the ways in which
+ 
+
+69
+00:01:10,080 --> 00:01:12,550
+jury that you connect the ways in which
+your solution solves a problem. So it's
+
+70
+00:01:12,550 --> 00:01:12,560
+your solution solves a problem. So it's
+ 
+
+71
+00:01:12,560 --> 00:01:14,150
+your solution solves a problem. So it's
+not good enough to just go straight into
+
+72
+00:01:14,150 --> 00:01:14,160
+not good enough to just go straight into
+ 
+
+73
+00:01:14,160 --> 00:01:15,910
+not good enough to just go straight into
+what your problem does, you need to be
+
+74
+00:01:15,910 --> 00:01:15,920
+what your problem does, you need to be
+ 
+
+75
+00:01:15,920 --> 00:01:18,350
+what your problem does, you need to be
+able to explain how your problem creates
+
+76
+00:01:18,350 --> 00:01:18,360
+able to explain how your problem creates
+ 
+
+77
+00:01:18,360 --> 00:01:20,550
+able to explain how your problem creates
+value and in which ways it solves the
+
+78
+00:01:20,550 --> 00:01:20,560
+value and in which ways it solves the
+ 
+
+79
+00:01:20,560 --> 00:01:21,950
+value and in which ways it solves the
+problem that you talked about in the
+
+80
+00:01:21,950 --> 00:01:21,960
+problem that you talked about in the
+ 
+
+81
+00:01:21,960 --> 00:01:23,610
+problem that you talked about in the
+why. So you're going to have to move up
+
+82
+00:01:23,610 --> 00:01:23,620
+why. So you're going to have to move up
+ 
+
+83
+00:01:23,620 --> 00:01:25,810
+why. So you're going to have to move up
+one step from what your solution does to
+
+84
+00:01:25,810 --> 00:01:25,820
+one step from what your solution does to
+ 
+
+85
+00:01:25,820 --> 00:01:27,770
+one step from what your solution does to
+try to think on a higher level about how
+
+86
+00:01:27,770 --> 00:01:27,780
+try to think on a higher level about how
+ 
+
+87
+00:01:27,780 --> 00:01:29,970
+try to think on a higher level about how
+your solution solves a specific problem.
+
+88
+00:01:29,970 --> 00:01:29,980
+your solution solves a specific problem.
+ 
+
+89
+00:01:29,980 --> 00:01:31,210
+your solution solves a specific problem.
+And then finally, what you've all been
+
+90
+00:01:31,210 --> 00:01:31,220
+And then finally, what you've all been
+ 
+
+91
+00:01:31,220 --> 00:01:33,170
+And then finally, what you've all been
+waiting for, the last tip is all about
+
+92
+00:01:33,170 --> 00:01:33,180
+waiting for, the last tip is all about
+ 
+
+93
+00:01:33,180 --> 00:01:35,250
+waiting for, the last tip is all about
+the what. So number three, what
+
+94
+00:01:35,250 --> 00:01:35,260
+the what. So number three, what
+ 
+
+95
+00:01:35,260 --> 00:01:37,410
+the what. So number three, what
+specifically does your solution do? Now,
+
+96
+00:01:37,410 --> 00:01:37,420
+specifically does your solution do? Now,
+ 
+
+97
+00:01:37,420 --> 00:01:39,010
+specifically does your solution do? Now,
+it's important here to be clear and
+
+98
+00:01:39,010 --> 00:01:39,020
+it's important here to be clear and
+ 
+
+99
+00:01:39,020 --> 00:01:40,850
+it's important here to be clear and
+concrete. A lot of times innovators try
+
+100
+00:01:40,850 --> 00:01:40,860
+concrete. A lot of times innovators try
+ 
+
+101
+00:01:40,860 --> 00:01:42,610
+concrete. A lot of times innovators try
+to hide behind creating solutions that
+
+102
+00:01:42,610 --> 00:01:42,620
+to hide behind creating solutions that
+ 
+
+103
+00:01:42,620 --> 00:01:44,730
+to hide behind creating solutions that
+do everything for everyone, or they make
+
+104
+00:01:44,730 --> 00:01:44,740
+do everything for everyone, or they make
+ 
+
+105
+00:01:44,740 --> 00:01:46,690
+do everything for everyone, or they make
+implicit assumptions that they may not
+
+106
+00:01:46,690 --> 00:01:46,700
+implicit assumptions that they may not
+ 
+
+107
+00:01:46,700 --> 00:01:48,330
+implicit assumptions that they may not
+see, but the jury can pick out very
+
+108
+00:01:48,330 --> 00:01:48,340
+see, but the jury can pick out very
+ 
+
+109
+00:01:48,340 --> 00:01:50,450
+see, but the jury can pick out very
+easily. So be very concrete, be very
+
+110
+00:01:50,450 --> 00:01:50,460
+easily. So be very concrete, be very
+ 
+
+111
+00:01:50,460 --> 00:01:52,090
+easily. So be very concrete, be very
+specific. And this means you're going to
+
+112
+00:01:52,090 --> 00:01:52,100
+specific. And this means you're going to
+ 
+
+113
+00:01:52,100 --> 00:01:53,810
+specific. And this means you're going to
+have to be brave. This means that if you
+
+114
+00:01:53,810 --> 00:01:53,820
+have to be brave. This means that if you
+ 
+
+115
+00:01:53,820 --> 00:01:55,290
+have to be brave. This means that if you
+think your solution can solve a very
+
+116
+00:01:55,290 --> 00:01:55,300
+think your solution can solve a very
+ 
+
+117
+00:01:55,300 --> 00:01:57,250
+think your solution can solve a very
+specific problem, you need to lean into
+
+118
+00:01:57,250 --> 00:01:57,260
+specific problem, you need to lean into
+ 
+
+119
+00:01:57,260 --> 00:01:59,170
+specific problem, you need to lean into
+that and spell it out for them. Show
+
+120
+00:01:59,170 --> 00:01:59,180
+that and spell it out for them. Show
+ 
+
+121
+00:01:59,180 --> 00:02:01,302
+that and spell it out for them. Show
+them in what concrete ways your solution
+
+122
+00:02:01,302 --> 00:02:01,312
+them in what concrete ways your solution
+ 
+
+123
+00:02:01,312 --> 00:02:03,062
+them in what concrete ways your solution
+solves that specific problem. So top
+
+124
+00:02:03,062 --> 00:02:03,072
+solves that specific problem. So top
+ 
+
+125
+00:02:03,072 --> 00:02:04,382
+solves that specific problem. So top
+three ways of making a pitch that'll
+
+126
+00:02:04,382 --> 00:02:04,392
+three ways of making a pitch that'll
+ 
+
+127
+00:02:04,392 --> 00:02:06,022
+three ways of making a pitch that'll
+help you win a hackathon. Number one,
+
+128
+00:02:06,022 --> 00:02:06,032
+help you win a hackathon. Number one,
+ 
+
+129
+00:02:06,032 --> 00:02:08,062
+help you win a hackathon. Number one,
+start with why. Number two, be able to
+
+130
+00:02:08,062 --> 00:02:08,072
+start with why. Number two, be able to
+ 
+
+131
+00:02:08,072 --> 00:02:10,422
+start with why. Number two, be able to
+articulate how your solution creates
+
+132
+00:02:10,422 --> 00:02:10,432
+articulate how your solution creates
+ 
+
+133
+00:02:10,432 --> 00:02:12,382
+articulate how your solution creates
+value. And number three, be able to
+
+134
+00:02:12,382 --> 00:02:12,392
+value. And number three, be able to
+ 
+
+135
+00:02:12,392 --> 00:02:14,702
+value. And number three, be able to
+specify what your solution does. And
+
+136
+00:02:14,702 --> 00:02:14,712
+specify what your solution does. And
+ 
+
+137
+00:02:14,712 --> 00:02:16,142
+specify what your solution does. And
+here's a bonus tip. No matter how much
+
+138
+00:02:16,142 --> 00:02:16,152
+here's a bonus tip. No matter how much
+ 
+
+139
+00:02:16,152 --> 00:02:18,622
+here's a bonus tip. No matter how much
+time you're given, spend 20% of that
+
+140
+00:02:18,622 --> 00:02:18,632
+time you're given, spend 20% of that
+ 
+
+141
+00:02:18,632 --> 00:02:21,422
+time you're given, spend 20% of that
+time explaining the why. Spend 30% of
+
+142
+00:02:21,422 --> 00:02:21,432
+time explaining the why. Spend 30% of
+ 
+
+143
+00:02:21,432 --> 00:02:23,942
+time explaining the why. Spend 30% of
+the time explaining the how, and use 50%
+
+144
+00:02:23,942 --> 00:02:23,952
+the time explaining the how, and use 50%
+ 
+
+145
+00:02:23,952 --> 00:02:25,582
+the time explaining the how, and use 50%
+of the time explaining the what. So if
+
+146
+00:02:25,582 --> 00:02:25,592
+of the time explaining the what. So if
+ 
+
+147
+00:02:25,592 --> 00:02:27,142
+of the time explaining the what. So if
+you've got a 10 minute pitch, two
+
+148
+00:02:27,142 --> 00:02:27,152
+you've got a 10 minute pitch, two
+ 
+
+149
+00:02:27,152 --> 00:02:28,862
+you've got a 10 minute pitch, two
+minutes on the why, three minutes on the
+
+150
+00:02:28,862 --> 00:02:28,872
+minutes on the why, three minutes on the
+ 
+
+151
+00:02:28,872 --> 00:02:30,622
+minutes on the why, three minutes on the
+how, five minutes on the what. Good
+
+152
+00:02:30,622 --> 00:02:30,632
+how, five minutes on the what. Good
+ 
+
+153
+00:02:30,632 --> 00:02:33,992
+how, five minutes on the what. Good
+luck. You're going to do amazingly well.
+

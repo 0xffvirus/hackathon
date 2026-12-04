@@ -1,0 +1,428 @@
+1
+00:00:00,480 --> 00:00:03,380
+Engineering teams spend too much
+time on repetitive maintenance.
+
+2
+00:00:03,740 --> 00:00:07,870
+Crashes, bug fixes, and performance
+problems also interrupt planned work and
+
+3
+00:00:07,940 --> 00:00:11,810
+take us out of focus. Devin lets you
+describe these tasks in plain English and
+
+4
+00:00:11,860 --> 00:00:16,620
+automate them. In this video, I'll
+show four practical automations.
+
+5
+00:00:16,680 --> 00:00:19,460
+You don't need custom scripts,
+configuration, or boilerplate code.
+
+6
+00:00:19,980 --> 00:00:22,700
+You only need a clear description
+of what you want your agent to do.
+
+7
+00:00:23,260 --> 00:00:26,440
+First, let's use a crash test
+fuzzer to test an iOS app.
+
+8
+00:00:27,240 --> 00:00:31,760
+Use this prompt: Every day at five
+AM, open the app in the simulator.
+
+9
+00:00:32,119 --> 00:00:34,000
+Record a video of the complete test run.
+
+10
+00:00:34,500 --> 00:00:38,480
+Open each major screen, try
+different actions, log each crash,
+
+11
+00:00:38,980 --> 00:00:43,360
+annotate each crash, identify the cause
+of the crash, and fix each cause.
+
+12
+00:00:43,860 --> 00:00:47,800
+And then I ask to open a pull request that
+contains the fixes and attach the video to
+
+13
+00:00:47,840 --> 00:00:51,680
+the final response. All we need to
+do is go ahead and send this prompt,
+
+14
+00:00:52,040 --> 00:00:54,860
+and this will kick off the automation
+to be configured by Devin.
+
+15
+00:00:55,920 --> 00:00:57,700
+Devin has prepared the automation for us.
+
+16
+00:00:57,860 --> 00:01:01,260
+All we need to do is click create an
+automation, and we'll be all set up.
+
+17
+00:01:02,060 --> 00:01:05,960
+Now I can open the automation in Devin,
+and we can kind of walk through how
+
+18
+00:01:06,020 --> 00:01:09,880
+everything has been set up, and we can
+even edit the automation if we'd like to
+
+19
+00:01:09,900 --> 00:01:11,660
+go in and configure
+anything in the future.
+
+20
+00:01:12,480 --> 00:01:16,160
+Or we can go ahead and click Run
+Automation to go ahead and kick this off
+
+21
+00:01:16,180 --> 00:01:17,560
+and test it out. So let's do that.
+
+22
+00:01:19,600 --> 00:01:22,280
+So here in our list of automations,
+we see our new automation,
+
+23
+00:01:22,580 --> 00:01:26,020
+and if we scroll down to the bottom, we
+should see a list of the events that have
+
+24
+00:01:26,040 --> 00:01:29,020
+happened and all of the different
+times this automation has run.
+
+25
+00:01:29,080 --> 00:01:31,980
+So let's go ahead and open the
+automation that is now running.
+
+26
+00:01:32,440 --> 00:01:36,460
+And what I'm gonna do is go ahead and
+kinda monitor this in the browser window
+
+27
+00:01:36,520 --> 00:01:40,160
+here. So we should be able to kind
+of, like, watch along as this goes,
+
+28
+00:01:40,340 --> 00:01:43,460
+or we could step away from our laptop,
+close it, come back, and kind of see the
+
+29
+00:01:43,500 --> 00:01:43,960
+results.
+
+30
+00:01:45,320 --> 00:01:46,800
+And now we see our automation running.
+
+31
+00:01:47,040 --> 00:01:51,220
+So Devin has booted up the iOS simulator
+with our app, and it's gonna go ahead and
+
+32
+00:01:51,260 --> 00:01:53,980
+play it, test everything out,
+and send us a test report.
+
+33
+00:01:55,400 --> 00:01:57,130
+So this is gonna run every day at five AM.
+
+34
+00:01:57,600 --> 00:01:59,800
+We can also go in and change
+those settings anytime.
+
+35
+00:01:59,940 --> 00:02:03,140
+We might say, "Run once per week,"
+or, "Run every Monday and Friday."
+
+36
+00:02:03,940 --> 00:02:07,680
+Next, Devin will help us identify
+and fix slow database queries.
+
+37
+00:02:08,380 --> 00:02:12,240
+We'll use this prompt: At five o'clock
+PM every day, connect to Datadog,
+
+38
+00:02:12,560 --> 00:02:16,620
+get the ten slowest queries, find
+related code, identify the cause of poor
+
+39
+00:02:16,640 --> 00:02:21,420
+performance, create a ticket in Linear,
+and add information to the ticket and open
+
+40
+00:02:21,460 --> 00:02:24,960
+a pull request. Now, for this to work,
+we'll need to go ahead and connect to both
+
+41
+00:02:25,000 --> 00:02:29,140
+Linear and Datadog. We have a direct
+connection for Linear in our connections,
+
+42
+00:02:29,420 --> 00:02:32,120
+so all we need to do is OAuth,
+and we'll be set up with Linear.
+
+43
+00:02:32,840 --> 00:02:37,640
+For Datadog, we'll just go to the MCP
+settings, and we'll look for Datadog.
+
+44
+00:02:38,860 --> 00:02:42,220
+And here we can go ahead and
+OAuth into Datadog as well.
+
+45
+00:02:42,260 --> 00:02:45,240
+Now that all of that's set up, we can
+just submit this prompt to Devin,
+
+46
+00:02:45,420 --> 00:02:48,660
+and Devin will go ahead and
+set this automation up for us.
+
+47
+00:02:48,700 --> 00:02:50,220
+And that's it. Our automation is ready.
+
+48
+00:02:50,340 --> 00:02:53,720
+We can go ahead and click Create
+Automation, and we're all set up and ready
+
+49
+00:02:53,780 --> 00:02:58,960
+to go. So if I go to Open Automation, I
+can go here and see that everything is
+
+50
+00:02:58,980 --> 00:03:00,460
+configured the way that we want it.
+
+51
+00:03:00,800 --> 00:03:01,960
+We can edit the automation.
+
+52
+00:03:02,460 --> 00:03:05,100
+We see that this is set up on
+the schedule that we wanted.
+
+53
+00:03:05,380 --> 00:03:06,680
+We have our prompt ready to go.
+
+54
+00:03:07,080 --> 00:03:11,150
+Our MCPs are configured, and we can just
+step away and let this run every day.
+
+55
+00:03:12,220 --> 00:03:16,120
+Next, let's have Devin keep our
+documentation in sync with code changes.
+
+56
+00:03:16,160 --> 00:03:20,300
+The prompt that I'll use is: Every Sunday
+night, review all PRs merged over the
+
+57
+00:03:20,320 --> 00:03:24,170
+previous seven days, with a few
+instructions around what I want to make
+
+58
+00:03:24,240 --> 00:03:25,540
+sure that Devin is aware of.
+
+59
+00:03:26,280 --> 00:03:29,670
+I wanna also make sure that I have the
+repository chosen that I want this
+
+60
+00:03:29,700 --> 00:03:34,010
+automation to run against, and then we
+can go ahead and just send this prompt,
+
+61
+00:03:34,380 --> 00:03:37,310
+and Devin will set this up for us just
+like in the previous two examples.
+
+62
+00:03:38,260 --> 00:03:39,820
+Okay, our automation is ready to go.
+
+63
+00:03:39,940 --> 00:03:44,240
+I'm gonna go ahead and click Create an
+Automation, and then I will go ahead and
+
+64
+00:03:44,280 --> 00:03:49,260
+click Open Automation. So we can kind of
+just dive in, and I'll click Edit just to
+
+65
+00:03:49,300 --> 00:03:50,220
+kind of see what we have.
+
+66
+00:03:50,280 --> 00:03:54,280
+So we have a custom schedule, weekly
+on Sunday at ten seventeen PM,
+
+67
+00:03:54,960 --> 00:03:59,200
+and we have our prompt where we have our
+actual repo tagged and everything ready to
+
+68
+00:03:59,240 --> 00:04:02,000
+go. So now that's set up as well.
+
+69
+00:04:02,100 --> 00:04:04,680
+And as you've seen, we're getting
+these going pretty quickly now.
+
+70
+00:04:05,520 --> 00:04:08,860
+Now, for the last example, we'll just ask
+Devin to manage our weekly dependency
+
+71
+00:04:08,920 --> 00:04:09,340
+updates.
+
+72
+00:04:10,740 --> 00:04:14,200
+We'll say, "Every Sunday night,
+identify all outdated dependencies,
+
+73
+00:04:14,640 --> 00:04:19,680
+group the updates by version type, update
+the dependencies, and essentially submit a
+
+74
+00:04:19,700 --> 00:04:23,150
+pull request." And for this, we'll also
+need to choose the repository that we'd
+
+75
+00:04:23,200 --> 00:04:25,420
+like, so I'll just stick with
+the previous one that I chose,
+
+76
+00:04:25,920 --> 00:04:28,300
+and we'll go ahead and drop
+this in and let Devin work.
+
+77
+00:04:29,580 --> 00:04:32,680
+Our automation is ready. We'll go
+ahead and click Create an Automation.
+
+78
+00:04:33,740 --> 00:04:37,320
+And again, we'll go ahead and open
+up this automation and have a look.
+
+79
+00:04:38,840 --> 00:04:42,260
+And if I go to Edit, we'll see
+that this is set up on a schedule.
+
+80
+00:04:43,000 --> 00:04:48,060
+We have our repo tagged, we have the
+prompt ready to go, and we have our
+
+81
+00:04:48,120 --> 00:04:49,020
+options here as well.
+
+82
+00:04:50,220 --> 00:04:53,120
+Now, what we've done is really just
+scratching the surface, because with all
+
+83
+00:04:53,160 --> 00:04:56,020
+the different connections that are
+available, either Slack, Jira,
+
+84
+00:04:56,160 --> 00:05:00,640
+Linear, or Teams, or all of the different
+MCPs, you can really connect to any data
+
+85
+00:05:00,700 --> 00:05:04,860
+source that you can imagine, either
+through an existing MCP or a custom MCP.
+
+86
+00:05:05,840 --> 00:05:08,700
+If you want more ideas on what you
+can do, click Create Automation,
+
+87
+00:05:09,020 --> 00:05:12,460
+choose Template, and you can see a bunch
+of templates that are available for you to
+
+88
+00:05:12,520 --> 00:05:14,020
+get started with just a single click.
+
+89
+00:05:15,080 --> 00:05:17,940
+And that's it. If you have any questions,
+please drop them in the comments.
+

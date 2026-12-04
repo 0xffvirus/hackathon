@@ -1,0 +1,296 @@
+1
+00:00:00,120 --> 00:00:04,681
+In this video I'm going to explain to you
+what Debits and Credits aren't, define them,
+
+2
+00:00:04,681 --> 00:00:06,600
+and show you why this...
+
+3
+00:00:06,600 --> 00:00:08,460
+is going to help
+you out.
+
+4
+00:00:08,460 --> 00:00:12,620
+[Music]
+
+5
+00:00:12,620 --> 00:00:14,960
+Hey guys, my name's James and welcome
+
+6
+00:00:14,960 --> 00:00:19,570
+back to another episode of Accounting Stuff!
+This video is the second in a series that
+
+7
+00:00:19,570 --> 00:00:24,180
+I'm creating on Accounting Basics. If you
+missed the first, check out the link that
+
+8
+00:00:24,180 --> 00:00:28,430
+I am putting in the description below. This
+video is going to be all about the differences
+
+9
+00:00:28,430 --> 00:00:32,829
+between Debits and Credits. Make sure you
+stick around to the end because I've got a
+
+10
+00:00:32,829 --> 00:00:40,070
+tip that I think is gonna help you loads!
+Exciting stuff, are you ready? Let's do this!
+
+11
+00:00:40,070 --> 00:00:44,199
+To properly understand Debits and Credits
+I think it's important to make a couple of
+
+12
+00:00:44,199 --> 00:00:51,679
+points clear so we can remove any misconceptions.
+Debits and Credits are neither good, nor bad.
+
+13
+00:00:51,679 --> 00:00:57,109
+Debits and Credits are not the same as adding
+or subtracting. Debits and Credits are words
+
+14
+00:00:57,109 --> 00:01:03,530
+used to reflect the duality or double-sided
+nature of all Financial Transactions. If you
+
+15
+00:01:03,530 --> 00:01:08,080
+need an analogy to help you visualize this...
+then you can think of Debits and Credits as
+
+16
+00:01:08,080 --> 00:01:14,650
+Heads and Tails on a coin, since there are
+equal and opposite sides to every transaction.
+
+17
+00:01:14,650 --> 00:01:19,780
+In the world of finance money doesn't magically
+appear or disappear. For money to go to one
+
+18
+00:01:19,780 --> 00:01:24,970
+account it has to come out from another. Accountants
+consider every transaction to involve a flow
+
+19
+00:01:24,970 --> 00:01:32,750
+of "Economic Benefit" from a source to a destination.
+Urgh.. what is Economic Benefit? Economic
+
+20
+00:01:32,750 --> 00:01:39,550
+Benefit is the potential for an asset to contribute
+either directly or indirectly to the flow
+
+21
+00:01:39,550 --> 00:01:44,760
+of an entity's cash. I was saying that accountants
+consider every transaction to involve a flow
+
+22
+00:01:44,760 --> 00:01:51,020
+of Economic Benefit from a source to a destination.
+Well, Credits represent the source, and Debits
+
+23
+00:01:51,020 --> 00:01:56,220
+represent the destination. Destinations that
+Economic Benefit can flow to include Assets
+
+24
+00:01:56,220 --> 00:02:01,610
+like Cash, Buildings and Amounts Owed to you
+by others, but also Expenses where business
+
+25
+00:02:01,610 --> 00:02:07,140
+pays a third party for a good or service they
+have provided, and Dividends where a business
+
+26
+00:02:07,140 --> 00:02:12,739
+distributes some of its cash to its owners.
+On the other hand, sources that Economic Benefit
+
+27
+00:02:12,739 --> 00:02:18,730
+can flow from include Owner's Equity, where
+a businesses owners give their cash to the
+
+28
+00:02:18,730 --> 00:02:23,969
+business, Liabilities such as Amounts Owed
+to a bank in exchange for a loan, or to suppliers
+
+29
+00:02:23,969 --> 00:02:29,239
+for providing a good or service, and Revenue.
+So let's bring back up that Accounting Equation
+
+30
+00:02:29,239 --> 00:02:34,530
+that we discussed in the previous video, and
+I'll prove this to you. Assets equal Liabilities
+
+31
+00:02:34,530 --> 00:02:41,150
+plus Equity. Now we know that Assets are represented
+by Debits and Liabilities by Credits, however
+
+32
+00:02:41,150 --> 00:02:45,700
+Equity is a tricky one. To understand it properly
+we have to expand it into the components that
+
+33
+00:02:45,700 --> 00:02:52,079
+make it up. Now for disclosure here... we're
+about to do some maths. Don't be afraid, we're
+
+34
+00:02:52,079 --> 00:02:55,760
+just going to do some simple rearrangement
+here. If maths isn't your thing, maybe watch
+
+35
+00:02:55,760 --> 00:02:59,580
+this next section through a couple of times
+so you can wrap your head around it. You'll
+
+36
+00:02:59,580 --> 00:03:07,489
+be okay. Equity equals Owner's Equity paid
+in less Dividends paid out plus Retained Earnings.
+
+37
+00:03:07,489 --> 00:03:12,920
+I said in the previous video that we can think
+of Retained Earnings as Profit Held for Future
+
+38
+00:03:12,920 --> 00:03:19,519
+Use. Well, Profit is made up of Revenue less
+Expenses. So let's replace Retained Earnings
+
+39
+00:03:19,519 --> 00:03:25,499
+in our Accounting Equation with Revenue less
+Expenses. We have... Equity equals Owner's
+
+40
+00:03:25,499 --> 00:03:33,260
+Equity paid in less Dividends plus Revenue
+less Expenses, and now let's take this definition
+
+41
+00:03:33,260 --> 00:03:39,540
+of Equity and break it out in our Accounting
+Equation. Assets equal Liabilities plus Owner's
+
+42
+00:03:39,540 --> 00:03:46,900
+Equity paid in less Dividends plus Revenue
+less Expenses. And finally let's do a little
+
+43
+00:03:46,900 --> 00:03:54,040
+rearrangement so we have... Dividends plus
+Expenses plus Assets equal Liabilities plus
+
+44
+00:03:54,040 --> 00:04:00,099
+Owner's Equity paid in plus Revenue. The left-hand
+side represents Debits these increase when
+
+45
+00:04:00,099 --> 00:04:06,520
+Debited and decrease when Credited. The right-hand
+side is the opposite, these are Credits. These
+
+46
+00:04:06,520 --> 00:04:11,790
+increase when Credited and decrease when Debited.
+Now I mentioned at the start of the video
+
+47
+00:04:11,790 --> 00:04:17,540
+that I have a tip for you to remember all
+this. "This is going to help you out". Well,
+
+48
+00:04:17,540 --> 00:04:26,509
+here it is... "DEALER"... D E A L E R... "DEALER".
+If you are ever in doubt which side of the
+
+49
+00:04:26,509 --> 00:04:32,720
+Accounting Equation these terms sit on then
+you only have to remember this one word. "DEALER".
+
+50
+00:04:32,720 --> 00:04:37,560
+Right, I think we covered a lot there so let's
+recap some of those main points. Debits and
+
+51
+00:04:37,560 --> 00:04:43,810
+Credits are words used to reflect the duality
+or double-sided nature of all Financial Transactions.
+
+52
+00:04:43,810 --> 00:04:48,650
+Debits represent the flow of Economic Benefit
+to the destination. Credits represent the
+
+53
+00:04:48,650 --> 00:04:55,270
+flow of Economic Benefit from the source.
+Debits include Dividends, Expenses and Assets.
+
+54
+00:04:55,270 --> 00:05:00,340
+Credits include Liabilities, Owner's Equity
+paid in, and Revenue. This is reflected through
+
+55
+00:05:00,340 --> 00:05:05,710
+the Accounting Equation which can be expanded
+and rearranged to show as... Dividends plus
+
+56
+00:05:05,710 --> 00:05:12,180
+Expenses plus Assets are equal to Liabilities
+plus Owner's Equity paid in plus Revenue.
+
+57
+00:05:12,180 --> 00:05:16,509
+An easy way to remember this is "DEALER" thank
+you for watching today's video, if you found
+
+58
+00:05:16,509 --> 00:05:20,220
+it useful give it a like. If you're interested
+in watching more don't forget to hit that
+
+59
+00:05:20,220 --> 00:05:24,320
+subscribe button, that's all for today see
+you next time!
+
+60
+00:05:24,320 --> 00:05:41,460
+[Music]
+

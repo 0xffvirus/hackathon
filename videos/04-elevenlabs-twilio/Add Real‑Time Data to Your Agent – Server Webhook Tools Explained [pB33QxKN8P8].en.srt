@@ -1,0 +1,434 @@
+1
+00:00:00,580 --> 00:00:05,739
+Welcome back to the ElevenLabs Agents
+Academy. In the previous videos, you've
+
+2
+00:00:05,740 --> 00:00:11,480
+learned how to set up your very first
+conversational agent and integrate it into
+
+3
+00:00:11,480 --> 00:00:17,560
+your website or mobile application. Now,
+as you know, we're using LLMs as the brain
+
+4
+00:00:17,560 --> 00:00:23,060
+for our agent, and we can choose between,
+you know, all the leading LLMs, as well
+
+5
+00:00:23,060 --> 00:00:29,440
+as provide our own custom LLM. However,
+these LLMs do not have access to
+
+6
+00:00:29,440 --> 00:00:35,940
+real-time information, so we will need to
+give the LLM tools to look up
+
+7
+00:00:35,940 --> 00:00:41,860
+information in real time. So in our case,
+we have our store assistant agent that
+
+8
+00:00:41,860 --> 00:00:47,790
+should be able to look up order
+information in our system. So here, I have
+
+9
+00:00:47,790 --> 00:00:54,460
+a simple e-commerce page, and I want to
+get information about my order from the
+
+10
+00:00:54,460 --> 00:01:01,400
+API. So here, I set up a simple, uh, API
+route where the agent can call
+
+11
+00:01:01,400 --> 00:01:07,940
+this API to extract some information about
+the order. So in order to set this up in
+
+12
+00:01:07,940 --> 00:01:14,020
+our ElevenLabs agent, we can head here to
+the tools section, and we have two
+
+13
+00:01:14,020 --> 00:01:20,060
+different tools available. The webhook
+tool will be called on the server side, so
+
+14
+00:01:20,060 --> 00:01:26,960
+on the ElevenLabs servers, there will be
+a call to our webhook to
+
+15
+00:01:26,960 --> 00:01:32,900
+extract some information and inject that
+into the agent. The client tool will be
+
+16
+00:01:32,900 --> 00:01:37,640
+called on the client side, so if we need
+to take some action on the client, for
+
+17
+00:01:37,640 --> 00:01:38,540
+example, to
+
+18
+00:01:39,260 --> 00:01:43,220
+change the color of the page, dim our
+screen's brightness,
+
+19
+00:01:43,920 --> 00:01:49,560
+you know, whatever action that you can
+only take on the client side, that's where
+
+20
+00:01:49,560 --> 00:01:54,780
+you would utilize the client tool in
+combination with the ElevenLabs Agent
+
+21
+00:01:54,780 --> 00:02:01,620
+SDKs. Now, in this scenario, we will call
+our server, and so this will be our order
+
+22
+00:02:01,620 --> 00:02:07,020
+backend here. We can add a description,
+"Fetch order
+
+23
+00:02:07,020 --> 00:02:13,840
+information". And what we can do is we can
+put in the URL here, and then we can
+
+24
+00:02:13,840 --> 00:02:19,540
+also add in some dynamic variables that we
+want to, uh, inject. So for example, in
+
+25
+00:02:19,540 --> 00:02:21,780
+this case, uh, the order
+
+26
+00:02:22,560 --> 00:02:28,910
+ID. So now, we can control the response
+timeout here. So depending on how quickly,
+
+27
+00:02:28,910 --> 00:02:34,359
+um, your backend would return this
+information, we could lower this, um,
+
+28
+00:02:34,360 --> 00:02:39,260
+timeout here. And what we can do is we can
+also configure this Disable
+
+29
+00:02:39,260 --> 00:02:40,160
+Interruptions,
+
+30
+00:02:40,920 --> 00:02:47,360
+so if we want to not be able to interrupt
+the agent while this tool is running. The
+
+31
+00:02:47,360 --> 00:02:53,660
+pre-tool speech, uh, configuration is if
+we want to force our agent to say that it
+
+32
+00:02:53,660 --> 00:02:58,400
+will, you know, execute the tool, and you
+know, give some context to the customer,
+
+33
+00:02:58,400 --> 00:03:04,560
+we can force that here. We can also
+configure some authentication options or
+
+34
+00:03:04,560 --> 00:03:09,980
+add in some custom headers that we want to
+call here. In our case, it's a public
+
+35
+00:03:09,980 --> 00:03:15,980
+API. That won't always be the case. Now,
+you can see here the path parameters that
+
+36
+00:03:15,980 --> 00:03:22,160
+we configured. So this is the order ID,
+and, um, it'll be, you know, a specific
+
+37
+00:03:22,160 --> 00:03:26,940
+LLM prompt, or it could be a dynamic
+variable that we're, you know, fetching
+
+38
+00:03:26,940 --> 00:03:31,940
+and kind of adding in on the client side.
+So for example, if we have a JWT on the
+
+39
+00:03:31,940 --> 00:03:37,780
+client, um, we, you know, we can sort of
+inject that as, as a dynamic variable. Uh,
+
+40
+00:03:37,780 --> 00:03:44,600
+in this case, we will, you know, have the
+agent ask, um, "Ask user for their
+
+41
+00:03:45,300 --> 00:03:51,540
+order ID," and then it'll use that order
+ID for, um, the lookup.
+
+42
+00:03:51,620 --> 00:03:57,030
+Fantastic. We can also add some specific
+query parameters here if we need that, or,
+
+43
+00:03:57,030 --> 00:04:01,100
+uh, configure dynamic variables. But for
+our case here, we'll just have the order
+
+44
+00:04:02,000 --> 00:04:06,760
+ID, um, which can be a string, could be a
+number. You know, in our case, it's a
+
+45
+00:04:06,760 --> 00:04:12,580
+number, and then we can add that tool in.
+And there we go. We can see we have a tool
+
+46
+00:04:12,580 --> 00:04:19,079
+ID, um, some stats here as well. And so
+now, in the next step, um, we can also
+
+47
+00:04:19,079 --> 00:04:24,440
+edit this as JSON if we wanted to. We can
+see here, um, you know, the details here,
+
+48
+00:04:24,440 --> 00:04:29,520
+or we can switch to the form. So for
+example, if we are, uh, managing our agent
+
+49
+00:04:29,520 --> 00:04:35,480
+via the agent CLI, uh, then, you know, we
+would get kind of this, um, JSON schema
+
+50
+00:04:35,480 --> 00:04:41,680
+here, and we could manage our tool kind of
+as code if we want to. Okay, great. So we
+
+51
+00:04:41,680 --> 00:04:48,580
+have our tool set up. And so now, if we
+go back to our store assistant agent, uh,
+
+52
+00:04:48,580 --> 00:04:55,200
+we can configure the tools for this agent,
+and we can add our custom tool here. So
+
+53
+00:04:55,200 --> 00:05:00,100
+now, we can see we have our order backend
+tool set up here, and now we can head back
+
+54
+00:05:01,000 --> 00:05:07,660
+to our agent. And in the tools section,
+we can add a custom tool, and here, we can
+
+55
+00:05:07,660 --> 00:05:13,880
+choose our order backend, and then we
+just need to save this. And so now,
+
+56
+00:05:13,880 --> 00:05:20,460
+finally, our agent can actually look up
+our order. So let's try this out.
+
+57
+00:05:21,360 --> 00:05:25,599
+Hi there, I can help you track your order
+or answer questions you might have.
+
+58
+00:05:25,600 --> 00:05:30,080
+Yeah, can you look up the status of my
+order, please?
+
+59
+00:05:30,080 --> 00:05:33,599
+I can certainly help with that. To look up
+your order, could you please provide the
+
+60
+00:05:33,600 --> 00:05:35,880
+order number? Alternatively, I can use
+your email to...
+
+61
+00:05:35,880 --> 00:05:40,820
+-Yeah, my order number is just one.
+-Okay, I found your order. The order number
+
+62
+00:05:40,820 --> 00:05:47,560
+is ORD-2024-001. It was placed on January
+15th, and the current status is
+
+63
+00:05:47,560 --> 00:05:54,380
+Shipped. The tracking number is
+TRK123456789. Is there anything else I can
+
+64
+00:05:54,380 --> 00:05:57,390
+-help you with regarding this order?
+-Yeah, um,
+
+65
+00:05:58,200 --> 00:06:02,624
+what items are in, in the order?... order
+ID.
+
+66
+00:06:02,624 --> 00:06:06,643
+Certainly, the order includes one premium
+wireless headphones and two Bluetooth
+
+67
+00:06:06,643 --> 00:06:09,643
+speakers. Anything else I can help you
+with?
+
+68
+00:06:09,643 --> 00:06:12,904
+Um, and, and how much was the shipping
+cost again?
+
+69
+00:06:12,904 --> 00:06:17,223
+The shipping cost was $15. Is there
+anything else I can help you with?
+
+70
+00:06:17,223 --> 00:06:18,923
+Uh, that's it. Thanks so much.
+
+71
+00:06:20,384 --> 00:06:22,964
+You're welcome. Have a great day.
+
+72
+00:06:24,003 --> 00:06:30,843
+Now, once the conversation is finished, we
+can look, uh, at our conversation logs
+
+73
+00:06:30,843 --> 00:06:37,403
+here. So in these conversation logs, we
+will see a summary of what happened here,
+
+74
+00:06:37,403 --> 00:06:42,864
+status of order number one, some tracking
+information. Um, but we can also look at
+
+75
+00:06:42,864 --> 00:06:49,103
+the entire transcription. Uh, and what you
+can see here is that, you know, after we
+
+76
+00:06:49,103 --> 00:06:56,003
+provided kind of our order ID, um, we then
+did a tool look up to the
+
+77
+00:06:56,003 --> 00:07:02,043
+order backend. And you can see here, um,
+the p- parameters extracted were the order
+
+78
+00:07:02,043 --> 00:07:08,023
+ID, um, the order ID was a path
+parameter, so here, one, uh, was attached
+
+79
+00:07:08,024 --> 00:07:12,484
+to our get request. And you can see that
+then our backend, um,
+
+80
+00:07:13,164 --> 00:07:16,183
+returned our success true, um,
+
+81
+00:07:16,884 --> 00:07:21,763
+and the data and so you can see here the
+order data that was returned back from the
+
+82
+00:07:21,763 --> 00:07:27,923
+backend. So now, this data is provided to
+the LLM, so it has kind of all the
+
+83
+00:07:27,923 --> 00:07:32,823
+information about our order. And so as you
+can see now, as we ask more questions
+
+84
+00:07:32,823 --> 00:07:37,403
+about this order, we don't need to
+re-fetch this information. We have it, um,
+
+85
+00:07:37,403 --> 00:07:42,844
+in the context window now off the LLM.
+And so we can then answer kind of all
+
+86
+00:07:42,844 --> 00:07:49,303
+these questions about our order ID. In the
+next video, we'll look at adding some
+
+87
+00:07:49,304 --> 00:07:56,003
+client tools to perform other actions for
+our users on the client side. Until
+
+88
+00:07:56,003 --> 00:08:01,124
+then, thanks for tuning in and I'll see
+you in the next one. Buh-bye.
+
