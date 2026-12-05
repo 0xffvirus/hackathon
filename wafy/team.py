@@ -4,7 +4,7 @@ Wafy places to them, and the books page.
 Rules this file keeps:
 - A call only records what a person said. It is attached to the item as words,
   never as proof, and it signs nothing off.
-- Only the reviewer can sign off. The server checks the role, not the page.
+- Only the accountant can sign off. The server checks the role, not the page.
 - The voice agent gets exactly three values: the item id, the question, the channel.
 """
 from __future__ import annotations
@@ -32,12 +32,12 @@ SDK_SRC = "https://cdn.jsdelivr.net/npm/@elevenlabs/client@1.37.1/dist/lib.iife.
 SDK_INTEGRITY = "sha384-d/8yGQY+hhf9z59egm0ijEXdmzEmcnCAEWHJsAPYDfVAlmU0cI6Ziq0aiMi+Klfh"
 
 MEMBERS = {
-    "fiona": {"id": "fiona", "name": "Fiona", "role": "reviewer", "title": "Reviewer",
+    "fiona": {"id": "fiona", "name": "Fiona", "role": "reviewer", "title": "Accountant",
               "does": "Signs off what Wafy cannot prove."},
-    "tom": {"id": "tom", "name": "Tom Harlow", "role": "bookkeeper", "title": "Bookkeeper",
-            "does": "Owns the query list and messages clients."},
+    "jordan": {"id": "jordan", "name": "Jordan Lee", "role": "client", "title": "Client",
+               "does": "Answers Wafy's questions. Cannot sign anything off."},
 }
-CAN = {"reviewer": {"decide", "send"}, "bookkeeper": {"send"}}
+CAN = {"reviewer": {"decide", "send"}}
 
 
 # ---- sign-in -------------------------------------------------------------------------------
@@ -132,15 +132,23 @@ def calls_for(s: dict, user: dict) -> list[dict]:
                      f"who is not the client's contact. They said: \"{_short(r.get('quote') or r['text'])}\" "
                      f"Do you want to rely on that, or should I ask {first} to confirm?")
                 why = "Answer is not from the client"
-            elif (user["role"] == "bookkeeper" and i["origin"] == "found by Wafy" and i["status"] in ("open", "acknowledged")
-                  and i.get("route", {}).get("to") != "reviewer"):
-                q = (f"For {c['name']}: {about}. I found this on the statements with no paperwork, and it is not on your "
-                     f"query list. Do you already know what it is, or should I ask {first}?")
-                why = "Not on your query list"
+            elif user["role"] == "client" and c["name"] == user["name"] and i["replies"] and \
+                    i["status"] in ("conflict", "unverified", "needs_fiona", "still_open"):
+                r = next((x for x in i["replies"] if not x.get("verified_sender")), i["replies"][-1])
+                said = f"{r['who'].split('<')[0].strip()} told us: \"{_short(r.get('quote') or r['text'])}\""
+                q, why = {
+                    "conflict": (f"Hi {first}, about {about}. {said} Your voice note said something different. "
+                                 "Can you tell me in your own words what this money was?", "Two different answers"),
+                    "unverified": (f"Hi {first}, about {about}. {said} We need to hear it from you. Is that right?",
+                                   "Your assistant answered for you"),
+                    "needs_fiona": (f"Hi {first}. {said} That is outside your current engagement, so Fiona would quote for it "
+                                    "separately. Did you ask for this yourself?", "A request outside your engagement"),
+                    "still_open": (f"Hi {first}. {i['question']}", "Still open"),
+                }[i["status"]]
             if q:
                 out.append({"id": i["id"], "client": c["name"], "folder": c["folder"], "title": i["title"],
                             "amount": _gbp(i), "why": why, "question": q})
-    return out[:3]
+    return out[:5 if user["role"] == "client" else 3]
 
 
 # ---- shared chrome -------------------------------------------------------------------------
@@ -185,17 +193,17 @@ def call_layer(user: dict, calls: list[dict]) -> str:
 CSS = """
 :root{--ink:var(--color-text)}
 .bar .tabs{display:flex;gap:2px;margin-left:10px;padding-left:12px;border-left:1px solid var(--color-border)}
-.bar .tabs a{font-size:14px;font-weight:500;text-decoration:none;color:var(--color-text-secondary);padding:7px 12px;border-radius:var(--radius-pill);transition:background var(--dur-hover) var(--ease),color var(--dur-hover) var(--ease)}
+.bar .tabs a{font-size:14px;font-weight:500;text-decoration:none;color:var(--color-text-secondary);padding:8px 12px;border-radius:var(--radius-pill);transition:background var(--dur-hover) var(--ease),color var(--dur-hover) var(--ease)}
 .bar .tabs a:hover{background:var(--color-surface-subtle);color:var(--color-text)}
 .bar .tabs a[aria-current]{background:var(--color-text);color:var(--color-surface)}
-.bar .me{display:flex;align-items:center;gap:9px;font-size:13.5px;line-height:1.2}
+.bar .me{display:flex;align-items:center;gap:8px;font-size:13.5px;line-height:1.2}
 .bar .me small{display:block;color:var(--color-text-muted);font-size:12px}
-.bar .me .av,.who .av{width:32px;height:32px;border-radius:50%;background:var(--color-text);color:var(--color-surface);display:grid;place-items:center;font-weight:700;font-size:14px;flex:none}
-.bar form{margin:0}.bar .out{padding:7px 13px;font-size:13px;font-weight:500}
-.ringer{display:inline-flex;align-items:center;gap:8px;background:var(--color-ask);border-color:var(--color-ask);color:var(--color-on-action);padding:8px 14px;font-size:13.5px}
+.bar .me .av,.who .av{width:32px;height:32px;border-radius:50%;background:var(--color-text);color:var(--color-surface);display:grid;place-items:center;font-weight:600;font-size:14px;flex:none}
+.bar form{margin:0}.bar .out{padding:8px 12px;font-size:13px;font-weight:500}
+.ringer{display:inline-flex;align-items:center;gap:8px;background:var(--color-ask);border-color:var(--color-ask);color:var(--color-on-action);padding:8px 16px;font-size:13.5px}
 .ringer:hover{background:var(--color-ask-strong)}
-.ringer i{width:8px;height:8px;border-radius:38%;background:currentColor;animation:breathe 1.6s ease-in-out infinite}
-.readonly{font-size:13.5px;color:var(--color-text-secondary);margin:14px 0 0}
+.ringer i{width:8px;height:8px;border-radius:38%;background:currentColor;}
+.readonly{font-size:13.5px;color:var(--color-text-secondary);margin:16px 0 0}
 .said figure.call{border-left-color:var(--color-ask)}
 .said + .said{margin-top:10px}
 
@@ -204,16 +212,16 @@ CSS = """
   box-shadow:0 24px 60px -18px color-mix(in srgb,var(--color-text) 60%,transparent);animation:ringin .7s var(--spring) both;
   --color-text:var(--color-on-action);--color-ask:var(--color-ask-on-dark)}
 .ring[hidden],.callscreen[hidden]{display:none}
-.ring-top{display:flex;gap:14px;align-items:center}
-.ring-top small{display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;opacity:.7;margin-bottom:3px}
+.ring-top{display:flex;gap:16px;align-items:center}
+.ring-top small{display:block;font-size:12px;opacity:.7;margin-bottom:4px}
 .ring-top b{display:block;font-size:16.5px;line-height:1.25}.ring-top .r-sub{font-size:13.5px;opacity:.75}
 .rings{position:relative;flex:none;width:52px;height:52px;display:grid;place-items:center}
 .rings i{position:absolute;inset:0;border-radius:50%;border:1.5px solid var(--color-ask);animation:ripple 2s cubic-bezier(.25,1,.5,1) infinite}
 .rings i + i{animation-delay:1s}
-.r-why{font-size:13.5px;margin:14px 0 16px;opacity:.85}
+.r-why{font-size:13.5px;margin:16px 0 16px;opacity:.85}
 .ring-act{display:flex;gap:8px;flex-wrap:wrap}
 .ring button,.callscreen button{border-color:transparent}
-.ring .answer{background:var(--color-on-action);color:var(--ink);padding:10px 22px}
+.ring .answer{background:var(--color-on-action);color:var(--ink);padding:10px 24px}
 .ring .answer:hover{background:var(--color-surface-subtle)}
 .quiet{background:color-mix(in srgb,var(--color-on-action) 12%,transparent);color:var(--color-on-action);padding:10px 16px;font-weight:500}
 .quiet:hover{background:color-mix(in srgb,var(--color-on-action) 20%,transparent);box-shadow:none}
@@ -224,64 +232,64 @@ CSS = """
   background:var(--ink) url('/brand/patterns/svg/05-ask-ripple-hero-dark.svg') center/cover;animation:fade .35s var(--ease) both;
   --color-text:var(--color-on-action);--color-ask:var(--color-ask-on-dark)}
 .cs-in{width:min(620px,100%);padding:36px 20px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px}
-.cs-head small{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;opacity:.65;margin-bottom:6px}
-.cs-head b{font-size:22px;letter-spacing:-.01em;line-height:1.25}
-.cs-p{margin:22px 0 4px}
+.cs-head small{display:block;font-size:12px;opacity:.65;margin-bottom:6px}
+.cs-head b{font-size:22px;line-height:1.25}
+.cs-p{margin:24px 0 4px}
 .cs-status{font-size:14px;margin:0;opacity:.75;min-height:1.4em}
 .cs-q[hidden]{display:none}
-.cs-q{font-size:15px;line-height:1.5;margin:14px 0 0;padding:14px 16px;border-radius:14px;text-align:left;background:color-mix(in srgb,var(--color-on-action) 8%,transparent)}
-.cs-log{list-style:none;margin:14px 0 0;padding:0;width:100%;display:flex;flex-direction:column;gap:8px;max-height:30vh;overflow:auto}
-.cs-log li{max-width:86%;padding:10px 14px;border-radius:16px;font-size:15px;line-height:1.45;text-align:left;animation:rise .45s var(--spring) both;
+.cs-q{font-size:15px;line-height:1.5;margin:16px 0 0;padding:16px 16px;border-radius:14px;text-align:left;background:color-mix(in srgb,var(--color-on-action) 8%,transparent)}
+.cs-log{list-style:none;margin:16px 0 0;padding:0;width:100%;display:flex;flex-direction:column;gap:8px;max-height:30vh;overflow:auto}
+.cs-log li{max-width:86%;padding:10px 16px;border-radius:16px;font-size:15px;line-height:1.45;text-align:left;animation:rise .45s var(--spring) both;
   background:color-mix(in srgb,var(--color-on-action) 10%,transparent);align-self:flex-start}
 .cs-log li.me{align-self:flex-end;background:var(--color-on-action);color:var(--ink)}
 .cs-log li.note{align-self:center;background:none;opacity:.7;font-size:13.5px;text-align:center}
 .cs-type{display:flex;gap:8px;width:100%;margin-top:12px}.cs-type[hidden]{display:none}
-.cs-type input{flex:1;font:inherit;padding:11px 16px;border-radius:var(--radius-pill);border:1px solid color-mix(in srgb,var(--color-on-action) 30%,transparent);background:transparent;color:inherit}
+.cs-type input{flex:1;font:inherit;padding:12px 16px;border-radius:var(--radius-pill);border:1px solid color-mix(in srgb,var(--color-on-action) 30%,transparent);background:transparent;color:inherit}
 .cs-type input::placeholder{color:color-mix(in srgb,var(--color-on-action) 55%,transparent)}
 .cs-type button{background:var(--color-on-action);color:var(--ink)}
 .cs-act{display:flex;gap:10px;margin-top:20px}
-.hang{background:var(--color-error);color:var(--color-on-action);padding:11px 26px}.hang:hover{background:var(--color-error);filter:brightness(1.1)}
-.cs-fine{font-size:12.5px;opacity:.55;margin:18px 0 0;max-width:44ch}
+.hang{background:var(--color-error);color:var(--color-on-action);padding:12px 24px}.hang:hover{background:var(--color-error);filter:brightness(1.1)}
+.cs-fine{font-size:12.5px;opacity:.55;margin:16px 0 0;max-width:44ch}
 
 .login{min-height:100vh;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
 .login .art{position:relative;color:var(--color-on-action);background:var(--ink) url('/brand/patterns/svg/01-tick-field-hero-dark.svg') center/cover;
   padding:48px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}
 .login .art img{height:44px;width:auto;align-self:flex-start}
-.login .art h1{font-size:clamp(34px,4.4vw,58px);line-height:1.04;letter-spacing:-.03em;margin:0 0 14px;animation:rise .8s var(--spring) both .1s}
+.login .art h1{font-size:clamp(34px,4.4vw,58px);line-height:1.04;letter-spacing:-.03em;margin:0 0 16px;animation:rise .8s var(--spring) both .1s}
 .login .art p{font-size:17px;opacity:.75;max-width:36ch;margin:0;animation:rise .8s var(--spring) both .2s}
-.login .art pre{font-family:"Plex Mono",ui-monospace,monospace;font-size:11px;line-height:1.05;margin:0;opacity:.5;align-self:flex-start}
+.login .art pre{font-family:"Plex Mono",ui-monospace,monospace;font-size:12px;line-height:1.05;margin:0;opacity:.5;align-self:flex-start}
 .login .door{display:grid;place-items:center;padding:40px 24px;background:var(--color-canvas)}
 .login .door > div{width:min(400px,100%)}
-.login h2{font-size:26px;letter-spacing:-.02em;text-transform:none;color:var(--color-text);margin:0 0 6px;font-weight:700}
-.login .sub{color:var(--color-text-secondary);margin:0 0 26px}
-.who{display:flex;align-items:center;gap:14px;width:100%;text-align:left;background:var(--color-surface);color:var(--color-text);border:1px solid var(--color-border);
-  border-radius:18px;padding:16px 18px;margin-bottom:12px;font-weight:400;animation:rise .7s var(--spring) both;animation-delay:calc(var(--i)*80ms + 200ms)}
+.login h2{font-size:26px;letter-spacing:-.02em;text-transform:none;color:var(--color-text);margin:0 0 6px;font-weight:600}
+.login .sub{color:var(--color-text-secondary);margin:0 0 24px}
+.who{display:flex;align-items:center;gap:16px;width:100%;text-align:left;background:var(--color-surface);color:var(--color-text);border:1px solid var(--color-border);
+  border-radius:18px;padding:16px 16px;margin-bottom:12px;font-weight:400;animation:rise .7s var(--spring) both;animation-delay:calc(var(--i)*80ms + 200ms)}
 .who:hover{background:var(--color-surface);border-color:var(--color-text);box-shadow:var(--shadow-card,0 8px 24px -14px rgb(0 0 0/.3));transform:translateY(-1px)}
 .who .av{width:42px;height:42px;font-size:17px}
 .who b{display:block;font-size:16px}.who small{color:var(--color-text-secondary);font-size:13.5px}
-.who .role{margin-left:auto;font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--color-text-muted);font-weight:600}
+.who .role{margin-left:auto;font-size:12px;color:var(--color-text-muted);font-weight:600}
 .login label{display:block;font-size:13.5px;font-weight:600;margin:0 0 6px}
-.login input[type=password]{width:100%;font:inherit;padding:12px 14px;border-radius:12px;border:1px solid var(--color-border-control);background:var(--color-surface);margin-bottom:20px}
+.login input[type=password]{width:100%;font:inherit;padding:12px 16px;border-radius:12px;border:1px solid var(--color-border-control);background:var(--color-surface);margin-bottom:20px}
 .login .err{color:var(--color-error);font-weight:600;margin:0 0 16px}
-.login .fine{font-size:12.5px;color:var(--color-text-muted);margin-top:18px}
+.login .fine{font-size:12.5px;color:var(--color-text-muted);margin-top:16px}
 @media(max-width:820px){.login{grid-template-columns:1fr}.login .art{padding:28px 24px;min-height:38vh}.login .art pre{display:none}}
 
-.bk-head{position:relative;border-radius:var(--radius-card);overflow:hidden;padding:30px 28px;margin-bottom:24px;color:var(--color-on-action);
+.bk-head{position:relative;border-radius:var(--radius-card);overflow:hidden;padding:32px 28px;margin-bottom:24px;color:var(--color-on-action);
   background:var(--ink) url('/brand/patterns/svg/02-ledger-rules-dark-subtle.svg') center/cover}
 .bk-head h1{margin:0 0 4px;font-size:30px;letter-spacing:-.02em}.bk-head p{margin:0;opacity:.75}
-.pills{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
-.pills a{text-decoration:none;font-size:14px;font-weight:500;padding:8px 14px;border-radius:var(--radius-pill);border:1px solid var(--color-border);background:var(--color-surface)}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px}
+.pills a{text-decoration:none;font-size:14px;font-weight:500;padding:8px 16px;border-radius:var(--radius-pill);border:1px solid var(--color-border);background:var(--color-surface)}
 .pills a[aria-current]{background:var(--color-text);color:var(--color-surface);border-color:var(--color-text)}
 .figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
-.fig{background:var(--color-surface);border:1px solid var(--color-border);border-radius:18px;padding:18px;animation:rise .6s var(--spring) both;animation-delay:calc(var(--i)*60ms)}
-.fig small{font-size:11.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--color-text-muted);font-weight:600}
+.fig{background:var(--color-surface);border:1px solid var(--color-border);border-radius:18px;padding:16px;animation:rise .6s var(--spring) both;animation-delay:calc(var(--i)*60ms)}
+.fig small{font-size:12px;color:var(--color-text-muted);font-weight:600}
 .fig b{display:block;font-size:26px;letter-spacing:-.02em;font-variant-numeric:tabular-nums;margin:6px 0 4px}
 .fig span{font-size:13.5px;color:var(--color-text-secondary);line-height:1.35;display:block}
 .checks{display:grid;gap:8px}
 .checks div{display:flex;gap:10px;align-items:baseline;background:var(--color-surface);border:1px solid var(--color-border);border-radius:14px;padding:12px 16px;font-size:14.5px}
 .checks div{flex-wrap:wrap}.checks b{flex:none}.checks span{color:var(--color-text-secondary);min-width:0;flex:1 1 240px}.tbl td:nth-child(3){white-space:nowrap}
 .kinds{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 12px}
-.kinds button{background:var(--color-surface);color:var(--color-text);border:1px solid var(--color-border);padding:7px 14px;font-size:13.5px;font-weight:500}
+.kinds button{background:var(--color-surface);color:var(--color-text);border:1px solid var(--color-border);padding:8px 16px;font-size:13.5px;font-weight:500}
 .kinds button.on{background:var(--color-text);color:var(--color-surface);border-color:var(--color-text)}
 .tbl{max-height:70vh}.tbl .st.none{background:none;color:var(--color-text-muted);padding-left:0;font-weight:500}.tbl .st:empty{display:none}
 .prov{font-size:12.5px;color:var(--color-text-muted);margin:12px 0 0}
@@ -291,11 +299,11 @@ CSS = """
 .tools .n{font-size:13.5px;color:var(--color-text-muted)}
 .tbl{background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-card);overflow:auto}
 .tbl table{width:100%;border-collapse:collapse;font-size:14px}
-.tbl th{text-align:left;font-size:11.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--color-text-muted);font-weight:600;padding:12px 16px;border-bottom:1px solid var(--color-border);position:sticky;top:0;background:var(--color-surface);cursor:pointer;white-space:nowrap}
-.tbl td{padding:11px 16px;border-bottom:1px solid var(--color-border);vertical-align:top}
+.tbl th{text-align:left;font-size:12px;color:var(--color-text-muted);font-weight:600;padding:12px 16px;border-bottom:1px solid var(--color-border);position:sticky;top:0;background:var(--color-surface);cursor:pointer;white-space:nowrap}
+.tbl td{padding:12px 16px;border-bottom:1px solid var(--color-border);vertical-align:top}
 .tbl tr:last-child td{border-bottom:0}.tbl tbody tr:hover{background:var(--color-surface-subtle)}
 .tbl .num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:600}
-.tbl .st{font-size:12px;font-weight:600;padding:3px 9px;border-radius:var(--radius-pill);white-space:nowrap;background:var(--color-open-soft);color:var(--color-open)}
+.tbl .st{font-size:12px;font-weight:600;padding:4px 8px;border-radius:var(--radius-pill);white-space:nowrap;background:var(--color-open-soft);color:var(--color-open)}
 .tbl .st.ok{background:var(--color-proved-soft);color:var(--color-proved)}.tbl .st.ask{background:var(--color-ask-soft);color:var(--color-ask)}
 .tbl .st.err{background:var(--color-error-soft);color:var(--color-error)}
 @media(max-width:900px){.bar .tabs{margin-left:0;padding-left:0;border:0}.bar .me span:last-child,.bar .ctx{display:none}.bar{flex-wrap:wrap;gap:8px}
@@ -423,8 +431,9 @@ def login_page(error: str = "") -> str:
 
 
 ITEM_STATUS = {"cleared": ("ok", "Matched to the penny"), "accepted": ("ok", "Signed off"), "answered": ("ask", "Answered in words"),
-               "proposed": ("ask", "For the reviewer"), "conflict": ("err", "Two answers"), "unverified": ("ask", "Sender not verified"),
-               "acknowledged": ("", "Client replied, no document"), "open": ("", "No reply")}
+               "proposed": ("ask", "For the accountant"), "conflict": ("err", "Two answers"), "unverified": ("ask", "Sender not verified"),
+               "acknowledged": ("", "Client replied, no document"), "open": ("", "No reply"),
+               "still_open": ("", "Still open"), "needs_fiona": ("ask", "For the accountant")}
 
 
 UNIFIED = HERE.parent / "unified" / "data" / "unified.jsonl"

@@ -21,8 +21,8 @@ class Books(unittest.TestCase):
 
     def test_only_the_reviewer_signs_off(self):
         self.assertTrue(team.can(team.MEMBERS["fiona"], "decide"))
-        self.assertFalse(team.can(team.MEMBERS["tom"], "decide"))
+        self.assertFalse(team.can(team.MEMBERS["jordan"], "decide"))
 
     def test_cookie_cannot_be_forged(self):
         self.assertIsNone(team.who("wafy_user=fiona.deadbeef"))
-        self.assertEqual(team.who(team.cookie_for("tom").split(";")[0])["id"], "tom")
+        self.assertEqual(team.who(team.cookie_for("jordan").split(";")[0])["id"], "jordan")

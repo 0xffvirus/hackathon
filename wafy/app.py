@@ -1,4 +1,4 @@
-"""The chase screen for Tom and Fiona.
+"""The chase screen for Fiona, and for Jordan Lee to answer Wafy.
 
     python3 -m wafy.app [--pack pack] [--port 8010]
 
@@ -22,26 +22,29 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import parse_qs, quote, urlparse
 
-from . import agents, chase, close, docs, team, ui
+from . import agents, chase, close, docs, team, ui, voice
 
 HERE = Path(__file__).resolve().parent
 OUT = Path("out")
 ROOT = Path("pack")
+CLIENT = os.environ.get("WAFY_CLIENT", "jordan-lee")  # the demo runs on one client; set WAFY_CLIENT=all for every client
 e = html.escape
 
 STATUS = {
     "cleared": ("proved", "Cleared by a document"),
-    "accepted": ("proved", "Accepted by reviewer"),
+    "accepted": ("proved", "Accepted by the accountant"),
     "answered": ("proposed", "Answered, waiting for Fiona"),
     "proposed": ("proposed", "Firm's records explain it, for Fiona"),
     "unverified": ("ask", "Unverified sender, for Fiona"),
     "conflict": ("error", "Conflict, for Fiona"),
+    "needs_fiona": ("ask", "Outside the engagement, for Fiona"),
+    "still_open": ("open", "Still open, chase again"),
     "acknowledged": ("open", "Seen, no answer yet"),
     "open": ("open", "No reply"),
 }
 GROUPS = [
-    ("For Fiona to decide", ("conflict", "unverified", "answered", "proposed")),
-    ("Still needs an answer", ("acknowledged", "open")),
+    ("For Fiona to decide", ("conflict", "unverified", "needs_fiona", "answered", "proposed")),
+    ("Still needs an answer", ("still_open", "acknowledged", "open")),
     ("Done", ("cleared", "accepted")),
 ]
 
@@ -86,24 +89,24 @@ a{color:inherit}
 header.top{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:20px}
 header.top .sp{flex:1}
 .tabs{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 20px}
-.tab{padding:8px 14px;border-radius:var(--radius-pill);border:1px solid var(--color-border);text-decoration:none;background:var(--color-surface);font-weight:500}
+.tab{padding:8px 16px;border-radius:var(--radius-pill);border:1px solid var(--color-border);text-decoration:none;background:var(--color-surface);font-weight:500}
 .tab[aria-current]{background:var(--color-text);color:var(--color-surface);border-color:var(--color-text)}
 .tab small{opacity:.7;font-weight:400;margin-left:4px}
 h1{font-size:28px;letter-spacing:-.02em;margin:0 0 4px}
-h2{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--color-text-secondary);margin:28px 0 10px}
+h2{font-size:13px;color:var(--color-text-secondary);margin:28px 0 10px}
 .lead{color:var(--color-text-secondary);margin:0 0 16px;max-width:70ch}
 .grid{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:24px;align-items:start}
 @media(max-width:900px){.grid{grid-template-columns:1fr}}
 .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:0 0 8px}
 @media(max-width:600px){.tiles{grid-template-columns:repeat(2,1fr)}}
-.tile{background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-card);padding:12px 14px}
+.tile{background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-card);padding:12px 16px}
 .tile b{display:block;font-size:26px;font-variant-numeric:tabular-nums}
 .tile span{color:var(--color-text-secondary);font-size:13px}
-.card{background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-card);padding:14px 16px;margin:0 0 10px}
+.card{background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-card);padding:16px 16px;margin:0 0 10px}
 .card .row{display:flex;gap:12px;align-items:baseline;flex-wrap:wrap}
 .card .t{font-weight:600;flex:1;min-width:180px}
 .card .amt{font-variant-numeric:tabular-nums;font-weight:600}
-.pill{font-size:12px;padding:3px 10px;border-radius:var(--radius-pill);border:1px solid var(--color-border);white-space:nowrap}
+.pill{font-size:12px;padding:4px 10px;border-radius:var(--radius-pill);border:1px solid var(--color-border);white-space:nowrap}
 .pill.proved{background:var(--color-proved-soft);color:var(--color-proved);border-color:transparent}
 .pill.error{background:var(--color-error-soft);color:var(--color-error);border-color:transparent}
 .pill.ask{background:var(--color-ask-soft);color:var(--color-ask-strong);border-color:transparent}
@@ -113,7 +116,7 @@ h2{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--colo
 .src{font-size:13px;margin:4px 0;display:flex;gap:8px;flex-wrap:wrap}
 .src.rec{display:block}.src.rec .tag{display:block}
 .src a{text-decoration:underline;text-underline-offset:2px}
-.tag{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--color-text-muted);min-width:64px}
+.tag{font-size:12px;color:var(--color-text-muted);min-width:64px}
 .reply{border-left:3px solid var(--color-border);padding:4px 0 4px 12px;margin:8px 0}
 .reply.bad{border-color:var(--color-ask)}
 .reply q{quotes:none;display:block}
@@ -122,9 +125,9 @@ h2{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--colo
 .warn{background:var(--color-error-soft);color:var(--color-error);border-radius:var(--radius-small);padding:8px 12px;margin:8px 0}
 .rule{background:var(--color-surface-subtle);border-radius:var(--radius-small);padding:8px 12px;margin:8px 0;font-size:14px}
 .agent{border-left:3px solid var(--color-ask);padding:6px 12px;margin:8px 0;font-size:14px}
-.agent b{font-size:11px;text-transform:uppercase;letter-spacing:.06em;display:block;color:var(--color-ask)}
+.agent b{font-size:12px;display:block;color:var(--color-ask)}
 .agent small{display:block;color:var(--color-text-secondary);margin-top:2px}
-.rule b{font-size:11px;text-transform:uppercase;letter-spacing:.06em;display:block;color:var(--color-text-secondary)}
+.rule b{font-size:12px;display:block;color:var(--color-text-secondary)}
 details summary{cursor:pointer;font-size:13px;color:var(--color-text-secondary);margin-top:6px}
 form.inline{display:inline}
 button{font:inherit;font-weight:600;padding:8px 16px;border-radius:var(--radius-pill);border:1px solid var(--color-text);background:var(--color-text);color:var(--color-surface);cursor:pointer}
@@ -133,7 +136,7 @@ button.ghost{background:transparent;color:var(--color-text)}
 .side{position:sticky;top:16px}
 pre.msg{white-space:pre-wrap;font-family:var(--font-sans);background:var(--color-surface-subtle);border-radius:var(--radius-small);padding:12px;margin:8px 0;font-size:14px}
 .note{font-size:13px;color:var(--color-text-secondary)}
-.flash{background:var(--color-ask-soft);color:var(--color-ask-strong);border-radius:var(--radius-small);padding:10px 14px;margin:0 0 16px}
+.flash{background:var(--color-ask-soft);color:var(--color-ask-strong);border-radius:var(--radius-small);padding:10px 16px;margin:0 0 16px}
 table.raw{border-collapse:collapse;font-family:var(--font-mono);font-size:12.5px;width:100%}
 table.raw td{padding:2px 8px;border-bottom:1px solid var(--color-border);white-space:pre-wrap;vertical-align:top}
 table.raw td.n{color:var(--color-text-muted);text-align:right;user-select:none;width:1%}
@@ -165,7 +168,7 @@ def decisions() -> dict:
 
 
 def state(week: bool) -> dict:
-    s = chase.run(ROOT, with_replies=week)
+    s = chase.run(ROOT, only=None if CLIENT == "all" else CLIENT, with_replies=week)
     agents.run(ROOT, s)
     done = decisions()
     for c in s["clients"]:
@@ -173,10 +176,10 @@ def state(week: bool) -> dict:
             d = done.get(i["id"])
             if d and week:
                 i["decision"] = d
-                i["status"] = "accepted" if d["action"] == "accept" else "open"
+                i["status"] = "accepted" if d["action"] == "accept" or i["status"] == "needs_fiona" else "open"
         count = lambda *st: sum(1 for i in c["items"] if i["status"] in st)
-        c["counts"] = {"cleared": count("cleared", "accepted"), "for_reviewer": count("answered", "conflict", "unverified", "proposed"),
-                       "still_open": count("open", "acknowledged"), "total": len(c["items"])}
+        c["counts"] = {"cleared": count("cleared", "accepted"), "for_reviewer": count("answered", "conflict", "unverified", "needs_fiona", "proposed"),
+                       "still_open": count("open", "acknowledged", "still_open"), "total": len(c["items"])}
         sender = next((i["asked"]["by"] for i in c["items"] if i.get("asked")), "Tom").split()[0]
         agents.write_message(c, sender)
         kept = [i for i in c["items"] if i.get("route", {}).get("to") == "reviewer" and i.get("decision", {}).get("action") != "ask again"]
@@ -226,24 +229,26 @@ def item_card(i: dict, week: bool) -> str:
         p = i["proof"]
         h.append(f"<div class='proof'>Document {e(p['merchant'] or '')} {p['document_date']:%d/%m/%Y}: total {chase.gbp(p['document_total'])} "
                  f"− statement {chase.gbp(p['statement_amount'])} = difference {chase.gbp(p['difference'])}. Checked by code.</div>")
-    if i.get("conflict") and i["status"] in ("conflict", "unverified"):
+    if i.get("note"):
+        h.append(f"<div class='note'>{e(i['note'])}</div>")
+    if i.get("conflict") and i["status"] in ("conflict", "unverified", "needs_fiona"):
         h.append(f"<div class='warn'>{e(i['conflict'])}</div>")
     for rule in i.get("rule_notes", []):
         h.append(f"<div class='rule'><b>UK rule to check</b>{e(rule)}</div>")
     if i.get("decision"):
         d = i["decision"]
-        h.append(f"<div class='note'>Reviewer decision: {e(d['action'])} at {e(d['at'])} UTC.</div>")
+        h.append(f"<div class='note'>Accountant decision: {e(d['action'])} at {e(d['at'])} UTC.</div>")
     elif i["status"] == "proposed":
         h.append(f"<div class='actions'><form class='inline' method='post' action='/decide'>"
                  f"<input type='hidden' name='id' value='{e(i['id'])}'><input type='hidden' name='client' value='{e(i['folder'])}'>"
                  "<button name='action' value='accept'>Confirm, no need to ask</button> "
                  "<button class='ghost' name='action' value='ask again'>Ask the client anyway</button></form></div>")
-    elif week and i["status"] in ("answered", "conflict", "unverified"):
+    elif week and i["status"] in ("answered", "conflict", "unverified", "needs_fiona"):
         h.append(f"<div class='actions'><form class='inline' method='post' action='/decide'>"
                  f"<input type='hidden' name='id' value='{e(i['id'])}'><input type='hidden' name='client' value='{e(i['folder'])}'>"
                  + ("<button name='action' value='ask again'>Ask the client to confirm</button> "
                     "<button class='ghost' name='action' value='accept'>Accept anyway</button>"
-                    if i["status"] in ("conflict", "unverified") else
+                    if i["status"] in ("conflict", "unverified", "needs_fiona") else
                     "<button name='action' value='accept'>Accept the answer</button> "
                     "<button class='ghost' name='action' value='ask again'>Ask the client again</button>")
                  + "</form></div>")
@@ -356,7 +361,14 @@ def raw(q: dict) -> bytes:
     suffix = path.suffix.lower()
     if suffix in (".jpg", ".jpeg", ".png"):
         return page(rel, head + f"<img class='doc' src='/file?path={quote(rel)}' alt='source document'>")
-    if suffix == ".pdf":
+    if suffix in voice.AUDIO:
+        heard = voice.cache_path(path)
+        return page(rel, head + f"<audio controls src='/file?path={quote(rel)}'></audio>" + (
+            f"<p class='lead'>Transcribed from this audio by ElevenLabs speech-to-text:</p><p>{e(heard.read_text(encoding='utf-8'))}</p>"
+            if heard.exists() else ""))
+    if suffix == ".json" and path.name.startswith("transactions"):  # one transaction per row, in file order
+        lines = [json.dumps(t, ensure_ascii=False) for t in json.loads(path.read_text(encoding="utf-8"))["Data"]["Transaction"]]
+    elif suffix == ".pdf":
         pages = docs.text_of(path).split("\f")
         lines = pages[int(q.get("page", ["1"])[0]) - 1].splitlines()
     elif suffix == ".xlsx":

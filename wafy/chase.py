@@ -10,6 +10,7 @@ Rules this file keeps:
 """
 from __future__ import annotations
 
+import hashlib
 import json
 import re
 import zipfile
@@ -19,7 +20,7 @@ from email import message_from_bytes, policy
 from pathlib import Path
 from xml.etree import ElementTree as ET
 
-from . import docs, readers
+from . import docs, gaps, readers, voice
 
 NS = {"m": "http://schemas.openxmlformats.org/spreadsheetml/2006/main"}
 MONEY = re.compile(r"(?:£|GBP\s?)\s?([\d,]+(?:\.\d{2})?)")
@@ -276,10 +277,14 @@ def read_replies(root: Path, folder: str, since: date | None, staff: set[str]) -
             att = ATTACHED.search(text)
             if att:
                 f = chat.parent / att.group(1)
-                if f.stem in transcripts:
+                heard = voice.transcribe(f, root) if f.suffix.lower() in voice.AUDIO and f.exists() else None
+                if heard:  # speech-to-text on the audio itself, not the pack's transcript
+                    out.append({"when": when, "who": who, "channel": "voice note", "kind": "text",
+                                "text": heard["text"], "transcribed_by": heard["by"], "source": heard["source"]})
+                elif f.stem in transcripts:
                     t = transcripts[f.stem]
                     out.append({"when": when, "who": who, "channel": "voice note", "kind": "text",
-                                "text": t.read_text(encoding="utf-8").strip(),
+                                "text": t.read_text(encoding="utf-8").strip(), "transcribed_by": "the pack's transcript",
                                 "source": {"file": docs.rel(t, root), "row": 1}})
                 elif f.suffix.lower() in (".jpg", ".jpeg", ".png", ".pdf") and f.exists():
                     out.append({"when": when, "who": who, "channel": "WhatsApp photo", "kind": "document",
@@ -296,10 +301,26 @@ def read_replies(root: Path, folder: str, since: date | None, staff: set[str]) -
             when = msg["date"].datetime.replace(tzinfo=None)
         except (AttributeError, TypeError, ValueError):
             when = datetime.combine(since or date.today(), datetime.min.time())
+        attached = []
+        for a in msg.iter_attachments():
+            name = a.get_filename() or ""
+            if Path(name).suffix.lower() not in (".pdf", ".jpg", ".jpeg", ".png"):
+                continue
+            data = a.get_content()
+            f = docs.CACHE / "attachments" / hashlib.sha1(data).hexdigest()[:12] / Path(name).name
+            if not f.exists():
+                f.parent.mkdir(parents=True, exist_ok=True)
+                f.write_bytes(data)
+            attached.append({**docs.read_receipt(f, root), "name": name})
         out.append({"when": when, "who": str(msg["from"] or ""), "channel": "email", "kind": "text",
-                    "text": f"{msg['subject']}\n{body.get_content() if body else ''}".strip(),
+                    "text": f"{msg['subject']}\n{body.get_content() if body else ''}".strip(), "attachments": attached,
                     "source": {"file": docs.rel(p, root), "row": 1}})
-    return sorted(out, key=lambda r: r["when"])
+    seen, once = set(), []
+    for r in sorted(out, key=lambda r: r["when"]):  # the same reply imported twice counts once
+        key = (r["who"], r["channel"], r["text"], r.get("document", {}).get("file"))
+        if key not in seen:
+            seen.add(key); once.append(r)
+    return once
 
 
 RULE_NOTES = [
@@ -321,6 +342,8 @@ def apply_replies(items: list[dict], lines_by_id: dict[str, dict], replies: list
         verified = bool(first) and first in who and "assistant" not in who
         note = {"when": r["when"], "who": r["who"], "channel": r["channel"], "text": r["text"],
                 "source": r["source"], "verified_sender": verified}
+        if r.get("transcribed_by"):
+            note["transcribed_by"] = r["transcribed_by"]
         live = [i for i in items if i["status"] != "cleared"]
         if r["kind"] == "document":
             d = r["document"]
@@ -379,7 +402,7 @@ def apply_replies(items: list[dict], lines_by_id: dict[str, dict], replies: list
 
 def draft(first_name: str, items: list[dict], sender: str, limit: int = 6) -> str:
     """One short message. Items already asked come first, then the largest new ones."""
-    need = [i for i in items if i["status"] in ("open", "acknowledged")]
+    need = [i for i in items if i["status"] in ("open", "acknowledged", "still_open")]
     need.sort(key=lambda i: (i["origin"] != "query list", -(i["amount"] or 0)))
     got = [i for i in items if i["status"] == "cleared"]
     out = [f"Hi {first_name},"]
@@ -421,6 +444,8 @@ def run(root: Path, only: str | None = None, with_replies: bool = True) -> dict:
     out = {"generated_from": docs.rel(root, root.parent), "clients": []}
     for folder, c in clients.items():
         items, cover = items_for(root, folder, c["name"], c["queries"])
+        ctx = gaps.load(root, folder)
+        found = gaps.attach(items, gaps.find(ctx)) if ctx else None
         lines_by_id = {l["id"]: l for l in spend_lines(root, folder)}
         since = min((q["sent_on"] for q in c["queries"] if q["sent_on"]), default=None)
         replies = read_replies(root, folder, since, {"Fiona", "Tom"}) if with_replies else []
@@ -428,12 +453,14 @@ def run(root: Path, only: str | None = None, with_replies: bool = True) -> dict:
         hello, sender = (contact or c["name"]).split()[0], c["queries"][0]["sent_by"].split()[0]
         before = draft(hello, items, sender)
         loose = apply_replies(items, lines_by_id, replies, contact)
+        if ctx:
+            gaps.after_replies(root, folder, c["name"], contact, items, replies, ctx)
         count = lambda *s: sum(1 for i in items if i["status"] in s)
         out["clients"].append({
-            "folder": folder, "name": c["name"], "contact": contact, "items": items, "cover": cover,
+            "folder": folder, "name": c["name"], "contact": contact, "items": items, "cover": cover, "gaps": found,
             "replies_read": len(replies), "replies_unlinked": loose,
-            "counts": {"cleared": count("cleared"), "for_reviewer": count("answered", "conflict", "unverified"),
-                       "still_open": count("open", "acknowledged"), "total": len(items)},
+            "counts": {"cleared": count("cleared"), "for_reviewer": count("answered", "conflict", "unverified", "needs_fiona"),
+                       "still_open": count("open", "acknowledged", "still_open"), "total": len(items)},
             "first_message": before,
             "next_message": draft(hello, items, sender),
         })

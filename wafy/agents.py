@@ -194,7 +194,7 @@ def _figures_ok(text: str, allowed: set[Decimal], first_name: str) -> bool:
 
 def write_message(client: dict, sender: str) -> None:
     first = (client["contact"] or client["name"]).split()[0]
-    need = [i for i in client["items"] if i["status"] in ("open", "acknowledged")]
+    need = [i for i in client["items"] if i["status"] in ("open", "acknowledged", "still_open")]
     need.sort(key=lambda i: (i["origin"] != "query list", -(i["amount"] or 0)))
     now, later = need[:ASK_LIMIT], need[ASK_LIMIT:]
     got = [i for i in client["items"] if i["status"] == "cleared"]
@@ -214,7 +214,8 @@ def write_message(client: dict, sender: str) -> None:
     allowed = {i["amount"] for i in now + got if i["amount"] is not None}
     for i in now:
         allowed |= {Decimal(a.replace(",", "")) for a in chase.MONEY.findall(i["question"])}
-    if text and _figures_ok(text.strip(), allowed, first):
+    usd = lambda t: set(re.findall(r"\$[\d,]+(?:\.\d{2})?", t))  # dollar amounts must be copied from the brief too
+    if text and _figures_ok(text.strip(), allowed, first) and usd(text) <= usd(brief):
         client["message"], client["message_by"] = text.strip(), MODEL
 
 
