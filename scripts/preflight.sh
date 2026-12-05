@@ -205,20 +205,28 @@ fi
 # ---------------------------------------------------------------- git
 section "Git"
 cd "$ROOT"
+# Team decision (5 Dec): demo/.env is committed so teammates can run the demo, which is safe only
+# while the repo stays private. Any other env file, or a public repo, is a FAIL.
 tracked=$(git ls-files | grep -E '(^|/)\.env(\..+)?$' | grep -vE '\.env\.example$' || true)
-if [[ -n $tracked ]]; then fail "env files tracked by git: $(tr '\n' ' ' <<<"$tracked")"; else pass "no .env file tracked"; fi
-if git check-ignore -q demo/.env; then pass "demo/.env is git-ignored"; else fail "demo/.env is NOT git-ignored"; fi
+others=$(grep -vxF 'demo/.env' <<<"$tracked" || true)
+if [[ -n $others ]]; then fail "env files tracked by git: $(tr '\n' ' ' <<<"$others")"
+elif [[ -n $tracked ]]; then
+  vis=$(gh repo view --json visibility -q .visibility 2>/dev/null || echo UNKNOWN)
+  if [[ $vis == PRIVATE ]]; then warn "demo/.env is committed on purpose (repo is private); rotate N8N_SECRET after the event"
+  else fail "demo/.env is committed and the repo is $vis: make the repo private or remove the file and rotate N8N_SECRET"; fi
+else pass "no .env file tracked"; fi
+if [[ -z $tracked ]] && ! git check-ignore -q demo/.env; then fail "demo/.env is neither committed on purpose nor git-ignored"; fi
 secrets=()
 [[ -n $N8N_SECRET ]] && secrets+=("$N8N_SECRET")
 [[ -n $ANTHROPIC_API_KEY ]] && secrets+=("$ANTHROPIC_API_KEY")
 if ((${#secrets[@]})); then
   pat=$(umask 077 && mktemp); trap 'rm -f "$pat"' EXIT
   printf '%s\n' "${secrets[@]}" >"$pat"
-  leaks=$(git ls-files -z -co --exclude-standard |
+  leaks=$(git ls-files -z -co --exclude-standard | grep -zvxF 'demo/.env' |
     xargs -0 -r grep -lsF -f "$pat" -- 2>/dev/null || true)
   rm -f "$pat"
   if [[ -n $leaks ]]; then fail "secret values found in files git would commit: $(tr '\n' ' ' <<<"$leaks")"
-  else pass "no secret value in any tracked or committable file"; fi
+  else pass "no secret value in any other tracked or committable file"; fi
 fi
 
 summary

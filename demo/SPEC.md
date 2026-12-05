@@ -114,4 +114,5 @@ Python 3.12, standard library first, type hints, dataclasses, no frameworks. Sma
 
 - Always: keep the six rules above; keep `uv run pytest` green; keep secrets in `.env` only.
 - Ask first: anything public-facing (Tailscale Funnel, sharing the ElevenLabs agent), spending credits in bulk.
-- Never: commit `.env` or API keys; let the model's output clear a line without the code check; read `answer_key.csv` outside `score`.
+- Never: commit any env file other than `demo/.env`, or put a key in any other file; let the model's output clear a line without the code check; read `answer_key.csv` outside `score`.
+- Team decision (5 December): `demo/.env` is committed so every teammate can run the demo. That is safe only while the GitHub repo is private (`make check` fails otherwise). Rotate `N8N_SECRET` in n8n and ElevenLabs after the event.
