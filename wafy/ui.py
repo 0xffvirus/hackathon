@@ -419,6 +419,8 @@ def render(s: dict, cur: str | None, flash: str, bar_html: str, raw_link, can_se
         rail.append(f"<a href='/?client={x['folder']}' {'aria-current=page' if x is c else ''}><span class='n'><span>{e(x['name'])}</span>"
                     + (f"<b class='cnt' title='need you'>{len(m)}</b>" if m else "") + "</span>"
                     f"<small>{len(d)} of {len(x['items'])} done</small>{meter(len(d), len(m), len(w))}</a>")
+    if can_decide:
+        rail.append("<a class='demo-go' href='/demo?step=1'>▶ Demo</a>")
     rail.append("</nav>")
     mine, waiting, done = groups(c)
     asks = len(c["ask_now"])

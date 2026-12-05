@@ -22,7 +22,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import parse_qs, quote, urlparse
 
-from . import agents, chase, close, docs, team, ui, voice
+from . import agents, chase, close, demo, docs, team, ui, voice
 
 HERE = Path(__file__).resolve().parent
 OUT = Path("out")
@@ -272,6 +272,18 @@ def simple(q: dict, user: dict) -> bytes:
     return page(title, body, ui.CSS + team.CSS)
 
 
+def demo_page(q: dict, user: dict) -> bytes:
+    """The guided walkthrough (wafy/demo.py): the real run on a pack that starts with an empty week."""
+    folder = "jordan-lee" if CLIENT == "all" else CLIENT
+    log = OUT / "sent.log"
+    sent = json.loads(log.read_text().splitlines()[-1]) if log.exists() and log.read_text().strip() else None
+    title, body = demo.render(int(q.get("step", ["1"])[0]), ROOT, folder, team.bar(user, nav(), "", 0), raw_link,
+                              team.can(user, "decide"), decisions(), sent, bool(os.environ.get("WAFY_SEND_WEBHOOK")))
+    flash = q.get("msg", [""])[0]
+    return page(title, body.replace("<main class='demo'>", f"<main class='demo'><div class='flash'>{e(flash)}</div>" if flash else "<main class='demo'>", 1),
+                ui.CSS + team.CSS + demo.CSS)
+
+
 def closed_quarter(folder: str) -> dict | None:
     """The quarter-close figures for a client, where the rules for that client exist."""
     try:
@@ -423,6 +435,10 @@ class Handler(BaseHTTPRequestHandler):
                 if brand not in path.parents or not path.is_file():
                     return self._send(b"not found", code=404)
                 self._send(path.read_bytes(), mimetypes.guess_type(path.name)[0] or "application/octet-stream")
+            elif u.path == "/demo":
+                if not team.can(user, "decide"):
+                    return self._redirect("/")
+                self._send(demo_page(q, user))
             elif u.path == "/detail":
                 self._send(home(q))
             elif u.path == "/raw":
@@ -443,7 +459,9 @@ class Handler(BaseHTTPRequestHandler):
         form = parse_qs(self.rfile.read(int(self.headers.get("Content-Length", 0))).decode())
         get = lambda k: form.get(k, [""])[0]
         api = self.headers.get("X-Wafy") == "fetch"
-        back = "/detail" if urlparse(self.headers.get("Referer", "")).path == "/detail" else "/"
+        ref = urlparse(self.headers.get("Referer", ""))
+        back = "/detail" if ref.path == "/detail" else "/"
+        in_demo = ref.path == "/demo"
         if self.path == "/login":
             if not team.check_login(get("member"), get("code")):
                 return self._redirect("/login?e=" + quote("That passcode is not right."))
@@ -471,6 +489,19 @@ class Handler(BaseHTTPRequestHandler):
             return self._send(json.dumps({"ok": True}).encode(), "application/json")
         if self.path in ("/decide", "/send") and not team.can(user, self.path[1:]):
             return self._send(json.dumps({"ok": False, "msg": "Your role cannot do that."}).encode(), "application/json", code=403)
+        if self.path == "/demo":
+            if not team.can(user, "decide"):
+                return self._send(json.dumps({"ok": False, "msg": "Your role cannot do that."}).encode(), "application/json", code=403)
+            folder = "jordan-lee" if CLIENT == "all" else CLIENT
+            if get("do") == "reset":  # a clean take: the demo pack and Fiona's decisions on this client start again
+                d = {k: v for k, v in decisions().items() if not k.startswith(folder + "-")}
+                OUT.mkdir(exist_ok=True)
+                (OUT / "decisions.json").write_text(json.dumps(d, indent=1))
+                demo.reset(ROOT, folder)
+            elif get("do") in demo.DROPS:
+                demo.ready(ROOT, folder)
+                demo.deliver(ROOT, folder, get("do"))
+            return self._redirect(f"/demo?step={get('step') or 1}")
         if self.path == "/decide":
             d = decisions()
             d[get("id")] = {"action": get("action"), "at": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M")}
@@ -478,6 +509,8 @@ class Handler(BaseHTTPRequestHandler):
             (OUT / "decisions.json").write_text(json.dumps(d, indent=1))
             if api:
                 return self._send(json.dumps({"ok": True}).encode(), "application/json")
+            if in_demo:
+                return self._redirect(f"/demo?{ref.query}#{get('id')}")
             return self._redirect(f"{back}?client={get('client')}#{get('id')}")
         if self.path == "/send":
             week = get("week") != "0"
@@ -498,6 +531,8 @@ class Handler(BaseHTTPRequestHandler):
                     ok, msg = False, f"Not sent: {err}"
             if api:
                 return self._send(json.dumps({"ok": ok, "msg": msg}).encode(), "application/json")
+            if in_demo:
+                return self._redirect(f"/demo?step=5&msg={quote(msg)}")
             return self._redirect(f"{back}?client={get('client')}&week={'1' if week else '0'}&msg={quote(msg)}")
         self._send(b"not found", code=404)
 
