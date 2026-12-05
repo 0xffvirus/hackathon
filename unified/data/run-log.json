@@ -1,0 +1,54 @@
+{
+ "records": 12595,
+ "sha256": "90376ffb597d812eec4dd0970fe6900ad04e8da4c7b12e04a27dead91cd3a736",
+ "duplicates_removed": {
+  "message": 218
+ },
+ "unreadable_files": {
+  "jpg": 202,
+  "opus": 5,
+  "xlsx": 12,
+  "docx": 2
+ },
+ "by_client_kind": {
+  "carter/document": 29,
+  "carter/message": 55,
+  "carter/query": 3,
+  "carter/transaction": 66,
+  "firm/document": 25,
+  "firm/message": 198,
+  "firm/platform_row": 75,
+  "hughes/document": 171,
+  "hughes/message": 78,
+  "hughes/platform_row": 37,
+  "hughes/query": 3,
+  "hughes/transaction": 247,
+  "jordan-lee/document": 119,
+  "jordan-lee/message": 63,
+  "jordan-lee/query": 4,
+  "jordan-lee/transaction": 386,
+  "larkhall/document": 421,
+  "larkhall/message": 116,
+  "larkhall/platform_row": 2781,
+  "larkhall/query": 3,
+  "larkhall/transaction": 389,
+  "marram-moth/document": 148,
+  "marram-moth/message": 61,
+  "marram-moth/platform_row": 6852,
+  "marram-moth/query": 3,
+  "marram-moth/transaction": 262
+ },
+ "by_kind": {
+  "document": 913,
+  "message": 571,
+  "platform_row": 9745,
+  "query": 16,
+  "transaction": 1350
+ },
+ "by_period": {
+  "firm": 328,
+  "open": 7228,
+  "this-week": 156,
+  "worked-example": 4883
+ }
+}
