@@ -8,3 +8,8 @@ recordings/
 dist/
 __pycache__/
 .render/
+
+# Hackathon pack (large, includes the answer key) and run output (model cache, decisions)
+pack/
+out/
+inbox/

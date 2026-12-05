@@ -1,0 +1,5 @@
+✓ proved    Proved to the penny by code
+◇ proposed  Waiting for a person to approve
+● asked     A person is asked, by voice
+○ open      Not looked at yet
+✕ error     Missed error, false alarm, failed check

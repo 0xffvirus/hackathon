@@ -1,0 +1,26 @@
+{
+  "client": "larkhall",
+  "name": "Larkhall Coffee Roasters Ltd",
+  "vrn": "GB901234511",
+  "period": {"label": "VAT quarter ended 30 November 2026", "start": "2026-09-01", "end": "2026-11-30"},
+  "timezone": "Europe/London",
+  "sources": ["clients/larkhall", "worked-examples/larkhall"],
+  "bank_folder": "clients/larkhall/bank",
+  "online": {
+    "bank_description": "STRIPE PAYMENTS UK LTD",
+    "vat": "zero",
+    "rule": "Coffee beans sold online are zero-rated food (VAT Notice 701/14). A sale belongs to the quarter of its tax point, the date the customer paid, in UK time, not the date Stripe paid out.",
+    "source": "clients/larkhall/PROFILE.md, Sales Channels 2"
+  },
+  "market": {
+    "bank_description": "TILLPOINT SETTLEMENT",
+    "fee_rate": "0.0175",
+    "standard_rated": ["Hot Drinks"],
+    "zero_rated": ["Coffee Beans"],
+    "vat_fraction": "1/6",
+    "rule": "Hot takeaway drinks are standard-rated: VAT is 1/6 of the price paid (VAT Notice 709/1). Bags of beans are zero-rated. TillPoint settles on the next working day, less a 1.75% fee.",
+    "source": "clients/larkhall/PROFILE.md, Sales Channels 3"
+  },
+  "cash": {"bank_description": "CASH DEPOSIT"},
+  "people": {"client": "Maya Fernandes", "reviewer": "Fiona", "preparer": "Tom"}
+}
