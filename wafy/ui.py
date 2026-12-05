@@ -106,6 +106,7 @@ h2{font-size:12px;color:var(--color-text-secondary);margin:48px 0 16px;font-weig
 .mine{max-width:760px}.mine h1{font-size:32px;letter-spacing:-.02em;margin:24px 0 8px;line-height:1.1}
 .mine .lead{color:var(--color-text-secondary);margin:0 0 24px}.mine .d h2{font-size:18px;margin:0;line-height:1.35;text-transform:none;letter-spacing:0;color:var(--color-text)}
 .mine .d .lead{margin:16px 0 0}
+.ans{display:grid;gap:8px;margin-top:16px}.ans label{font-size:13px;color:var(--color-text-secondary)}.ans textarea{font:inherit;padding:12px;border:1px solid var(--color-border);border-radius:12px;background:var(--color-bg);color:var(--color-text);resize:vertical}.ans button{justify-self:start}
 .said{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin-top:16px}
 .said figure{margin:0;padding:16px 16px;border-radius:16px;background:var(--color-surface-subtle)}
 .said figure.not{background:var(--color-ask-soft)}
@@ -305,12 +306,12 @@ CLIENT_STATUS = {"open": "No answer yet", "acknowledged": "Answered, document st
 
 
 def client_view(c: dict | None, bar_html: str) -> tuple[str, str]:
-    """The client's one page: what Wafy asked and what was answered. To read, not to act on."""
+    """The client's one page: what Wafy asked, what was answered, and a box to answer or correct it in his own words."""
     if not c or not c["items"]:
         return "Wafy · Your questions", f"{bar_html}<main class='mine'><h1>No questions for you</h1><p class='lead'>Wafy has not asked you anything.</p></main>"
     yours = sum(1 for i in c["items"] for r in i["replies"] if r.get("verified_sender"))
     h = [f"{bar_html}<main class='mine'><h1>Questions from Wafy</h1><p class='lead'>{len(c['items'])} questions on your records, "
-         f"{yours} answered by you. This page is a record: there is nothing to do here.</p>"]
+         f"{yours} answered by you. Answer in your own words, or correct what was answered for you. Your accountant checks every answer against the bank.</p>"]
     for n, i in enumerate(c["items"]):
         said = "".join(quote_of(r, 260) for r in i["replies"])
         calls = "".join(f"<figure><blockquote>“{e(short(k['said'], 260))}”</blockquote><figcaption><b>{e(k['by'])}</b>· call with Wafy · {e(k['at'])}</figcaption></figure>"
@@ -319,7 +320,10 @@ def client_view(c: dict | None, bar_html: str) -> tuple[str, str]:
         h.append(f"<article class='d' style='--i:{n}'><span class='chip'>{e(CLIENT_STATUS.get(i['status'], i['status']))}</span>"
                  f"<h2>{e(i['question'] or i['title'])}</h2>"
                  + (f"<div class='said'>{said}{calls}</div>" if said or calls else "<p class='lead'>No answer yet.</p>")
-                 + (f"<p class='lead'>Your accountant's decision on {e(d['at'])}: {e(d['action'])}.</p>" if d else "") + "</article>")
+                 + (f"<p class='lead'>Your accountant's decision on {e(d['at'])}: {e(d['action'])}.</p>" if d else "" if i["status"] == "needs_fiona" else
+                    f"<form class='ans' method='post' action='/answer'><input type='hidden' name='id' value='{e(i['id'])}'>"
+                    f"<label for='a-{n}'>{'Not right? Correct it in your own words' if i['replies'] else 'Your answer'}</label>"
+                    f"<textarea id='a-{n}' name='text' rows='2' required></textarea><button>Send to Wafy</button></form>") + "</article>")
     return "Wafy · Your questions", "".join(h) + "</main>"
 
 

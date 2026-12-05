@@ -374,7 +374,7 @@ def apply_replies(items: list[dict], lines_by_id: dict[str, dict], replies: list
                 if i["status"] == "open":
                     i["status"] = "acknowledged"
                 continue
-            if r["channel"] == "call" and verified and i["status"] == "unverified":
+            if r.get("item") and verified and i["status"] == "unverified":
                 i["status"] = "answered"  # the client's own words replace the assistant's; still words, never proof
                 i.pop("conflict", None)
                 continue
@@ -430,10 +430,10 @@ def contact_of(root: Path, folder: str) -> str:
 # ---------- run ----------
 
 def call_replies(items: list[dict], contact: str) -> list[dict]:
-    """What the client said on a call with Wafy (out/calls.json), as replies tied to the item the call was about."""
+    """What the client told Wafy himself, on a call or typed on his page (out/calls.json), as replies tied to the item the call was about."""
     f = docs.CACHE.parent / "calls.json"
     log = json.loads(f.read_text()) if f.exists() else {}
-    return [{"when": datetime.strptime(k["at"], "%Y-%m-%d %H:%M"), "who": k["by"], "from": k["by"].split()[0].lower(), "channel": "call",
+    return [{"when": datetime.strptime(k["at"], "%Y-%m-%d %H:%M"), "who": k["by"], "from": k["by"].split()[0].lower(), "channel": k.get("channel", "call"),
              "kind": "text", "text": k["said"], "item": i["id"], "source": {"file": "calls.json", "call": i["id"]}}
             for i in items for k in log.get(i["id"], []) if k.get("role") == "Client" and k.get("said")]
 

@@ -35,7 +35,7 @@ MEMBERS = {
     "fiona": {"id": "fiona", "name": "Fiona", "role": "reviewer", "title": "Accountant",
               "does": "Signs off what Wafy cannot prove."},
     "jordan": {"id": "jordan", "name": "Jordan Lee", "role": "client", "title": "Client",
-               "does": "Sees what Wafy asked and what was answered. Read only."},
+               "does": "Takes Wafy's call, or types his own answer."},
 }
 CAN = {"reviewer": {"decide", "send"}, "client": {"call"}}  # Wafy calls only the client, never the firm
 
@@ -79,14 +79,14 @@ def call_log() -> dict:
     return json.loads(f.read_text()) if f.exists() else {}
 
 
-def record_call(user: dict, item_id: str, transcript: list) -> dict:
+def record_call(user: dict, item_id: str, transcript: list, channel: str = "call") -> dict:
     """Keep what was said on a call. Words only: this never changes an item's status."""
     lines = [{"who": "Wafy" if t.get("who") == "wafy" else user["name"], "text": str(t.get("text", ""))[:600]}
              for t in transcript[:60] if str(t.get("text", "")).strip()]
     said = " ".join(t["text"] for t in lines if t["who"] != "Wafy")
     log = call_log()
     entry = {"by": user["name"], "role": user["title"], "at": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M"),
-             "said": said, "transcript": lines}
+             "said": said, "transcript": lines, "channel": channel}
     log.setdefault(item_id, []).append(entry)
     OUT.mkdir(exist_ok=True)
     (OUT / "calls.json").write_text(json.dumps(log, indent=1))
@@ -137,16 +137,16 @@ def calls_for(s: dict, user: dict) -> list[dict]:
 
 def call_summary(after: dict, before: dict, raw_link) -> str:
     """For the accountant, on screen: what the client said on the call and what the re-run changed. `before` is the same run without the call."""
-    said = [(i, r) for i in after["items"] for r in i["replies"] if r["channel"] == "call"]
+    said = [(i, r) for i in after["items"] for r in i["replies"] if r["source"].get("call")]
     if not said:
         return ""
     was = {i["id"]: i["status"] for i in before["items"]}
     word = lambda st: e(ITEM_STATUS.get(st, ("", st))[1])
-    rows = "".join(f"<div><span class='k'>{r['when']:%d %b %H:%M}</span><span class='v'><b>{e(_short(i['title'], 70))}</b><br>"
+    rows = "".join(f"<div><span class='k'>{r['when']:%d %b %H:%M}<br>{e(r['channel'])}</span><span class='v'><b>{e(_short(i['title'], 70))}</b><br>"
                    f"“{e(_short(r['text'], 240))}”<br><small>{word(was.get(i['id'], 'open'))} → {word(i['status'])}</small></span></div>" for i, r in said)
     proved = [i for i in after["items"] if i["status"] == "cleared"]
     k = after["counts"]
-    return (f"<section class='callsum'><h2>{e(after['contact'] or after['name'])} answered Wafy's call</h2>"
+    return (f"<section class='callsum'><h2>{e(after['contact'] or after['name'])} answered Wafy himself</h2>"
             f"<p>{len(said)} answers saved as {e((after['contact'] or after['name']).split()[0])}'s own words, then every item was checked again against the bank and the documents. "
             f"Now: {k['cleared']} cleared by proof, {k['for_reviewer']} for you to decide, {k['still_open']} still open, of {k['total']}.</p>"
             f"<div class='rows'>{rows}</div>"
