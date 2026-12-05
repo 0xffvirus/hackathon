@@ -27,16 +27,67 @@ Wafy reads Jordan's raw bank lines, invoices and receipts, finds the gaps with r
 
 ## How it works
 
+**The pipeline.** The same run reads the folder every time; a new file needs no code change.
+
+```mermaid
+flowchart TD
+  raw[("Bank lines, invoices, receipts")] --> rules["Gap rules in code<br/>R1 to R4"]
+  rules --> items["Open items<br/>each with its file and row"]
+  items --> draft["One drafted message<br/>every amount checked against the items"]
+  draft --> fiona1{"Fiona<br/>approve, edit, reject"}
+  fiona1 -->|approved| n8n["n8n test send<br/>our own Telegram"]
+  week[("This week's replies<br/>assistant email with 14 attachments,<br/>Jordan's voice note")] --> read["Read the replies<br/>ElevenLabs speech-to-text"]
+  n8n -.-> week
+  read --> check["Match each answer to an item<br/>check it against the bank"]
+  items --> check
+  check --> call["Wafy calls Jordan<br/>ElevenLabs voice agent"]
+  call --> own["His answer saved on the item<br/>as his own words"]
+  own --> rerun["Same checks run again"]
+  rerun --> summary["Summary for Fiona<br/>what he said, before and after,<br/>what proof cleared"]
+  summary --> fiona2{"Fiona decides<br/>what Wafy cannot prove"}
 ```
-IN   bank lines + invoices + receipts
-  →  gap rules in code (R1 to R4) → open items, each with its file and row
-  →  one drafted message, every amount checked against the items → Fiona approves, edits or rejects
-  →  test send through n8n to our own Telegram
-IN   this week's replies: assistant email (14 attachments), Jordan's voice note (ElevenLabs speech-to-text)
-  →  each answer matched to an item and checked against the bank
-  →  Wafy calls Jordan (ElevenLabs voice agent). It never calls Fiona
-  →  his answer is saved on the item as his own words; the run repeats
-OUT  summary for Fiona: what Jordan said, before → after, what proof cleared, her decisions
+
+**What happens to one item.** Words move an item, but only a document clears it.
+
+```mermaid
+stateDiagram-v2
+  [*] --> open: a gap rule finds it
+  open --> cleared: a document matches to the penny
+  open --> unverified: only the assistant answered
+  open --> answered: Jordan answered himself
+  open --> still_open: the reply proves nothing
+  unverified --> answered: Jordan confirms on a call or in writing
+  unverified --> conflict: Jordan says something different
+  answered --> conflict: two answers disagree
+  [*] --> needs_fiona: a request outside the engagement
+  answered --> accepted: Fiona accepts
+  conflict --> accepted: Fiona decides, with the bank evidence
+  needs_fiona --> accepted: Fiona decides
+  still_open --> open: asked again in the next message
+  cleared --> [*]
+  accepted --> [*]
+```
+
+**Who talks to whom.** Wafy calls the client only. Fiona gets a screen, never a call.
+
+```mermaid
+sequenceDiagram
+  participant F as Fiona (accountant)
+  participant W as Wafy
+  participant A as Jordan's AI assistant
+  participant J as Jordan (client)
+  W->>F: Drafted message with the evidence
+  F->>W: Approve
+  W->>J: Message (test send through n8n to our own Telegram)
+  A->>W: Email reply, 14 attachments
+  Note over W: Marked unverified, the sender is not the client
+  J->>W: Voice note
+  Note over W: Transcribed, checked against the bank, conflict on the £3,000
+  W->>J: Voice call about what only he can answer
+  J->>W: His own words, on the call or typed
+  Note over W: Same checks run again
+  W->>F: Summary on screen and the decisions left
+  F->>W: Accept or reject, with a note
 ```
 
 Rules the code keeps:
