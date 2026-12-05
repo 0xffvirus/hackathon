@@ -183,6 +183,10 @@ details.fold[open]>summary::after{transform:rotate(225deg)}
   .rows>div{flex-wrap:wrap;gap:2px 12px}.rows .k{width:100%}
   .act button{flex:1}.act .sp{display:none}
 }
+.badge{font-size:11px;font-weight:600;padding:2px 9px;border-radius:var(--radius-pill);border:1px solid currentColor;text-transform:capitalize;margin-left:8px;white-space:nowrap}
+.s-conflict{color:#b42318}.s-unverified,.s-proposed{color:#b54708}.s-answered,.s-acknowledged{color:#175cd3}.s-open{color:#475467}.s-cleared{color:#067647}
+details.edit{margin:10px 0}details.edit summary{cursor:pointer;font-size:13px;opacity:.8}details.edit textarea{width:100%;margin:8px 0;font:inherit;padding:8px;border-radius:8px;border:1px solid #ccc;box-sizing:border-box}
+button.reject{color:#b42318;border-color:#b42318}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 """.replace("__SPRING__", SPRING)
 
@@ -198,7 +202,7 @@ document.querySelectorAll('form.decide').forEach(f => f.addEventListener('submit
   post(f, [['action', b.value]]).then(() => {
     card.classList.add('gone');
     const seal = document.createElement('div'); seal.className = 'seal';
-    seal.innerHTML = b.value === 'accept' ? tick + '<span>Signed off by you</span>' : "<i class='dot'></i><span>Wafy will ask the client</span>";
+    seal.innerHTML = b.value === 'accept' ? tick + '<span>Signed off by you</span>' : b.value === 'edit' ? tick + '<span>Edit saved</span>' : b.value === 'reject' ? "<i class='dot'></i><span>Rejected</span>" : "<i class='dot'></i><span>Wafy will ask the client</span>";
     card.append(seal);
     if (presence) presence.state = 'recorded';
     sessionStorage.setItem('wafy-y', scrollY);
@@ -357,11 +361,14 @@ def decision_card(i: dict, n: int, raw_link) -> str:
     rows += [f"<div><span class='k'>UK rule</span><span class='v'>{e(rule)} Check before sign-off.</span></div>"
              for rule in i.get("rule_notes", [])]
     return (f"<article class='d' id='{e(i['id'])}' style='--i:{n}'>{chip}"
-            f"<div class='head'><b>{e(i['title'])}</b><span class='amt'>{money(i)}</span></div>{body}"
+            f"<div class='head'><b>{e(i['title'])}</b><span class='badge s-{e(st)}'>{e(st)}</span><span class='amt'>{money(i)}</span></div>{body}"
             f"<form class='decide' method='post' action='/decide'>"
             f"<input type='hidden' name='id' value='{e(i['id'])}'><input type='hidden' name='client' value='{e(i['folder'])}'>"
+            f"<details class='edit'><summary>Edit the note</summary><textarea name='note' rows='2' placeholder='Your note or corrected wording (saved with the decision)'></textarea>"
+            f"<button class='ghost' name='action' value='edit'>Save edit</button></details>"
             f"<div class='act'><button name='action' value='{buttons[0][0]}'>{buttons[0][1]}</button>"
-            f"<button class='ghost' name='action' value='{buttons[1][0]}'>{buttons[1][1]}</button></div></form>"
+            f"<button class='ghost' name='action' value='{buttons[1][0]}'>{buttons[1][1]}</button>"
+            f"<button class='ghost reject' name='action' value='reject'>Reject</button></div></form>"
             f"<details class='ev'><summary>See the proof</summary><div class='rows'>{''.join(rows)}</div></details></article>")
 
 

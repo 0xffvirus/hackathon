@@ -393,7 +393,7 @@ class Handler(BaseHTTPRequestHandler):
         back = "/detail" if urlparse(self.headers.get("Referer", "")).path == "/detail" else "/"
         if self.path == "/decide":
             d = decisions()
-            d[get("id")] = {"action": get("action"), "at": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M")}
+            d[get("id")] = {"action": get("action"), "note": get("note"), "at": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M")}
             OUT.mkdir(exist_ok=True)
             (OUT / "decisions.json").write_text(json.dumps(d, indent=1))
             if api:
