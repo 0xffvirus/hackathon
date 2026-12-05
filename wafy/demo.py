@@ -14,21 +14,23 @@ import hashlib
 import html
 import json
 import os
+import re
 import shutil
 import subprocess
 from datetime import datetime, timezone
 from decimal import Decimal
 from pathlib import Path
 
-from . import chase, gaps, ui, voice
+from . import chase, gaps, team, ui, voice
 
 e = html.escape
 HERE = Path(__file__).resolve().parent
 DEMO = Path("out/demo-pack")
 STATE = Path("out/demo-state.json")
 STAFF = {"Fiona", "Tom"}
-STEPS = ["Raw files in", "Gaps found by code", "Evidence click-through", "Replies arrive",
-         "The conflict", "Same pipeline, new input, no code change"]
+STEPS = ["The idea", "Raw files in", "Gaps found by code", "Evidence click-through", "One message, checked", "Replies arrive",
+         "The conflict", "Wafy calls Jordan", "Same pipeline, new input, no code change"]
+SHORT = ["Idea", "Files", "Gaps", "Evidence", "Message", "Replies", "Conflict", "Call", "Re-run"]
 DROPS = {  # what each button delivers, as a glob inside this-week/<client>
     "email": ("email/*.eml", "the assistant's email"),
     "voice": ("whatsapp/*", "Jordan's voice note"),
@@ -174,8 +176,56 @@ CSS = """
 .demo form.drop{display:inline-block;margin:0 8px 16px 0}
 .demo .moved{color:var(--color-ask-strong);font-weight:600}
 .demo .zero{font-size:20px;font-weight:600;color:var(--color-proved)}
+.tour{display:grid;grid-template-columns:repeat(9,1fr);gap:6px;margin:0 0 32px;view-transition-name:tour}
+.tour a{position:relative;display:flex;gap:6px;align-items:baseline;text-decoration:none;color:var(--color-text-secondary);font-size:12.5px;padding-top:10px;border-top:3px solid var(--color-border);transition:color .2s}
+.tour a:hover{color:var(--color-text)}.tour a b{font-variant-numeric:tabular-nums;font-weight:600}
+.tour a.done{border-top-color:var(--color-text)}.tour a.on{color:var(--color-text);font-weight:600}
+.tour a.on::before{content:'';position:absolute;left:0;right:0;top:-3px;height:3px;background:var(--color-action);transform-origin:left;animation:grow .6s cubic-bezier(.2,.7,.2,1) both}
+.demo .kicker{font-size:13px;color:var(--color-text-secondary);margin:0 0 8px;font-variant-numeric:tabular-nums}
+.demo .hero{font-size:56px;letter-spacing:-.03em;line-height:1;margin:16px 0 16px}
+.demo .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin:0 0 24px}
+.demo .tiles div{background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-card);padding:16px 20px}
+.demo .tiles b{display:block;font-size:32px;letter-spacing:-.02em;font-variant-numeric:tabular-nums;line-height:1.1}
+.demo .tiles span{font-size:13px;color:var(--color-text-secondary)}
+.demo .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:0 0 8px}
+.demo .cols div{background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-card);padding:20px 24px}
+.demo .cols h3{margin:0 0 8px;font-size:15px}.demo .cols p{margin:0;color:var(--color-text-secondary);font-size:14.5px;line-height:1.5}
+.demo .how{border-left:3px solid var(--color-action);padding:4px 0 4px 16px;margin:0 0 24px;color:var(--color-text-secondary);font-size:14.5px;max-width:72ch}
+.demo .how b{color:var(--color-text)}
+.demo .bubble{white-space:pre-wrap;background:var(--color-surface);border:1px solid var(--color-border);border-radius:20px 20px 20px 6px;padding:20px 24px;max-width:60ch;margin:0 0 16px;line-height:1.5}
+.demo>*{animation:rise .5s cubic-bezier(.2,.7,.2,1) both}.demo .panel .rows>div,.demo .tiles>div,.demo .cols>div{animation:rise .45s cubic-bezier(.2,.7,.2,1) both}
+.demo .steps a.btn{transition:transform .15s,background .2s}.demo .steps a.btn:hover{transform:translateY(-1px)}
+@view-transition{navigation:auto}
+::view-transition-old(root){animation:fade-out .18s ease both}::view-transition-new(root){animation:rise .35s cubic-bezier(.2,.7,.2,1) both}
+@keyframes fade-out{to{opacity:0}}
+@media(max-width:800px){.tour a span{display:none}.demo .hero{font-size:40px}}
 .rail a.demo-go{margin-top:16px;border:1px solid var(--color-border);font-size:14px;font-weight:600;text-align:center;color:var(--color-text)}
 """
+
+JS = """<script>
+(() => {
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const go = sel => { const a = document.querySelector(sel); if (a && !a.hasAttribute('aria-disabled')) location.href = a.href; };
+  addEventListener('keydown', ev => {
+    if (ev.target.closest('input,textarea,button,select') || ev.metaKey || ev.ctrlKey || ev.altKey) return;
+    if (ev.key === 'ArrowRight') go('.steps a.next');
+    if (ev.key === 'ArrowLeft') go('.steps a.back');
+  });
+  if (still) return;
+  document.querySelectorAll('main.demo > *').forEach((el, i) => el.style.animationDelay = Math.min(i * 60, 480) + 'ms');
+  document.querySelectorAll('.demo .rows, .demo .tiles, .demo .cols').forEach(g =>
+    [...g.children].forEach((el, i) => el.style.animationDelay = Math.min(200 + i * 45, 900) + 'ms'));
+  document.querySelectorAll('[data-n]').forEach(el => {
+    const to = +el.dataset.n, t0 = performance.now();
+    const tick = t => { const k = Math.min((t - t0) / 700, 1); el.textContent = Math.round(to * (1 - Math.pow(1 - k, 3))).toLocaleString('en-GB'); if (k < 1) requestAnimationFrame(tick); };
+    requestAnimationFrame(tick);
+  });
+})();
+</script>"""
+
+
+def _tiles(pairs: list[tuple[int, str]]) -> str:
+    return "<div class='tiles'>" + "".join(f"<div><b data-n='{n}'>{n:,}</b><span>{e(label)}</span></div>" for n, label in pairs) + "</div>"
 
 
 def _size(n: int) -> str:
@@ -217,6 +267,58 @@ def _moves(d: dict, snap: dict) -> str:
     return _panel(rows)
 
 
+def intro(folder: str, c: dict, ctx: dict | None, raw_link) -> str:
+    cols = [("The problem", "Every quarter the firm chases clients for receipts and explanations. Now a client's AI assistant answers for him, and its answers can be wrong."),
+            ("What Wafy does", "Reads the raw bank lines, invoices and receipts, finds the gaps with rules in code, drafts one message, reads the replies, and calls the client about what only he can answer."),
+            ("The rule", "Words never clear an item. A document that matches to the penny does. Everything else goes to the accountant with the evidence next to it.")]
+    people = [_row(m["title"], f"<b>{e(m['name'])}</b><br>{e(m['does'])}") for m in team.MEMBERS.values()]
+    people += [_row("AI assistant", "<b>The client's own assistant</b><br>Answers email for him. Wafy marks its answers unverified until he confirms them."),
+               _row("Wafy", "<b>The firm's agent</b><br>Finds, asks, checks and reports. It never books anything on words alone.")]
+    return (_tiles([(len(ctx["bank"]) if ctx else 0, "bank lines read"), (len(ctx["invoices"]) if ctx else 0, "invoices"),
+                    (len(ctx["receipts"]) if ctx else 0, "receipts"), (len(c["items"]), "open items found")])
+            + "<div class='cols'>" + "".join(f"<div><h3>{e(t)}</h3><p>{e(x)}</p></div>" for t, x in cols) + "</div>"
+            + f"<h2>Who is in it</h2>{_panel(people)}"
+            + f"<h2>The tour ({len(STEPS) - 1} steps, all live)</h2>"
+            + _panel([_row(f"Step {n}", f"<b>{e(STEPS[n - 1])}</b><br>{e(LEADS[n - 1])}", f"<a href='/demo?step={n}'>Go</a>") for n in range(2, len(STEPS) + 1)]))
+
+
+def message(folder: str, c: dict, ctx: dict | None, raw_link) -> str:
+    """The drafted message, with every amount in it traced back to an item of this run."""
+    text = c["first_message"]
+    known = " ".join(f"{i['title']} {i['question']} {chase.gbp(i['amount']) if i['amount'] is not None else ''}" for i in c["items"])
+    amounts = sorted(set(re.findall(r"[£$€][\d,]+(?:\.\d\d)?", text)))
+    ok = [a for a in amounts if a in known]
+    asked = [i for i in c["items"] if i["question"] and i["question"] in text or i["title"] in text]
+    return (f"<p class='big'>{len(ok)} of {len(amounts)} amounts in the message trace to an item</p>"
+            f"<div class='bubble'>{e(text)}</div>"
+            f"<h2>Amounts checked ({len(amounts)})</h2>"
+            + _panel([_row("Traced" if a in ok else "Not traced", e(a)) for a in amounts], "The message names no amounts.")
+            + f"<h2>Questions it carries ({len(asked)})</h2>"
+            + _panel([_row(f"Rule {i['rule']}" if i.get("rule") else "Query list", e(i["title"]), f"<b>{ui.money(i)}</b>") for i in asked]))
+
+
+def call(folder: str, c: dict, ctx: dict | None, raw_link) -> str:
+    """Who Wafy would ring and about what, and, once the client has answered, what the re-run changed."""
+    after = chase.run(DEMO, folder)["clients"][0]  # the same run, with the client's own answers included
+    s = {"clients": [after]}
+    team.attach_calls(s)
+    by_role = {m["role"]: m for m in team.MEMBERS.values()}
+    client, firm = by_role.get("client"), by_role.get("reviewer")
+    asks = team.calls_for(s, client) if client else []
+    kept = [i for i in after["items"] if i["status"] == "needs_fiona"]
+    summary = team.call_summary(after, c, raw_link)
+    h = [f"<p class='big'>{len(asks)} questions for {e((after['contact'] or after['name']).split()[0])}, "
+         f"{len(team.calls_for(s, firm)) if firm else 0} calls to {e(firm['name']) if firm else 'the firm'}</p>",
+         f"<h2>What Wafy asks out loud ({len(asks)})</h2>",
+         _panel([_row(k["why"], f"<b>{e(k['title'])}</b><br>{e(k['question'])}", f"<b>{e(k['amount'] or '')}</b>") for k in asks],
+                "Nothing left to ask: every open item has an answer in his own words."),
+         f"<h2>Never asked on a call ({len(kept)})</h2>",
+         _panel([_row("For Fiona", e(i["title"])) for i in kept], "No item is for the accountant only.")]
+    h.append("<h2>After the call</h2>" + (summary or "<p class='lead'>No answer from the client yet. Sign in as him in another window, pick up the call or type an answer, "
+                                                     "then come back: this page reads the same log.</p>"))
+    return "".join(h)
+
+
 def step1(folder: str, c: dict, ctx: dict | None, raw_link) -> str:
     base = DEMO / "clients" / folder
     groups = [("Bank", sorted(base.glob("bank/transactions*.json"))), ("USD account", sorted(base.glob("usd/*.pdf"))),
@@ -226,6 +328,7 @@ def step1(folder: str, c: dict, ctx: dict | None, raw_link) -> str:
     h = [f"<p class='big'>{len(ctx['bank']) if ctx else 0} bank lines read from {len(groups[0][1])} files, "
          f"{len(ctx['invoices']) if ctx else 0} invoices, {len(ctx['receipts']) if ctx else 0} receipts. "
          f"This week's folder holds {len(waiting)} files.</p>"]
+    h.append(_tiles([(len(files), kind) for kind, files in groups if files]))
     for kind, files in groups:
         if files:
             h.append(f"<h2>{e(kind)} ({len(files)})</h2>" + _panel([_file_row(p, kind, raw_link) for p in files]))
@@ -264,7 +367,7 @@ def step3(folder: str, c: dict, ctx: dict | None, raw_link) -> str:
 def step4(folder: str, c: dict, ctx: dict | None, raw_link) -> str:
     log = runs()
     got_email, got_voice = delivered(folder, "email"), delivered(folder, "voice")
-    h = [_drop("email", "Deliver the assistant's email", 4, not got_email), _drop("voice", "Deliver Jordan's voice note", 4, got_email and not got_voice)]
+    h = [_drop("email", "Deliver the assistant's email", 6, not got_email), _drop("voice", "Deliver Jordan's voice note", 6, got_email and not got_voice)]
     read = replies(folder)
     if not read:
         return "".join(h) + "<p class='big'>No replies yet. This week's folder is empty.</p>"
@@ -291,7 +394,7 @@ def step5(folder: str, c: dict, ctx: dict | None, raw_link, can_decide: bool, de
     scope = [i for i in c["items"] if i["status"] == "needs_fiona"]
     h = []
     if not conflicts:
-        h.append("<p class='big'>No conflict in this run. Deliver both replies in step 4 first.</p>")
+        h.append("<p class='big'>No conflict in this run. Deliver both replies in step 6 first.</p>")
     for n, i in enumerate(conflicts + scope):
         d = decisions.get(i["id"])
         if i in conflicts:
@@ -314,7 +417,7 @@ def step5(folder: str, c: dict, ctx: dict | None, raw_link, can_decide: bool, de
 def step6(folder: str, c: dict, ctx: dict | None, raw_link) -> str:
     log = runs()
     got = delivered(folder, "bank")
-    h = [_drop("bank", "Deliver the same file again" if got else "Deliver this week's bank export", 6),
+    h = [_drop("bank", "Deliver the same file again" if got else "Deliver this week's bank export", 9),
          _drop("reset", "Reset demo", 1)]
     commits = {r["commit"] for r in log}
     code = (f"Commit {e(log[-1]['commit'])}, the same on all {len(log)} runs: the code did not change" if len(commits) == 1 and log[-1]["commit"]
@@ -331,16 +434,34 @@ def step6(folder: str, c: dict, ctx: dict | None, raw_link) -> str:
             h.append(f"<h2>New bank lines ({len(d['lines'])})</h2>" + _panel([_row(x["where"].capitalize(), e(x["label"]), raw_link(x, "Open")) for x in d["lines"]]))
         if d["items"] or d["moved"]:
             h.append("<h2>Items</h2>" + _moves(d, log[-1]))
+    h.append("<h2>What is real, what is not</h2><div class='cols'>"
+             "<div><h3>Real</h3><p>The gap rules, the bank evidence, the speech-to-text, the voice call, the test send through n8n to our own Telegram, and every number on these pages.</p></div>"
+             "<div><h3>Not real</h3><p>The data is the synthetic Keane &amp; Keith pack from Alfrd. A teammate plays the client. No real client is contacted and no money moves.</p></div>"
+             "<div><h3>Next</h3><p>The tour ends here. The product is the same code without the guide.</p><p><a href='/'>Open the product</a></p></div></div>")
     return "".join(h)
 
 
 LEADS = [
-    "The demo pack was rebuilt just now with this week's folder empty. These are the files the run reads for this client.",
+    "Wafy chases a client's missing paperwork for a small accounting firm. It closes what a document proves to the penny, and asks the right person about the rest.",
+    "The demo pack starts with this week's folder empty. These are the files the run reads for this client.",
     "Run just now on the raw files only, before any reply. Each gap is found by a rule in code, then compared with the firm's own list.",
     "Every gap carries the file and row that raised it. Open the row to see the untouched source.",
+    "One short message for everything still open. Code checks each amount in it against the items before anyone sees it.",
     "Deliver the real replies one at a time. After each, the same run reads the folder again.",
     "Two answers that disagree, with the bank next to them. Words never clear an item, so the decision is Fiona's.",
+    "Wafy rings only the client, about what only he can answer. His words are saved on the item, the run repeats, and Fiona gets the summary on screen.",
     "A new file arrives. The same code reads it. Deliver it twice and nothing changes.",
+]
+HOW = [
+    "",
+    "The Case page reads these same files on every load. Pick a client from the rail on the left.",
+    "These are the cards on the Case page. Each one names the rule that raised it.",
+    "Every Open link on a card shows the untouched file at the row.",
+    "Fiona edits, approves or rejects the message on the Case page. Approving sends a test through n8n to our own Telegram.",
+    "Replies are read from this week's folder: email with attachments, WhatsApp, and voice notes through ElevenLabs speech-to-text.",
+    "Each decision card has Accept, Reject and a note. The decision is saved with its time.",
+    "Sign in as the client. Wafy rings; he answers out loud or types a correction. Fiona's Case page then opens with the summary.",
+    "Nothing to configure. Drop a file in the folder and reload.",
 ]
 
 
@@ -353,11 +474,17 @@ def render(step: int, pack: Path, folder: str, bar_html: str, raw_link, can_deci
         ready(pack, folder)
     c, ctx = live(folder)
     args = (folder, c, ctx, raw_link)
-    body = (step5(*args, can_decide, decisions, sent, can_send) if step == 5
-            else [step1, step2, step3, step4, None, step6][step - 1](*args))
-    nav = (f"<div class='steps'><a class='btn' href='/demo?step={step - 1}' {'aria-disabled=true' if step == 1 else ''}>Back</a>"
-           f"<span class='n'>Step {step} of {len(STEPS)}</span><span class='sp'></span>"
-           f"<a class='btn next' href='/demo?step={step + 1}' {'aria-disabled=true' if step == len(STEPS) else ''}>Next</a></div>")
+    body = (step5(*args, can_decide, decisions, sent, can_send) if step == 7
+            else [intro, step1, step2, step3, message, step4, None, call, step6][step - 1](*args))
+    tour = "<nav class='tour' aria-label='Tour'>" + "".join(
+        f"<a href='/demo?step={n}' class='{'on' if n == step else 'done' if n < step else ''}' {'aria-current=step' if n == step else ''}>"
+        f"<b>{n}</b><span>{e(SHORT[n - 1])}</span></a>" for n in range(1, len(STEPS) + 1)) + "</nav>"
+    nav = (f"<div class='steps'><a class='btn back' href='/demo?step={step - 1}' {'aria-disabled=true' if step == 1 else ''}>Back</a>"
+           f"<span class='n'>Step {step} of {len(STEPS)} · use ← →</span><span class='sp'></span>"
+           f"<a class='btn next' href='/demo?step={step + 1}' {'aria-disabled=true' if step == len(STEPS) else ''}>{'Start the tour' if step == 1 else 'Next'}</a></div>")
+    head = (f"<h1 class='hero'>Prove it, or ask.</h1><p class='lead'>{e(LEADS[0])}</p>" if step == 1 else
+            f"<p class='kicker'>{step:02d} · {e(c['name'])}</p><h1>{e(STEPS[step - 1])}</h1><p class='lead'>{e(LEADS[step - 1])}</p>"
+            f"<p class='how'><b>In the product.</b> {e(HOW[step - 1])}</p>")
     return (f"Wafy · Demo · {STEPS[step - 1]}",
             f"{bar_html}<div class='demobar'><span>Demo mode: guided walkthrough of a live run</span><a href='/'>Exit demo</a></div>"
-            f"<main class='demo'>{nav}<h1>{e(STEPS[step - 1])}</h1><p class='lead'>{e(c['name'])}. {e(LEADS[step - 1])}</p>{body}</main>")
+            f"{tour}<main class='demo'>{nav}{head}{body}</main>{JS}")

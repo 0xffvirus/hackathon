@@ -23,14 +23,15 @@ class Books(unittest.TestCase):
         self.assertTrue(team.can(team.MEMBERS["fiona"], "decide"))
         self.assertFalse(team.can(team.MEMBERS["jordan"], "decide"))
 
-    def test_the_client_has_one_page_with_nothing_to_act_on(self):
+    def test_the_client_has_one_page_and_can_only_answer(self):
         from wafy import ui
         jordan = team.MEMBERS["jordan"]
         self.assertNotIn("class='tabs'", team.bar(jordan, "", "", 0))
         i = {"id": "x-q1", "title": "t", "question": "What was this?", "status": "open", "replies": []}
         html = ui.client_view({"name": "Jordan Lee", "items": [i]}, "")[1]
         self.assertIn("What was this?", html)
-        for tag in ("<form", "<button", "<a "):
+        self.assertIn("action='/answer'", html)  # his own words, the only thing he can send
+        for tag in ("action='/decide'", "action='/send'", "<a "):
             self.assertNotIn(tag, html)
 
     def test_wafy_never_calls_the_accountant(self):

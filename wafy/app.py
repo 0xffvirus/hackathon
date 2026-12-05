@@ -270,7 +270,7 @@ def simple(q: dict, user: dict) -> bytes:
     calls = team.calls_for(s, user)
     cur = next((c for c in s["clients"] if c["folder"] == q.get("client", [None])[0]), s["clients"][0])
     summary = ""
-    if any(r["channel"] == "call" for i in cur["items"] for r in i["replies"]):  # the same run without the call, to show what it changed
+    if any(r["source"].get("call") for i in cur["items"] for r in i["replies"]):  # the same run without the call, to show what it changed
         summary = team.call_summary(cur, chase.run(ROOT, cur["folder"], with_calls=False)["clients"][0], raw_link)
     title, body = ui.render(s, q.get("client", [None])[0], q.get("msg", [""])[0], team.bar(user, nav(), "chase", len(calls)) + summary, raw_link,
                             bool(os.environ.get("WAFY_SEND_WEBHOOK")) and team.can(user, "send"),
@@ -494,8 +494,12 @@ class Handler(BaseHTTPRequestHandler):
         user = team.who(self.headers.get("Cookie"))
         if not user:
             return self._send(json.dumps({"ok": False, "msg": "Sign in first."}).encode(), "application/json", code=401)
-        if self.path != "/call" and user["role"] == "client" or self.path == "/call" and not team.can(user, "call"):
+        if self.path not in ("/call", "/answer") and user["role"] == "client" or self.path in ("/call", "/answer") and not team.can(user, "call"):
             return self._send(json.dumps({"ok": False, "msg": "Your role cannot do that."}).encode(), "application/json", code=403)
+        if self.path == "/answer":  # the client's own typed answer or correction: words on the item, like a call answer
+            if get("text").strip() and get("id") in {i["id"] for c in state(True)["clients"] for i in c["items"]}:
+                team.record_call(user, get("id"), [{"who": "me", "text": get("text").strip()}], "written note")
+            return self._redirect("/")
         if self.path == "/call":
             try:
                 transcript = json.loads(get("transcript") or "[]")
