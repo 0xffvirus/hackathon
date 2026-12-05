@@ -35,6 +35,23 @@ summary() {
     "$C_G" "$N_PASS" "$C_0" "$C_Y" "$N_WARN" "$C_0" "$C_R" "$N_FAIL" "$C_0"
 }
 
+# The Wafy banner (brand/ascii/): the small mark, the name and the tagline. Only for people at a
+# terminal: never call it where output is parsed. On a terminal it is in colour (blue only on the dot,
+# NO_COLOR respected); piped or logged it is plain 7-bit. WAFY_BANNER=0 turns it off.
+wafy_banner() {
+  [[ ${WAFY_BANNER:-1} == 0 ]] && return 0
+  local art="$ROOT/brand/ascii"
+  if [[ -t 1 && ${TERM:-} != dumb ]]; then
+    if command -v python3 >/dev/null && python3 "$art/wafy_ascii.py" banner-sm.blocks 2>/dev/null; then
+      printf '\n'; return 0
+    fi
+    cat "$art/banner-sm.blocks.txt" 2>/dev/null && printf '\n'
+  else
+    cat "$art/banner-sm.ascii.txt" 2>/dev/null && printf '\n'
+  fi
+  return 0
+}
+
 # Print a value safely: at most its last 4 characters.
 mask() {
   local v="${1:-}"

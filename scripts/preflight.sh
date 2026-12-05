@@ -35,6 +35,7 @@ while (($#)); do
   shift
 done
 
+wafy_banner
 printf '%sWafy preflight%s  %s\n' "$C_BOLD" "$C_0" "$(date '+%H:%M:%S')"
 
 # ---------------------------------------------------------------- tools
