@@ -22,7 +22,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import parse_qs, quote, urlparse
 
-from . import agents, chase, docs, ui
+from . import agents, chase, close, docs, team, ui
 
 HERE = Path(__file__).resolve().parent
 OUT = Path("out")
@@ -142,7 +142,10 @@ img.doc{max-width:420px;width:100%;border:1px solid var(--color-border);border-r
 """
 
 
-def page(title: str, body: str, extra_css: str = "") -> bytes:
+def page(title: str, body: str, extra_css: str = "", wrap: bool = True) -> bytes:
+    if not wrap:
+        return (f"<!doctype html><html lang='en'><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'>"
+                f"<title>{e(title)}</title><link rel='icon' href='/brand/logo/favicon.svg'><style>{brand_css()}{extra_css}</style>{body}</html>").encode()
     return (f"<!doctype html><html lang='en'><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'>"
             f"<title>{e(title)}</title><link rel='icon' href='/brand/logo/favicon.svg'><style>{brand_css()}{CSS}{extra_css}</style><div class='wrap'>{body}</div></html>").encode()
 
@@ -248,11 +251,38 @@ def item_card(i: dict, week: bool) -> str:
     return "".join(h)
 
 
-def simple(q: dict) -> bytes:
+def full_state() -> dict:
+    s = state(True)
+    team.attach_calls(s)
+    return s
+
+
+def simple(q: dict, user: dict) -> bytes:
     """The everyday page (wafy/ui.py): your decisions, the one message, and the proof behind a click."""
-    title, body = ui.render(state(True), q.get("client", [None])[0], q.get("msg", [""])[0], nav(), raw_link,
-                            bool(os.environ.get("WAFY_SEND_WEBHOOK")))
-    return page(title, body, ui.CSS)
+    s = full_state()
+    calls = team.calls_for(s, user)
+    title, body = ui.render(s, q.get("client", [None])[0], q.get("msg", [""])[0], team.bar(user, nav(), "chase", len(calls)), raw_link,
+                            bool(os.environ.get("WAFY_SEND_WEBHOOK")) and team.can(user, "send"),
+                            team.can(user, "decide"), team.call_layer(user, calls))
+    return page(title, body, ui.CSS + team.CSS)
+
+
+def closed_quarter(folder: str) -> dict | None:
+    """The quarter-close figures for a client, where the rules for that client exist."""
+    try:
+        return json.loads(json.dumps(close.run(ROOT, folder, []), default=str))
+    except Exception:
+        return None
+
+
+def books(q: dict, user: dict) -> bytes:
+    s = full_state()
+    cur = q.get("client", [s["clients"][0]["folder"]])[0]
+    calls = team.calls_for(s, user)
+    title, body = team.books_page(s, cur, closed_quarter(cur), raw_link)
+    body = (team.bar(user, nav(), "books", len(calls)) + body
+            + "<script src='/brand/agent/wafy-presence.js'></script>" + team.call_layer(user, calls))
+    return page(title, body, ui.CSS + team.CSS)
 
 
 def home(q: dict) -> bytes:
@@ -362,8 +392,19 @@ class Handler(BaseHTTPRequestHandler):
         u = urlparse(self.path)
         q = parse_qs(u.query)
         try:
+            user = team.who(self.headers.get("Cookie"))
+            if u.path == "/login":
+                return self._send(page("Wafy · Sign in", team.login_page(q.get("e", [""])[0]), ui.CSS + team.CSS, wrap=False))
+            if not user and not u.path.startswith("/brand/"):
+                return self._redirect("/login")
             if u.path == "/":
-                self._send(simple(q))
+                self._send(simple(q, user))
+            elif u.path == "/books":
+                self._send(books(q, user))
+            elif u.path == "/books.csv":
+                s = full_state()
+                c = next((x for x in s["clients"] if x["folder"] == q.get("client", [""])[0]), s["clients"][0])
+                self._send(team.books_csv(c, closed_quarter(c["folder"])), "text/csv; charset=utf-8")
             elif u.path.startswith("/brand/"):
                 brand = (HERE.parent / "brand").resolve()
                 path = (brand / u.path[7:]).resolve()
@@ -391,6 +432,33 @@ class Handler(BaseHTTPRequestHandler):
         get = lambda k: form.get(k, [""])[0]
         api = self.headers.get("X-Wafy") == "fetch"
         back = "/detail" if urlparse(self.headers.get("Referer", "")).path == "/detail" else "/"
+        if self.path == "/login":
+            if not team.check_login(get("member"), get("code")):
+                return self._redirect("/login?e=" + quote("That passcode is not right."))
+            self.send_response(303)
+            self.send_header("Set-Cookie", team.cookie_for(get("member")))
+            self.send_header("Location", "/")
+            return self.end_headers()
+        if self.path == "/logout":
+            self.send_response(303)
+            self.send_header("Set-Cookie", "wafy_user=; Path=/; Max-Age=0")
+            self.send_header("Location", "/login")
+            return self.end_headers()
+        user = team.who(self.headers.get("Cookie"))
+        if not user:
+            return self._send(json.dumps({"ok": False, "msg": "Sign in first."}).encode(), "application/json", code=401)
+        if self.path == "/call":
+            try:
+                transcript = json.loads(get("transcript") or "[]")
+            except ValueError:
+                transcript = []
+            known = {i["id"] for c in state(True)["clients"] for i in c["items"]}
+            if get("id") not in known or not isinstance(transcript, list):
+                return self._send(json.dumps({"ok": False}).encode(), "application/json", code=400)
+            team.record_call(user, get("id"), transcript)
+            return self._send(json.dumps({"ok": True}).encode(), "application/json")
+        if self.path in ("/decide", "/send") and not team.can(user, self.path[1:]):
+            return self._send(json.dumps({"ok": False, "msg": "Your role cannot do that."}).encode(), "application/json", code=403)
         if self.path == "/decide":
             d = decisions()
             d[get("id")] = {"action": get("action"), "at": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M")}
@@ -430,12 +498,13 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--pack", default="pack")
     ap.add_argument("--port", type=int, default=8010)
+    ap.add_argument("--host", default="127.0.0.1", help="use 0.0.0.0 when hosted")
     a = ap.parse_args()
     ROOT = Path(a.pack)
     load_env()
     threading.Thread(target=lambda: state(True), daemon=True).start()
     print(f"Wafy chase screen: http://127.0.0.1:{a.port}/")
-    ThreadingHTTPServer(("127.0.0.1", a.port), Handler).serve_forever()
+    ThreadingHTTPServer((a.host, a.port), Handler).serve_forever()
 
 
 if __name__ == "__main__":

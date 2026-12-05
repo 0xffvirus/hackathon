@@ -8,11 +8,13 @@ from __future__ import annotations
 import hashlib
 import re
 import subprocess
+import sys
 from datetime import date, datetime
 from decimal import Decimal
 from pathlib import Path
 
 CACHE = Path("out/.cache")
+_missing: set[str] = set()
 AMOUNT = re.compile(r"-?£\s?([\d,]+\.\d{2})")
 DATE = re.compile(r"\b(\d{2}/\d{2}/\d{4})\b")
 
@@ -28,8 +30,14 @@ def text_of(path: Path) -> str:
         cmd = ["tesseract", str(path), "-", "--psm", "6"]
     try:
         out = subprocess.run(cmd, capture_output=True, text=True, timeout=60).stdout
-    except (OSError, subprocess.TimeoutExpired):
+    except subprocess.TimeoutExpired:
         out = ""
+    except OSError:  # the tool is not installed: say so once, and do not cache a blank as if the file were read
+        if cmd[0] not in _missing:
+            _missing.add(cmd[0])
+            print(f"wafy: `{cmd[0]}` is not installed, so {path.suffix} files are NOT being read. "
+                  "Install poppler (pdftotext) and tesseract, then run again.", file=sys.stderr)
+        return ""
     CACHE.mkdir(parents=True, exist_ok=True)
     hit.write_text(out, encoding="utf-8")
     return out

@@ -48,5 +48,8 @@
 | Finding, reading, matching, clearing | Real, in code, built today |
 | Triage and Writer | Real calls to Claude Sonnet; replies cached |
 | Sending | **Test only.** It goes to the team's own Telegram chat through n8n, never to a client |
+| Sign-in and roles | Real but simple: pick a member, optional team passcode. Only the reviewer can sign off; the server checks it |
+| Calls from Wafy | Real. Wafy rings the signed-in person in the platform; answering starts the ElevenLabs voice agent (built for the voice challenge, reused). What is said is saved on the item as words, never as proof |
+| Books page | Real. VAT figures and checks exist for Larkhall only; other clients show their chase items |
 | Reading Telegram replies | **Not built.** Replies come from the pack's `this-week/` folder |
 | Carrying a reviewer's decision into next quarter as a rule | **Not built** |

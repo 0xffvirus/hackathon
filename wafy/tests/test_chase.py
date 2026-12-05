@@ -1,4 +1,5 @@
 """Chase checks on the pack. Run: python3 -m unittest wafy.tests.test_chase"""
+import shutil
 import unittest
 from decimal import Decimal
 from pathlib import Path
@@ -9,6 +10,8 @@ PACK = Path("pack")
 
 
 @unittest.skipUnless((PACK / "firm").exists(), "the pack is not downloaded")
+@unittest.skipUnless(shutil.which("pdftotext") and shutil.which("tesseract"),
+                     "install poppler (pdftotext) and tesseract: without them statements and receipt photos are not read")
 class Chase(unittest.TestCase):
     @classmethod
     def setUpClass(cls):

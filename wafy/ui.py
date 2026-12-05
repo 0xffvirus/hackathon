@@ -325,7 +325,7 @@ def flow(c: dict, first: str, mine: int) -> str:
             f"<p class='say' aria-live='polite'><span>{e(steps[-1][3])}</span></p></section>")
 
 
-def decision_card(i: dict, n: int, raw_link) -> str:
+def decision_card(i: dict, n: int, raw_link, can_decide: bool = True) -> str:
     """One thing for the reviewer: what it is, what was said, two buttons. The proof sits behind one click."""
     st = i["status"]
     body = ""
@@ -356,16 +356,24 @@ def decision_card(i: dict, n: int, raw_link) -> str:
              f"{r['when']:%d %b %H:%M}</span>{raw_link(r['source'], 'Open')}</div>" for r in i["replies"]]
     rows += [f"<div><span class='k'>UK rule</span><span class='v'>{e(rule)} Check before sign-off.</span></div>"
              for rule in i.get("rule_notes", [])]
+    for k in i.get("calls", []):
+        body += (f"<div class='said'><figure class='call'><blockquote>“{e(short(k['said'], 220))}”</blockquote>"
+                 f"<figcaption><b>{e(k['by'])}</b>· on a call with Wafy · {e(k['at'][5:])} UTC · <span class='who-not'>words, not proof</span>"
+                 "</figcaption></figure></div>")
+        rows.append(f"<div><span class='k'>Call</span><span class='v'>{e(k['by'])} ({e(k['role'])}), {e(k['at'])} UTC: "
+                    f"{e(short(k['said'], 300))}</span></div>")
+    act = (f"<form class='decide' method='post' action='/decide'>"
+           f"<input type='hidden' name='id' value='{e(i['id'])}'><input type='hidden' name='client' value='{e(i['folder'])}'>"
+           f"<div class='act'><button name='action' value='{buttons[0][0]}'>{buttons[0][1]}</button>"
+           f"<button class='ghost' name='action' value='{buttons[1][0]}'>{buttons[1][1]}</button></div></form>"
+           if can_decide else "<p class='readonly'>Only the reviewer can sign this off.</p>")
     return (f"<article class='d' id='{e(i['id'])}' style='--i:{n}'>{chip}"
-            f"<div class='head'><b>{e(i['title'])}</b><span class='amt'>{money(i)}</span></div>{body}"
-            f"<form class='decide' method='post' action='/decide'>"
-            f"<input type='hidden' name='id' value='{e(i['id'])}'><input type='hidden' name='client' value='{e(i['folder'])}'>"
-            f"<div class='act'><button name='action' value='{buttons[0][0]}'>{buttons[0][1]}</button>"
-            f"<button class='ghost' name='action' value='{buttons[1][0]}'>{buttons[1][1]}</button></div></form>"
+            f"<div class='head'><b>{e(i['title'])}</b><span class='amt'>{money(i)}</span></div>{body}{act}"
             f"<details class='ev'><summary>See the proof</summary><div class='rows'>{''.join(rows)}</div></details></article>")
 
 
-def render(s: dict, cur: str | None, flash: str, nav_html: str, raw_link, can_send: bool) -> tuple[str, str]:
+def render(s: dict, cur: str | None, flash: str, bar_html: str, raw_link, can_send: bool,
+           can_decide: bool = True, tail: str = "") -> tuple[str, str]:
     c = next((x for x in s["clients"] if x["folder"] == cur), s["clients"][0])
     first = (c["contact"] or c["name"]).split()[0]
     groups = lambda x: ([i for i in x["items"] if i["status"] in ("conflict", "unverified", "answered", "proposed")],
@@ -384,13 +392,13 @@ def render(s: dict, cur: str | None, flash: str, nav_html: str, raw_link, can_se
             f"<header class='hero'><wafy-presence state='idle' size='64' label='Wafy'></wafy-presence><div><h1>{e(c['name'])}</h1>"
             f"<p>{e(c['contact'] + ' · ') if c['contact'] and c['contact'] != c['name'] else ''}{c['replies_read']} new messages read this week</p></div></header>",
             "<section class='stats' aria-label='Summary'>"
-            f"<div class='stat'><b>{DOT if mine else ''}{len(mine)}</b><span>need you</span></div>"
+            f"<div class='stat'><b>{DOT if mine else ''}{len(mine)}</b><span>{'need you' if can_decide else 'need the reviewer'}</span></div>"
             f"<div class='stat'><b>{asks}</b><span>{'question' if asks == 1 else 'questions'} for {e(first)}</span></div>"
             f"<div class='stat'><b class='proved'>{len(done)}{TICK if done else ''}</b><span>done</span></div>"
             f"{meter(len(done), len(mine), len(waiting))}</section>",
             flow(c, first, len(mine)),
-            "<h2>Your decisions</h2>",
-            "".join(decision_card(i, n, raw_link) for n, i in enumerate(mine))
+            "<h2>Your decisions</h2>" if can_decide else "<h2>Decisions for the reviewer</h2>",
+            "".join(decision_card(i, n, raw_link, can_decide) for n, i in enumerate(mine))
             or f"<div class='empty'><span class='proved'>{TICK}</span>Nothing needs you for this client.</div>"]
     if asks:
         held = len(c["ask_later"])
@@ -416,8 +424,6 @@ def render(s: dict, cur: str | None, flash: str, nav_html: str, raw_link, can_se
         main.append(f"<details class='fold'><summary>Done<span class='c'>{len(done)}</span></summary>" + "".join(
             f"<div class='line'><span class='proved'>{TICK}</span><span class='t'>{e(i['title'])}</span><span class='a'>{money(i)}</span>"
             f"<small>{'matched to the penny' if i['status'] == 'cleared' else 'signed off by you'}</small></div>" for i in done) + "</details>")
-    body = (f"<header class='bar'>{nav_html}<span class='ctx'>Chase · this week</span><span class='sp'></span>"
-            f"<a class='more' href='/detail?client={c['folder']}'>Full audit view</a></header>"
-            f"<div class='shell'>{''.join(rail)}<main>{''.join(main)}</main></div>"
-            f"<script src='/brand/agent/wafy-presence.js'></script><script>{JS}</script>")
+    body = (f"{bar_html}<div class='shell'>{''.join(rail)}<main>{''.join(main)}</main></div>"
+            f"<script src='/brand/agent/wafy-presence.js'></script><script>{JS}</script>{tail}")
     return f"Wafy · {c['name']}", body
