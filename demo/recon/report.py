@@ -363,7 +363,7 @@ def build(run_dir: Path) -> str:
 </head>
 <body>
 <header class="topbar"><div class="wrap"><div class="topbar__pill">
-{assets.lockup()}
+{assets.nav_brand()}
 <span class="topbar__tag">Prove it or ask</span>
 <span class="topbar__end"><span class="long">Run generated </span><b><time datetime="{escape(now.isoformat(timespec='minutes'))}">{escape(generated)}</time></b></span>
 </div></div></header>

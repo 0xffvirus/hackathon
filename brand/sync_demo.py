@@ -4,8 +4,11 @@
 
 Writes demo/recon/assets/:
   wafy.css          brand/tokens.css with the fonts inlined as base64 data URIs
-  wafy-mark.svg     from brand/logo/, cleaned for inline use (if it exists)
-  wafy-lockup.svg   the same (if it exists)
+  wafy-mark.svg       from brand/logo/, cleaned for inline use (if it exists)
+  wafy-lockup.svg     the same (if it exists)
+  wafy-lockup-en.svg  the same (if it exists): the English-only lockup the top navigation uses
+  wafy-presence.js    from brand/agent/ (if it exists): the agent's <wafy-presence> element
+  wafy-stage.js       from brand/agent/ (if it exists): the live stage (ledger, notes, journey, explainer)
 Then regenerates demo/voice/test.html (the fixed test line) with the new assets.
 
 Rerun it after any change to tokens.css, the fonts or the logo. The demo's
@@ -24,7 +27,7 @@ BRAND = Path(__file__).resolve().parent
 DEMO = BRAND.parent / "demo"
 OUT = DEMO / "recon" / "assets"
 
-# Latin weights, plus Arabic Bold for the text wordmark "وفي" (the only Arabic on the demo screens).
+# Latin weights, plus Arabic Bold so Arabic text (an Arabic reply in the chat, the bilingual lockup) renders in Plex.
 FONTS = (
     "IBMPlexSans-Regular.woff2",
     "IBMPlexSans-Medium.woff2",
@@ -32,7 +35,8 @@ FONTS = (
     "IBMPlexSans-Bold.woff2",
     "IBMPlexSansArabic-Bold.woff2",
 )
-LOGOS = ("wafy-mark.svg", "wafy-lockup.svg")
+LOGOS = ("wafy-mark.svg", "wafy-lockup.svg", "wafy-lockup-en.svg")
+AGENT_JS = (BRAND / "agent" / "wafy-presence.js", BRAND / "agent" / "wafy-stage.js")
 
 
 def inline_fonts(css: str) -> str:
@@ -78,6 +82,16 @@ def main() -> int:
             print(f"sync: removed stale {name}")
         else:
             print(f"sync: no {name} yet, the demo uses the text wordmark")
+
+    for src in AGENT_JS:
+        dst = OUT / src.name
+        if src.exists():
+            dst.write_text(src.read_text(encoding="utf-8"), encoding="utf-8")
+            print(f"sync: copied {src.name}")
+        elif dst.exists():  # keep the stand-in with the same contract until the real file lands
+            print(f"sync: no brand/agent/{src.name} yet, keeping the current copy")
+        else:
+            print(f"sync: no {src.name} anywhere, the console falls back to static content")
 
     sys.path.insert(0, str(DEMO))
     try:

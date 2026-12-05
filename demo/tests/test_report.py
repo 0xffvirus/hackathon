@@ -1,3 +1,4 @@
+import re
 from datetime import date
 
 from recon import report, score
@@ -16,6 +17,8 @@ def test_report_after_a_scored_run(planted):
     assert body.index('class="topbar"') < body.index("<h1>") < body.index('class="tally"') < body.index("<table>")
     assert ">7/7<" in body and "False alarms" in body and "Caught" in body
     assert "Prove it or ask" in body
+    nav = body[body.index('<header class="topbar">'):body.index("</header>")]
+    assert "Wafy" in nav and not re.search(r"[\u0600-\u06FF\uFB50-\uFDFF\uFE70-\uFEFF]", nav)  # English-only nav
     assert "Bank lines (20)" in body
     assert body.count('class="badge b-proved">proved<') == 14  # "cleared" in the data, "proved" on screen
     assert "Unmatched book entries (6)" in body  # books behind the 5 open book-backed lines + the missing one

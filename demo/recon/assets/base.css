@@ -31,6 +31,10 @@ h1, h2, h3, p { margin: 0; }
 
 /* Header: one floating pill. Identity, the strategy line, then page context. */
 .topbar { position: sticky; top: var(--space-4); z-index: 10; padding-top: var(--space-4); }
+/* While stuck, the page scrolls under a canvas veil, so nothing shows above or beside the pill. */
+.topbar::before { content: ""; position: absolute; z-index: -1; pointer-events: none;
+  inset: calc(-1 * var(--space-4)) calc(-1 * var(--space-4)) 40% calc(-1 * var(--space-4));
+  background: linear-gradient(var(--color-canvas) 70%, transparent); }
 .topbar__pill {
   display: flex; align-items: center; gap: var(--space-4);
   min-height: 64px;
@@ -48,10 +52,11 @@ h1, h2, h3, p { margin: 0; }
 .topbar__end { margin-inline-start: auto; color: var(--color-text-secondary); font-size: var(--fs-meta); text-align: end; }
 .topbar__end b { color: var(--color-text); font-weight: 600; }
 
-/* Identity: the SVG lockup when synced, else the text wordmark "Wafy وفي". */
+/* Identity in the nav: the English lockup when synced, else the mark beside "Wafy" (no Arabic here). */
 .brand { display: inline-flex; align-items: center; gap: var(--space-2); color: var(--color-text); line-height: 1; }
 .brand svg { display: block; height: 36px; width: auto; }
-.brand__mark svg { height: 32px; }
+.brand__mark svg { height: 28px; }
+.brand__mark svg path:last-child { fill: var(--color-ask); }  /* the ask dot */
 .brand__latin { font-weight: 700; font-size: 1.5rem; letter-spacing: var(--tracking-tight); }
 .brand__arabic { font-family: var(--font-arabic); font-weight: 700; font-size: 1.5rem; color: var(--color-text-secondary); }
 
