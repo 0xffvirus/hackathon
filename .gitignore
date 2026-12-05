@@ -1,2 +1,10 @@
 .DS_Store
 *.mp4
+.env
+
+# Wafy scripts: pid files, recordings, packed zips
+scripts/.run/
+recordings/
+dist/
+__pycache__/
+.render/
