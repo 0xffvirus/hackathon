@@ -26,7 +26,7 @@ python3 -m wafy.app --port 8010      # then open http://127.0.0.1:8010/
 python3 -m unittest discover -s wafy/tests
 ```
 
-Sign in as Fiona or Tom. Set `WAFY_PASSCODE` to require a team passcode (do this on any hosted copy).
+Sign in as Fiona (accountant) or Jordan Lee (client). There is no passcode.
 
 Without a key the app still runs: routing and wording fall back to code templates.
 
@@ -38,7 +38,7 @@ Without a key the app still runs: routing and wording fall back to code template
 | `agents.py` | The six steps: Finder, Researcher, Triage, Writer, Checker, Reader |
 | `app.py` | The local web app and the full audit view (`/detail`) |
 | `ui.py` | The chase screen: flow, decision cards, message draft |
-| `team.py` | Sign-in and roles (Fiona reviews, Tom keeps the books), the calls Wafy places to them through the ElevenLabs voice agent, and the Books page |
+| `team.py` | Sign-in and roles (Fiona decides, Jordan Lee is the client), the call Wafy places to the client only through the ElevenLabs voice agent, and the Books page |
 | `readers.py`, `docs.py` | Read CSV, PDF and photo files. No model reads a figure |
 | `close.py`, `rules/` | Earlier work on closing a VAT quarter; the chase screen reuses its readers |
 | `n8n/` | The test-send workflow (Telegram, our own phone only) |
