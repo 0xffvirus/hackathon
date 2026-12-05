@@ -189,7 +189,12 @@ def attach(items: list[dict], findings: list[dict]) -> dict:
             extra.append({"rule": f["rule"], "title": f["title"], "amount": f["amount"], "why": f["why"], "evidence": f["evidence"]})
     for i in items:  # one line of each finding first, so the card opens on the row that raised it
         first = [f["evidence"][0] for f in i.get("findings", [])]
-        i["evidence"] = first + [x for x in i["evidence"] if x not in first]
+        place = lambda x: (x.get("file"), x.get("row"), x.get("page"), x.get("line"))
+        seen, once = set(), []
+        for x in first + [x for x in i["evidence"] if x not in first]:  # the same row cited twice shows once
+            if place(x) not in seen or not x.get("file"):
+                seen.add(place(x)); once.append(x)
+        i["evidence"] = once
     asked = [i for i in items if i["origin"] == "query list"]
     found = [i for i in asked if i.get("rule")]
     return {"asked": len(asked), "matched": len(found), "extra": extra,
