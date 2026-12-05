@@ -103,6 +103,9 @@ h2{font-size:12px;color:var(--color-text-secondary);margin:48px 0 16px;font-weig
 .d .head b{flex:1;font-size:19px;line-height:1.25}
 .d .head .amt{font-size:22px;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
 .d p.why{margin:10px 0 0;color:var(--color-text-secondary);max-width:62ch}
+.mine{max-width:760px}.mine h1{font-size:32px;letter-spacing:-.02em;margin:24px 0 8px;line-height:1.1}
+.mine .lead{color:var(--color-text-secondary);margin:0 0 24px}.mine .d h2{font-size:18px;margin:0;line-height:1.35;text-transform:none;letter-spacing:0;color:var(--color-text)}
+.mine .d .lead{margin:16px 0 0}
 .said{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin-top:16px}
 .said figure{margin:0;padding:16px 16px;border-radius:16px;background:var(--color-surface-subtle)}
 .said figure.not{background:var(--color-ask-soft)}
@@ -283,6 +286,31 @@ def quote_of(r: dict, n: int = 170) -> str:
             f"<figcaption><b>{e(who)}</b>· {e(r['channel'])} · {r['when']:%d %b}"
             + (f" · transcribed by {e(r['transcribed_by'])}" if r.get("transcribed_by") else "")
             + ("" if ok else " · <span class='who-not'>not the client</span>") + "</figcaption></figure>")
+
+
+CLIENT_STATUS = {"open": "No answer yet", "acknowledged": "Answered, document still needed", "answered": "Answered",
+                 "unverified": "Answered by your assistant, not confirmed by you", "conflict": "Two different answers",
+                 "proposed": "With your accountant", "cleared": "Settled", "accepted": "Settled by your accountant",
+                 "still_open": "Still open", "needs_fiona": "With your accountant"}
+
+
+def client_view(c: dict | None, bar_html: str) -> tuple[str, str]:
+    """The client's one page: what Wafy asked and what was answered. To read, not to act on."""
+    if not c or not c["items"]:
+        return "Wafy · Your questions", f"{bar_html}<main class='mine'><h1>No questions for you</h1><p class='lead'>Wafy has not asked you anything.</p></main>"
+    yours = sum(1 for i in c["items"] for r in i["replies"] if r.get("verified_sender"))
+    h = [f"{bar_html}<main class='mine'><h1>Questions from Wafy</h1><p class='lead'>{len(c['items'])} questions on your records, "
+         f"{yours} answered by you. This page is a record: there is nothing to do here.</p>"]
+    for n, i in enumerate(c["items"]):
+        said = "".join(quote_of(r, 260) for r in i["replies"])
+        calls = "".join(f"<figure><blockquote>“{e(short(k['said'], 260))}”</blockquote><figcaption><b>{e(k['by'])}</b>· call with Wafy · {e(k['at'])}</figcaption></figure>"
+                        for k in i.get("calls", []) if k.get("said") and k["by"] == c["name"])
+        d = i.get("decision")
+        h.append(f"<article class='d' style='--i:{n}'><span class='chip'>{e(CLIENT_STATUS.get(i['status'], i['status']))}</span>"
+                 f"<h2>{e(i['question'] or i['title'])}</h2>"
+                 + (f"<div class='said'>{said}{calls}</div>" if said or calls else "<p class='lead'>No answer yet.</p>")
+                 + (f"<p class='lead'>Your accountant's decision on {e(d['at'])}: {e(d['action'])}.</p>" if d else "") + "</article>")
+    return "Wafy · Your questions", "".join(h) + "</main>"
 
 
 def flow(c: dict, first: str, mine: int) -> str:

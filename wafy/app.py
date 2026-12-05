@@ -272,6 +272,13 @@ def simple(q: dict, user: dict) -> bytes:
     return page(title, body, ui.CSS + team.CSS)
 
 
+def client_page(user: dict) -> bytes:
+    """The client's one page (ui.client_view): the questions and the answers, nothing to act on."""
+    title, body = ui.client_view(next((c for c in full_state()["clients"] if c["name"] == user["name"]), None),
+                                 team.bar(user, nav(), "", 0))
+    return page(title, body, ui.CSS + team.CSS)
+
+
 def demo_page(q: dict, user: dict) -> bytes:
     """The guided walkthrough (wafy/demo.py): the real run on a pack that starts with an empty week."""
     folder = "jordan-lee" if CLIENT == "all" else CLIENT
@@ -421,6 +428,8 @@ class Handler(BaseHTTPRequestHandler):
                 return self._send(page("Wafy · Sign in", team.login_page(q.get("e", [""])[0]), ui.CSS + team.CSS, wrap=False))
             if not user and not u.path.startswith("/brand/"):
                 return self._redirect("/login")
+            if user and user["role"] == "client" and not u.path.startswith("/brand/"):  # one read-only page
+                return self._send(client_page(user)) if u.path == "/" else self._redirect("/")
             if u.path == "/":
                 self._send(simple(q, user))
             elif u.path == "/books":
@@ -477,6 +486,8 @@ class Handler(BaseHTTPRequestHandler):
         user = team.who(self.headers.get("Cookie"))
         if not user:
             return self._send(json.dumps({"ok": False, "msg": "Sign in first."}).encode(), "application/json", code=401)
+        if user["role"] == "client":
+            return self._send(json.dumps({"ok": False, "msg": "Your role cannot do that."}).encode(), "application/json", code=403)
         if self.path == "/call":
             try:
                 transcript = json.loads(get("transcript") or "[]")

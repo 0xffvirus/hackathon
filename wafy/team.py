@@ -35,7 +35,7 @@ MEMBERS = {
     "fiona": {"id": "fiona", "name": "Fiona", "role": "reviewer", "title": "Accountant",
               "does": "Signs off what Wafy cannot prove."},
     "jordan": {"id": "jordan", "name": "Jordan Lee", "role": "client", "title": "Client",
-               "does": "Answers Wafy's questions. Cannot sign anything off."},
+               "does": "Sees what Wafy asked and what was answered. Read only."},
 }
 CAN = {"reviewer": {"decide", "send"}}
 
@@ -132,31 +132,20 @@ def calls_for(s: dict, user: dict) -> list[dict]:
                      f"who is not the client's contact. They said: \"{_short(r.get('quote') or r['text'])}\" "
                      f"Do you want to rely on that, or should I ask {first} to confirm?")
                 why = "Answer is not from the client"
-            elif user["role"] == "client" and c["name"] == user["name"] and i["replies"] and \
-                    i["status"] in ("conflict", "unverified", "needs_fiona", "still_open"):
-                r = next((x for x in i["replies"] if not x.get("verified_sender")), i["replies"][-1])
-                said = f"{r['who'].split('<')[0].strip()} told us: \"{_short(r.get('quote') or r['text'])}\""
-                q, why = {
-                    "conflict": (f"Hi {first}, about {about}. {said} Your voice note said something different. "
-                                 "Can you tell me in your own words what this money was?", "Two different answers"),
-                    "unverified": (f"Hi {first}, about {about}. {said} We need to hear it from you. Is that right?",
-                                   "Your assistant answered for you"),
-                    "needs_fiona": (f"Hi {first}. {said} That is outside your current engagement, so Fiona would quote for it "
-                                    "separately. Did you ask for this yourself?", "A request outside your engagement"),
-                    "still_open": (f"Hi {first}. {i['question']}", "Still open"),
-                }[i["status"]]
             if q:
                 out.append({"id": i["id"], "client": c["name"], "folder": c["folder"], "title": i["title"],
                             "amount": _gbp(i), "why": why, "question": q})
-    return out[:5 if user["role"] == "client" else 3]
+    return out[:3]
 
 
 # ---- shared chrome -------------------------------------------------------------------------
 
 def bar(user: dict, nav_html: str, active: str, ncalls: int) -> str:
     link = lambda href, label, key: f"<a href='{href}' {'aria-current=page' if key == active else ''}>{label}</a>"
-    return (f"<header class='bar'>{nav_html}<nav class='tabs' aria-label='Sections'>{link('/', 'Chase', 'chase')}"
-            f"{link('/books', 'Books', 'books')}{link('/detail', 'Audit', 'audit')}</nav><span class='sp'></span>"
+    tabs = "" if user["role"] == "client" else (  # the client has one page, so no sections
+        f"<nav class='tabs' aria-label='Sections'>{link('/', 'Chase', 'chase')}"
+        f"{link('/books', 'Books', 'books')}{link('/detail', 'Audit', 'audit')}</nav>")
+    return (f"<header class='bar'>{nav_html}{tabs}<span class='sp'></span>"
             + (f"<button class='ringer' type='button' data-calls><i></i>{ncalls} call{'' if ncalls == 1 else 's'} from Wafy</button>"
                if ncalls else "")
             + f"<span class='me'><span class='av'>{e(user['name'][:1])}</span><span><b>{e(user['name'])}</b>"
