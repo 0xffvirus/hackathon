@@ -40,8 +40,8 @@ flowchart TD
   n8n -.-> week
   read --> check["Match each answer to an item<br/>check it against the bank"]
   items --> check
-  check --> call["Wafy calls Jordan<br/>ElevenLabs voice agent"]
-  call --> own["His answer saved on the item<br/>as his own words"]
+  check --> ring["Wafy calls Jordan<br/>ElevenLabs voice agent"]
+  ring --> own["His answer saved on the item<br/>as his own words"]
   own --> rerun["Same checks run again"]
   rerun --> summary["Summary for Fiona<br/>what he said, before and after,<br/>what proof cleared"]
   summary --> fiona2{"Fiona decides<br/>what Wafy cannot prove"}
