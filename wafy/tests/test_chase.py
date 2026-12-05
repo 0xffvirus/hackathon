@@ -72,6 +72,36 @@ class Chase(unittest.TestCase):
         self.assertIn("Petrol Station Brixton", msg)
         self.assertNotIn("1. Receipt photo: Vauxhall", msg)
 
+    def test_jordan_answer_key(self):
+        c = self.after["jordan-lee"]
+        status = {i["id"][-2:]: i["status"] for i in c["items"]}
+        self.assertEqual(status, {"q1": "conflict", "q2": "unverified", "q3": "still_open", "q4": "still_open", "q5": "needs_fiona"})
+        self.assertEqual([self.item(self.after, "jordan-lee", f"jordan-lee-q{n}")["rule"] for n in (1, 2, 3, 4)], ["R1", "R3", "R2", "R4"])
+        self.assertEqual((c["gaps"]["matched"], c["gaps"]["asked"]), (4, 4))
+
+    def test_conflict_carries_the_bank_evidence(self):
+        i = self.item(self.after, "jordan-lee", "jordan-lee-q1")
+        self.assertEqual(i["evidence"][0]["line_id"], "jor-bank-202611-0025")
+        self.assertEqual(i["evidence"][0]["row"], 25)
+        self.assertIn("jor-bank-202609-0062", i["bank_view"]["lines"])
+        self.assertIn("supports Jordan", i["bank_view"]["text"])
+
+    def test_attachments_clear_only_on_a_penny_match(self):
+        i = self.item(self.after, "jordan-lee", "jordan-lee-q4")
+        checks = {k["name"]: k["result"] for k in i["receipt_checks"]}
+        self.assertEqual(len(checks), 14)
+        self.assertEqual(checks["Renderforge_RFG-8941_copy.pdf"], "duplicate")
+        self.assertEqual(checks["Renderforge_RFG-8972.pdf"], "cleared")
+        self.assertEqual(len(i["lines_cleared"]), len(set(i["lines_cleared"])))
+        self.assertTrue(i["lines_open"])
+
+    def test_same_reply_twice_changes_nothing(self):
+        replies = chase.read_replies(PACK, "jordan-lee", None, {"Fiona", "Tom"})
+        twice = sorted(replies + replies, key=lambda r: r["when"])
+        seen = {(r["who"], r["channel"], r["text"]) for r in replies}
+        self.assertEqual(len(replies), len(seen))
+        self.assertEqual(len({(r["who"], r["channel"], r["text"]) for r in twice}), len(replies))
+
     def test_same_result_twice(self):
         again = {c["folder"]: c["counts"] for c in chase.run(PACK)["clients"]}
         self.assertEqual(again, {f: c["counts"] for f, c in self.after.items()})

@@ -69,7 +69,13 @@ def read_receipt(path: Path, root: Path) -> dict:
             m = AMOUNT.search(l)
             if m:
                 total = Decimal(m.group(1).replace(",", ""))
+    currency = "GBP"
+    if total is None:  # layouts where the total sits at the end of a line: "Total Paid (USD)   $54.00"
+        for m in re.finditer(r"(?i)\btotal (?:paid|charged)[^£$\n]*([£$])\s?([\d,]+\.\d{2})", text):
+            total, currency = Decimal(m.group(2).replace(",", "")), "USD" if m.group(1) == "$" else "GBP"
+    number = re.search(r"\bNumber\s+([A-Z][A-Z0-9-]+)", text)
     return {"file": rel(path, root), "merchant": merchant, "date": d, "total": total,
+            "currency": currency, "number": number.group(1) if number else None,
             "kind": "photo" if path.suffix.lower() in (".jpg", ".jpeg", ".png") else "pdf", "text": text}
 
 
@@ -85,6 +91,31 @@ def read_card_statement(path: Path, root: Path) -> list[dict]:
                 "id": f"card-{path.stem[-10:].replace('-', '')}-p{page_no}l{line_no}",
                 "date": _date(m.group(1)), "description": m.group(2).strip(),
                 "amount": Decimal(m.group(4).replace(",", "")), "account": "Business credit card ending 5678",
+                "source": {"file": rel(path, root), "page": page_no, "line": line_no},
+            })
+    return out
+
+
+def read_usd_statement(path: Path, root: Path) -> list[dict]:
+    """Every line of a USD account statement PDF: card payments out and credits in, with page and line."""
+    out = []
+    for page_no, page in enumerate(text_of(path).split("\f"), start=1):
+        lines = page.splitlines()
+        head = next((l for l in lines if "Money Out" in l and "Money In" in l), None)
+        if not head:
+            continue
+        split = head.index("Money In") + 4  # an amount that ends left of this column is money out
+        for line_no, line in enumerate(lines, start=1):
+            m = re.match(r"^\s*(\d{2}/\d{2}/\d{4})\s+(.+?)\s+\$([\d,]+\.\d{2})\s+\$[\d,]+\.\d{2}\s*$", line)
+            if not m or not _date(m.group(1)):
+                continue
+            ref = re.search(r"\(([A-Z0-9-]+)", m.group(2))
+            out.append({
+                "id": f"usd-{path.stem[-7:].replace('-', '')}-p{page_no}l{line_no}",
+                "date": _date(m.group(1)), "description": m.group(2).strip(),
+                "amount": Decimal(m.group(3).replace(",", "")), "currency": "USD",
+                "direction": "out" if m.end(3) <= split else "in", "reference": ref.group(1) if ref else "",
+                "account": "Creekway FX USD account",
                 "source": {"file": rel(path, root), "page": page_no, "line": line_no},
             })
     return out

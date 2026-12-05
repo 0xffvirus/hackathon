@@ -26,42 +26,42 @@ CSS = """
 body{background:var(--color-canvas)}
 .wrap{max-width:1120px;padding:0 var(--gutter) 96px}
 :focus-visible{outline:2px solid var(--color-focus);outline-offset:2px;border-radius:6px}
-.bar{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:14px;padding:14px 0;margin-bottom:28px;
+.bar{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:16px;padding:16px 0;margin-bottom:28px;
   background:color-mix(in srgb,var(--color-canvas) 88%,transparent);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--color-border)}
 .bar .brand svg{height:30px;width:auto;display:block}
-.bar .ctx{color:var(--color-text-secondary);font-size:14px;padding-left:14px;border-left:1px solid var(--color-border)}
+.bar .ctx{color:var(--color-text-secondary);font-size:14px;padding-left:16px;border-left:1px solid var(--color-border)}
 .bar .sp{flex:1}
-.bar a.more{font-size:14px;font-weight:500;text-decoration:none;padding:8px 14px;border-radius:var(--radius-pill);border:1px solid var(--color-border);background:var(--color-surface);transition:box-shadow var(--dur-hover) var(--ease)}
+.bar a.more{font-size:14px;font-weight:500;text-decoration:none;padding:8px 16px;border-radius:var(--radius-pill);border:1px solid var(--color-border);background:var(--color-surface);transition:box-shadow var(--dur-hover) var(--ease)}
 .bar a.more:hover{box-shadow:var(--shadow-control)}
 .shell{display:grid;grid-template-columns:264px minmax(0,1fr);gap:40px;align-items:start}
 .rail{position:sticky;top:92px;display:flex;flex-direction:column;gap:4px}
 .rail h2{margin:0 0 8px 12px}
-.rail a{display:block;padding:12px 14px;border-radius:16px;text-decoration:none;transition:background var(--dur-state) var(--ease)}
+.rail a{display:block;padding:12px 16px;border-radius:16px;text-decoration:none;transition:background var(--dur-state) var(--ease)}
 .rail a:hover{background:var(--color-surface)}
 .rail a[aria-current]{background:var(--color-surface);box-shadow:var(--shadow-soft)}
 .rail .n{display:flex;align-items:center;gap:8px;font-weight:600}
 .rail .n span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .rail .cnt{font-size:12px;font-weight:600;min-width:22px;height:22px;line-height:22px;text-align:center;border-radius:var(--radius-pill);background:var(--color-ask);color:var(--color-on-action)}
 .rail small{display:block;color:var(--color-text-secondary);font-size:13px;margin:2px 0 8px}
-h2{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--color-text-secondary);margin:44px 0 14px;font-weight:600}
-.meter{display:flex;gap:3px;height:6px}
+h2{font-size:12px;color:var(--color-text-secondary);margin:48px 0 16px;font-weight:600}
+.meter{display:flex;gap:4px;height:6px}
 .meter i{display:block;border-radius:3px;min-width:6px;transform-origin:left;animation:grow .9s var(--spring) both}
 .meter .p{background:var(--color-proved)}.meter .y{background:var(--color-ask)}.meter .w{background:var(--color-border-control);opacity:.45}
 .hero{display:flex;gap:20px;align-items:center;margin-bottom:6px}
 .hero wafy-presence{flex:none;margin:-8px -4px -8px -10px}
 .hero h1{font-size:clamp(28px,2.2vw + 18px,40px);letter-spacing:-.02em;margin:0;line-height:1.1}
 .hero p{margin:6px 0 0;color:var(--color-text-secondary);font-size:16px}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:0;background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-card);margin:22px 0 0;overflow:hidden}
-.stat{padding:18px 22px;border-right:1px solid var(--color-border)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:0;background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-card);margin:24px 0 0;overflow:hidden}
+.stat{padding:16px 24px;border-right:1px solid var(--color-border)}
 .stat:last-child{border:0}
 .stat b{display:flex;align-items:center;gap:8px;font-size:30px;font-variant-numeric:tabular-nums;letter-spacing:-.02em;line-height:1.1}
 .stat span{display:block;color:var(--color-text-secondary);font-size:14px;margin-top:2px}
 .stats .meter{grid-column:1/-1;height:4px;gap:0}
 .stats .meter i{border-radius:0}
-.flowhead{display:flex;align-items:center;gap:12px;margin:44px 0 14px}
+.flowhead{display:flex;align-items:center;gap:12px;margin:48px 0 16px}
 .flowhead h2{margin:0;flex:1}
-.flowhead button{padding:6px 14px;font-size:13px}
-.flow{position:relative;background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-card);padding:26px 12px 20px;--p:0;--w:0px}
+.flowhead button{padding:6px 16px;font-size:13px}
+.flow{position:relative;background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-card);padding:24px 12px 20px;--p:0;--w:0px}
 .flow ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));position:relative}
 .flow li{display:flex;flex-direction:column;align-items:center;text-align:center;gap:2px;padding:0 4px;cursor:pointer;border-radius:14px}
 .flow .node{position:relative;width:44px;height:44px;border-radius:50%;background:var(--color-surface);border:1.5px solid var(--color-border-control);display:grid;place-items:center;margin-bottom:10px;
@@ -72,45 +72,46 @@ h2{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--colo
 .flow li.on .node{background:var(--color-text);border-color:var(--color-text);transform:scale(1.06)}
 .flow li.on .node .tick path{stroke-dashoffset:0}
 .flow li.you.on .node{background:var(--color-surface);border-color:var(--color-ask)}
-.flow li.you.on .node .dot{opacity:1;transform:none;animation:breathe 4.2s ease-in-out infinite .6s}
+.flow li.you.on .node .dot{opacity:1;transform:none}
 .flow li.you.on.clear .node{background:var(--color-proved);border-color:var(--color-proved)}
 .flow li.on .node::after{content:"";position:absolute;inset:-1.5px;border-radius:50%;border:1.5px solid var(--color-text);animation:ripple 1.1s cubic-bezier(.25,1,.5,1) both}
 .flow li.you.on .node::after{border-color:var(--color-ask)}
 .flow b{font-size:22px;font-variant-numeric:tabular-nums;letter-spacing:-.02em;line-height:1.1;opacity:.25;transition:opacity .3s var(--ease)}
 .flow .lab{font-size:13px;line-height:1.25;color:var(--color-text-secondary);opacity:.45;transition:opacity .3s var(--ease)}
-.flow .kind{font-size:10.5px;text-transform:uppercase;letter-spacing:.08em;color:var(--color-text-muted);margin-top:4px;opacity:.45;transition:opacity .3s var(--ease)}
+.flow .kind{font-size:12px;color:var(--color-text-muted);margin-top:4px;opacity:.45;transition:opacity .3s var(--ease)}
 .flow li.on b,.flow li.on .lab,.flow li.on .kind{opacity:1}
 .flow li.sel .lab{color:var(--color-text);font-weight:600}
 .flow .track{position:absolute;top:47px;left:calc(12px + (100% - 24px)/var(--n)/2);right:calc(12px + (100% - 24px)/var(--n)/2);height:2px;background:var(--color-border)}
 .flow .track .fill{position:absolute;inset:0;background:var(--color-text);transform-origin:left;transform:scaleX(var(--p));transition:transform .55s var(--spring)}
-.flow .track .run{position:absolute;top:-5px;left:-6px;width:12px;height:12px;border-radius:38%;background:var(--color-ask);transform:translateX(calc(var(--p)*var(--w)));transition:transform .55s var(--spring),opacity .3s var(--ease);box-shadow:0 0 0 5px color-mix(in srgb,var(--color-ask) 16%,transparent)}
+.flow .track .run{position:absolute;top:-5px;left:-6px;width:12px;height:12px;border-radius:38%;background:var(--color-ask);transform:translateX(calc(var(--p)*var(--w)));transition:transform .55s var(--spring),opacity .3s var(--ease)}
 .flow.done .run{opacity:0}
-.flow .say{margin:18px 12px 0;padding:14px 16px;border-radius:14px;background:var(--color-surface-subtle);font-size:15px;min-height:1.45em}
+.flow .say{margin:16px 12px 0;padding:16px 16px;border-radius:14px;background:var(--color-surface-subtle);font-size:15px;min-height:1.45em}
 .flow .say span{display:block;animation:rise .45s var(--spring) both}
 @keyframes ripple{from{opacity:.7;transform:scale(1)}to{opacity:0;transform:scale(1.9)}}
-.dot{display:inline-block;flex:none;width:.42em;height:.42em;border-radius:38%;background:var(--color-ask);animation:breathe 4.2s ease-in-out infinite}
+.dot{display:inline-block;flex:none;width:.42em;height:.42em;border-radius:38%;background:var(--color-ask)}
+.rows .k::first-letter,.flow .kind::first-letter,.who .role::first-letter,.fig small::first-letter,.tag::first-letter,.agent b::first-letter,.rule b::first-letter{text-transform:uppercase}
 .tick{width:1em;height:1em;flex:none;overflow:visible}
 .tick path{fill:none;stroke:currentColor;stroke-width:16.8;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;animation:pen .9s cubic-bezier(.65,0,.35,1) both .2s}
 .proved{color:var(--color-proved)}
-.d{position:relative;background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-card);padding:22px 24px;margin:0 0 14px;
+.d{position:relative;background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-card);padding:24px 24px;margin:0 0 16px;
   animation:rise var(--dur-reveal) var(--spring) both;animation-delay:calc(var(--i,0)*70ms);transition:box-shadow var(--dur-hover) var(--ease),transform var(--dur-hover) var(--ease)}
 .d:hover{box-shadow:var(--shadow-soft)}
-.chip{display:inline-flex;align-items:center;gap:7px;font-size:12px;font-weight:600;padding:4px 11px;border-radius:var(--radius-pill);border:1px solid var(--color-text);margin-bottom:12px}
+.chip{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:600;padding:4px 12px;border-radius:var(--radius-pill);border:1px solid var(--color-text);margin-bottom:12px}
 .chip.ask{border-color:transparent;background:var(--color-ask-soft);color:var(--color-ask-strong)}
 .chip.err{border-color:transparent;background:var(--color-error-soft);color:var(--color-error)}
 .d .head{display:flex;gap:16px;align-items:baseline}
-.d .head b{flex:1;font-size:19px;letter-spacing:-.01em;line-height:1.25}
-.d .head .amt{font-size:22px;font-weight:600;font-variant-numeric:tabular-nums;letter-spacing:-.01em;white-space:nowrap}
+.d .head b{flex:1;font-size:19px;line-height:1.25}
+.d .head .amt{font-size:22px;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
 .d p.why{margin:10px 0 0;color:var(--color-text-secondary);max-width:62ch}
-.said{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin-top:14px}
-.said figure{margin:0;padding:14px 16px;border-radius:16px;background:var(--color-surface-subtle)}
+.said{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin-top:16px}
+.said figure{margin:0;padding:16px 16px;border-radius:16px;background:var(--color-surface-subtle)}
 .said figure.not{background:var(--color-ask-soft)}
 .said blockquote{margin:0 0 8px;font-size:15px}
 .said figcaption{font-size:13px;color:var(--color-text-secondary);display:flex;gap:6px;align-items:center;flex-wrap:wrap}
 .said figcaption b{color:var(--color-text);font-weight:600}
 .said .who-not{color:var(--color-ask-strong);font-weight:600}
-.act{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px;align-items:center}
-button{font:inherit;font-weight:600;padding:11px 20px;border-radius:var(--radius-pill);border:1px solid var(--color-action);background:var(--color-action);color:var(--color-on-action);cursor:pointer;
+.act{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;align-items:center}
+button{font:inherit;font-weight:600;padding:12px 20px;border-radius:var(--radius-pill);border:1px solid var(--color-action);background:var(--color-action);color:var(--color-on-action);cursor:pointer;
   transition:transform var(--dur-state) var(--ease),background var(--dur-state) var(--ease),box-shadow var(--dur-hover) var(--ease)}
 button:hover{background:var(--color-action-hover);box-shadow:var(--shadow-control)}
 button:active{transform:scale(.97)}
@@ -124,31 +125,31 @@ details.ev>summary::after{content:"";width:7px;height:7px;border-right:1.5px sol
 details.ev[open]>summary::after{transform:rotate(225deg) translate(-2px,-1px)}
 details.ev[open] .rows{animation:rise var(--dur-reveal) var(--spring) both}
 .rows{margin-top:10px;border-top:1px solid var(--color-border)}
-.rows>div{display:flex;gap:14px;align-items:baseline;padding:10px 0;border-bottom:1px solid var(--color-border);font-size:14px}
-.rows .k{flex:none;width:92px;font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--color-text-muted)}
+.rows>div{display:flex;gap:16px;align-items:baseline;padding:10px 0;border-bottom:1px solid var(--color-border);font-size:14px}
+.rows .k{flex:none;width:92px;font-size:12px;color:var(--color-text-muted)}
 .rows .v{flex:1;min-width:0;font-variant-numeric:tabular-nums}
 .rows a{flex:none;font-weight:500;text-underline-offset:3px}
 .d.gone{pointer-events:none}
 .d .seal{position:absolute;inset:0;border-radius:inherit;background:var(--color-surface);display:flex;gap:12px;align-items:center;justify-content:center;font-weight:600;font-size:18px;opacity:0;animation:fade .25s var(--ease) forwards}
 .d .seal .tick{font-size:30px}
-.msg{background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-card);padding:22px 24px;animation:rise var(--dur-reveal) var(--spring) both .15s}
-.msg .to{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--color-text-secondary);margin-bottom:14px}
+.msg{background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-card);padding:24px 24px;animation:rise var(--dur-reveal) var(--spring) both .15s}
+.msg .to{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--color-text-secondary);margin-bottom:16px}
 .msg .to b{color:var(--color-text)}
 .msg .av{width:34px;height:34px;border-radius:50%;background:var(--color-surface-subtle);display:grid;place-items:center;font-weight:600;color:var(--color-text)}
-.bubble{white-space:pre-wrap;font-family:var(--font-sans);font-size:15.5px;line-height:1.5;margin:0;padding:16px 18px;background:var(--color-surface-subtle);border-radius:6px 20px 20px 20px;max-width:60ch}
-.msg .meta{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 0}
+.bubble{white-space:pre-wrap;font-family:var(--font-sans);font-size:15.5px;line-height:1.5;margin:0;padding:16px 16px;background:var(--color-surface-subtle);border-radius:6px 20px 20px 20px;max-width:60ch}
+.msg .meta{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 0}
 .msg .meta span{font-size:12.5px;padding:4px 10px;border-radius:var(--radius-pill);background:var(--color-surface-subtle);color:var(--color-text-secondary);display:inline-flex;gap:6px;align-items:center}
 .msg .meta .tick{animation:none}
 .sent{display:inline-flex;gap:8px;align-items:center;font-weight:500;font-size:14px}
 .sent.bad{color:var(--color-error)}
 .fine{font-size:13px;color:var(--color-text-secondary)}
-details.fold{background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-card);margin:14px 0 0;overflow:hidden}
-details.fold>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;padding:18px 24px;font-weight:600}
+details.fold{background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-card);margin:16px 0 0;overflow:hidden}
+details.fold>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;padding:16px 24px;font-weight:600}
 details.fold>summary::-webkit-details-marker{display:none}
 details.fold>summary .c{color:var(--color-text-secondary);font-weight:500;font-variant-numeric:tabular-nums}
 details.fold>summary::after{content:"";margin-left:auto;width:8px;height:8px;border-right:1.5px solid;border-bottom:1.5px solid;transform:rotate(45deg);transition:transform var(--dur-hover) var(--ease)}
 details.fold[open]>summary::after{transform:rotate(225deg)}
-.line{display:flex;gap:14px;align-items:center;padding:12px 24px;border-top:1px solid var(--color-border);font-size:15px}
+.line{display:flex;gap:16px;align-items:center;padding:12px 24px;border-top:1px solid var(--color-border);font-size:15px}
 .line .t{flex:1;min-width:0}
 .line .a{font-variant-numeric:tabular-nums;font-weight:500}
 .line small{width:118px;text-align:right;color:var(--color-text-muted);font-size:13px}
@@ -163,7 +164,7 @@ details.fold[open]>summary::after{transform:rotate(225deg)}
 @keyframes breathe{50%{transform:scale(1.18)}}
 @media(max-width:900px){
   .flow{padding:20px 16px}
-  .flow ol{grid-template-columns:1fr;gap:14px}
+  .flow ol{grid-template-columns:1fr;gap:16px}
   .flow li{flex-direction:row;text-align:left;align-items:center;gap:10px;padding:0}
   .flow .node{margin:0;flex:none}
   .flow b{min-width:34px;text-align:right;font-size:19px}.flow .lab{flex:1;font-size:14px}.flow .kind{margin:0}
@@ -173,13 +174,13 @@ details.fold[open]>summary::after{transform:rotate(225deg)}
   .flow .say{margin:16px 0 0}
   .shell{grid-template-columns:1fr;gap:20px}
   .rail{position:static;flex-direction:row;overflow-x:auto;margin:0 calc(var(--gutter)*-1);padding:0 var(--gutter) 6px;scrollbar-width:none}
-  .rail h2{display:none}.rail a{flex:none;padding:10px 14px;background:var(--color-surface);border:1px solid var(--color-border)}
+  .rail h2{display:none}.rail a{flex:none;padding:10px 16px;background:var(--color-surface);border:1px solid var(--color-border)}
   .rail a[aria-current]{border-color:var(--color-text);box-shadow:none}
   .rail small,.rail .meter{display:none}
   .bar .ctx{display:none}
-  .stat{padding:14px 14px}.stat b{font-size:24px}.stat span{font-size:12.5px}
-  .d,.msg{padding:18px}.d .head{flex-wrap:wrap;gap:4px 16px}
-  .line{padding:12px 18px}.line small{width:auto}
+  .stat{padding:16px 16px}.stat b{font-size:24px}.stat span{font-size:12.5px}
+  .d,.msg{padding:16px}.d .head{flex-wrap:wrap;gap:4px 16px}
+  .line{padding:12px 16px}.line small{width:auto}
   .rows>div{flex-wrap:wrap;gap:2px 12px}.rows .k{width:100%}
   .act button{flex:1}.act .sp{display:none}
 }
@@ -280,6 +281,7 @@ def quote_of(r: dict, n: int = 170) -> str:
     ok = r.get("verified_sender")
     return (f"<figure class='{'' if ok else 'not'}'><blockquote>“{e(short(r.get('quote') or r['text'], n))}”</blockquote>"
             f"<figcaption><b>{e(who)}</b>· {e(r['channel'])} · {r['when']:%d %b}"
+            + (f" · transcribed by {e(r['transcribed_by'])}" if r.get("transcribed_by") else "")
             + ("" if ok else " · <span class='who-not'>not the client</span>") + "</figcaption></figure>")
 
 
@@ -325,6 +327,29 @@ def flow(c: dict, first: str, mine: int) -> str:
             f"<p class='say' aria-live='polite'><span>{e(steps[-1][3])}</span></p></section>")
 
 
+def found_block(c: dict, raw_link) -> str:
+    """What the gap rules found in the raw files, next to the firm's own list."""
+    g = c.get("gaps")
+    if not g:
+        return ""
+    rows = "".join(f"<div><span class='k'>Rule {e(i['rule'])}</span><span class='v'>{e(i['rule_text'].capitalize())}: {e(short(i.get('asked_question') or i['question'], 110))}"
+                   f"</span>{raw_link(i['evidence'][0], 'Open')}</div>" for i in c["items"] if i.get("findings"))
+    rows += "".join(f"<div><span class='k'>Not asked</span><span class='v'>{e(x['title'])}, {chase.gbp(x['amount'])}. {e(x['why'])}</span>"
+                    f"{raw_link(x['evidence'][0], 'Open')}</div>" for x in g["extra"])
+    return (f"<details class='ev found'><summary>{TICK}{e(g['summary'])}</summary><div class='rows'>{rows}</div></details>")
+
+
+def still_open(i: dict, raw_link) -> str:
+    """Why an item is still open after a reply, and the check behind each attached document."""
+    if not i.get("note"):
+        return ""
+    word = {"cleared": "Cleared", "duplicate": "Duplicate", "no match": "No match"}
+    rows = "".join(f"<div><span class='k'>{word[k['result']]}</span><span class='v'>{e(k['name'])}: {e(k['note'])}</span>"
+                   f"{raw_link(k.get('line_source') or k['source'], 'Open')}</div>" for k in i.get("receipt_checks", []))
+    rows += "".join(f"<div><span class='k'>Evidence</span><span class='v'>{e(x['label'])}</span>{raw_link(x, 'Open')}</div>" for x in i["evidence"][:6])
+    return f"<details class='ev'><summary>{e(i['note'])}</summary><div class='rows'>{rows}</div></details>"
+
+
 def decision_card(i: dict, n: int, raw_link, can_decide: bool = True) -> str:
     """One thing for the reviewer: what it is, what was said, two buttons. The proof sits behind one click."""
     st = i["status"]
@@ -337,6 +362,10 @@ def decision_card(i: dict, n: int, raw_link, can_decide: bool = True) -> str:
         chip = "<span class='chip err'>Two different answers</span>"
         body = "<div class='said'>" + "".join(quote_of(r, 120) for r in i["replies"][-2:]) + "</div>"
         buttons = ("ask again", "Ask the client to confirm"), ("accept", "Accept anyway")
+    elif st == "needs_fiona":
+        chip = f"<span class='chip ask'>{DOT}Outside the engagement</span>"
+        body = "<div class='said'>" + quote_of(i["replies"][-1], 240) + "</div>" + f"<p class='why'>{e(i['conflict'])}</p>"
+        buttons = ("confirm with client", "Ask the client to confirm himself"), ("quote separately", "I will quote separately")
     elif st == "unverified":
         chip = f"<span class='chip ask'>{DOT}Answer is not from the client</span>"
         body = "<div class='said'>" + quote_of(i["replies"][-1]) + "</div>"
@@ -345,15 +374,20 @@ def decision_card(i: dict, n: int, raw_link, can_decide: bool = True) -> str:
         chip = "<span class='chip'>The client answered in words</span>"
         body = "<div class='said'>" + quote_of(i["replies"][-1]) + "</div>"
         buttons = ("accept", "Accept"), ("ask again", "Ask again")
-    rows = [f"<div><span class='k'>Statement</span><span class='v'>{e(x['label'])}</span>{raw_link(x, 'Open')}</div>"
-            for x in i["evidence"][:3]]
-    if len(i["evidence"]) > 3:
-        rows.append(f"<div><span class='k'></span><span class='v'>and {len(i['evidence']) - 3} more lines like these</span></div>")
+    if i.get("bank_view"):
+        body += f"<p class='why'><b>Bank evidence.</b> {e(i['bank_view']['text'])} {raw_link(i['evidence'][0], 'Open the bank line')}</p>"
+    if st in ("conflict", "unverified"):
+        body += "".join(f"<p class='why'><b>UK rule.</b> {e(rule)}</p>" for rule in i.get("rule_notes", []))
+    rows = [f"<div><span class='k'>Found by</span><span class='v'>Rule {e(i['rule'])}: {e(i['rule_text'])}</span></div>"] if i.get("rule") else []
+    rows += [f"<div><span class='k'>Statement</span><span class='v'>{e(x['label'])}</span>{raw_link(x, 'Open')}</div>"
+            for x in i["evidence"][:8]]
+    if len(i["evidence"]) > 8:
+        rows.append(f"<div><span class='k'></span><span class='v'>and {len(i['evidence']) - 8} more lines like these</span></div>")
     cited = set(i.get("route", {}).get("cites") or [])
     rows += [f"<div><span class='k'>{e(x['kind'])}</span><span class='v'>{e(x['text'])}</span>{raw_link(x['source'], 'Open')}</div>"
              for x in i.get("research", []) if x["id"] in cited]
     rows += [f"<div><span class='k'>Message</span><span class='v'>{e(r['who'].split('<')[0].strip())}, {e(r['channel'])}, "
-             f"{r['when']:%d %b %H:%M}</span>{raw_link(r['source'], 'Open')}</div>" for r in i["replies"]]
+             f"{r['when']:%d %b %H:%M}{', transcribed by ' + e(r['transcribed_by']) if r.get('transcribed_by') else ''}</span>{raw_link(r['source'], 'Open')}</div>" for r in i["replies"]]
     rows += [f"<div><span class='k'>UK rule</span><span class='v'>{e(rule)} Check before sign-off.</span></div>"
              for rule in i.get("rule_notes", [])]
     for k in i.get("calls", []):
@@ -366,7 +400,7 @@ def decision_card(i: dict, n: int, raw_link, can_decide: bool = True) -> str:
            f"<input type='hidden' name='id' value='{e(i['id'])}'><input type='hidden' name='client' value='{e(i['folder'])}'>"
            f"<div class='act'><button name='action' value='{buttons[0][0]}'>{buttons[0][1]}</button>"
            f"<button class='ghost' name='action' value='{buttons[1][0]}'>{buttons[1][1]}</button></div></form>"
-           if can_decide else "<p class='readonly'>Only the reviewer can sign this off.</p>")
+           if can_decide else "<p class='readonly'>Only the accountant can sign this off.</p>")
     return (f"<article class='d' id='{e(i['id'])}' style='--i:{n}'>{chip}"
             f"<div class='head'><b>{e(i['title'])}</b><span class='amt'>{money(i)}</span></div>{body}{act}"
             f"<details class='ev'><summary>See the proof</summary><div class='rows'>{''.join(rows)}</div></details></article>")
@@ -376,8 +410,8 @@ def render(s: dict, cur: str | None, flash: str, bar_html: str, raw_link, can_se
            can_decide: bool = True, tail: str = "") -> tuple[str, str]:
     c = next((x for x in s["clients"] if x["folder"] == cur), s["clients"][0])
     first = (c["contact"] or c["name"]).split()[0]
-    groups = lambda x: ([i for i in x["items"] if i["status"] in ("conflict", "unverified", "answered", "proposed")],
-                        [i for i in x["items"] if i["status"] in ("open", "acknowledged")],
+    groups = lambda x: ([i for i in x["items"] if i["status"] in ("conflict", "unverified", "needs_fiona", "answered", "proposed")],
+                        [i for i in x["items"] if i["status"] in ("open", "acknowledged", "still_open")],
                         [i for i in x["items"] if i["status"] in ("cleared", "accepted")])
     rail = ["<nav class='rail' aria-label='Clients'><h2>Clients</h2>"]
     for x in s["clients"]:
@@ -392,12 +426,13 @@ def render(s: dict, cur: str | None, flash: str, bar_html: str, raw_link, can_se
             f"<header class='hero'><wafy-presence state='idle' size='64' label='Wafy'></wafy-presence><div><h1>{e(c['name'])}</h1>"
             f"<p>{e(c['contact'] + ' · ') if c['contact'] and c['contact'] != c['name'] else ''}{c['replies_read']} new messages read this week</p></div></header>",
             "<section class='stats' aria-label='Summary'>"
-            f"<div class='stat'><b>{DOT if mine else ''}{len(mine)}</b><span>{'need you' if can_decide else 'need the reviewer'}</span></div>"
+            f"<div class='stat'><b>{DOT if mine else ''}{len(mine)}</b><span>{'need you' if can_decide else 'need the accountant'}</span></div>"
             f"<div class='stat'><b>{asks}</b><span>{'question' if asks == 1 else 'questions'} for {e(first)}</span></div>"
             f"<div class='stat'><b class='proved'>{len(done)}{TICK if done else ''}</b><span>done</span></div>"
             f"{meter(len(done), len(mine), len(waiting))}</section>",
             flow(c, first, len(mine)),
-            "<h2>Your decisions</h2>" if can_decide else "<h2>Decisions for the reviewer</h2>",
+            found_block(c, raw_link),
+            "<h2>Your decisions</h2>" if can_decide else "<h2>Decisions for the accountant</h2>",
             "".join(decision_card(i, n, raw_link, can_decide) for n, i in enumerate(mine))
             or f"<div class='empty'><span class='proved'>{TICK}</span>Nothing needs you for this client.</div>"]
     if asks:
@@ -419,7 +454,7 @@ def render(s: dict, cur: str | None, flash: str, bar_html: str, raw_link, can_se
     if waiting:
         main.append(f"<details class='fold'><summary>Waiting on {e(first)}<span class='c'>{len(waiting)}</span></summary>" + "".join(
             f"<div class='line'><span class='t'>{e(i['title'])}</span><span class='a'>{money(i)}</span>"
-            f"<small>{'in this message' if i['id'] in now else 'held back'}</small></div>" for i in waiting) + "</details>")
+            f"<small>{'in this message' if i['id'] in now else 'held back'}</small></div>" + still_open(i, raw_link) for i in waiting) + "</details>")
     if done:
         main.append(f"<details class='fold'><summary>Done<span class='c'>{len(done)}</span></summary>" + "".join(
             f"<div class='line'><span class='proved'>{TICK}</span><span class='t'>{e(i['title'])}</span><span class='a'>{money(i)}</span>"

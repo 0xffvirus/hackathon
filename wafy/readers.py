@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import csv
 import io
+import json
 import re
 from datetime import date, datetime
 from decimal import Decimal
@@ -63,6 +64,26 @@ def read_bank(path: Path, root: Path, prefix: str) -> list[dict]:
             "description": r["Transaction Description"].strip(),
             "amount": credit - debit,
             "balance": money(r["Balance"]),
+            "source": _src(path, root, n),
+        })
+    return out
+
+
+def read_bank_json(path: Path, root: Path, prefix: str) -> list[dict]:
+    """An Open Banking transactions export. The row is the transaction's place in the file, counted from 1."""
+    out = []
+    for n, t in enumerate(json.loads(_text(path))["Data"]["Transaction"], start=1):
+        amount = money(t["Amount"]["Amount"])
+        info = t.get("TransactionInformation", "").strip()
+        out.append({
+            "id": f"{prefix}-bank-{_key(path)}-{n:04d}",
+            "date": date.fromisoformat(t["BookingDateTime"][:10]),
+            "type": t.get("ProprietaryBankTransactionCode", {}).get("Code", ""),
+            "description": info,
+            "amount": amount if t["CreditDebitIndicator"] == "Credit" else -amount,
+            "balance": money(t.get("Balance", {}).get("Amount", {}).get("Amount", "")),
+            "reference": t.get("TransactionReference", ""),
+            "pending": t.get("Status") != "Booked" or info.startswith("PENDING"),
             "source": _src(path, root, n),
         })
     return out
