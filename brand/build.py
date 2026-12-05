@@ -567,6 +567,44 @@ html[dir=rtl] .lr .amt{direction:ltr;text-align:start}
 html[dir=rtl] .tally .v{letter-spacing:0;font-size:36px;line-height:1.5}
 .tally .m{font-size:15px;color:var(--color-text-muted)}
 .btns{padding:26px 28px;display:flex;flex-direction:column;gap:16px;align-items:flex-start}
+/* p5 */
+.p5{display:flex;flex-direction:column;gap:30px;flex:1}
+.pfs{display:grid;grid-template-columns:repeat(5,1fr);gap:22px}
+.pf{overflow:hidden;display:flex;flex-direction:column}
+.pf img{display:block;width:100%;aspect-ratio:3/2;border-bottom:1px solid var(--color-border)}
+.pb{padding:18px 20px 22px;display:flex;flex-direction:column;gap:8px}
+.pn{display:flex;align-items:baseline;gap:10px}
+.pn .num{font-size:14px;font-weight:600;color:var(--color-text-muted)}
+.pn h3{font-size:22px}
+.pb p{font-size:15px;line-height:1.5;color:var(--color-text-secondary)}
+.pb .job{color:var(--color-text)}
+.pb .dont{color:var(--color-text-muted)}
+.pb b{font-weight:600;color:var(--color-text)}
+html[dir=rtl] .pb p{line-height:1.75}
+.prules{display:grid;grid-template-columns:220px 1fr;gap:24px;align-items:start;border-top:1px solid var(--color-border);padding-top:24px}
+.prules ol{margin:0;padding-inline-start:22px;columns:2;column-gap:64px;font-size:16px;line-height:1.45}
+.prules li{break-inside:avoid;margin-bottom:8px}
+html[dir=rtl] .prules ol{line-height:1.8}
+/* p6 */
+svg.art{display:block;font-family:var(--font-mono);font-weight:700;text-anchor:middle;overflow:visible}
+svg.art rect{shape-rendering:crispEdges}
+.p6{--fg:var(--color-text);display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto auto;gap:22px 28px;margin-bottom:24px}
+.term{background:var(--color-text);border-radius:var(--radius-card);padding:30px 36px 22px;display:flex;flex-direction:column;align-items:flex-start}
+.term .gap{height:18px}
+.term .tlab{margin-top:16px;font-family:var(--font-mono);font-size:13px;color:#9a9a9a}
+html[dir=rtl] .term .tlab{font-family:var(--font-arabic);font-size:14px;align-self:stretch;text-align:right;direction:rtl}
+.p6 .card{padding:22px 28px}
+.p6 h3{font-size:16px;font-weight:600;color:var(--color-text-muted);letter-spacing:0;margin-bottom:14px}
+.sets .row{display:flex;align-items:flex-end;justify-content:space-between;padding-inline-end:12px}
+.p6 figure{margin:0;display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+.p6 figcaption{font-size:13px;color:var(--color-text-muted);display:flex;flex-direction:column;gap:2px}
+.p6 figcaption b{font-weight:600;color:var(--color-text);font-size:14px}
+.p6 figcaption code{font-family:var(--font-mono);font-size:12px}
+.sets p{margin-top:14px;font-size:15px;line-height:1.5;color:var(--color-text-secondary)}
+html[dir=rtl] .sets p{line-height:1.75}
+.pres{grid-column:1/-1}
+.pres .grid{display:grid;grid-template-columns:repeat(8,1fr);gap:16px}
+.trules{padding-top:20px}
 /* p4 */
 .p4{display:grid;grid-template-columns:1.6fr 1fr;gap:64px;flex:1;align-items:start}
 .vt{width:100%;border-collapse:collapse}
@@ -667,6 +705,40 @@ def build_sheet(lang):
         <div class="side"><div class="card"><h3>{L["taglines"]}</h3><div class="tl">{tl}</div></div>
           <div class="card"><h3>{L["rules"]}</h3><ol>{rules}</ol></div></div>
       </div>{foot.format(n="04")}</section>''')
+    # p5 patterns (brand/build_patterns.py makes the files; swatches are not directional, so both languages share them)
+    cards = ""
+    for f in C.PATTERNS:
+        dont = (f'<b>{S["dont_short"]}:</b> ' if S["dont_short"] else "") + f["dont"][lang]
+        cards += (f'<div class="pf card"><img src="patterns/svg/{f["num"]}-{f["key"]}-light-strong.svg" alt="">'
+                  f'<div class="pb"><div class="pn"><span class="num">{f["num"]}</span><h3>{f["name"][lang]}</h3></div>'
+                  f'<p class="job">{f["job"][lang]}</p><p class="use"><b>{S["use"]}:</b> {f["use"][lang]}</p>'
+                  f'<p class="dont">{dont}</p></div></div>')
+    prules = "".join(f"<li>{r}</li>" for r in C.PATTERN_RULES[lang])
+    pages.append(f'''<section class="page"><div class="head"><div class="eyebrow">{S["p5_eyebrow"]}</div><h2>{S["p5_headline"]}</h2><p class="lead">{S["p5_lead"]}</p></div>
+      <div class="p5"><div class="pfs">{cards}</div>
+        <div class="prules"><div class="eyebrow">{S["rules_label"]}</div><ol>{prules}</ol></div>
+      </div>{foot.format(n="05")}</section>''')
+    # p6 Wafy in text (brand/ascii/: drawn from ascii.json with build_ascii's own cell renderer)
+    import importlib.util, json
+    sys.modules.setdefault("build", sys.modules[__name__])
+    spec = importlib.util.spec_from_file_location("build_ascii", os.path.join(HERE, "ascii", "build_ascii.py"))
+    X = importlib.util.module_from_spec(spec); spec.loader.exec_module(X)
+    AJ = json.load(open(os.path.join(HERE, "ascii", "ascii.json"), encoding="utf-8"))
+    PA, AS = X.palette(), AJ["assets"]
+    sets = "".join(f'<figure>{X.art_svg(AS["mark-md." + k], PA["light"], 5.5)}<figcaption dir="ltr">{lab}</figcaption></figure>'
+                   for k, lab in zip(("ascii", "blocks", "braille"), S["sets"]))
+    pres = "".join(f'<figure>{X.art_svg(AJ["presence"][k], PA["light"], 3.2)}<figcaption><b>{S["states"][k]}</b>'
+                   f'<code dir="ltr">{k}</code></figcaption></figure>' for k in AJ["presence"])
+    trules = "".join(f"<li>{r}</li>" for r in S["text_rules"])
+    pages.append(f'''<section class="page"><div class="head"><div class="eyebrow">{S["p6_eyebrow"]}</div><h2>{S["p6_headline"]}</h2><p class="lead">{S["p6_lead"]}</p></div>
+      <div class="p6">
+        <div class="term" dir="ltr" style="--fg:{PA["dark"]["ink"]}">{X.art_svg(AS["banner.blocks"], PA["dark"], 6.4)}<div class="gap"></div>{X.art_svg(AS["status.blocks"], PA["dark"], 6.4)}
+          <div class="tlab">{S["term_label"]}</div></div>
+        <div class="card sets"><h3>{S["sets_label"]}</h3><div class="row">{sets}</div><p>{S["sets_note"]}</p></div>
+        <div class="card pres"><h3>{S["presence_label"]}</h3><div class="grid">{pres}</div></div>
+      </div>
+      <div class="prules trules"><div class="eyebrow">{S["text_rules_label"]}</div><ol>{trules}</ol></div>
+      {foot.format(n="06")}</section>''')
     out = os.path.join(HERE, f"brand-sheet-{lang}.html")
     html = page_shell(lang, f"Wafy {S['title']}", "".join(pages), {"css": SHEET_CSS, "_where": out})
     open(out, "w", encoding="utf-8").write(html)
@@ -868,7 +940,17 @@ if __name__ == "__main__":
         build_sheet("ar")
     if what in ("assets", "all"):
         build_assets()
-    if what in ("agent", "agent-loops", "agent-stage"):          # the agent identity: brand/agent/ (loops take a few minutes)
+    if what in ("patterns", "all"):                              # the pattern library: brand/patterns/svg|png (build_patterns.py)
+        sys.modules.setdefault("build", sys.modules[__name__])
+        import build_patterns as patterns_lib     # not "build_patterns": that name is the tick-field function above
+        patterns_lib.build()
+    if what in ("ascii", "all"):                                 # Wafy in text: brand/ascii/ (build_ascii.py)
+        import importlib.util
+        sys.modules.setdefault("build", sys.modules[__name__])
+        spec = importlib.util.spec_from_file_location("build_ascii", os.path.join(HERE, "ascii", "build_ascii.py"))
+        X = importlib.util.module_from_spec(spec); spec.loader.exec_module(X)
+        X.build()
+    if what in ("agent", "agent-loops", "agent-stage"):         # the agent identity: brand/agent/ (loops take a few minutes)
         import importlib.util
         spec = importlib.util.spec_from_file_location("build_agent", os.path.join(HERE, "agent", "build_agent.py"))
         A = importlib.util.module_from_spec(spec); spec.loader.exec_module(A)

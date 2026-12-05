@@ -8,6 +8,10 @@ Open items first, then the system. Copy lives in `content.py`, layout in `build.
 - **"Built with Claude · ElevenLabs · n8n · Devin"** on the end card is text, not partner logos. Check that partners are happy with plain names, or remove the line in `content.py`.
 - The 16 px favicon is rendered by rsvg, not hand-hinted. It reads (checked zoomed), but a pixel-drawn 16 px cut would be sharper.
 - No surnames are used anywhere; the brief gives first names only.
+- **Pattern copy in Arabic** (`content.PATTERNS`, `PATTERN_RULES`, sheet page 05) needs the same native read.
+- Only the `hero` cut has an RTL drawing; `banner` and `square` have none yet.
+- **Dark-terminal status colours are not tokens:** proved `#6CC28A`, error `#F2877C` (also the agent's error ring on ink) and open `#9A9A9A`, in `ascii/build_ascii.py`. Name them as tokens or replace them.
+- **IBM Plex Mono is a Proposed addition** (`--font-mono`). It has no Braille, ● ○ ◇ or ✕; terminals draw those from their own fallback font, and the sheets draw them as shapes.
 
 ## Name and meaning
 **وفي, written in English as Wafy.** Arabic for loyal, or faithful (وَفِيّ). The name is fixed: never translate or respell it.
@@ -116,7 +120,7 @@ Soft Mono neutrals plus one accent. Hex values are the `tokens.css` values; comp
 Every badge carries a text label, so meaning never depends on colour alone.
 
 ## Type
-IBM Plex Sans (400/500/600/700) and IBM Plex Sans Arabic (400/700), OFL, in `fonts/`. TTFs for outlining in `fonts/ttf/`.
+IBM Plex Sans (400/500/600/700) and IBM Plex Sans Arabic (400/700), OFL, in `fonts/`. TTFs for outlining in `fonts/ttf/`. IBM Plex Mono (400/700, OFL, `--font-mono`) for code, keys and Wafy in text.
 
 | Style | Size / weight | Token |
 |---|---|---|
@@ -151,15 +155,57 @@ The Wafy agent (one ElevenLabs agent, by voice and by chat) has its own spec: [`
 - **Files:** `agent/previews/states.png` (all states), `agent/loops/*.mp4` (1080×1080 loops for the video), `agent/stage.html` (one presence for screen recording).
 - **Rebuild:** `brand/build.py agent` and `brand/build.py agent-loops`.
 
-## Pattern: the tick field
-`patterns/wafy-tick-field.svg` (and `-dark`): a grid of small ticks in hairline grey, every line proved, with one tick replaced by the blue ف dot, the line that was asked. Use it at the edge of title cards and banners, faded toward the text, never behind text or the logo. Only one blue dot per field.
+## Patterns
+Five families, all built from the mark: the tick, its two angles (45° down, 50° up, arms 1.5 : 3) and the ف dot. Grey is what is proved; the one blue dot is the line that was asked. Generator: `build_patterns.py` (`brand/build.py patterns`). Copy: `content.PATTERNS`, `content.PATTERN_RULES`. Brand sheet page 05 in both languages.
+
+| # | Family | Job | Use it for |
+|---|---|---|---|
+| 01 | Tick field | Structure: every line proved, one asked | Title cards, banners, the edge of a section |
+| 02 | Ledger rules | The domain: a ledger page, every row ticked, one row waiting for a person | Finance slides, the evidence screen, report covers |
+| 03 | Pen line | Movement: the pen ticks one line after another and stops at the ask | Banners, section cards, transitions (one line or three) |
+| 04 | Match lines | The method: bank against books, each payment joined to its entry, one left to ask | How-it-works cards, the pitch, the README |
+| 05 | Ask ripple | The accent: one dot and the rings of a person being asked | Sparingly: the ask card, the end card, one moment in the video |
+
+**Files:** `patterns/svg/NN-family-<variant>.svg` and `patterns/png/` (45 of each).
+
+| Variant | Size | Art sits | Use |
+|---|---|---|---|
+| `light-subtle`, `light-strong` | 1200×800 | Full bleed | Swatches, web sections; strong for covers and dividers |
+| `dark-subtle`, `dark-strong` | 1200×800 | Full bleed | Ink panels; use strong on ink covers (subtle is deliberately faint) |
+| `hero`, `hero-dark` | 1920×1080 | Right 40%, fading toward the text | Title and section cards, the video |
+| `hero-rtl` | 1920×1080 | Left 40% | Arabic layouts. A separate drawing, not a mirror: a mirrored tick is not a tick |
+| `banner` | 1584×396 | Middle band; left 30% (avatar) and right third (text) clear | LinkedIn |
+| `square` | 1080×1080 | Lower right; top-left text zone clear | Social posts |
+
+The original `patterns/wafy-tick-field.svg`, `-dark.svg` and `.png` are kept as they were (the event assets use them).
+
+**Rules**
+- One pattern per page. Never layer two families.
+- One blue dot per pattern. It is the ask, so it is never decoration.
+- Never behind text, the logo, a table or the presence. Use the `hero`, `banner` and `square` cuts: their text zones are kept clear.
+- Strong variants for covers and dividers, subtle ones for content pages.
+- In Arabic layouts use `hero-rtl`. Never mirror a pattern.
+- Ledger rules and match lines are texture, not data: never fill rows with real figures or label bars as real payments. Draw no more than one dashed line in match lines.
+- Never animate a pattern into a loader, and never pulse the ripple.
+
+**The build audits every variant:** no element and no painted pixel inside a text zone, and exactly one ask dot, fully on canvas. Fades are baked (opacity per element in 12 levels), with no `<mask>`, filters or gradients, so PDFs stay vector and light. Previews: `previews/patterns.png` (contact sheet) and `previews/patterns-applied.png` (on real title, section, end, square and banner cards in both languages).
+
+## Wafy in text
+The identity for places that only show characters: terminals, logs, READMEs, commit and PR footers, the devtools console. Everything is in `ascii/` and generated by `ascii/build_ascii.py` (`brand/build.py ascii`); its README has the file list and copy-paste snippets. Brand sheet page 06 in both languages, full sheet `previews/ascii.png`.
+- **Three character sets:** `.ascii` (7-bit, any log or email), `.blocks` (▀ ▄ █, a clean terminal) and `.braille` (finest; blank cells are U+2800, so it survives pasting into Slack or GitHub). The blocks and Braille forms are traced from `mark_parts` and the outlined wordmark, not drawn by eye.
+- **Assets:** the mark (`xs`, `sm`, `md`, `lg`), the wordmark, the lockup, two banners, the five status glyphs (✓ ◇ ● ○ ✕, 7-bit `[x] [~] [?] [ ] [!]`), one still per agent state plus a 12-frame pen trace for `thinking`, and text dividers (tick field, tick rule, ledger, ledger rule at 40, 72 and 80 columns).
+- **Colour:** only the dot is blue (24-bit, with an xterm-256 fallback). `NO_COLOR` gets plain text, a pipe gets 7-bit. `wafy_ascii.py` prints anything in colour with the standard library only.
+- **Wired in:** `wafy_banner` in `scripts/lib.sh`, shown at the top of `scripts/preflight.sh` (`WAFY_BANNER=0` turns it off). `ascii/console-banner.js` is a devtools signature; it is deliberately **not** added to the demo pages.
+- **Rules:** one dot in every drawing; colour only on the dot; `thinking` re-traces the tick with the pen and is never a spinner; no Arabic inside the art (terminals mangle RTL shaping), so print وفي on its own line.
 
 ## Files
 | Path | What |
 |---|---|
-| `brand-sheet-en.pdf` / `-ar.pdf` (+ `.html`, `.png` = page 1) | 4-page brand sheet, 16:9: logo and story, colour and type, status and components, voice |
+| `brand-sheet-en.pdf` / `-ar.pdf` (+ `.html`, `.png` = page 1) | Brand sheet, 16:9: logo and story, colour and type, status and components, voice, patterns |
 | `previews/brand-sheet-{en,ar}-{1..4}.png` | Every sheet page |
 | `previews/marks.png` | The three mark directions |
+| `patterns/svg/`, `patterns/png/`, `previews/patterns.png`, `previews/patterns-applied.png` | The pattern library, its contact sheet and the patterns on real cards |
+| `ascii/`, `previews/ascii.png` | Wafy in text, and its sheet on a light and a dark terminal |
 | `assets/og-card.png` | 1200×630 |
 | `assets/linkedin-banner.png` | 1584×396, left side kept for the avatar |
 | `assets/video-title-card.png` | 1920×1080, with the `[problem]` slot and the tick field |
@@ -170,8 +216,8 @@ The Wafy agent (one ElevenLabs agent, by voice and by chat) has its own spec: [`
 
 ## Rebuild
 ```
-/tmp/claude-1000/-home-bahaa-Documents-hack/03fcec9c-d912-480d-929f-c12e413d8bfd/scratchpad/venv/bin/python brand/build.py          # everything
-... brand/build.py logo | sheet | assets                                                                                            # one part
+.render/bin/python brand/build.py          # everything (or: make brand)
+... brand/build.py logo | sheet | assets | patterns | ascii                                                                                            # one part
 ```
 Edit words in `content.py`, colours in `tokens.css`, then rerun. Needs uharfbuzz, fontTools, pillow, playwright with `/usr/bin/chromium`, and `rsvg-convert`.
 
@@ -179,3 +225,4 @@ Edit words in `content.py`, colours in `tokens.css`, then rerun. Needs uharfbuzz
 | Change | Why |
 |---|---|
 | Added `--color-ask-on-dark: #8fa0ff` | `#2F4BD8` on ink is 2.6:1, too weak for the dot on dark slides and the white lockup. `#8FA0FF` is 7.2:1 on `#1A1A1A`. No existing variable changed |
+| Added `--font-mono` and the Plex Mono `@font-face` rules (Proposed) | Wafy in text needs a monospace that matches Plex Sans. Pages that don't use it never download it. No existing variable changed |

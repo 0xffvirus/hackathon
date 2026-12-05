@@ -10,6 +10,8 @@
 @font-face { font-family: "Plex"; src: url("fonts/IBMPlexSans-Bold.woff2") format("woff2"); font-weight: 700; font-display: swap; }
 @font-face { font-family: "Plex Arabic"; src: url("fonts/IBMPlexSansArabic-Regular.woff2") format("woff2"); font-weight: 400; font-display: swap; }
 @font-face { font-family: "Plex Arabic"; src: url("fonts/IBMPlexSansArabic-Bold.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Plex Mono"; src: url("fonts/IBMPlexMono-Regular.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Plex Mono"; src: url("fonts/IBMPlexMono-Bold.woff2") format("woff2"); font-weight: 700; font-display: swap; }
 
 :root {
   /* Neutrals (soft-mono, unchanged) */
@@ -46,6 +48,7 @@
   --font-sans: "Plex", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
   --font-arabic: "Plex Arabic", "Plex", ui-sans-serif, system-ui, sans-serif;
   --font-figures: var(--font-sans);  /* always with font-variant-numeric: tabular-nums */
+  --font-mono: "Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;  /* code, keys and Wafy in text (brand/ascii) */
 
   --fs-hero: clamp(4rem, 3rem + 4.4444vw, 7rem);
   --fs-statement: clamp(2.5rem, 2rem + 2.2222vw, 4rem);
