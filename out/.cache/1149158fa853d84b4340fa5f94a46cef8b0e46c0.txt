@@ -1,0 +1,34 @@
+  Jordan Lee Motion                                                        INVOICE
+  Freelance Motion Designer                                                Number                             JL-2026-074
+  Flat 12, 40 Jersey Street, Manchester M4 6CI
+                                                                           Date                                30/10/2026
+  Email: jordan@jordanlee.test | Mobile: 07700 900526
+                                                                           Due Date                            29/11/2026
+                                                                           Terms                              Net 30 days
+                                                                           Currency                                     GBP
+
+
+ BILL TO                                                                   PAYMENT DETAILS
+
+ Northern Loom Studio                                                      Bank: Foundry Bank | Account Name: Jordan Lee
+ 7 Tariff Passage, Manchester, M1 2CM                                      Sort Code: 12-34-61 | Account Number: 67812345
+ Accounts: finance@northernloom.test                                       Payment Reference: JL-2026-074 | Terms: Net 30
+                                                                           days (Due 29/11/2026)
+
+
+
+ Description                                                               Qty            Rate (GBP)          Amount (GBP)
+
+ Studio showreel 3D transition pack                                          1              £800.00                £800.00
+
+
+ NOTES & STATUTORY DECLARATIONS                                            Subtotal                                £800.00
+ Jordan Lee is not VAT-registered. No UK VAT is charged on this invoice.   VAT                                        £0.00
+
+                                                                           Total Due                              £800.00
+
+
+
+
+Synthetic data, Alfrd Hackathon 2026                                                                                Page 1 of 1
+

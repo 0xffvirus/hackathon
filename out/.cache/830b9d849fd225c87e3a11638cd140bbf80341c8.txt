@@ -1,0 +1,34 @@
+  Jordan Lee Motion                                                        INVOICE
+  Freelance Motion Designer                                                Number                             JL-2026-075
+  Flat 12, 40 Jersey Street, Manchester M4 6CI
+                                                                           Date                                 01/11/2026
+  Email: jordan@jordanlee.test | Mobile: 07700 900526
+                                                                           Due Date                             15/11/2026
+                                                                           Terms                              Net 14 days
+                                                                           Currency                                         GBP
+
+
+ BILL TO                                                                   PAYMENT DETAILS
+
+ Copperline Media                                                          Bank: Foundry Bank | Account Name: Jordan Lee
+ 24 Blossom Yard, Manchester, M4 5KV                                       Sort Code: 12-34-61 | Account Number: 67812345
+ Accounts: accounts@copperlinemedia.test                                   Payment Reference: JL-2026-075 | Terms: Net 14
+                                                                           days (Due 15/11/2026)
+
+
+
+ Description                                                               Qty            Rate (GBP)          Amount (GBP)
+
+ Monthly motion design retainer - November 2026 (SOW CM-2026-09)             1            £3,000.00              £3,000.00
+
+
+ NOTES & STATUTORY DECLARATIONS                                            Subtotal                              £3,000.00
+ Jordan Lee is not VAT-registered. No UK VAT is charged on this invoice.   VAT                                        £0.00
+
+                                                                           Total Due                             £3,000.00
+
+
+
+
+Synthetic data, Alfrd Hackathon 2026                                                                                 Page 1 of 1
+
