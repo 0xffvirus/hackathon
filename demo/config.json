@@ -1,0 +1,42 @@
+{
+  "_note": "books and bank are placeholders: on 5 December set path, encoding, date_format and the header names of the organisers' files. Headers are matched after trimming spaces. Leave an id mapping empty to number rows. sign: 'auto' (default) treats the file's usual direction as positive so refunds stay negative; 'abs' makes every amount positive, 'negate' flips signs (bank exports that show payments as negative), 'as_is' keeps them. With 'negate' or 'as_is', refunds stay negative and cannot clear against an invoice.",
+  "source": {
+    "path": "data/source/dsit-jan-2026.csv",
+    "encoding": "latin-1",
+    "date_format": "%d/%m/%Y",
+    "columns": {
+      "id": "Transaction Number",
+      "date": "Date of Payment",
+      "party": "Supplier",
+      "amount": "Amount",
+      "ref": "Description"
+    }
+  },
+  "books": {
+    "path": "data/day/books.csv",
+    "encoding": "utf-8-sig",
+    "date_format": "%d/%m/%Y",
+    "columns": {
+      "id": "Transaction Number",
+      "date": "Date",
+      "party": "Supplier",
+      "amount": "Amount",
+      "ref": "Reference"
+    },
+    "sign": "auto"
+  },
+  "bank": {
+    "path": "data/day/bank.csv",
+    "encoding": "utf-8-sig",
+    "date_format": "%d/%m/%Y",
+    "columns": {
+      "id": "Transaction ID",
+      "date": "Date",
+      "party": "Description",
+      "amount": "Amount",
+      "ref": ""
+    },
+    "sign": "auto"
+  },
+  "match_days": 5
+}

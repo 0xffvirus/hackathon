@@ -1,0 +1,827 @@
+{
+  "name": "Recon answers",
+  "nodes": [
+    {
+      "id": "a1",
+      "name": "Submit answer",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        0,
+        0
+      ],
+      "webhookId": "5c1f6d9a-8a43-4c0e-9f3b-6d2b9c7e1a01",
+      "notes": "ElevenLabs submit_answer tool. POST {line_id, answer, conversation_id} with X-Recon-Secret.",
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "recon/submit-answer",
+        "authentication": "headerAuth",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "ReconSecretCred1",
+          "name": "Recon secret"
+        }
+      }
+    },
+    {
+      "id": "a2",
+      "name": "Check submission",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        220,
+        0
+      ],
+      "parameters": {
+        "jsCode": "// Normalise the ElevenLabs tool call body and say whether it is usable.\nconst body = $json.body ?? {};\nconst clean = (v) => (v === undefined || v === null ? '' : String(v).trim());\nconst line_id = clean(body.line_id);\nconst answer = clean(body.answer);\nconst conversation_id = clean(body.conversation_id);\nconst ok = line_id !== '' && answer !== '';\nreturn [{ json: {\n  ok,\n  line_id,\n  answer,\n  conversation_id,\n  error: ok ? '' : 'line_id and answer are required',\n} }];"
+      }
+    },
+    {
+      "id": "a3",
+      "name": "Submission ok?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [
+        440,
+        0
+      ],
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict"
+          },
+          "conditions": [
+            {
+              "id": "a3-c1",
+              "leftValue": "={{ $json.ok }}",
+              "rightValue": "",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "a4",
+      "name": "Reply 400 bad submission",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.1,
+      "position": [
+        660,
+        200
+      ],
+      "parameters": {
+        "options": {
+          "responseCode": 400
+        },
+        "respondWith": "json",
+        "responseBody": "={{ JSON.stringify({ status: 'error', error: $json.error }) }}"
+      }
+    },
+    {
+      "id": "a5",
+      "name": "Ensure table (submit)",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [
+        660,
+        -100
+      ],
+      "onError": "continueRegularOutput",
+      "notes": "Creates the recon_answers table on first use; reuses it after that.",
+      "parameters": {
+        "resource": "table",
+        "operation": "create",
+        "tableName": "recon_answers",
+        "columns": {
+          "column": [
+            {
+              "name": "line_id",
+              "type": "string"
+            },
+            {
+              "name": "answer",
+              "type": "string"
+            },
+            {
+              "name": "conversation_id",
+              "type": "string"
+            },
+            {
+              "name": "status",
+              "type": "string"
+            },
+            {
+              "name": "resume_url",
+              "type": "string"
+            },
+            {
+              "name": "approver",
+              "type": "string"
+            },
+            {
+              "name": "received_at",
+              "type": "string"
+            },
+            {
+              "name": "decided_at",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {
+          "createIfNotExists": true
+        }
+      }
+    },
+    {
+      "id": "a6",
+      "name": "Insert pending",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [
+        880,
+        -100
+      ],
+      "parameters": {
+        "resource": "row",
+        "operation": "insert",
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "recon_answers"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "line_id": "={{ $('Check submission').first().json.line_id }}",
+            "answer": "={{ $('Check submission').first().json.answer }}",
+            "conversation_id": "={{ $('Check submission').first().json.conversation_id }}",
+            "status": "pending",
+            "resume_url": "={{ $execution.resumeUrl }}",
+            "approver": "",
+            "received_at": "={{ new Date().toISOString() }}",
+            "decided_at": ""
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "line_id",
+              "displayName": "line_id",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "answer",
+              "displayName": "answer",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "conversation_id",
+              "displayName": "conversation_id",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "status",
+              "displayName": "status",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "resume_url",
+              "displayName": "resume_url",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "approver",
+              "displayName": "approver",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "received_at",
+              "displayName": "received_at",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "decided_at",
+              "displayName": "decided_at",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "a7",
+      "name": "Reply recorded",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.1,
+      "position": [
+        1100,
+        -100
+      ],
+      "parameters": {
+        "options": {
+          "responseCode": 200
+        },
+        "respondWith": "json",
+        "responseBody": "={{ JSON.stringify({ status: 'recorded, pending approval', id: $json.id }) }}"
+      }
+    },
+    {
+      "id": "a8",
+      "name": "Wait for approval",
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1.1,
+      "position": [
+        1320,
+        -100
+      ],
+      "webhookId": "5c1f6d9a-8a43-4c0e-9f3b-6d2b9c7e1a02",
+      "notes": "Resumed by POST {decision, approver} to the record's resume_url (needs X-Recon-Secret).",
+      "parameters": {
+        "resume": "webhook",
+        "incomingAuthentication": "headerAuth",
+        "httpMethod": "POST",
+        "responseMode": "responseNode",
+        "limitWaitTime": true,
+        "limitType": "afterTimeInterval",
+        "resumeAmount": 1,
+        "resumeUnit": "days",
+        "options": {}
+      },
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "ReconSecretCred1",
+          "name": "Recon secret"
+        }
+      }
+    },
+    {
+      "id": "a9",
+      "name": "Read decision",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1540,
+        -100
+      ],
+      "parameters": {
+        "jsCode": "// Runs when the Wait node resumes: either a POST to resume_url, or the 1-day limit ran out.\n// A resume call carries headers/body; a timeout passes the Wait node's input through unchanged.\nconst now = new Date().toISOString();\nif ($json.headers === undefined) {\n  return [{ json: { ok: true, status: 'expired', approver: '', decided_at: now, error: '' } }];\n}\nconst body = $json.body ?? {};\nconst decision = String(body.decision ?? '').trim().toLowerCase();\nconst approver = String(body.approver ?? '').trim();\nif (decision !== 'approve' && decision !== 'reject') {\n  return [{ json: { ok: false, error: 'decision must be \"approve\" or \"reject\"' } }];\n}\nif (approver === '') {\n  return [{ json: { ok: false, error: 'approver is required' } }];\n}\nreturn [{ json: {\n  ok: true,\n  status: decision === 'approve' ? 'approved' : 'rejected',\n  approver,\n  decided_at: now,\n  error: '',\n} }];"
+      }
+    },
+    {
+      "id": "a10",
+      "name": "Decision ok?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [
+        1760,
+        -100
+      ],
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict"
+          },
+          "conditions": [
+            {
+              "id": "a10-c1",
+              "leftValue": "={{ $json.ok }}",
+              "rightValue": "",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "a11",
+      "name": "Reply 400 bad decision",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.1,
+      "position": [
+        1980,
+        120
+      ],
+      "parameters": {
+        "options": {
+          "responseCode": 400
+        },
+        "respondWith": "json",
+        "responseBody": "={{ JSON.stringify({ status: 'error', error: $json.error, still: 'pending' }) }}"
+      }
+    },
+    {
+      "id": "a12",
+      "name": "Update record",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [
+        1980,
+        -200
+      ],
+      "alwaysOutputData": true,
+      "parameters": {
+        "resource": "row",
+        "operation": "update",
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "recon_answers"
+        },
+        "matchType": "allConditions",
+        "filters": {
+          "conditions": [
+            {
+              "keyName": "id",
+              "condition": "eq",
+              "keyValue": "={{ $('Insert pending').first().json.id }}"
+            }
+          ]
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "status": "={{ $json.status }}",
+            "approver": "={{ $json.approver }}",
+            "decided_at": "={{ $json.decided_at }}"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "status",
+              "displayName": "status",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "approver",
+              "displayName": "approver",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "decided_at",
+              "displayName": "decided_at",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "a13",
+      "name": "Shape record",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        2200,
+        -200
+      ],
+      "parameters": {
+        "jsCode": "const shape = (r) => ({\n  id: r.id,\n  line_id: r.line_id ?? '',\n  answer: r.answer ?? '',\n  conversation_id: r.conversation_id ?? '',\n  status: r.status ?? '',\n  resume_url: r.resume_url ?? '',\n  approver: r.approver ?? '',\n  received_at: r.received_at ?? '',\n  decided_at: r.decided_at ?? '',\n});\n\n// The Data Table update returns the updated row. No row means the table was cleared while waiting.\nconst row = $input.first().json;\nif (!row || row.id === undefined || row.id === null) {\n  return [{ json: { status: 'error', error: 'record not found in recon_answers (was the table cleared?)' } }];\n}\nreturn [{ json: shape(row) }];"
+      }
+    },
+    {
+      "id": "a14",
+      "name": "Reply decided",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.1,
+      "position": [
+        2420,
+        -200
+      ],
+      "parameters": {
+        "options": {
+          "responseCode": "={{ $json.id === undefined ? 404 : 200 }}"
+        },
+        "respondWith": "firstIncomingItem"
+      }
+    },
+    {
+      "id": "b1",
+      "name": "List answers",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        0,
+        500
+      ],
+      "webhookId": "5c1f6d9a-8a43-4c0e-9f3b-6d2b9c7e1a03",
+      "notes": "recon approve: GET with X-Recon-Secret, returns {answers: [...]} newest first.",
+      "parameters": {
+        "httpMethod": "GET",
+        "path": "recon/answers",
+        "authentication": "headerAuth",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "ReconSecretCred1",
+          "name": "Recon secret"
+        }
+      }
+    },
+    {
+      "id": "b2",
+      "name": "Ensure table (list)",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [
+        220,
+        500
+      ],
+      "onError": "continueRegularOutput",
+      "notes": "Creates the recon_answers table on first use; reuses it after that.",
+      "parameters": {
+        "resource": "table",
+        "operation": "create",
+        "tableName": "recon_answers",
+        "columns": {
+          "column": [
+            {
+              "name": "line_id",
+              "type": "string"
+            },
+            {
+              "name": "answer",
+              "type": "string"
+            },
+            {
+              "name": "conversation_id",
+              "type": "string"
+            },
+            {
+              "name": "status",
+              "type": "string"
+            },
+            {
+              "name": "resume_url",
+              "type": "string"
+            },
+            {
+              "name": "approver",
+              "type": "string"
+            },
+            {
+              "name": "received_at",
+              "type": "string"
+            },
+            {
+              "name": "decided_at",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {
+          "createIfNotExists": true
+        }
+      }
+    },
+    {
+      "id": "b3",
+      "name": "Get all answers",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [
+        440,
+        500
+      ],
+      "alwaysOutputData": true,
+      "parameters": {
+        "resource": "row",
+        "operation": "get",
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "recon_answers"
+        },
+        "returnAll": true,
+        "orderBy": true,
+        "orderByColumn": "createdAt",
+        "orderByDirection": "DESC"
+      }
+    },
+    {
+      "id": "b4",
+      "name": "Build list",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        660,
+        500
+      ],
+      "parameters": {
+        "jsCode": "const shape = (r) => ({\n  id: r.id,\n  line_id: r.line_id ?? '',\n  answer: r.answer ?? '',\n  conversation_id: r.conversation_id ?? '',\n  status: r.status ?? '',\n  resume_url: r.resume_url ?? '',\n  approver: r.approver ?? '',\n  received_at: r.received_at ?? '',\n  decided_at: r.decided_at ?? '',\n});\n\n// \"Always Output Data\" gives one empty item when the table is empty; drop it.\nconst answers = $input.all()\n  .map((i) => i.json)\n  .filter((r) => r && r.id !== undefined && r.id !== null)\n  .map(shape)\n  .sort((a, b) => (a.received_at === b.received_at ? b.id - a.id : (a.received_at < b.received_at ? 1 : -1)));\nreturn [{ json: { answers } }];"
+      }
+    },
+    {
+      "id": "b5",
+      "name": "Reply list",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.1,
+      "position": [
+        880,
+        500
+      ],
+      "parameters": {
+        "options": {
+          "responseCode": 200
+        },
+        "respondWith": "firstIncomingItem"
+      }
+    },
+    {
+      "id": "s1",
+      "name": "Sticky note",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -60,
+        -420
+      ],
+      "parameters": {
+        "width": 760,
+        "height": 300,
+        "content": "## Recon voice answers (rule 2: nothing is recorded until a person approves)\n**Submit**: ElevenLabs `submit_answer` POSTs `{line_id, answer, conversation_id}` to `/webhook/recon/submit-answer`. The row is stored as `pending` in Data Table `recon_answers` and the caller gets an instant reply. The execution then waits (max 1 day) for a POST to the row's `resume_url` with `{decision: approve|reject, approver}`.\n\n**List**: `GET /webhook/recon/answers` returns `{answers: [...]}` newest first.\n\nAll three calls need header `X-Recon-Secret` (credential *Recon secret*)."
+      }
+    }
+  ],
+  "connections": {
+    "Submit answer": {
+      "main": [
+        [
+          {
+            "node": "Check submission",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Check submission": {
+      "main": [
+        [
+          {
+            "node": "Submission ok?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Submission ok?": {
+      "main": [
+        [
+          {
+            "node": "Ensure table (submit)",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Reply 400 bad submission",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ensure table (submit)": {
+      "main": [
+        [
+          {
+            "node": "Insert pending",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Insert pending": {
+      "main": [
+        [
+          {
+            "node": "Reply recorded",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Reply recorded": {
+      "main": [
+        [
+          {
+            "node": "Wait for approval",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Wait for approval": {
+      "main": [
+        [
+          {
+            "node": "Read decision",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read decision": {
+      "main": [
+        [
+          {
+            "node": "Decision ok?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Decision ok?": {
+      "main": [
+        [
+          {
+            "node": "Update record",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Reply 400 bad decision",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Reply 400 bad decision": {
+      "main": [
+        [
+          {
+            "node": "Wait for approval",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Update record": {
+      "main": [
+        [
+          {
+            "node": "Shape record",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Shape record": {
+      "main": [
+        [
+          {
+            "node": "Reply decided",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "List answers": {
+      "main": [
+        [
+          {
+            "node": "Ensure table (list)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ensure table (list)": {
+      "main": [
+        [
+          {
+            "node": "Get all answers",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Get all answers": {
+      "main": [
+        [
+          {
+            "node": "Build list",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Build list": {
+      "main": [
+        [
+          {
+            "node": "Reply list",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {},
+  "active": false,
+  "id": "ReconAnswersWf01",
+  "tags": []
+}

@@ -1,0 +1,171 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>Wafy ملخص الهوية</title>
+<link rel="stylesheet" href="tokens.css">
+<style>
+*{box-sizing:border-box} html,body{margin:0}
+body{font-family:var(--font-sans);color:var(--color-text);background:var(--color-canvas);-webkit-font-smoothing:antialiased}
+html[dir=rtl] body{font-family:var(--font-arabic)}
+.num{font-variant-numeric:tabular-nums}
+.eyebrow{font-size:15px;font-weight:600;letter-spacing:var(--tracking-label);text-transform:uppercase;color:var(--color-text-muted)}
+html[dir=rtl] .eyebrow{letter-spacing:0;text-transform:none;font-weight:700;font-size:17px}
+h1,h2,h3{margin:0;font-weight:700;letter-spacing:var(--tracking-tight)}
+html[dir=rtl] h1,html[dir=rtl] h2,html[dir=rtl] h3{letter-spacing:0;line-height:1.45}
+p{margin:0}
+[lang=ar]{font-family:var(--font-arabic)}
+.badge{display:inline-flex;align-items:center;gap:8px;height:34px;padding:0 16px;border-radius:var(--radius-pill);font-size:15px;font-weight:600;border:1.5px solid transparent;white-space:nowrap}
+.badge i{width:8px;height:8px;border-radius:50%;background:currentColor;display:block}
+.b-proved{color:var(--color-proved);background:var(--color-proved-soft)}
+.b-proposed{color:var(--color-proposed);background:var(--color-proposed-soft);border-color:var(--color-proposed)}
+.b-ask{color:var(--color-ask);background:var(--color-ask-soft)}
+.b-open{color:var(--color-open);background:var(--color-open-soft)}
+.b-error{color:var(--color-error);background:var(--color-error-soft)}
+.btn{display:inline-flex;align-items:center;gap:10px;height:52px;padding:0 26px;border-radius:var(--radius-pill);font-family:inherit;font-weight:600;font-size:17px;line-height:1;border:0;box-shadow:var(--shadow-control)}
+.btn-primary{background:var(--color-action);color:var(--color-on-action)}
+.btn-ask{background:var(--color-ask);color:var(--color-on-action)}
+.btn-ghost{background:var(--color-surface);color:var(--color-text);border:1.5px solid var(--color-border-control);box-shadow:none}
+.card{background:var(--color-surface);border-radius:var(--radius-card);box-shadow:var(--shadow-soft)}
+.ph{color:var(--color-text-muted)}
+
+@page{size:1920px 1080px;margin:0}
+.page{width:1920px;height:1080px;position:relative;overflow:hidden;page-break-after:always}
+
+.page{padding:88px 104px 72px;display:flex;flex-direction:column}
+.foot{position:absolute;inset-inline:104px;bottom:40px;display:flex;justify-content:space-between;font-size:14px;color:var(--color-text-muted)}
+.head{display:flex;flex-direction:column;gap:14px;margin-bottom:48px}
+.head h2{font-size:64px;line-height:1.05}
+html[dir=rtl] .head h2{font-size:58px;line-height:1.35}
+.head .lead{font-size:22px;line-height:1.5;color:var(--color-text-secondary);max-width:1000px}
+html[dir=rtl] .head .lead{line-height:1.8}
+/* p1 */
+.p1{display:grid;grid-template-columns:1.08fr 1fr;gap:72px;flex:1}
+.logo-card{display:flex;flex-direction:column;gap:24px}
+.logo-hero{flex:1;display:grid;place-items:center;padding:56px}
+.logo-hero svg{width:100%;height:auto;max-height:260px}
+.logo-row{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;height:210px}
+.logo-row>div{border-radius:var(--radius-card);display:grid;place-items:center;position:relative}
+.logo-row svg{width:46%;height:auto}
+.logo-row .cap{position:absolute;bottom:14px;inset-inline-start:20px;font-size:13px;color:var(--color-text-muted)}
+.on-ink{background:var(--color-text)} .on-ink .cap{color:#9a9a9a}
+.on-white{background:var(--color-surface);box-shadow:var(--shadow-soft)}
+.story h2{font-size:72px;line-height:1.02;margin:16px 0 22px}
+html[dir=rtl] .story h2{font-size:66px;line-height:1.35}
+.story .lead{font-size:23px;line-height:1.5;color:var(--color-text-secondary);margin-bottom:36px}
+html[dir=rtl] .story .lead{line-height:1.8}
+.pts{display:flex;flex-direction:column;gap:24px}
+.pt{display:grid;grid-template-columns:40px 1fr;gap:16px;align-items:start}
+.pt .n{font-weight:700;font-size:16px;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--color-surface-subtle)}
+.pt h3{font-size:24px;margin-bottom:6px;letter-spacing:-0.01em}
+.pt p{font-size:18px;line-height:1.55;color:var(--color-text-secondary)}
+html[dir=rtl] .pt p{line-height:1.85}
+.markstory{margin-top:36px;padding:26px 30px;border-radius:var(--radius-card);background:var(--color-surface);box-shadow:var(--shadow-soft);display:grid;grid-template-columns:76px 1fr;gap:24px;align-items:center}
+.markstory svg{width:76px;height:76px}
+.markstory h3{font-size:22px;margin-bottom:6px}
+.markstory p{font-size:16.5px;line-height:1.55;color:var(--color-text-secondary)}
+html[dir=rtl] .markstory p{line-height:1.85}
+/* p2 */
+.p2{display:grid;grid-template-columns:1fr 1fr;gap:72px;flex:1}
+.sw{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.s{border-radius:18px;overflow:hidden;background:var(--color-surface);box-shadow:var(--shadow-soft)}
+.s .chip{height:104px;border-bottom:1px solid var(--color-border)}
+.s .meta{padding:14px 16px 16px;display:flex;flex-direction:column;gap:3px}
+.s b{font-size:16px} .s .hex{font-size:14px;color:var(--color-text-secondary)} .s .role{font-size:13px;line-height:1.4;color:var(--color-text-muted)}
+html[dir=rtl] .s .role{line-height:1.7}
+.s .cr{font-size:13px;font-weight:600}
+.ratio{margin-top:34px}
+.ratio .bar{display:flex;height:56px;border-radius:14px;overflow:hidden;margin-top:12px;border:1px solid var(--color-border)}
+.ratio .bar div{display:flex;align-items:flex-end;gap:6px;padding:8px 10px;font-size:13px;font-weight:600}
+.ts{display:flex;flex-direction:column;gap:20px}
+.ts .row{display:grid;grid-template-columns:200px 1fr;gap:20px;align-items:baseline;border-bottom:1px solid var(--color-border);padding-bottom:16px}
+.ts .lab{font-size:13px;color:var(--color-text-muted)}
+.t-hero{font-size:112px;font-weight:700;line-height:1;letter-spacing:var(--tracking-tight)}
+.t-statement{font-size:64px;font-weight:700;line-height:1.05;letter-spacing:var(--tracking-tight)}
+.t-section{font-size:52px;font-weight:700;line-height:1.1;letter-spacing:var(--tracking-tight)}
+.t-lead{font-size:22px;line-height:1.5;color:var(--color-text-secondary)}
+.t-body{font-size:18px;line-height:1.55}
+.t-label{font-size:12px;font-weight:600;letter-spacing:var(--tracking-label)}
+html[dir=rtl] .ts [class^=t-]{letter-spacing:0}
+html[dir=rtl] .t-hero{line-height:1.3} html[dir=rtl] .t-statement,html[dir=rtl] .t-section{line-height:1.45}
+html[dir=rtl] .t-lead,html[dir=rtl] .t-body{line-height:1.8}
+.fig{font-size:15px;color:var(--color-text-secondary);margin-top:4px}
+.fonts{font-size:15px;color:var(--color-text-secondary);line-height:1.6}
+/* p3 */
+.p3{display:grid;grid-template-columns:1.15fr 1fr;gap:56px;flex:1}
+.states{display:flex;flex-direction:column;gap:0}
+.st{display:grid;grid-template-columns:200px 1fr 170px;gap:24px;align-items:center;padding:20px 0;border-bottom:1px solid var(--color-border)}
+.st:first-child{border-top:1px solid var(--color-border)}
+.st p{font-size:18px;color:var(--color-text-secondary)}
+.st code{font-family:var(--font-sans);font-weight:500;font-size:14px;color:var(--color-text-muted);text-align:end}
+html[dir=rtl] .st code{direction:ltr;text-align:start}
+.comp{display:flex;flex-direction:column;gap:24px}
+.ledger{padding:24px 28px}
+.ledger .lt{font-size:15px;font-weight:600;color:var(--color-text-secondary);margin-bottom:10px}
+.lr{display:grid;grid-template-columns:1fr 120px 150px;gap:16px;align-items:center;padding:12px 0;border-top:1px solid var(--color-border);font-size:17px}
+.lr .amt{text-align:end;font-variant-numeric:tabular-nums}
+html[dir=rtl] .lr .amt{direction:ltr;text-align:start}
+.lr .badge{justify-self:end;height:30px;font-size:14px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.tally{padding:26px 28px;display:flex;flex-direction:column;gap:8px}
+.tally .k{font-size:15px;color:var(--color-text-secondary)}
+.tally .v{font-size:40px;font-weight:700;letter-spacing:var(--tracking-tight);font-variant-numeric:tabular-nums;white-space:nowrap;margin:10px 0}
+html[dir=rtl] .tally .v{letter-spacing:0;font-size:36px;line-height:1.5}
+.tally .m{font-size:15px;color:var(--color-text-muted)}
+.btns{padding:26px 28px;display:flex;flex-direction:column;gap:16px;align-items:flex-start}
+/* p4 */
+.p4{display:grid;grid-template-columns:1.6fr 1fr;gap:64px;flex:1;align-items:start}
+.vt{width:100%;border-collapse:collapse}
+.vt th{font-size:14px;font-weight:600;color:var(--color-text-muted);text-align:start;padding:0 18px 12px 0}
+html[dir=rtl] .vt th{padding:0 0 12px 18px}
+.vt td{padding:18px 18px 18px 0;border-top:1px solid var(--color-border);vertical-align:top;font-size:18px;line-height:1.45}
+html[dir=rtl] .vt td{padding:18px 0 18px 18px;line-height:1.8}
+.vt td:first-child{font-weight:700;width:26%}
+.vt .do{color:var(--color-text)} .vt .dont{color:var(--color-text-muted)}
+.vt .dont::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--color-error);margin-inline-end:10px;vertical-align:middle}
+.vt .do::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--color-proved);margin-inline-end:10px;vertical-align:middle}
+.side{display:flex;flex-direction:column;gap:22px}
+.side .card{padding:26px 28px}
+.side h3{font-size:16px;font-weight:600;color:var(--color-text-muted);letter-spacing:0;margin-bottom:12px}
+.side ol{margin:0;padding-inline-start:22px;display:flex;flex-direction:column;gap:8px;font-size:17px;line-height:1.45}
+html[dir=rtl] .side ol{line-height:1.8}
+.tl{display:flex;flex-direction:column;gap:12px}
+.tl div{font-size:19px;font-weight:600;line-height:1.35}
+html[dir=rtl] .tl div{line-height:1.7}
+.tl .rec{font-size:30px;font-weight:700}
+.tl .rec span{display:inline-block;margin-inline-start:12px;vertical-align:middle;font-size:12px;font-weight:600;color:var(--color-proposed);border:1.5px solid var(--color-proposed);padding:3px 10px;border-radius:var(--radius-pill)}
+</style></head><body><section class="page"><div class="p1">
+      <div class="logo-card">
+        <div class="logo-hero card"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 407.89 112.19" role="img" aria-label="Wafy وفي"><title>Wafy وفي</title><g transform="translate(4 4)"><path fill="#1A1A1A" d="M8.36 70.93L25.44 88.01A8.05 8.05 0 0 0 36.83 76.62L19.75 59.54A8.05 8.05 0 0 0 8.36 70.93ZM37.3 87.49L68.36 50.48A8.05 8.05 0 0 0 56.02 40.13L24.97 77.14A8.05 8.05 0 0 0 37.3 87.49Z"/><path fill="#2F4BD8" d="M80.63 32.65Q76.23 32.65 73.44 29.94Q70.65 27.23 70.65 21.31Q70.65 15.39 73.44 12.68Q76.23 9.97 80.63 9.97H84.02Q88.42 9.97 91.21 12.68Q94 15.39 94 21.31Q94 27.23 91.21 29.94Q88.42 32.65 84.02 32.65Z"/><path fill="#1A1A1A" d="M141.25 72.34H130.11L120 27.66H129.6L133.82 49.1L136.19 61.52H136.38L139.2 49.1L144.13 27.66H154.75L159.74 49.1L162.5 61.52H162.69L165.06 49.1L169.34 27.66H178.56L168.19 72.34H157.12L151.49 48.14L149.31 38.35H149.12L146.88 48.14ZM212.99 72.34H207.74Q206.02 72.34 204.51 71.47Q203.01 70.61 202.11 68.91Q201.22 67.22 201.22 64.85V64.02L203.26 66.45H200.96Q200.19 69.71 197.57 71.41Q194.94 73.1 191.1 73.1Q186.05 73.1 183.36 70.38Q180.67 67.66 180.67 63.31Q180.67 59.73 182.43 57.42Q184.19 55.12 187.42 53.97Q190.66 52.82 195.07 52.82H200.38V50.7Q200.38 48.27 199.1 46.83Q197.82 45.39 194.82 45.39Q192 45.39 190.34 46.61Q188.67 47.82 187.58 49.36L181.95 44.37Q184 41.36 187.14 39.66Q190.27 37.97 195.52 37.97Q202.62 37.97 206.24 41.14Q209.86 44.3 209.86 50.26V64.98H212.99ZM200.38 58.19H195.78Q193.02 58.19 191.62 59.15Q190.21 60.11 190.21 61.97V62.93Q190.21 64.72 191.36 65.62Q192.51 66.51 194.62 66.51Q196.22 66.51 197.5 66.06Q198.78 65.62 199.58 64.66Q200.38 63.7 200.38 62.16ZM220.99 72.34V46.1H216.26V38.74H220.99V34.77Q220.99 29.9 223.58 27.44Q226.18 24.98 231.04 24.98H237.18V32.34H230.46V38.74H237.18V46.1H230.46V72.34ZM258.69 54.42 263.62 38.74H272.45L259.52 77.52Q258.69 80.08 257.38 81.78Q256.06 83.47 254.08 84.3Q252.1 85.14 249.22 85.14H243.33V77.78H249.66L250.82 74.06L239.04 38.74H248.45L253.38 54.42L255.81 64.14H256.19Z"/><rect x="294.45" y="24" width="2.4" height="52" fill="#858585"/><path fill="#1A1A1A" d="M340.32 89.14Q334.72 89.14 330.27 87.84Q325.83 86.55 322.75 84.06Q319.67 81.58 318.06 78.04Q316.45 74.51 316.45 69.96Q316.45 66.81 317.32 62.85Q318.2 58.9 319.74 55.19L326.46 57.15Q325.06 60.16 324.25 63.24Q323.45 66.32 323.45 68.56Q323.45 72.97 327.16 75.38Q330.87 77.8 337.52 77.8H343.12Q350.19 77.8 354.42 76.22Q358.66 74.65 359.29 71.92L342 68.98V59.04H346.13Q348.51 59.04 350.5 58.72Q352.5 58.41 353.86 57.64Q355.23 56.87 356 55.54Q356.77 54.21 356.77 52.18V49.66H356.35Q354.32 55.19 347.04 55.19Q341.37 55.19 338.18 52.21Q335 49.24 335 43.99Q335 40.35 336.08 37.23Q337.17 34.12 339.09 31.84Q341.02 29.57 343.64 28.27Q346.27 26.98 349.35 26.98Q356.21 26.98 360.02 32.72Q363.84 38.46 363.84 48.68Q363.84 53.93 362.51 57.08Q361.18 60.23 357.82 61.7V62.12L359.15 62.47Q362.51 63.38 364.47 65.48Q366.43 67.58 366.43 70.94Q366.43 75.28 364.64 78.67Q362.86 82.07 359.5 84.38Q356.14 86.69 351.31 87.91Q346.48 89.14 340.32 89.14ZM349.21 46.09Q351.87 46.09 353.69 45.84Q355.51 45.6 356.63 45.04Q356.21 41.61 353.93 39.54Q351.66 37.48 348.44 37.48Q345.71 37.48 343.85 38.91Q342 40.35 342 42.59Q342 44.48 343.54 45.28Q345.08 46.09 347.74 46.09ZM345.15 104.19Q343.33 104.19 342.17 103.07Q341.02 101.95 341.02 99.5Q341.02 97.05 342.17 95.93Q343.33 94.81 345.15 94.81H346.55Q348.37 94.81 349.52 95.93Q350.68 97.05 350.68 99.5Q350.68 101.95 349.52 103.07Q348.37 104.19 346.55 104.19ZM334.09 104.19Q332.27 104.19 331.11 103.07Q329.96 101.95 329.96 99.5Q329.96 97.05 331.11 95.93Q332.27 94.81 334.09 94.81H335.49Q337.31 94.81 338.46 95.93Q339.62 97.05 339.62 99.5Q339.62 101.95 338.46 103.07Q337.31 104.19 335.49 104.19ZM348.65 21.38Q346.83 21.38 345.67 20.26Q344.52 19.14 344.52 16.69Q344.52 14.24 345.67 13.12Q346.83 12 348.65 12H350.05Q351.87 12 353.02 13.12Q354.18 14.24 354.18 16.69Q354.18 19.14 353.02 20.26Q351.87 21.38 350.05 21.38ZM370.63 78.64H375.11Q384.28 78.64 388.55 75.45Q392.82 72.27 392.82 67.23V65.41H392.4Q391.35 68.98 389 70.66Q386.66 72.34 383.09 72.34Q377.42 72.34 374.23 69.01Q371.05 65.69 371.05 59.74Q371.05 56.1 372.13 52.98Q373.22 49.87 375.14 47.59Q377.07 45.32 379.69 44.02Q382.32 42.73 385.4 42.73Q388.83 42.73 391.52 44.16Q394.22 45.6 396.07 48.29Q397.93 50.99 398.91 54.91Q399.89 58.83 399.89 63.73Q399.89 75.7 393.76 82.42Q387.64 89.14 375.81 89.14H370.63ZM385.26 61.84Q387.99 61.84 389.81 61.59Q391.63 61.35 392.75 60.79Q392.47 57.36 390.16 55.29Q387.85 53.23 384.49 53.23Q381.76 53.23 379.9 54.66Q378.05 56.1 378.05 58.34Q378.05 60.23 379.59 61.03Q381.13 61.84 383.79 61.84Z"/></g></svg>
+</div>
+        <div class="logo-row">
+          <div class="on-white"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Wafy"><title>Wafy</title><path fill="#1A1A1A" d="M6.47 71.88L24.32 89.74A8.42 8.42 0 0 0 36.23 77.83L18.37 59.97A8.42 8.42 0 0 0 6.47 71.88ZM36.73 89.19L69.19 50.5A8.42 8.42 0 0 0 56.29 39.68L23.83 78.37A8.42 8.42 0 0 0 36.73 89.19Z"/><path fill="#2F4BD8" d="M82.02 31.86Q77.42 31.86 74.51 29.03Q71.59 26.2 71.59 20Q71.59 13.81 74.51 10.98Q77.42 8.15 82.02 8.15H85.56Q90.16 8.15 93.08 10.98Q96 13.81 96 20Q96 26.2 93.08 29.03Q90.16 31.86 85.56 31.86Z"/></svg>
+</div>
+          <div class="on-ink"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Wafy"><title>Wafy</title><path fill="#FFFFFF" d="M6.47 71.88L24.32 89.74A8.42 8.42 0 0 0 36.23 77.83L18.37 59.97A8.42 8.42 0 0 0 6.47 71.88ZM36.73 89.19L69.19 50.5A8.42 8.42 0 0 0 56.29 39.68L23.83 78.37A8.42 8.42 0 0 0 36.73 89.19Z"/><path fill="#8FA0FF" d="M82.02 31.86Q77.42 31.86 74.51 29.03Q71.59 26.2 71.59 20Q71.59 13.81 74.51 10.98Q77.42 8.15 82.02 8.15H85.56Q90.16 8.15 93.08 10.98Q96 13.81 96 20Q96 26.2 93.08 29.03Q90.16 31.86 85.56 31.86Z"/></svg>
+</div>
+          <div class="on-white" style="color:var(--color-text)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Wafy"><title>Wafy</title><path fill="currentColor" d="M6.47 71.88L24.32 89.74A8.42 8.42 0 0 0 36.23 77.83L18.37 59.97A8.42 8.42 0 0 0 6.47 71.88ZM36.73 89.19L69.19 50.5A8.42 8.42 0 0 0 56.29 39.68L23.83 78.37A8.42 8.42 0 0 0 36.73 89.19Z"/><path fill="currentColor" d="M82.02 31.86Q77.42 31.86 74.51 29.03Q71.59 26.2 71.59 20Q71.59 13.81 74.51 10.98Q77.42 8.15 82.02 8.15H85.56Q90.16 8.15 93.08 10.98Q96 13.81 96 20Q96 26.2 93.08 29.03Q90.16 31.86 85.56 31.86Z"/></svg>
+</div>
+        </div>
+      </div>
+      <div class="story">
+        <div class="eyebrow">الاسم</div>
+        <h2>وفي تعني الوفاء.</h2>
+        <p class="lead">وفيّ كلمة عربية تعني المخلص الأمين. والاسم وعدٌ في اتجاهين.</p>
+        <div class="pts"><div class="pt"><div class="n num">1</div><div><h3>وفيٌّ للأرقام</h3><p>لا يسجّل وفي أي رقم لا يستطيع إثباته. البرمجة تتولى كل العمليات الحسابية، ويُطابَق كل بند حتى آخر بنس.</p></div></div><div class="pt"><div class="n num">2</div><div><h3>وفيٌّ للناس</h3><p>حين يغيب الدليل، يسأل وفي الشخص الذي يعرف بدل أن يخمّن. ويوافق شخصٌ على كل إجابة قبل تسجيلها.</p></div></div><div class="pt"><div class="n num">3</div><div><h3>الأزرق الوفي</h3><p>في الإنجليزية تعني عبارة true blue «الوفي». لذلك اللون الوحيد في الهوية هو الأزرق، ومعناه دائمًا: نسأل شخصًا.</p></div></div></div>
+        <div class="markstory"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Wafy"><title>Wafy</title><path fill="#1A1A1A" d="M6.47 71.88L24.32 89.74A8.42 8.42 0 0 0 36.23 77.83L18.37 59.97A8.42 8.42 0 0 0 6.47 71.88ZM36.73 89.19L69.19 50.5A8.42 8.42 0 0 0 56.29 39.68L23.83 78.37A8.42 8.42 0 0 0 36.73 89.19Z"/><path fill="#2F4BD8" d="M82.02 31.86Q77.42 31.86 74.51 29.03Q71.59 26.2 71.59 20Q71.59 13.81 74.51 10.98Q77.42 8.15 82.02 8.15H85.56Q90.16 8.15 93.08 10.98Q96 13.81 96 20Q96 26.2 93.08 29.03Q90.16 31.86 85.56 31.86Z"/></svg>
+<div><h3>علامة صح، ثم السؤال.</h3><p>يضع المحاسب علامة صح بجانب الرقم بعد أن يتحقق منه. شعار وفي هو هذه العلامة، وتليها نقطة زرقاء واحدة: البند الذي لم يُثبَت، يُسلَّم إلى شخص. أثبِت أو اسأل، في رمز واحد.</p></div></div>
+      </div></div><div class="foot"><span>وفي · ملخص الهوية · هاكاثون ALFRD، لندن، 5 ديسمبر 2026</span><span class="num">01</span></div></section><section class="page"><div class="head"><div class="eyebrow">الألوان والخطوط</div><h2>حبرٌ هادئ، وأزرق واحد.</h2><p class="lead">الواجهة محايدة لتتقدّم الأرقام. ولا يظهر الأزرق إلا حين نسأل شخصًا.</p></div>
+      <div class="p2"><div><div class="sw"><div class="s"><div class="chip" style="background:var(--color-text)"></div><div class="meta"><b>الحبر</b><span class="hex num" dir="ltr">#1A1A1A</span><span class="role">النص، الإجراء الرئيسي، علامة الصح</span><span class="cr num">17.4:1 على الأبيض</span></div></div><div class="s"><div class="chip" style="background:var(--color-canvas)"></div><div class="meta"><b>الخلفية</b><span class="hex num" dir="ltr">#F7F7F7</span><span class="role">خلفية الصفحة</span><span class="cr num">16.2:1 للحبر عليه</span></div></div><div class="s"><div class="chip" style="background:var(--color-surface)"></div><div class="meta"><b>السطح</b><span class="hex num" dir="ltr">#FFFFFF</span><span class="role">البطاقات واللوحات</span><span class="cr num">17.4:1 للحبر عليه</span></div></div><div class="s"><div class="chip" style="background:var(--color-text-secondary)"></div><div class="meta"><b>الرمادي الداكن</b><span class="hex num" dir="ltr">#545454</span><span class="role">النص الثانوي</span><span class="cr num">7.6:1 على الأبيض</span></div></div><div class="s"><div class="chip" style="background:var(--color-border)"></div><div class="meta"><b>الخط الرفيع</b><span class="hex num" dir="ltr">#E3E3E3</span><span class="role">الحدود والفواصل</span><span class="cr num">13.6:1 للحبر عليه</span></div></div><div class="s"><div class="chip" style="background:var(--color-ask)"></div><div class="meta"><b>أزرق السؤال</b><span class="hex num" dir="ltr">#2F4BD8</span><span class="role">فقط حين نسأل شخصًا</span><span class="cr num">6.7:1 على الأبيض</span></div></div><div class="s"><div class="chip" style="background:var(--color-proved)"></div><div class="meta"><b>أخضر الإثبات</b><span class="hex num" dir="ltr">#216E39</span><span class="role">أُثبت حتى آخر بنس</span><span class="cr num">6.3:1 على الأبيض</span></div></div><div class="s"><div class="chip" style="background:var(--color-error)"></div><div class="meta"><b>أحمر الخطأ</b><span class="hex num" dir="ltr">#B42318</span><span class="role">خطأ فائت، إنذار كاذب، فحص فاشل</span><span class="cr num">6.6:1 على الأبيض</span></div></div></div>
+        <div class="ratio"><div class="eyebrow">نسب الاستخدام في شاشة نموذجية</div><div class="bar"><div style="flex:55;background:var(--color-canvas);color:var(--color-text-secondary)">الخلفية <span class="num">55%</span></div><div style="flex:25;background:var(--color-surface);color:var(--color-text-secondary)">السطح <span class="num">25%</span></div><div style="flex:14;background:var(--color-text);color:var(--color-on-action)">الحبر <span class="num">14%</span></div><div style="flex:4;background:var(--color-proved);color:var(--color-on-action)">الحالات <span class="num">4%</span></div><div style="flex:2;background:var(--color-ask);color:var(--color-on-action)"> <span class="num">2%</span></div></div></div></div>
+        <div><div class="eyebrow" style="margin-bottom:18px">سلّم الخطوط</div><div class="ts"><div class="row"><div class="lab">العنوان الكبير · 112 / 700</div><div class="t-hero">وفي</div></div><div class="row"><div class="lab">العبارة · 64 / 700</div><div class="t-statement">أثبِت أو اسأل.</div></div><div class="row"><div class="lab">القسم · 52 / 700</div><div class="t-section">لكل بند حالة واحدة.</div></div><div class="row"><div class="lab">المقدمة · 22 / 400</div><div class="t-lead">البرمجة تتولى كل العمليات الحسابية، ويوافق شخصٌ على كل إجابة.</div></div><div class="row"><div class="lab">النص · 18 / 400</div><div class="t-body">حين لا يُثبت أي دليل البند، يسأل وفي الشخص الذي يعرف.</div></div><div class="row"><div class="lab">التسمية · 12 / 700</div><div class="t-label">بند بنكي · [التاريخ]</div></div></div>
+        <p class="fig num">الأرقام جدولية: 1,240.00 · 98.10 · 12,006.45</p><p class="fonts" style="margin-top:10px">IBM Plex Sans Arabic و IBM Plex Sans (رخصة OFL). العريض للعناوين والعادي للنصوص. ارتفاع السطر العربي 1.8.</p></div>
+      </div><div class="foot"><span>وفي · ملخص الهوية · هاكاثون ALFRD، لندن، 5 ديسمبر 2026</span><span class="num">02</span></div></section><section class="page"><div class="head"><div class="eyebrow">نظام الحالات</div><h2>لكل بند حالة واحدة.</h2><p class="lead">لكل حالة زوج ألوان واحد وتسمية نصية، فلا يعتمد المعنى على اللون وحده.</p></div>
+      <div class="p3"><div class="states"><div class="st"><span class="badge b-proved"><i></i>مُثبَت</span><p>أُثبت حتى آخر بنس بالبرمجة</p><code>--color-proved</code></div><div class="st"><span class="badge b-proposed"><i></i>مقترح</span><p>بانتظار موافقة شخص</p><code>--color-proposed</code></div><div class="st"><span class="badge b-ask"><i></i>سُئل</span><p>نسأل شخصًا، بالصوت</p><code>--color-ask</code></div><div class="st"><span class="badge b-open"><i></i>مفتوح</span><p>لم يُفحص بعد</p><code>--color-open</code></div><div class="st"><span class="badge b-error"><i></i>خطأ</span><p>خطأ فائت، إنذار كاذب، فحص فاشل</p><code>--color-error</code></div></div>
+        <div class="comp">
+          <div class="card ledger"><div class="lt">البنك مقابل الدفاتر · [الفترة]</div><div class="lr"><span class="ph">[المستفيد]</span><span class="amt ph">[£0.00]</span><span class="badge b-proved"><i></i>مُثبَت</span></div><div class="lr"><span class="ph">[المستفيد]</span><span class="amt ph">[£0.00]</span><span class="badge b-proposed"><i></i>مقترح</span></div><div class="lr"><span class="ph">[المستفيد]</span><span class="amt ph">[£0.00]</span><span class="badge b-ask"><i></i>سُئل</span></div><div class="lr"><span class="ph">[المستفيد]</span><span class="amt ph">[£0.00]</span><span class="badge b-open"><i></i>مفتوح</span></div><div class="lr"><span class="ph">[المستفيد]</span><span class="amt ph">[£0.00]</span><span class="badge b-error"><i></i>خطأ</span></div></div>
+          <div class="row2">
+            <div class="card tally"><div class="k">الأخطاء المزروعة المكتشفة</div><div class="v ph">[المكتشفة] / [المزروعة]</div><div class="m">الفائتة [n] · الإنذارات الكاذبة [n]</div></div>
+            <div class="card btns"><button class="btn btn-primary">اعتمد الإجابة</button><button class="btn btn-ask">اسأل [الاسم]</button><button class="btn btn-ghost">مفتوح</button></div>
+          </div>
+        </div>
+      </div><div class="foot"><span>وفي · ملخص الهوية · هاكاثون ALFRD، لندن، 5 ديسمبر 2026</span><span class="num">03</span></div></section><section class="page"><div class="head"><div class="eyebrow">الصوت والنبرة</div><h2>قل ما ثبت، واسأل عن الباقي.</h2></div>
+      <div class="p4"><table class="vt"><tr><th></th><th>قل هذا</th><th>لا تقل هذا</th></tr><tr><td>دقيق، لا تقريبي</td><td class="do">مطابق حتى آخر بنس: [المبلغ] بتاريخ [التاريخ].</td><td class="dont">يبدو صحيحًا تقريبًا.</td></tr><tr><td>واثق، لا صاخب</td><td class="do">تم الإثبات. السجلات المصدرية مرفقة.</td><td class="dont">خبر رائع! كل شيء سليم!</td></tr><tr><td>صريح بشأن الفجوات</td><td class="do">لا أستطيع إثبات هذا البند. سأسأل [الاسم].</td><td class="dont">على الأرجح هذا فرق توقيت.</td></tr><tr><td>موجز، لا جاف</td><td class="do">سؤال واحد: هل دُفع لـ [المستفيد] مرتين في [الشهر]؟</td><td class="dont">يرجى شرح الفروقات المرفقة.</td></tr><tr><td>يحترم الناس</td><td class="do">شكرًا. حُفظت إجابتك بانتظار الموافقة.</td><td class="dont">استُلمت الإجابة. تم التسجيل.</td></tr></table>
+        <div class="side"><div class="card"><h3>خيارات الشعار اللفظي</h3><div class="tl"><div class="rec">أثبِت أو اسأل.<span>المقترح</span></div><div>وفيٌّ للأرقام، وفيٌّ للناس.</div><div>كل بند يُثبَت حتى آخر بنس، أو يُسأل عنه صاحبه.</div></div></div>
+          <div class="card"><h3>قواعد الكتابة</h3><ol><li>جمل قصيرة بصيغة المبني للمعلوم، وفكرة واحدة لكل جملة.</li><li>المبالغ مع العملة وخانتين عشريتين: <bdi dir="ltr">£1,240.00</bdi>، بأرقام جدولية.</li><li>اذكر مصدر كل رقم. وإن لم يكن له مصدر فقل ذلك.</li><li>لا تُلقِ اللوم على من تسأله. اسأل سؤالًا واحدًا محددًا.</li><li>الصوت نفسه بالعربية والإنجليزية. بلا مبالغة ولا علامات تعجب.</li></ol></div></div>
+      </div><div class="foot"><span>وفي · ملخص الهوية · هاكاثون ALFRD، لندن، 5 ديسمبر 2026</span><span class="num">04</span></div></section></body></html>
