@@ -34,7 +34,10 @@ def call_model(system: str, user: str, max_tokens: int = 8000) -> str | None:
     key = hashlib.sha1(f"{MODEL}\n{system}\n{user}".encode()).hexdigest()
     hit = CACHE / f"agent-{key}.json"
     if hit.exists():
-        return json.loads(hit.read_text())["text"]
+        try:
+            return json.loads(hit.read_text())["text"]
+        except (ValueError, KeyError):
+            pass  # a half-written cache file: ask again and overwrite it
     api_key = os.environ.get("ANTHROPIC_API_KEY")
     if not api_key:
         return None
@@ -51,7 +54,9 @@ def call_model(system: str, user: str, max_tokens: int = 8000) -> str | None:
         return None
     text = "".join(b.get("text", "") for b in data.get("content", []))
     CACHE.mkdir(parents=True, exist_ok=True)
-    hit.write_text(json.dumps({"model": MODEL, "text": text}))
+    tmp = hit.with_suffix(f".{os.getpid()}.tmp")
+    tmp.write_text(json.dumps({"model": MODEL, "text": text}))
+    os.replace(tmp, hit)  # atomic: two runs at once cannot interleave
     return text
 
 
