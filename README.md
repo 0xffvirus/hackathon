@@ -9,6 +9,8 @@
 
 <p align="center">Wafy chases a client's missing paperwork. It closes what a document proves to the penny, and asks the right person about the rest.</p>
 
+<p align="center"><b>Live demo: <a href="https://wafy-imhpz6.cranl.net">wafy-imhpz6.cranl.net</a></b></p>
+
 ---
 
 **Wafy (وفي)** is Arabic for "loyal" or "faithful". It records nothing it cannot prove, and when the proof is missing it asks the person who knows.
