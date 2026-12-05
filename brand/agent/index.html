@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Meet Wafy</title>
+<meta name="description" content="The Wafy agent identity: presence, states, voice and text.">
+<link rel="icon" href="../logo/favicon.svg">
+<link rel="stylesheet" href="../tokens.css">
+<style>
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--color-canvas);color:var(--color-text);font-family:var(--font-sans);font-size:var(--fs-body);line-height:1.55;-webkit-font-smoothing:antialiased}
+.wrap{max-width:var(--content-max);margin:0 auto;padding:0 var(--gutter)}
+nav{display:flex;align-items:center;justify-content:space-between;padding:28px 0}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px;letter-spacing:-0.01em}
+.navmark{width:30px;height:30px}
+.eyebrow{font-size:var(--fs-label);font-weight:600;letter-spacing:var(--tracking-label);text-transform:uppercase;color:var(--color-text-muted)}
+h1{font-size:var(--fs-hero);line-height:.98;letter-spacing:var(--tracking-tight);margin:18px 0 26px;font-weight:700}
+h2{font-size:var(--fs-section);line-height:1.08;letter-spacing:var(--tracking-tight);margin:12px 0 0;font-weight:700;max-width:18ch}
+h3{font-size:20px;line-height:1.3;margin:0 0 8px;font-weight:700}
+p{margin:0}
+.lead{font-size:var(--fs-lead);line-height:1.5;color:var(--color-text-secondary);max-width:34ch}
+.say{display:inline-flex;align-items:center;gap:10px;margin-top:32px;padding:10px 18px 10px 14px;border-radius:var(--radius-pill);background:var(--color-surface);box-shadow:var(--shadow-soft);font-size:15px;color:var(--color-text-secondary)}
+.say b{color:var(--color-text);font-weight:700;letter-spacing:.01em}
+.say i{width:8px;height:8px;border-radius:50%;background:var(--color-ask)}
+
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:64px;align-items:center;padding:48px 0 112px}
+.stage{background:var(--color-surface);border-radius:var(--radius-card);box-shadow:var(--shadow-soft);padding:40px 32px 28px;display:grid;justify-items:center;gap:22px}
+.now{font-size:var(--fs-meta);color:var(--color-text-muted);min-height:1.5em;text-align:center}
+.now b{color:var(--color-text);font-weight:600}
+.pills{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;max-width:520px}
+.pill{appearance:none;border:1px solid var(--color-border);background:var(--color-surface);color:var(--color-text);border-radius:var(--radius-pill);padding:8px 15px;font:500 14px/1.2 var(--font-sans);cursor:pointer;transition:background-color 160ms var(--ease),color 160ms var(--ease),border-color 160ms var(--ease),transform 160ms var(--ease)}
+.pill:hover{border-color:var(--color-border-control)}
+.pill:active{transform:scale(.97)}
+.pill[aria-pressed=true]{background:var(--color-action);border-color:var(--color-action);color:var(--color-on-action)}
+.pill:focus-visible,.switch:focus-visible,input:focus-visible{outline:2px solid var(--color-focus);outline-offset:2px}
+.level{display:flex;align-items:center;gap:14px;width:100%;max-width:440px;padding-top:18px;border-top:1px solid var(--color-border);font-size:var(--fs-meta);color:var(--color-text-secondary)}
+.level input{flex:1;accent-color:var(--color-text)}
+.switch{appearance:none;border:1px solid var(--color-border);background:var(--color-surface);border-radius:var(--radius-pill);padding:6px 12px 6px 8px;display:inline-flex;align-items:center;gap:8px;font:500 13px var(--font-sans);color:var(--color-text);cursor:pointer}
+.switch i{width:26px;height:16px;border-radius:999px;background:var(--color-border);position:relative;transition:background-color 160ms var(--ease)}
+.switch i::after{content:"";position:absolute;top:2px;left:2px;width:12px;height:12px;border-radius:50%;background:#fff;box-shadow:0 1px 2px rgb(0 0 0/20%);transition:transform 200ms var(--ease)}
+.switch[aria-checked=true] i{background:var(--color-text)}
+.switch[aria-checked=true] i::after{transform:translateX(10px)}
+
+section{padding:96px 0;border-top:1px solid var(--color-border)}
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:end;margin-bottom:48px}
+.head p{color:var(--color-text-secondary);max-width:46ch}
+
+.surfaces{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:24px}
+.card{background:var(--color-surface);border-radius:var(--radius-card);box-shadow:var(--shadow-soft);padding:32px}
+.card.ink{background:var(--color-text);color:#fff;box-shadow:none}
+.sizes{display:flex;align-items:flex-end;justify-content:space-around;gap:24px;min-height:220px}
+.sizes figure{margin:0;display:grid;justify-items:center;gap:12px}
+figcaption{font-size:var(--fs-meta);color:var(--color-text-muted);font-variant-numeric:tabular-nums}
+.ink figcaption{color:#a3a3a3}
+
+.states{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.state{background:var(--color-surface);border-radius:var(--radius-card);padding:20px 20px 22px;display:grid;gap:4px;align-content:start}
+.state wafy-presence{justify-self:center;margin:4px 0 10px}
+.state code{font:600 12px/1 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--color-text-muted)}
+.state b{font-size:17px}
+.state p{font-size:var(--fs-meta);color:var(--color-text-secondary);line-height:1.45}
+
+.talk{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px;align-items:start}
+.blocks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.blocks .card{padding:26px}
+.blocks .card p{font-size:16px;color:var(--color-text-secondary);line-height:1.55}
+.blocks .card.wide{grid-column:1/-1}
+dl{display:grid;grid-template-columns:auto 1fr;gap:10px 20px;margin:0;font-size:15px}
+dt{color:var(--color-text-muted)} dd{margin:0;font-weight:500}
+.lines{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:10px}
+.lines li{background:var(--color-canvas);border-radius:var(--radius-small);padding:14px 16px;font-size:15.5px;line-height:1.45}
+.lines span{display:block;font-size:var(--fs-label);font-weight:600;letter-spacing:var(--tracking-label);text-transform:uppercase;color:var(--color-text-muted);margin-bottom:4px}
+.src{margin-top:16px;font-size:13px;color:var(--color-text-muted)}
+
+footer{padding:72px 0 96px;border-top:1px solid var(--color-border);display:flex;justify-content:space-between;align-items:baseline;gap:24px;flex-wrap:wrap}
+footer .tag{font-size:var(--fs-subsection);font-weight:700;letter-spacing:var(--tracking-tight)}
+footer p{font-size:var(--fs-meta);color:var(--color-text-muted)}
+code.path{font:500 13px ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--color-text-secondary)}
+
+@media (max-width:900px){
+  .hero,.head,.surfaces,.talk{grid-template-columns:minmax(0,1fr)}
+  .hero{gap:40px;padding:24px 0 72px}
+  .states{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .blocks{grid-template-columns:minmax(0,1fr)}
+  section{padding:72px 0}
+  .head{gap:16px}
+}
+@media (max-width:520px){ .wrap{padding:0 16px} .stage{padding:28px 16px 22px} .sizes{flex-wrap:wrap} }
+
+.live{display:grid;grid-template-columns:minmax(0,.78fr) minmax(0,1.62fr);gap:20px;align-items:stretch}
+.voice{background:var(--color-surface);border-radius:var(--radius-card);box-shadow:var(--shadow-soft);padding:28px 28px 24px;display:flex;flex-direction:column;align-items:center;gap:12px}
+.voice .word{font-size:var(--fs-meta);color:var(--color-text-muted);font-weight:500;min-height:1.5em}
+.voice .me{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px}
+.caption{align-self:stretch;border-top:1px solid var(--color-border);padding-top:18px;min-height:9.5em}
+.caption .who{display:block;font-size:var(--fs-label);font-weight:600;letter-spacing:var(--tracking-label);text-transform:uppercase;color:var(--color-text-muted);margin-bottom:6px}
+.caption .line{font-size:19px;line-height:1.45;margin:0}
+.caption[data-who=person] .line{color:var(--color-text-secondary)}
+.stagecol{display:grid;gap:16px;align-content:start;min-width:0}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:16px;align-items:stretch}
+.slot{display:grid;min-width:0}
+.slot > *{grid-area:1/1}
+.slot .ph{transition:opacity 240ms var(--ease)}
+.slot:has(wafy-explainer:not([hidden])) .ph{opacity:0}
+.slot .ph{border:1.5px dashed var(--color-border);border-radius:var(--radius-card);display:grid;place-items:center;padding:24px;color:var(--color-text-muted);font-size:var(--fs-meta);text-align:center}
+.jbox{background:var(--color-surface);border-radius:var(--radius-card);box-shadow:var(--shadow-soft);padding:22px 12px 20px}
+.jbox .label{display:block;text-align:center;margin-bottom:14px}
+.label{font-size:var(--fs-label);font-weight:600;letter-spacing:var(--tracking-label);text-transform:uppercase;color:var(--color-text-muted)}
+.sample{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;border:1px solid var(--color-border);background:var(--color-surface);font-size:13px;color:var(--color-text-secondary)}
+@media (max-width:900px){.live,.pair{grid-template-columns:minmax(0,1fr)} .voice{flex-direction:row;flex-wrap:wrap;justify-content:flex-start} .caption{min-height:7em}}
+
+.playbar{display:flex;align-items:center;gap:16px;margin-bottom:20px;flex-wrap:wrap}
+.play{appearance:none;border:0;background:var(--color-action);color:var(--color-on-action);border-radius:999px;padding:12px 20px 12px 16px;font:600 15px var(--font-sans);display:inline-flex;align-items:center;gap:10px;cursor:pointer;transition:transform 160ms var(--ease),background-color 160ms var(--ease)}
+.play:hover{background:var(--color-action-hover)} .play:active{transform:scale(.97)} .play:focus-visible{outline:2px solid var(--color-focus);outline-offset:2px}
+.play svg{width:14px;height:14px}
+</style>
+<script src="wafy-presence.js"></script>
+<script src="demo-voice.js"></script>
+<script src="wafy-stage.js"></script>
+<script src="stage-demo.js"></script>
+</head><body>
+<!-- Generated by brand/agent/build_agent.py from content.AGENT. Edit the words there, then: brand/build.py agent -->
+<div class="wrap">
+<nav><div class="brand"><svg class="navmark" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" role="img" aria-label="Wafy"><title>Wafy</title><path fill="#1A1A1A" d="M6.47 71.88L24.32 89.74A8.42 8.42 0 0 0 36.23 77.83L18.37 59.97A8.42 8.42 0 0 0 6.47 71.88ZM36.73 89.19L69.19 50.5A8.42 8.42 0 0 0 56.29 39.68L23.83 78.37A8.42 8.42 0 0 0 36.73 89.19Z"/><path fill="#2F4BD8" d="M82.02 31.86Q77.42 31.86 74.51 29.03Q71.59 26.2 71.59 20Q71.59 13.81 74.51 10.98Q77.42 8.15 82.02 8.15H85.56Q90.16 8.15 93.08 10.98Q96 13.81 96 20Q96 26.2 93.08 29.03Q90.16 31.86 85.56 31.86Z"/></svg>
+<span>Wafy</span></div><span class="eyebrow">Agent identity</span></nav>
+
+<header class="hero">
+  <div>
+    <div class="eyebrow">The agent</div>
+    <h1>Meet Wafy.</h1>
+    <p class="lead">The finance team&#x27;s assistant. When a payment can&#x27;t be proved from the books, Wafy asks the colleague who knows, by voice or by chat, and passes the answer to a person in finance.</p>
+    <div class="say"><i aria-hidden="true"></i>Says its name <b>wah-FEE</b></div>
+  </div>
+  <div class="stage" aria-label="Live presence">
+    <wafy-presence id="hero-presence" data-sync size="300" state="listening"></wafy-presence>
+    <p class="now" id="now" aria-live="polite"></p>
+    <div class="pills" role="group" aria-label="State"><button class="pill" type="button" data-state="idle" aria-pressed="false">Ready</button><button class="pill" type="button" data-state="connecting" aria-pressed="false">Connecting</button><button class="pill" type="button" data-state="listening" aria-pressed="false">Listening</button><button class="pill" type="button" data-state="thinking" aria-pressed="false">Checking</button><button class="pill" type="button" data-state="speaking" aria-pressed="false">Speaking</button><button class="pill" type="button" data-state="recorded" aria-pressed="false">Saved for approval</button><button class="pill" type="button" data-state="ended" aria-pressed="false">Call ended</button><button class="pill" type="button" data-state="error" aria-pressed="false">Connection problem</button></div>
+    <div class="level">
+      <label for="lvl">Voice level</label>
+      <input id="lvl" type="range" min="0" max="100" value="0">
+      <button class="switch" id="auto" type="button" role="switch" aria-checked="true"><i aria-hidden="true"></i>Auto voice</button>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="head"><div><div class="eyebrow">One mark, alive</div><h2>The tick is what is proved. The dot is the ask, and its voice.</h2></div>
+  <p>The presence is the Wafy mark itself. It never becomes an orb or a spinner. It moves on calm, critically damped springs, and it sits still when there is nothing to say.</p></div>
+  <div class="surfaces">
+    <div class="card"><div class="sizes">
+      <figure><wafy-presence data-sync size="48" state="listening"></wafy-presence><figcaption>48 px</figcaption></figure>
+      <figure><wafy-presence data-sync size="96" state="listening"></wafy-presence><figcaption>96 px</figcaption></figure>
+      <figure><wafy-presence data-sync size="168" state="listening"></wafy-presence><figcaption>168 px, the default</figcaption></figure>
+    </div></div>
+    <div class="card ink"><div class="sizes">
+      <figure><wafy-presence data-sync tone="dark" size="48" state="listening"></wafy-presence><figcaption>48 px</figcaption></figure>
+      <figure><wafy-presence data-sync tone="dark" size="168" state="listening"></wafy-presence><figcaption>On ink, tone="dark"</figcaption></figure>
+    </div></div>
+  </div>
+</section>
+
+<section id="states">
+  <div class="head"><div><div class="eyebrow">Eight states</div><h2>Every state is calm, and each one means one thing.</h2></div>
+  <p>The console sets the state from the call. Listening and speaking follow the live audio level, smoothed inside the component.</p></div>
+  <div class="states"><article class="state"><wafy-presence size="132" state="idle"></wafy-presence><code>idle</code><b>Ready</b><p>The dot breathes, slowly, about every four seconds.</p></article><article class="state"><wafy-presence size="132" state="idle" data-replay="connecting"></wafy-presence><code>connecting</code><b>Connecting</b><p>The tick is drawn stroke by stroke, then the dot arrives.</p></article><article class="state"><wafy-presence size="132" state="listening"></wafy-presence><code>listening</code><b>Listening</b><p>Two hairline rings open toward you as you speak.</p></article><article class="state"><wafy-presence size="132" state="idle" data-replay="thinking"></wafy-presence><code>thinking</code><b>Checking</b><p>The pen re-traces the tick. It never spins.</p></article><article class="state"><wafy-presence size="132" state="speaking"></wafy-presence><code>speaking</code><b>Speaking</b><p>The dot and a flat halo follow Wafy&#x27;s voice.</p></article><article class="state"><wafy-presence size="132" state="idle" data-replay="recorded"></wafy-presence><code>recorded</code><b>Saved for approval</b><p>The dot nods, one ripple, then still: held for a person.</p></article><article class="state"><wafy-presence size="132" state="ended"></wafy-presence><code>ended</code><b>Call ended</b><p>Everything rests, muted.</p></article><article class="state"><wafy-presence size="132" state="error"></wafy-presence><code>error</code><b>Connection problem</b><p>The dot dims inside one thin ring. Nothing flashes.</p></article></div>
+</section>
+
+<section id="live">
+  <div class="head"><div><div class="eyebrow">Live stage</div><h2>Wafy shows what it is talking about.</h2></div>
+  <p>While Wafy talks, the stage shows the payment, what you said, and where your answer goes. Press play for a 20-second sample conversation.</p></div>
+  <div class="playbar"><button class="play" id="play" type="button"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.8v10.4a.8.8 0 0 0 1.2.7l8.4-5.2a.8.8 0 0 0 0-1.4L4.2 1.1A.8.8 0 0 0 3 1.8z" fill="currentColor"/></svg>Play the sample</button>
+  <span class="sample"><i class="dot-s"></i>Sample data: figures and answers are made up</span></div>
+  <div class="live" data-stage>
+  <div class="voice">
+    <div class="me"><wafy-presence data-role="presence" size="220" state="idle"></wafy-presence>
+    <span class="word" data-role="state">Ready</span></div>
+    <div class="caption" data-role="caption" aria-live="polite"><span class="who" data-role="who"></span><p class="line" data-role="line"></p></div>
+  </div>
+  <div class="stagecol">
+    <wafy-ledger data-role="ledger"></wafy-ledger>
+    <div class="pair">
+      <wafy-notes data-role="notes"></wafy-notes>
+      <div class="slot"><div class="ph">Wafy explains a term here when it helps.</div><wafy-explainer data-role="explainer"></wafy-explainer></div>
+    </div>
+    <div class="jbox"><span class="label">Where your answer goes</span><wafy-journey data-role="journey" step="asked"></wafy-journey></div>
+  </div>
+</div>
+</section>
+
+<section>
+  <div class="head"><div><div class="eyebrow">Voice and text</div><h2>Wafy talks like a colleague from finance.</h2></div>
+  <p>One agent, two channels. On a call it speaks; in a chat it writes the way it speaks.</p></div>
+  <div class="talk">
+    <div class="blocks"><div class="card"><h3>Role</h3><p>Wafy is an AI assistant working with the finance team on this month&#x27;s books. It asks about one payment at a time, listens, plays back the new facts once, and hands the answer on. It records nothing itself.</p></div><div class="card"><h3>How it sounds</h3><p>Warm, calm, confident and brief: a friendly, experienced person from finance, never a call-centre script. Usually one sentence a turn, never more than two.</p></div><div class="card"><h3>How it writes</h3><p>In a chat, exactly the way it speaks: one or two short sentences, no lists, no emoji, no markdown. It never mentions calling in a chat, or typing on a call.</p></div><div class="card"><h3>What it will never do</h3><p>Guess, suggest an answer or put words in your mouth. State an amount, date or name it wasn&#x27;t given. Record an answer without a person approving it.</p></div><div class="card wide"><h3>How it says it is an AI</h3><p>Asked who it is, Wafy says it&#x27;s an AI assistant working with the finance team on this month&#x27;s books, and that a person in finance approves everything before it&#x27;s recorded.</p></div></div>
+    <div class="card"><h3>The voice</h3><dl><dt>Model</dt><dd>eleven_v3_conversational</dd><dt>Stability</dt><dd>0.4</dd><dt>Speed</dt><dd>1.05</dd><dt>Name</dt><dd>wah-FEE (pronunciation dictionary “Wafy names”)</dd><dt>Channels</dt><dd>Voice and text, one agent; {{channel}} is “call” or “chat”</dd></dl>
+      <ul class="lines"><li><span>Opening</span>Hi, sorry to bother you, it&#x27;s Wafy, the finance assistant. Quick one from this month&#x27;s books: [question]</li><li><span>Acknowledge</span>Got it. / Ah, okay. / Makes sense.</li><li><span>Play back once</span>Six MacBooks, one-off, right?</li><li><span>One follow-up</span>Is that on every payment to them?</li><li><span>Close</span>Perfect, thanks. Someone in finance will sign it off. Have a good one.</li></ul>
+      <p class="src">Lines quoted from the live agent's first message and prompt.</p></div>
+  </div>
+</section>
+
+<footer><span class="tag">Prove it or ask.</span><p>Component: <code class="path">brand/agent/wafy-presence.js</code> &middot; spec: <code class="path">brand/agent/AGENT.md</code></p></footer>
+</div>
+<script>
+const STATES = [["idle", "Ready", "The dot breathes, slowly, about every four seconds."], ["connecting", "Connecting", "The tick is drawn stroke by stroke, then the dot arrives."], ["listening", "Listening", "Two hairline rings open toward you as you speak."], ["thinking", "Checking", "The pen re-traces the tick. It never spins."], ["speaking", "Speaking", "The dot and a flat halo follow Wafy's voice."], ["recorded", "Saved for approval", "The dot nods, one ripple, then still: held for a person."], ["ended", "Call ended", "Everything rests, muted."], ["error", "Connection problem", "The dot dims inside one thin ring. Nothing flashes."]];
+const hero = document.getElementById('hero-presence');
+const synced = [...document.querySelectorAll('[data-sync]')];
+const now = document.getElementById('now');
+const pills = [...document.querySelectorAll('.pill')];
+const slider = document.getElementById('lvl');
+const auto = document.getElementById('auto');
+let state = 'listening', autoOn = true;
+const reduce = matchMedia('(prefers-reduced-motion: reduce)');
+
+function setState(s) {
+  state = s;
+  for (const el of synced) el.setAttribute('state', s);
+  for (const p of pills) p.setAttribute('aria-pressed', String(p.dataset.state === s));
+  const st = STATES.find((x) => x[0] === s);
+  now.innerHTML = '<b>' + st[1] + '</b> &middot; ' + st[2];
+}
+pills.forEach((p) => p.addEventListener('click', () => setState(p.dataset.state)));
+auto.addEventListener('click', () => { autoOn = !autoOn; auto.setAttribute('aria-checked', String(autoOn)); });
+slider.addEventListener('input', () => { autoOn = false; auto.setAttribute('aria-checked', 'false'); });
+hero.addEventListener('presence-settled', () => { now.innerHTML = '<b>Saved for approval</b> &middot; held for a person. Settled.'; });
+
+// the live level: a fake voice in auto mode, the slider otherwise
+const t0 = performance.now();
+(function drive() {
+  const t = (performance.now() - t0) / 1000;
+  const who = state === 'listening' ? 'person' : 'agent';
+  const v = autoOn ? WafyDemoVoice.level(t, who) : Number(slider.value) / 100;
+  if (autoOn && !reduce.matches) slider.value = Math.round(v * 100);
+  for (const el of synced) el.level = v;
+  for (const el of document.querySelectorAll('.state wafy-presence')) {
+    const s = el.getAttribute('state');
+    el.level = s === 'listening' ? WafyDemoVoice.level(t + 0.7, 'person') : s === 'speaking' ? WafyDemoVoice.level(t + 0.3, 'agent') : 0;
+  }
+  requestAnimationFrame(drive);
+})();
+
+// the state cards replay their one-shot entrances now and then
+function replay() {
+  for (const el of document.querySelectorAll('.state wafy-presence[data-replay]')) {
+    el.setAttribute('state', 'idle');
+    requestAnimationFrame(() => el.setAttribute('state', el.dataset.replay));
+  }
+}
+requestAnimationFrame(() => requestAnimationFrame(replay));
+setInterval(replay, 5200);
+setState(state);
+</script>
+<script>
+const STAGE = {"data": {"bank": {"date": "28 Jan 2026", "payee": "Northwind Supplies Ltd", "amount": "£25,393.00"}, "book": {"date": "27 Jan 2026", "payee": "Northwind Supplies", "amount": "£25,385.50"}, "difference": "£7.50"}, "script": [[0.0, "presence", "connecting"], [0.0, "journey", "asked"], [0.0, "ledger", "searching"], [1.9, "presence", "speaking"], [1.9, "say", ["Wafy", "Hi, sorry to bother you, it's Wafy, the finance assistant. Quick one from this month's books: what's the £7.50 on the Northwind payment?"]], [3.0, "highlight", "amount"], [4.4, "highlight", "difference"], [6.0, "presence", "listening"], [6.0, "journey", "answering"], [6.2, "say", ["You", "Oh, that's the bank's transfer fee."]], [8.2, "presence", "thinking"], [8.4, "note", "The bank's transfer fee"], [8.9, "presence", "speaking"], [8.9, "explain", "bank_charge"], [8.9, "say", ["Wafy", "Got it. Is that on every payment to them?"]], [11.6, "presence", "listening"], [11.8, "say", ["You", "Yes, every single one."]], [13.4, "note", "On every payment"], [13.6, "presence", "thinking"], [13.6, "journey", "sending"], [14.8, "journey", "sent"], [14.8, "ledger", "held"], [14.8, "presence", "recorded"], [15.0, "explain", "approval"], [15.4, "say", ["Wafy", "Perfect, thanks. Someone in finance will sign it off. Have a good one."]], [17.8, "explain", "rule"]], "length": 20.0};
+const liveRoot = document.querySelector('#live [data-stage]');
+customElements.whenDefined('wafy-ledger').then(() => { const L = liveRoot.querySelector('[data-role=ledger]'); L.data = STAGE.data; });
+document.getElementById('play').addEventListener('click', () => WafyStageDemo.play(liveRoot, STAGE));
+</script>
+</body></html>

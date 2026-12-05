@@ -266,3 +266,87 @@ LABELS = {
         "rules": "قواعد الكتابة",
     },
 }
+
+
+# ------------------------------------------------------------------ the agent (brand/agent/)
+# Words for brand/agent/index.html and AGENT.md. Every line Wafy "says" is quoted from the live
+# ElevenLabs agent (agent_4001m918tzwnfaj901z2d9t5nkej): its first message and system prompt.
+AGENT = {
+    "headline": "Meet Wafy.",
+    "lead": "The finance team's assistant. When a payment can't be proved from the books, "
+            "Wafy asks the colleague who knows, by voice or by chat, and passes the answer to a person in finance.",
+    "pronounce": "Says its name wah-FEE.",
+    "blocks": [
+        ("Role", "Wafy is an AI assistant working with the finance team on this month's books. "
+                 "It asks about one payment at a time, listens, plays back the new facts once, and hands the answer on. "
+                 "It records nothing itself."),
+        ("How it sounds", "Warm, calm, confident and brief: a friendly, experienced person from finance, never a call-centre script. "
+                          "Usually one sentence a turn, never more than two."),
+        ("How it writes", "In a chat, exactly the way it speaks: one or two short sentences, no lists, no emoji, no markdown. "
+                          "It never mentions calling in a chat, or typing on a call."),
+        ("What it will never do", "Guess, suggest an answer or put words in your mouth. State an amount, date or name it wasn't given. "
+                                  "Record an answer without a person approving it."),
+        ("How it says it is an AI", "Asked who it is, Wafy says it's an AI assistant working with the finance team on this month's books, "
+                                    "and that a person in finance approves everything before it's recorded."),
+    ],
+    "voice_spec": [
+        ("Model", "eleven_v3_conversational"),
+        ("Stability", "0.4"),
+        ("Speed", "1.05"),
+        ("Name", "wah-FEE (pronunciation dictionary “Wafy names”)"),
+        ("Channels", "Voice and text, one agent; {{channel}} is “call” or “chat”"),
+    ],
+    "lines": [
+        ("Opening", "Hi, sorry to bother you, it's Wafy, the finance assistant. Quick one from this month's books: [question]"),
+        ("Acknowledge", "Got it. / Ah, okay. / Makes sense."),
+        ("Play back once", "Six MacBooks, one-off, right?"),
+        ("One follow-up", "Is that on every payment to them?"),
+        ("Close", "Perfect, thanks. Someone in finance will sign it off. Have a good one."),
+    ],
+    "states": [
+        ("idle", "Ready", "The dot breathes, slowly, about every four seconds."),
+        ("connecting", "Connecting", "The tick is drawn stroke by stroke, then the dot arrives."),
+        ("listening", "Listening", "Two hairline rings open toward you as you speak."),
+        ("thinking", "Checking", "The pen re-traces the tick. It never spins."),
+        ("speaking", "Speaking", "The dot and a flat halo follow Wafy's voice."),
+        ("recorded", "Saved for approval", "The dot nods, one ripple, then still: held for a person."),
+        ("ended", "Call ended", "Everything rests, muted."),
+        ("error", "Connection problem", "The dot dims inside one thin ring. Nothing flashes."),
+    ],
+    "footer": "Prove it or ask.",
+}
+
+# The live stage demo (brand/agent/index.html "Live stage", loops/stage-demo.mp4).
+# SAMPLE data, labelled as such on screen: Northwind is a stock sample name. Wafy's lines follow the live prompt
+# (opening, one follow-up for a bank charge, the closing line); the person's lines are a sample answer.
+AGENT_STAGE = {
+    "label": "Sample data",
+    "headline": "Wafy shows what it is talking about.",
+    "lead": "While Wafy talks, the stage shows the payment, what you said, and where your answer goes. "
+            "Press play for a 20-second sample conversation.",
+    "data": {"bank": {"date": "28 Jan 2026", "payee": "Northwind Supplies Ltd", "amount": "£25,393.00"},
+             "book": {"date": "27 Jan 2026", "payee": "Northwind Supplies", "amount": "£25,385.50"},
+             "difference": "£7.50"},
+    "question": "Northwind Supplies was paid £25,393.00, but the invoice says £25,385.50. Do you know what the £7.50 is?",
+    # [seconds, action, argument]
+    "script": [
+        [0.0, "presence", "connecting"], [0.0, "journey", "asked"], [0.0, "ledger", "searching"],
+        [1.9, "presence", "speaking"],
+        [1.9, "say", ["Wafy", "Hi, sorry to bother you, it's Wafy, the finance assistant. Quick one from this month's books: what's the £7.50 on the Northwind payment?"]],
+        [3.0, "highlight", "amount"], [4.4, "highlight", "difference"],
+        [6.0, "presence", "listening"], [6.0, "journey", "answering"],
+        [6.2, "say", ["You", "Oh, that's the bank's transfer fee."]],
+        [8.2, "presence", "thinking"],
+        [8.4, "note", "The bank's transfer fee"],
+        [8.9, "presence", "speaking"], [8.9, "explain", "bank_charge"],
+        [8.9, "say", ["Wafy", "Got it. Is that on every payment to them?"]],
+        [11.6, "presence", "listening"],
+        [11.8, "say", ["You", "Yes, every single one."]],
+        [13.4, "note", "On every payment"],
+        [13.6, "presence", "thinking"], [13.6, "journey", "sending"],
+        [14.8, "journey", "sent"], [14.8, "ledger", "held"], [14.8, "presence", "recorded"], [15.0, "explain", "approval"],
+        [15.4, "say", ["Wafy", "Perfect, thanks. Someone in finance will sign it off. Have a good one."]],
+        [17.8, "explain", "rule"],
+    ],
+    "length": 20.0,
+}

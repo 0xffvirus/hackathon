@@ -1,0 +1,39 @@
+<!doctype html>
+<!-- One presence, centred, for screen recording and rendered loops.
+     stage.html?state=listening&bg=canvas|white|ink&size=860   (auto voice level in listening and speaking) -->
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wafy presence stage</title>
+<link rel="stylesheet" href="../tokens.css">
+<style>
+  html,body{margin:0;height:100%}
+  body{display:flex;background:var(--color-canvas)}
+  .bay{flex:1;display:grid;place-items:center;min-width:0}
+  .bay.white{background:var(--color-surface)} .bay.canvas{background:var(--color-canvas)} .bay.ink{background:var(--color-text)}
+</style>
+<script src="wafy-presence.js"></script>
+<script src="demo-voice.js"></script>
+</head><body>
+<script>
+  const q = new URLSearchParams(location.search);
+  const bgs = (q.get("bg") || "canvas").split(",");
+  for (const bg of bgs) {
+    const bay = document.createElement("div"); bay.className = "bay " + bg;
+    const p = document.createElement("wafy-presence");
+    p.setAttribute("size", q.get("size") || "860");
+    p.setAttribute("state", q.get("state") || "idle");
+    if (bg === "ink") p.setAttribute("tone", "dark");
+    bay.append(p); document.body.append(bay);
+  }
+  const all = () => document.querySelectorAll("wafy-presence");
+  window.setState = (s) => all().forEach((p) => p.setAttribute("state", s));
+  const t0 = performance.now();
+  (function drive() {
+    const t = (performance.now() - t0) / 1000;
+    all().forEach((p) => {
+      const s = p.getAttribute("state");
+      p.level = s === "listening" ? WafyDemoVoice.level(t, "person") : s === "speaking" ? WafyDemoVoice.level(t, "agent") : 0;
+    });
+    requestAnimationFrame(drive);
+  })();
+</script>
+</body></html>

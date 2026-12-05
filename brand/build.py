@@ -2,7 +2,7 @@
 """
 Wafy (وفي) brand build. One command re-renders every brand file:
 
-    /tmp/claude-1000/-home-bahaa-Documents-hack/03fcec9c-d912-480d-929f-c12e413d8bfd/scratchpad/venv/bin/python brand/build.py [logo|sheet|assets|all]
+    /tmp/claude-1000/-home-bahaa-Documents-hack/03fcec9c-d912-480d-929f-c12e413d8bfd/scratchpad/venv/bin/python brand/build.py [logo|sheet|assets|all|agent|agent-loops|agent-stage]
 
 Copy lives in content.py. Colours come from tokens.css (parsed here), so a palette swap is
 one edit to tokens.css plus a rerun. Needs: uharfbuzz, fontTools, pillow, playwright (+ /usr/bin/chromium),
@@ -261,6 +261,20 @@ def lockup_svg(ink, dot, divider, kind="horizontal", title="Wafy وفي"):
     return svg_doc(W + 2 * pad, bottom + 2 * pad, f'<g transform="translate({pad} {pad})">{body}</g>', title)
 
 
+def lockup_en_svg(ink, dot, title="Wafy"):
+    """Latin-only lockup: the mark and "Wafy", no Arabic. Same proportions as the horizontal lockup.
+    For places where only Latin text belongs, such as the demo's top bar."""
+    M, en_size = 100.0, 64.0
+    base = M / 2 + 0.698 * en_size / 2             # centre the cap height on the mark
+    _, (x0, _, _, _) = outline(C.NAME_EN, EN_FONT, en_size, 0, base)
+    d_en, b_en = outline(C.NAME_EN, EN_FONT, en_size, M + 0.20 * M - x0, base)
+    tick, dotd, _ = mark_parts(M, 6)
+    top, bottom = min(0, b_en[1]), max(M, b_en[3])
+    body = f'<path fill="{ink}" d="{tick}"/><path fill="{dot}" d="{dotd}"/><path fill="{ink}" d="{d_en}"/>'
+    pad = 4
+    return svg_doc(b_en[2] + 2 * pad, bottom - top + 2 * pad, f'<g transform="translate({pad} {f2(pad - top)})">{body}</g>', title)
+
+
 def rsvg(svg_path, png_path, width, height=None):
     cmd = ["rsvg-convert", "-w", str(width), svg_path, "-o", png_path]
     if height:
@@ -279,6 +293,8 @@ def build_logo():
     W("wafy-lockup-stacked.svg", lockup_svg(INK, ASK, T["color-border-control"].upper(), "stacked"))
     W("wafy-lockup-stacked-white.svg", lockup_svg(WHITE, ASK_DARK, "#6B6B6B", "stacked"))
     W("wafy-lockup-mono.svg", lockup_svg("currentColor", "currentColor", "currentColor"))
+    W("wafy-lockup-en.svg", lockup_en_svg(INK, ASK))
+    W("wafy-lockup-en-white.svg", lockup_en_svg(WHITE, ASK_DARK))
     # favicon / app icons: white rounded tile with a hairline so it holds on light and dark tabs
     fav = mark_svg(INK, ASK, size=64, pad=9, tile=WHITE, tile_r=14)
     fav = fav.replace('fill="#FFFFFF"/>', f'fill="#FFFFFF" stroke="{T["color-border"]}" stroke-width="1"/>', 1)
@@ -852,6 +868,16 @@ if __name__ == "__main__":
         build_sheet("ar")
     if what in ("assets", "all"):
         build_assets()
+    if what in ("agent", "agent-loops", "agent-stage"):          # the agent identity: brand/agent/ (loops take a few minutes)
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("build_agent", os.path.join(HERE, "agent", "build_agent.py"))
+        A = importlib.util.module_from_spec(spec); spec.loader.exec_module(A)
+        if what == "agent":
+            A.build_page(); A.build_states_sheet()
+        elif what == "agent-stage":
+            A.build_stage()                         # stage-demo.html, previews/stage.png, loops/stage-demo.mp4
+        else:
+            A.build_loops()
 
 
 def contrast_table():

@@ -44,6 +44,7 @@ Accountants tick a figure once they have checked it. Wafy's mark is that tick, f
 | `wafy-lockup-white.svg` / `.png` | The same for dark backgrounds |
 | `wafy-lockup-stacked.svg` / `.png`, `-stacked-white.svg` | Mark above the two names, for square spaces |
 | `wafy-lockup-mono.svg` | The lockup in `currentColor` only |
+| `wafy-lockup-en.svg`, `wafy-lockup-en-white.svg` | Mark and "Wafy" only, no Arabic. For Latin-only places such as the demo's top bar |
 | `favicon.svg`, `favicon.ico` (16/32/48), `favicon-16/32/48.png` | White rounded tile with a hairline, so it holds on light and dark tabs |
 | `apple-touch-icon.png` (180), `icon-512.png` (square), `icon-512-rounded.png` | App icons; the OS rounds the square ones |
 
@@ -142,6 +143,13 @@ Wafy is a finance agent that never guesses. It says what is proved, and asks abo
 | Respectful of people | Thanks. Your answer is saved for approval. | Answer received. Entry posted. |
 
 Writing rules: short active sentences; amounts with currency and two decimals; name the source of every number, or say there is none; never blame the person asked, and ask one specific question; the same voice in English and Arabic; no hype, no exclamation marks, no em dashes; British spelling in copy.
+
+## Agent identity
+The Wafy agent (one ElevenLabs agent, by voice and by chat) has its own spec: [`agent/AGENT.md`](agent/AGENT.md), and a showcase page, [`agent/index.html`](agent/index.html).
+- **Presence:** `agent/wafy-presence.js`, a `<wafy-presence state="…">` element. It is the mark, alive: the tick is what is proved, the blue dot is the ask and Wafy's voice. Eight states (idle, connecting, listening, thinking, speaking, recorded, ended, error), critically damped springs, reduced-motion stills. At rest it is exactly the logo.
+- **Voice:** warm, calm, confident and brief, like an experienced colleague from finance. One or two short sentences; in a chat, no lists, emoji or markdown. It says it is an AI when asked, and that a person in finance approves everything.
+- **Files:** `agent/previews/states.png` (all states), `agent/loops/*.mp4` (1080×1080 loops for the video), `agent/stage.html` (one presence for screen recording).
+- **Rebuild:** `brand/build.py agent` and `brand/build.py agent-loops`.
 
 ## Pattern: the tick field
 `patterns/wafy-tick-field.svg` (and `-dark`): a grid of small ticks in hairline grey, every line proved, with one tick replaced by the blue ف dot, the line that was asked. Use it at the edge of title cards and banners, faded toward the text, never behind text or the logo. Only one blue dot per field.
