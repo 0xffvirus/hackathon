@@ -35,9 +35,9 @@ MEMBERS = {
     "fiona": {"id": "fiona", "name": "Fiona", "role": "reviewer", "title": "Accountant",
               "does": "Signs off what Wafy cannot prove."},
     "jordan": {"id": "jordan", "name": "Jordan Lee", "role": "client", "title": "Client",
-               "does": "Answers Wafy's questions. Cannot sign anything off."},
+               "does": "Sees what Wafy asked and what was answered. Read only."},
 }
-CAN = {"reviewer": {"decide", "send"}}
+CAN = {"reviewer": {"decide", "send"}, "client": {"call"}}  # Wafy calls only the client, never the firm
 
 
 # ---- sign-in -------------------------------------------------------------------------------
@@ -65,7 +65,7 @@ def who(cookie_header: str | None) -> dict | None:
 
 
 def check_login(member: str, code: str) -> bool:
-    return member in MEMBERS and (not passcode() or hmac.compare_digest(code, passcode()))
+    return member in MEMBERS  # no passcode: the demo sign-in only picks a role
 
 
 def can(user: dict, action: str) -> bool:
@@ -97,7 +97,8 @@ def attach_calls(s: dict) -> None:
     log = call_log()
     for c in s["clients"]:
         for i in c["items"]:
-            i["calls"] = log.get(i["id"], [])
+            i["calls"] = []  # a client's call answer is a reply on the item (chase.call_replies), shown once, there
+            i["called"] = [k for k in log.get(i["id"], []) if k.get("role") == "Client"]
 
 
 def _short(text: str, n: int = 110) -> str:
@@ -110,53 +111,57 @@ def _gbp(i: dict) -> str:
 
 
 def calls_for(s: dict, user: dict) -> list[dict]:
-    """The questions Wafy would rather ask this person out loud. One per item, hardest first."""
+    """The questions Wafy asks the client out loud. Only the client is ever called: the accountant gets a summary on screen."""
     out = []
+    if not can(user, "call"):
+        return out
     for c in s["clients"]:
         first = (c["contact"] or c["name"]).split()[0]
         for i in c["items"]:
-            if i.get("decision") or any(k["by"] == user["name"] for k in i.get("calls", [])):
-                continue
+            if c["name"] != user["name"] or i.get("decision") or i.get("called") or \
+                    i["status"] not in ("open", "acknowledged", "still_open", "unverified", "conflict"):
+                continue  # needs_fiona and anything settled is not the client's to answer
             about = i["title"].rstrip("…") + (f", {_gbp(i)}" if _gbp(i) and _gbp(i) not in i["title"] else "")
-            q = None
-            if user["role"] == "reviewer" and i["status"] == "conflict" and len(i["replies"]) >= 2:
-                a, b = i["replies"][-2:]
-                q = (f"For {c['name']}: {about}. I have two different answers. "
-                     f"{a['who'].split('<')[0].strip()} said: \"{_short(a.get('quote') or a['text'])}\" "
-                     f"and {b['who'].split('<')[0].strip()} said: \"{_short(b.get('quote') or b['text'])}\" "
-                     f"Which one do you believe, or should I ask {first} to confirm?")
-                why = "Two different answers"
-            elif user["role"] == "reviewer" and i["status"] == "unverified" and i["replies"]:
-                r = i["replies"][-1]
-                q = (f"For {c['name']}: {about}. The only answer came from {r['who'].split('<')[0].strip()}, "
-                     f"who is not the client's contact. They said: \"{_short(r.get('quote') or r['text'])}\" "
-                     f"Do you want to rely on that, or should I ask {first} to confirm?")
-                why = "Answer is not from the client"
-            elif user["role"] == "client" and c["name"] == user["name"] and i["replies"] and \
-                    i["status"] in ("conflict", "unverified", "needs_fiona", "still_open"):
-                r = next((x for x in i["replies"] if not x.get("verified_sender")), i["replies"][-1])
-                said = f"{r['who'].split('<')[0].strip()} told us: \"{_short(r.get('quote') or r['text'])}\""
-                q, why = {
-                    "conflict": (f"Hi {first}, about {about}. {said} Your voice note said something different. "
-                                 "Can you tell me in your own words what this money was?", "Two different answers"),
-                    "unverified": (f"Hi {first}, about {about}. {said} We need to hear it from you. Is that right?",
-                                   "Your assistant answered for you"),
-                    "needs_fiona": (f"Hi {first}. {said} That is outside your current engagement, so Fiona would quote for it "
-                                    "separately. Did you ask for this yourself?", "A request outside your engagement"),
-                    "still_open": (f"Hi {first}. {i['question']}", "Still open"),
-                }[i["status"]]
-            if q:
-                out.append({"id": i["id"], "client": c["name"], "folder": c["folder"], "title": i["title"],
-                            "amount": _gbp(i), "why": why, "question": q})
-    return out[:5 if user["role"] == "client" else 3]
+            r = next((x for x in i["replies"] if not x.get("verified_sender")), None)
+            said = f"{r['who'].split('<')[0].strip()} told us: \"{_short(r.get('quote') or r['text'])}\" " if r else ""
+            q, why = {
+                "conflict": (f"Hi {first}, about {about}. {said}Your own message said something different. "
+                             "Can you tell me in your own words what this money was?", "Two different answers"),
+                "unverified": (f"Hi {first}, about {about}. {said}We need to hear it from you. Is that right?",
+                               "Your assistant answered for you"),
+            }.get(i["status"], (f"Hi {first}. {i['question']}", "Still open"))
+            out.append({"id": i["id"], "client": c["name"], "folder": c["folder"], "title": i["title"],
+                        "amount": _gbp(i), "why": why, "question": q})
+    return out[:5]
+
+
+def call_summary(after: dict, before: dict, raw_link) -> str:
+    """For the accountant, on screen: what the client said on the call and what the re-run changed. `before` is the same run without the call."""
+    said = [(i, r) for i in after["items"] for r in i["replies"] if r["channel"] == "call"]
+    if not said:
+        return ""
+    was = {i["id"]: i["status"] for i in before["items"]}
+    word = lambda st: e(ITEM_STATUS.get(st, ("", st))[1])
+    rows = "".join(f"<div><span class='k'>{r['when']:%d %b %H:%M}</span><span class='v'><b>{e(_short(i['title'], 70))}</b><br>"
+                   f"“{e(_short(r['text'], 240))}”<br><small>{word(was.get(i['id'], 'open'))} → {word(i['status'])}</small></span></div>" for i, r in said)
+    proved = [i for i in after["items"] if i["status"] == "cleared"]
+    k = after["counts"]
+    return (f"<section class='callsum'><h2>{e(after['contact'] or after['name'])} answered Wafy's call</h2>"
+            f"<p>{len(said)} answers saved as {e((after['contact'] or after['name']).split()[0])}'s own words, then every item was checked again against the bank and the documents. "
+            f"Now: {k['cleared']} cleared by proof, {k['for_reviewer']} for you to decide, {k['still_open']} still open, of {k['total']}.</p>"
+            f"<div class='rows'>{rows}</div>"
+            + (f"<p>Cleared by proof: {e('; '.join(_short(i['title'], 60) for i in proved))}.</p>" if proved else "<p>Nothing is cleared by words alone.</p>")
+            + "</section>")
 
 
 # ---- shared chrome -------------------------------------------------------------------------
 
 def bar(user: dict, nav_html: str, active: str, ncalls: int) -> str:
     link = lambda href, label, key: f"<a href='{href}' {'aria-current=page' if key == active else ''}>{label}</a>"
-    return (f"<header class='bar'>{nav_html}<nav class='tabs' aria-label='Sections'>{link('/', 'Chase', 'chase')}"
-            f"{link('/books', 'Books', 'books')}{link('/detail', 'Audit', 'audit')}</nav><span class='sp'></span>"
+    tabs = "" if user["role"] == "client" else (  # the client has one page, so no sections
+        f"<nav class='tabs' aria-label='Sections'>{link('/', 'Chase', 'chase')}"
+        f"{link('/books', 'Books', 'books')}{link('/detail', 'Audit', 'audit')}</nav>")
+    return (f"<header class='bar'>{nav_html}{tabs}<span class='sp'></span>"
             + (f"<button class='ringer' type='button' data-calls><i></i>{ncalls} call{'' if ncalls == 1 else 's'} from Wafy</button>"
                if ncalls else "")
             + f"<span class='me'><span class='av'>{e(user['name'][:1])}</span><span><b>{e(user['name'])}</b>"
@@ -203,6 +208,7 @@ CSS = """
 .ringer{display:inline-flex;align-items:center;gap:8px;background:var(--color-ask);border-color:var(--color-ask);color:var(--color-on-action);padding:8px 16px;font-size:13.5px}
 .ringer:hover{background:var(--color-ask-strong)}
 .ringer i{width:8px;height:8px;border-radius:38%;background:currentColor;}
+.callsum{background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-card);padding:24px;margin:0 0 24px}.callsum h2{margin:0 0 8px}.callsum p{margin:0 0 12px;color:var(--color-text-secondary)}.callsum small{color:var(--color-text-secondary)}
 .readonly{font-size:13.5px;color:var(--color-text-secondary);margin:16px 0 0}
 .said figure.call{border-left-color:var(--color-ask)}
 .said + .said{margin-top:10px}
@@ -418,8 +424,7 @@ def login_page(error: str = "") -> str:
         f"<button class='who' name='member' value='{m['id']}' style='--i:{n}'><span class='av'>{e(m['name'][:1])}</span>"
         f"<span><b>{e(m['name'])}</b><small>{e(m['does'])}</small></span><span class='role'>{e(m['title'])}</span></button>"
         for n, m in enumerate(MEMBERS.values()))
-    code = ("<label for='code'>Team passcode</label><input id='code' type='password' name='code' autocomplete='current-password' required>"
-            if passcode() else "")
+    code = ""
     return ("<div class='login'><section class='art'><img src='/brand/logo/wafy-lockup-en-white.svg' alt='Wafy'>"
             "<div><h1>Prove it,<br>or ask.</h1><p>Wafy closes what a document proves to the penny, and asks the right person about the rest.</p></div>"
             f"<pre aria-hidden='true'>{_ascii()}</pre></section>"

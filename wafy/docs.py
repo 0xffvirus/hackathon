@@ -11,12 +11,15 @@ import subprocess
 import sys
 from datetime import date, datetime
 from decimal import Decimal
+from email import message_from_bytes, policy
 from pathlib import Path
 
 CACHE = Path("out/.cache")
 _missing: set[str] = set()
+ATTACH = Path("out/attachments")
 AMOUNT = re.compile(r"-?£\s?([\d,]+\.\d{2})")
 DATE = re.compile(r"\b(\d{2}/\d{2}/\d{4})\b")
+ATTACH_TYPES = ((b"%PDF", ".pdf"), (b"\xff\xd8\xff", ".jpg"), (b"\x89PNG\r\n\x1a\n", ".png"))
 
 
 def text_of(path: Path) -> str:
@@ -57,9 +60,8 @@ def rel(path: Path, root: Path) -> str:
         return str(path)
 
 
-def read_receipt(path: Path, root: Path) -> dict:
-    """Merchant, date and total of one receipt. Fields it cannot read stay None."""
-    text = text_of(path)
+def _fields(text: str) -> dict:
+    """Merchant, date and total of a document's text. Fields it cannot read stay None."""
     lines = [l.strip() for l in text.splitlines() if l.strip()]
     merchant = lines[0] if lines else None
     d = next((_date(m.group(1)) for l in lines for m in [DATE.search(l)] if m and _date(m.group(1))), None)
@@ -74,9 +76,54 @@ def read_receipt(path: Path, root: Path) -> dict:
         for m in re.finditer(r"(?i)\btotal (?:paid|charged)[^£$\n]*([£$])\s?([\d,]+\.\d{2})", text):
             total, currency = Decimal(m.group(2).replace(",", "")), "USD" if m.group(1) == "$" else "GBP"
     number = re.search(r"\bNumber\s+([A-Z][A-Z0-9-]+)", text)
-    return {"file": rel(path, root), "merchant": merchant, "date": d, "total": total,
-            "currency": currency, "number": number.group(1) if number else None,
+    return {"merchant": merchant, "date": d, "total": total, "currency": currency, "number": number.group(1) if number else None}
+
+
+def read_receipt(path: Path, root: Path) -> dict:
+    """Merchant, date and total of one receipt. Fields it cannot read stay None."""
+    text = text_of(path)
+    return {"file": rel(path, root), **_fields(text),
             "kind": "photo" if path.suffix.lower() in (".jpg", ".jpeg", ".png") else "pdf", "text": text}
+
+
+def read_eml_documents(path: Path, root: Path, out_dir: Path = ATTACH) -> tuple[list[dict], list[dict]]:
+    """Documents attached to an .eml email, picked by the attachment's content, not its name.
+
+    Each record is shaped like read_receipt's, with `file` pointing at the email and
+    `attachment` holding the attachment's own name. Mail from an assistant is tagged
+    client_assistant, so nothing it sends counts as verified. Attachments that are not
+    a PDF or a photo are skipped with a warning, never a crash.
+    """
+    try:
+        msg = message_from_bytes(path.read_bytes(), policy=policy.default)
+    except Exception:
+        return [], [{"file": rel(path, root), "attachment": None, "reason": "not a readable email"}]
+    sender = "client_assistant" if "assistant" in str(msg["from"] or "").lower() else "client"
+    out, skipped = [], []
+    for part in msg.iter_attachments():
+        name = part.get_filename() or "attachment"
+        try:
+            payload = part.get_payload(decode=True) or b""
+        except Exception:
+            payload = b""
+        kind = next((ext for magic, ext in ATTACH_TYPES if payload.startswith(magic)), None)
+        if kind is None:
+            skipped.append({"file": rel(path, root), "attachment": name, "reason": "not a PDF or photo"})
+            continue
+        safe = re.sub(r"[^\w.-]+", "_", name)
+        dest = out_dir / f"{hashlib.sha1(payload).hexdigest()[:16]}_{safe}"
+        try:
+            out_dir.mkdir(parents=True, exist_ok=True)
+            dest.write_bytes(payload)
+            text = text_of(dest)
+        except OSError:
+            skipped.append({"file": rel(path, root), "attachment": name, "reason": "could not be read"})
+            continue
+        if not text.strip():
+            skipped.append({"file": rel(path, root), "attachment": name, "reason": "no readable text"})
+        out.append({"file": rel(path, root), "attachment": name, **_fields(text),
+                    "kind": "photo" if kind in (".jpg", ".png") else "pdf", "text": text, "sender": sender})
+    return out, skipped
 
 
 def read_card_statement(path: Path, root: Path) -> list[dict]:

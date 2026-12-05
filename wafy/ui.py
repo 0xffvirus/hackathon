@@ -103,6 +103,9 @@ h2{font-size:12px;color:var(--color-text-secondary);margin:48px 0 16px;font-weig
 .d .head b{flex:1;font-size:19px;line-height:1.25}
 .d .head .amt{font-size:22px;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
 .d p.why{margin:10px 0 0;color:var(--color-text-secondary);max-width:62ch}
+.mine{max-width:760px}.mine h1{font-size:32px;letter-spacing:-.02em;margin:24px 0 8px;line-height:1.1}
+.mine .lead{color:var(--color-text-secondary);margin:0 0 24px}.mine .d h2{font-size:18px;margin:0;line-height:1.35;text-transform:none;letter-spacing:0;color:var(--color-text)}
+.mine .d .lead{margin:16px 0 0}
 .said{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin-top:16px}
 .said figure{margin:0;padding:16px 16px;border-radius:16px;background:var(--color-surface-subtle)}
 .said figure.not{background:var(--color-ask-soft)}
@@ -184,6 +187,13 @@ details.fold[open]>summary::after{transform:rotate(225deg)}
   .rows>div{flex-wrap:wrap;gap:2px 12px}.rows .k{width:100%}
   .act button{flex:1}.act .sp{display:none}
 }
+.badge{font-size:11px;font-weight:600;padding:2px 9px;border-radius:var(--radius-pill);border:1px solid currentColor;text-transform:capitalize;margin-left:8px;white-space:nowrap}
+.s-conflict{color:#b42318}.s-unverified,.s-proposed{color:#b54708}.s-answered,.s-acknowledged{color:#175cd3}.s-open{color:#475467}.s-cleared{color:#067647}
+details.edit{margin:10px 0}details.edit summary{cursor:pointer;font-size:13px;opacity:.8}details.edit textarea{width:100%;margin:8px 0;font:inherit;padding:8px;border-radius:8px;border:1px solid #ccc;box-sizing:border-box}
+button.reject{color:#b42318;border-color:#b42318}
+ol.qs{margin:12px 0 0;padding:0;list-style:none;display:grid;gap:6px}ol.qs li{display:flex;justify-content:space-between;gap:12px;font-size:13px}
+a.qlink{color:inherit;text-decoration:underline dotted;cursor:pointer}a.qlink:hover{text-decoration:underline}
+details.pf>summary{cursor:pointer;display:flex;gap:12px;align-items:baseline;list-style:none}details.pf[open]{background:rgba(0,0,0,.03);border-radius:10px;padding:6px 8px}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 """.replace("__SPRING__", SPRING)
 
@@ -199,13 +209,16 @@ document.querySelectorAll('form.decide').forEach(f => f.addEventListener('submit
   post(f, [['action', b.value]]).then(() => {
     card.classList.add('gone');
     const seal = document.createElement('div'); seal.className = 'seal';
-    seal.innerHTML = b.value === 'accept' ? tick + '<span>Signed off by you</span>' : "<i class='dot'></i><span>Wafy will ask the client</span>";
+    seal.innerHTML = b.value === 'accept' ? tick + '<span>Signed off by you</span>' : b.value === 'edit' ? tick + '<span>Edit saved</span>' : b.value === 'reject' ? "<i class='dot'></i><span>Rejected</span>" : "<i class='dot'></i><span>Wafy will ask the client</span>";
     card.append(seal);
     if (presence) presence.state = 'recorded';
     sessionStorage.setItem('wafy-y', scrollY);
     setTimeout(() => location.replace(location.pathname + '?client=' + f.client.value), 1250);
   }).catch(() => { f.querySelectorAll('button').forEach(x => x.disabled = false); if (presence) presence.state = 'error'; });
 }));
+function openProof(){const t = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1))); if(!t) return;
+  t.closest('details.fold')?.setAttribute('open',''); if(t.matches('details')) t.open = true; t.scrollIntoView({behavior:'smooth', block:'center'});}
+addEventListener('hashchange', openProof); openProof();
 document.querySelector('.rail a[aria-current]')?.scrollIntoView({block:'nearest', inline:'center'});
 const flow = document.querySelector('.flow');
 if (flow) {
@@ -285,6 +298,31 @@ def quote_of(r: dict, n: int = 170) -> str:
             + ("" if ok else " · <span class='who-not'>not the client</span>") + "</figcaption></figure>")
 
 
+CLIENT_STATUS = {"open": "No answer yet", "acknowledged": "Answered, document still needed", "answered": "Answered",
+                 "unverified": "Answered by your assistant, not confirmed by you", "conflict": "Two different answers",
+                 "proposed": "With your accountant", "cleared": "Settled", "accepted": "Settled by your accountant",
+                 "still_open": "Still open", "needs_fiona": "With your accountant"}
+
+
+def client_view(c: dict | None, bar_html: str) -> tuple[str, str]:
+    """The client's one page: what Wafy asked and what was answered. To read, not to act on."""
+    if not c or not c["items"]:
+        return "Wafy · Your questions", f"{bar_html}<main class='mine'><h1>No questions for you</h1><p class='lead'>Wafy has not asked you anything.</p></main>"
+    yours = sum(1 for i in c["items"] for r in i["replies"] if r.get("verified_sender"))
+    h = [f"{bar_html}<main class='mine'><h1>Questions from Wafy</h1><p class='lead'>{len(c['items'])} questions on your records, "
+         f"{yours} answered by you. This page is a record: there is nothing to do here.</p>"]
+    for n, i in enumerate(c["items"]):
+        said = "".join(quote_of(r, 260) for r in i["replies"])
+        calls = "".join(f"<figure><blockquote>“{e(short(k['said'], 260))}”</blockquote><figcaption><b>{e(k['by'])}</b>· call with Wafy · {e(k['at'])}</figcaption></figure>"
+                        for k in i.get("calls", []) if k.get("said") and k["by"] == c["name"])
+        d = i.get("decision")
+        h.append(f"<article class='d' style='--i:{n}'><span class='chip'>{e(CLIENT_STATUS.get(i['status'], i['status']))}</span>"
+                 f"<h2>{e(i['question'] or i['title'])}</h2>"
+                 + (f"<div class='said'>{said}{calls}</div>" if said or calls else "<p class='lead'>No answer yet.</p>")
+                 + (f"<p class='lead'>Your accountant's decision on {e(d['at'])}: {e(d['action'])}.</p>" if d else "") + "</article>")
+    return "Wafy · Your questions", "".join(h) + "</main>"
+
+
 def flow(c: dict, first: str, mine: int) -> str:
     """What Wafy did for this client, in the order it did it. Every number is counted from the run."""
     items = c["items"]
@@ -350,6 +388,24 @@ def still_open(i: dict, raw_link) -> str:
     return f"<details class='ev'><summary>{e(i['note'])}</summary><div class='rows'>{rows}</div></details>"
 
 
+def proof_rows(i: dict, raw_link) -> str:
+    rows = [f"<div><span class='k'>Found by</span><span class='v'>Rule {e(i['rule'])}: {e(i['rule_text'])}</span></div>"] if i.get("rule") else []
+    rows += [f"<div><span class='k'>Statement</span><span class='v'>{e(x['label'])}</span>{raw_link(x, 'Open')}</div>"
+             for x in i["evidence"][:8]]
+    if len(i["evidence"]) > 8:
+        rows.append(f"<div><span class='k'></span><span class='v'>and {len(i['evidence']) - 8} more lines like these</span></div>")
+    cited = set(i.get("route", {}).get("cites") or [])
+    rows += [f"<div><span class='k'>{e(x['kind'])}</span><span class='v'>{e(x['text'])}</span>{raw_link(x['source'], 'Open')}</div>"
+             for x in i.get("research", []) if x["id"] in cited]
+    rows += [f"<div><span class='k'>Message</span><span class='v'>{e(r['who'].split('<')[0].strip())}, {e(r['channel'])}, "
+             f"{r['when']:%d %b %H:%M}{', transcribed by ' + e(r['transcribed_by']) if r.get('transcribed_by') else ''}</span>{raw_link(r['source'], 'Open')}</div>" for r in i["replies"]]
+    rows += [f"<div><span class='k'>UK rule</span><span class='v'>{e(rule)} Check before sign-off.</span></div>"
+             for rule in i.get("rule_notes", [])]
+    rows += [f"<div><span class='k'>Call</span><span class='v'>{e(k['by'])} ({e(k['role'])}), {e(k['at'])} UTC: "
+             f"{e(short(k['said'], 300))}</span></div>" for k in i.get("calls", [])]
+    return "".join(rows)
+
+
 def decision_card(i: dict, n: int, raw_link, can_decide: bool = True) -> str:
     """One thing for the reviewer: what it is, what was said, two buttons. The proof sits behind one click."""
     st = i["status"]
@@ -378,29 +434,19 @@ def decision_card(i: dict, n: int, raw_link, can_decide: bool = True) -> str:
         body += f"<p class='why'><b>Bank evidence.</b> {e(i['bank_view']['text'])} {raw_link(i['evidence'][0], 'Open the bank line')}</p>"
     if st in ("conflict", "unverified"):
         body += "".join(f"<p class='why'><b>UK rule.</b> {e(rule)}</p>" for rule in i.get("rule_notes", []))
-    rows = [f"<div><span class='k'>Found by</span><span class='v'>Rule {e(i['rule'])}: {e(i['rule_text'])}</span></div>"] if i.get("rule") else []
-    rows += [f"<div><span class='k'>Statement</span><span class='v'>{e(x['label'])}</span>{raw_link(x, 'Open')}</div>"
-            for x in i["evidence"][:8]]
-    if len(i["evidence"]) > 8:
-        rows.append(f"<div><span class='k'></span><span class='v'>and {len(i['evidence']) - 8} more lines like these</span></div>")
-    cited = set(i.get("route", {}).get("cites") or [])
-    rows += [f"<div><span class='k'>{e(x['kind'])}</span><span class='v'>{e(x['text'])}</span>{raw_link(x['source'], 'Open')}</div>"
-             for x in i.get("research", []) if x["id"] in cited]
-    rows += [f"<div><span class='k'>Message</span><span class='v'>{e(r['who'].split('<')[0].strip())}, {e(r['channel'])}, "
-             f"{r['when']:%d %b %H:%M}{', transcribed by ' + e(r['transcribed_by']) if r.get('transcribed_by') else ''}</span>{raw_link(r['source'], 'Open')}</div>" for r in i["replies"]]
-    rows += [f"<div><span class='k'>UK rule</span><span class='v'>{e(rule)} Check before sign-off.</span></div>"
-             for rule in i.get("rule_notes", [])]
     for k in i.get("calls", []):
         body += (f"<div class='said'><figure class='call'><blockquote>“{e(short(k['said'], 220))}”</blockquote>"
                  f"<figcaption><b>{e(k['by'])}</b>· on a call with Wafy · {e(k['at'][5:])} UTC · <span class='who-not'>words, not proof</span>"
                  "</figcaption></figure></div>")
-        rows.append(f"<div><span class='k'>Call</span><span class='v'>{e(k['by'])} ({e(k['role'])}), {e(k['at'])} UTC: "
-                    f"{e(short(k['said'], 300))}</span></div>")
     act = (f"<form class='decide' method='post' action='/decide'>"
            f"<input type='hidden' name='id' value='{e(i['id'])}'><input type='hidden' name='client' value='{e(i['folder'])}'>"
+           f"<details class='edit'><summary>Edit the note</summary><textarea name='note' rows='2' placeholder='Your note or corrected wording (saved with the decision)'></textarea>"
+           f"<button class='ghost' name='action' value='edit'>Save edit</button></details>"
            f"<div class='act'><button name='action' value='{buttons[0][0]}'>{buttons[0][1]}</button>"
-           f"<button class='ghost' name='action' value='{buttons[1][0]}'>{buttons[1][1]}</button></div></form>"
+           f"<button class='ghost' name='action' value='{buttons[1][0]}'>{buttons[1][1]}</button>"
+           f"<button class='ghost reject' name='action' value='reject'>Reject</button></div></form>"
            if can_decide else "<p class='readonly'>Only the accountant can sign this off.</p>")
+    rows = [proof_rows(i, raw_link)]
     return (f"<article class='d' id='{e(i['id'])}' style='--i:{n}'>{chip}"
             f"<div class='head'><b>{e(i['title'])}</b><span class='amt'>{money(i)}</span></div>{body}{act}"
             f"<details class='ev'><summary>See the proof</summary><div class='rows'>{''.join(rows)}</div></details></article>")
@@ -419,6 +465,8 @@ def render(s: dict, cur: str | None, flash: str, bar_html: str, raw_link, can_se
         rail.append(f"<a href='/?client={x['folder']}' {'aria-current=page' if x is c else ''}><span class='n'><span>{e(x['name'])}</span>"
                     + (f"<b class='cnt' title='need you'>{len(m)}</b>" if m else "") + "</span>"
                     f"<small>{len(d)} of {len(x['items'])} done</small>{meter(len(d), len(m), len(w))}</a>")
+    if can_decide:
+        rail.append("<a class='demo-go' href='/demo?step=1'>▶ Demo</a>")
     rail.append("</nav>")
     mine, waiting, done = groups(c)
     asks = len(c["ask_now"])
@@ -441,6 +489,8 @@ def render(s: dict, cur: str | None, flash: str, bar_html: str, raw_link, can_se
         main.append(
             f"<h2>Next message to {e(first)}</h2><section class='msg'><div class='to'><span class='av'>{e(first[:1])}</span>"
             f"<span>To <b>{e(c['contact'] or first)}</b> · draft</span></div><pre class='bubble'>{e(c['message'])}</pre>"
+            f"<ol class='qs'>" + "".join(f"<li><a class='qlink' href='#q-{e(i['id'])}'>{e(i['title'])}</a><span>{money(i)}</span></li>"
+                                          for qid in c['ask_now'] for i in c['items'] if i['id'] == qid) + "</ol>"
             f"<div class='meta'><span>{asks} {'question' if asks == 1 else 'questions'}</span>"
             + (f"<span>{held} small ones held back</span>" if held else "")
             + f"<span class='proved'>{TICK}Every amount checked by code</span>"
@@ -453,8 +503,8 @@ def render(s: dict, cur: str | None, flash: str, bar_html: str, raw_link, can_se
     now = set(c["ask_now"])
     if waiting:
         main.append(f"<details class='fold'><summary>Waiting on {e(first)}<span class='c'>{len(waiting)}</span></summary>" + "".join(
-            f"<div class='line'><span class='t'>{e(i['title'])}</span><span class='a'>{money(i)}</span>"
-            f"<small>{'in this message' if i['id'] in now else 'held back'}</small></div>" + still_open(i, raw_link) for i in waiting) + "</details>")
+            f"<details class='line pf' id='q-{e(i['id'])}'><summary><span class='t'>{e(i['title'])}</span><span class='a'>{money(i)}</span>"
+            f"<small>{'in this message' if i['id'] in now else 'held back'}</small></summary>{still_open(i, raw_link)}<div class='rows'>{proof_rows(i, raw_link)}</div></details>" for i in waiting) + "</details>")
     if done:
         main.append(f"<details class='fold'><summary>Done<span class='c'>{len(done)}</span></summary>" + "".join(
             f"<div class='line'><span class='proved'>{TICK}</span><span class='t'>{e(i['title'])}</span><span class='a'>{money(i)}</span>"

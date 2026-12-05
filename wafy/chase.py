@@ -13,16 +13,13 @@ from __future__ import annotations
 import hashlib
 import json
 import re
-import zipfile
 from datetime import date, datetime
 from decimal import Decimal
 from email import message_from_bytes, policy
 from pathlib import Path
-from xml.etree import ElementTree as ET
 
 from . import docs, gaps, readers, voice
 
-NS = {"m": "http://schemas.openxmlformats.org/spreadsheetml/2006/main"}
 MONEY = re.compile(r"(?:£|GBP\s?)\s?([\d,]+(?:\.\d{2})?)")
 WHATSAPP = re.compile(r"^‎?\[(\d{2}/\d{2}/\d{4}), (\d{2}:\d{2}:\d{2})\] ([^:]+): (.*)$")
 ATTACHED = re.compile(r"<attached: ([^>]+)>")
@@ -43,27 +40,7 @@ def gbp(x: Decimal | None) -> str:
 
 def read_xlsx(path: Path) -> list[list[str]]:
     """First sheet of a workbook as rows of text. Standard library only."""
-    with zipfile.ZipFile(path) as z:
-        shared = []
-        if "xl/sharedStrings.xml" in z.namelist():
-            for si in ET.fromstring(z.read("xl/sharedStrings.xml")).findall("m:si", NS):
-                shared.append("".join(t.text or "" for t in si.iter(f"{{{NS['m']}}}t")))
-        sheet = ET.fromstring(z.read("xl/worksheets/sheet1.xml"))
-    rows = []
-    for row in sheet.iter(f"{{{NS['m']}}}row"):
-        cells = {}
-        for c in row.findall("m:c", NS):
-            col = re.match(r"[A-Z]+", c.get("r")).group(0)
-            v = c.find("m:v", NS)
-            if c.get("t") == "s" and v is not None:
-                text = shared[int(v.text)]
-            elif c.get("t") == "inlineStr":
-                text = "".join(t.text or "" for t in c.iter(f"{{{NS['m']}}}t"))
-            else:
-                text = v.text if v is not None else ""
-            cells[col] = text
-        rows.append((int(row.get("r")), cells))
-    return rows
+    return readers.xlsx_rows(path)
 
 
 def query_list(root: Path) -> list[dict]:
@@ -147,10 +124,23 @@ def line_evidence(line: dict) -> dict:
             "where": where, **s}
 
 
+def invoice_evidence(r: dict) -> dict:
+    """One row of the client's invoice register, as evidence."""
+    s = r["source"]
+    dated = f"{r['date']:%d/%m/%Y}" if r.get("date") else "date not readable"
+    paid = f"paid {r['paid']:%d/%m/%Y}" if r.get("paid") else "no payment date recorded"
+    return {"label": f"Invoice register: {r['number']} {r['client']} {r['currency']} {r['amount']:,.2f}, "
+                     f"dated {dated}, {paid}",
+            "where": f"sheet {s['sheet']}, row {s['row']}", **s}
+
+
 def items_for(root: Path, folder: str, client_name: str, queries: list[dict]) -> list[dict]:
     lines = spend_lines(root, folder)
     rdir = root / "clients" / folder / "receipts"
     receipts = [docs.read_receipt(p, root) for p in sorted(rdir.iterdir())] if rdir.exists() else []
+    idir = root / "clients" / folder / "invoices"
+    inv_data, inv_unread = readers.load(sorted(idir.iterdir()), root, folder) if idir.exists() else ({}, [])
+    register = inv_data.get("invoice_register", [])
     match_documents(lines, receipts)
     open_lines = [l for l in lines if not l["document"]]
     items, taken = [], set()
@@ -164,6 +154,7 @@ def items_for(root: Path, folder: str, client_name: str, queries: list[dict]) ->
         asked = {"by": q["sent_by"], "on": q["sent_on"], "channel": q["channel"]}
         qsrc = {"label": f"Query list item {q['number']}, sent {q['sent_on']:%d/%m/%Y} by {q['sent_by']}",
                 "where": f"row {q['source']['row']}", **q["source"]}
+        inv_ev = [invoice_evidence(r) for r in register if r["number"] and r["number"] in q["question"]]
         amounts = [Decimal(a.replace(",", "")) for a in MONEY.findall(q["question"])]
         linked = []
         for a in amounts:
@@ -176,13 +167,13 @@ def items_for(root: Path, folder: str, client_name: str, queries: list[dict]) ->
                 add(id=f"{folder}-q{q['number']}{chr(97 + i)}", origin="query list", asked=asked, kind="receipt",
                     title=f"{l['description'].title()}, {l['date']:%d %b}", amount=l["amount"],
                     question=f"Please send the receipt for {l['description'].title()}, {gbp(l['amount'])} on {l['date']:%d/%m/%Y}.",
-                    line=l["id"], evidence=[line_evidence(l), qsrc])
+                    line=l["id"], evidence=[line_evidence(l), qsrc] + inv_ev)
         else:
             l = linked[0] if linked else None
             add(id=f"{folder}-q{q['number']}", origin="query list", asked=asked, kind="question",
                 title=(f"{l['description'].title()}, {l['date']:%d %b}" if l else (q["question"] if len(q["question"]) <= 60 else q["question"][:60].rsplit(" ", 1)[0] + "…")),
                 amount=l["amount"] if l else (amounts[0] if amounts else None), question=q["question"],
-                line=l["id"] if l else None, evidence=([line_evidence(l)] if l else []) + [qsrc])
+                line=l["id"] if l else None, evidence=([line_evidence(l)] if l else []) + [qsrc] + inv_ev)
 
     # payments with no document that nobody has asked about yet
     groups: dict[str, list[dict]] = {}
@@ -202,7 +193,7 @@ def items_for(root: Path, folder: str, client_name: str, queries: list[dict]) ->
             amount=total, question=q, line=ls[0]["id"], lines=[l["id"] for l in ls],
             evidence=[line_evidence(l) for l in ls])
     cover = {"lines": len(lines), "with_document": len(lines) - len(open_lines), "documents": len(receipts),
-             "unread_documents": [r["file"] for r in receipts if r["total"] is None]}
+             "unread_documents": [r["file"] for r in receipts if r["total"] is None] + [u["file"] for u in inv_unread]}
     return items, cover
 
 
@@ -347,7 +338,7 @@ def apply_replies(items: list[dict], lines_by_id: dict[str, dict], replies: list
         live = [i for i in items if i["status"] != "cleared"]
         if r["kind"] == "document":
             d = r["document"]
-            note["document"] = {k: d[k] for k in ("file", "merchant", "date", "total")}
+            note["document"] = {k: d[k] for k in ("file", "attachment", "merchant", "date", "total") if k in d}
             hit = next((i for i in live if i.get("line") and not i.get("lines") and supports(d, lines_by_id[i["line"]])), None)
             if hit:
                 line = lines_by_id[hit["line"]]
@@ -370,7 +361,7 @@ def apply_replies(items: list[dict], lines_by_id: dict[str, dict], replies: list
             loose.append(note); continue
         linked = False
         for i in live:
-            quote = part_about(r["text"], i)
+            quote = (r["text"] if r["item"] == i["id"] else "") if r.get("item") else part_about(r["text"], i)
             if not quote:
                 continue
             linked = True
@@ -382,6 +373,10 @@ def apply_replies(items: list[dict], lines_by_id: dict[str, dict], replies: list
             if not answer:
                 if i["status"] == "open":
                     i["status"] = "acknowledged"
+                continue
+            if r["channel"] == "call" and verified and i["status"] == "unverified":
+                i["status"] = "answered"  # the client's own words replace the assistant's; still words, never proof
+                i.pop("conflict", None)
                 continue
             answers = [x for x in i["replies"] if x.get("is_answer")]
             senders = {x["who"] for x in answers}
@@ -434,7 +429,16 @@ def contact_of(root: Path, folder: str) -> str:
 
 # ---------- run ----------
 
-def run(root: Path, only: str | None = None, with_replies: bool = True) -> dict:
+def call_replies(items: list[dict], contact: str) -> list[dict]:
+    """What the client said on a call with Wafy (out/calls.json), as replies tied to the item the call was about."""
+    f = docs.CACHE.parent / "calls.json"
+    log = json.loads(f.read_text()) if f.exists() else {}
+    return [{"when": datetime.strptime(k["at"], "%Y-%m-%d %H:%M"), "who": k["by"], "from": k["by"].split()[0].lower(), "channel": "call",
+             "kind": "text", "text": k["said"], "item": i["id"], "source": {"file": "calls.json", "call": i["id"]}}
+            for i in items for k in log.get(i["id"], []) if k.get("role") == "Client" and k.get("said")]
+
+
+def run(root: Path, only: str | None = None, with_replies: bool = True, with_calls: bool = True) -> dict:
     queries = query_list(root)
     clients = {}
     for q in queries:
@@ -450,6 +454,8 @@ def run(root: Path, only: str | None = None, with_replies: bool = True) -> dict:
         since = min((q["sent_on"] for q in c["queries"] if q["sent_on"]), default=None)
         replies = read_replies(root, folder, since, {"Fiona", "Tom"}) if with_replies else []
         contact = contact_of(root, folder)
+        if with_replies and with_calls:  # call answers go through the same checks as every other reply
+            replies = replies + call_replies(items, contact)
         hello, sender = (contact or c["name"]).split()[0], c["queries"][0]["sent_by"].split()[0]
         before = draft(hello, items, sender)
         loose = apply_replies(items, lines_by_id, replies, contact)

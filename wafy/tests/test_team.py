@@ -23,6 +23,34 @@ class Books(unittest.TestCase):
         self.assertTrue(team.can(team.MEMBERS["fiona"], "decide"))
         self.assertFalse(team.can(team.MEMBERS["jordan"], "decide"))
 
+    def test_the_client_has_one_page_with_nothing_to_act_on(self):
+        from wafy import ui
+        jordan = team.MEMBERS["jordan"]
+        self.assertNotIn("class='tabs'", team.bar(jordan, "", "", 0))
+        i = {"id": "x-q1", "title": "t", "question": "What was this?", "status": "open", "replies": []}
+        html = ui.client_view({"name": "Jordan Lee", "items": [i]}, "")[1]
+        self.assertIn("What was this?", html)
+        for tag in ("<form", "<button", "<a "):
+            self.assertNotIn(tag, html)
+
+    def test_wafy_never_calls_the_accountant(self):
+        fiona, jordan = team.MEMBERS["fiona"], team.MEMBERS["jordan"]
+        self.assertFalse(team.can(fiona, "call"))
+        i = {"id": "x-q1", "title": "t", "question": "What was this?", "amount": None, "status": "unverified", "folder": "x",
+             "replies": [{"who": "Jordan's assistant", "text": "income", "verified_sender": False}]}
+        scope = {**i, "id": "x-q2", "status": "needs_fiona"}
+        s = {"clients": [{"name": "Jordan Lee", "contact": "Jordan Lee", "folder": "x", "items": [i, scope]}]}
+        self.assertEqual(team.calls_for(s, fiona), [])
+        self.assertEqual([c["id"] for c in team.calls_for(s, jordan)], ["x-q1"])  # never the accountant-only item
+
+    def test_a_call_answer_from_the_client_replaces_the_assistants(self):
+        from wafy import chase
+        i = {"id": "x-q1", "title": "t", "question": "q", "amount": None, "status": "unverified", "replies": []}
+        r = {"when": None, "who": "Jordan Lee", "channel": "call", "kind": "text", "text": "They were personal.", "item": "x-q1", "source": {}}
+        chase.apply_replies([i], {}, [r], "Jordan Lee")
+        self.assertEqual(i["status"], "answered")  # his own words, and still not cleared
+        self.assertTrue(i["replies"][0]["verified_sender"])
+
     def test_cookie_cannot_be_forged(self):
         self.assertIsNone(team.who("wafy_user=fiona.deadbeef"))
         self.assertEqual(team.who(team.cookie_for("jordan").split(";")[0])["id"], "jordan")
