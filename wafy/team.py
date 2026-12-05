@@ -373,6 +373,14 @@ CALL_JS = r"""
       onDisconnect: () => { if (!ending) finish(); },
     };
     try {
+      if (kind === 'call') {  // ask for the microphone before the call starts, so the browser shows its prompt
+        setStatus('Allow the microphone to talk to Wafy…');
+        if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) throw new Error('This browser gives no microphone here. Open the page over https, or choose "Answer in text".');
+        const mic = await navigator.mediaDevices.getUserMedia({audio: {echoCancellation: true, noiseSuppression: true}});
+        if (!mic.getAudioTracks().length) throw new Error('No microphone was found.');
+        mic.getTracks().forEach(t => t.stop());
+        setStatus('Connecting…');
+      }
       await sdk();
       const types = kind === 'chat' ? ['websocket'] : ['webrtc', 'websocket'];
       let last;
@@ -382,7 +390,7 @@ CALL_JS = r"""
       if (last) throw last;
     } catch (err) {
       P.state = 'error'; setStatus('The call could not start.');
-      say('note', (err && err.name === 'NotAllowedError') ? 'The microphone is blocked. End the call and choose "Answer in text".' : String(err && err.message || err));
+      say('note', (err && err.name === 'NotAllowedError') ? 'The microphone is blocked. Click the lock in the address bar, allow the microphone, and call again. Or end the call and choose "Answer in text".' : String(err && err.message || err));
     }
   }
 
