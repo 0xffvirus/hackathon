@@ -9,7 +9,7 @@ Product name: **Wafy (وفي)**. Tagline: **Prove it or ask.**
 
 ## 1. The story
 
-Keane & Keith is a small accounting firm in south London. **Fiona** is the accountant who reviews and signs off. **Tom** is the bookkeeper who chases clients.
+Keane & Keith is a small accounting firm in south London. **Fiona** is the accountant who reviews and signs off. Wafy does the chasing.
 
 **Jordan Lee** is one of their clients: a freelance motion designer in Manchester, sole trader, one bank account for business and personal spending. Before Fiona can close his quarter, every unexplained payment needs an answer.
 
@@ -35,7 +35,10 @@ IN: Jordan's bank lines + invoices + receipts (Sep–Nov)
 IN: this-week replies (assistant email + Jordan voice note .opus → ElevenLabs speech-to-text)
  → Match each answer to an item, check it against the bank
  → cleared / still open / conflict / unverified / needs Fiona
-OUT: updated items + handoff to Fiona + follow-up drafted for what is still open
+ → Wafy calls Jordan (ElevenLabs voice agent, in Jordan's own account) about the items only he can answer. Wafy never calls Fiona.
+ → Each call answer is saved on its item as Jordan's own words (from: jordan, channel: call, time). Words are never proof.
+ → Re-run the same checks with the call answers included; statuses and counts update
+OUT: on-screen summary for Fiona (what Jordan said, before → after, cleared by proof, her decisions with approve / reject, new counts) + follow-up drafted for what is still open
 ```
 
 Rules the code enforces (keep from Wafy):
@@ -58,6 +61,7 @@ Rules the code enforces (keep from Wafy):
 - Wafy reads the two real replies in `this-week/jordan-lee/`: the assistant's email and Jordan's voice note.
 - The voice note is transcribed by **ElevenLabs speech-to-text from the .opus file**, not from the pack's transcript.
 - Every item updates its status. Same file twice, no duplicates.
+- Wafy calls **only the client, Jordan**, about open items that need his answer; never items for Fiona only (the out-of-scope request). A call answer replaces "unverified (assistant)" with Jordan's own answer and never clears an item on its own. Wafy then re-runs and reports to Fiona on screen, not by call.
 
 **Level 3 touches**
 1. **Assistant check.** `assistant@jordanlee.test` may answer routine items only. Formal answers must come from Jordan (Fiona's email of 2 Nov, and his engagement letter). Its answers are marked **unverified**.
@@ -67,7 +71,7 @@ Rules the code enforces (keep from Wafy):
 ### Out of scope
 - The other four clients, and a review queue ranked across clients.
 - Close (VAT returns, figures, `close.py`), the reconciliation demo (`demo/`).
-- Real WhatsApp sending, calls to real clients, any real money.
+- Real WhatsApp sending, calls to real clients (a teammate plays Jordan), any call to Fiona, any real money.
 - Tax calculations.
 
 ## 6. Expected results on Jordan (the answer key)
@@ -93,7 +97,7 @@ Start a clean repo. Copy, do not rewrite.
 
 **Copy**
 - `wafy/chase.py`, `wafy/readers.py`, `wafy/docs.py`, `wafy/agents.py`, `wafy/app.py`, `wafy/ui.py`, `wafy/__init__.py`
-- `wafy/team.py` (sign-in as Fiona/Tom and the ElevenLabs calls), only if we keep the call feature
+- `wafy/team.py` (sign-in as Fiona/Jordan and the ElevenLabs call to Jordan)
 - `wafy/tests/test_chase.py`, `wafy/tests/test_agents.py`
 - `wafy/n8n/` (test send to our own Telegram)
 - `brand/tokens.css`, `brand/logo/`, `brand/fonts/` (design)
@@ -140,9 +144,9 @@ Cut order if late: the call (10), then the voice message (9b), then the duplicat
 
 ## 11. Video (2:00 max, a person narrates)
 
-1. **0:00–0:15** Tom spends hours chasing. Jordan's AI assistant now answers for him.
+1. **0:00–0:15** Chasing clients takes the firm hours. Jordan's AI assistant now answers for him.
 2. **0:15–0:45** Raw files in. Wafy finds 4 gaps on its own, matching Fiona's list. Open one: the bank row behind it.
-3. **0:45–1:30** The replies come in: the assistant's email and Jordan's voice note (transcribed by ElevenLabs). The £3,000 turns into a conflict, with the bank on Jordan's side. The limited company request goes to Fiona. Fiona approves the follow-up, and it lands on Telegram (n8n run shown).
+3. **0:45–1:30** The replies come in: the assistant's email and Jordan's voice note (transcribed by ElevenLabs). The £3,000 turns into a conflict, with the bank on Jordan's side. The limited company request goes to Fiona. Wafy calls Jordan (a teammate, signed in as Jordan) about what only he can answer, re-runs, and shows Fiona the summary: what he said, what changed, her decisions. Fiona approves the follow-up, and it lands on Telegram (n8n run shown).
 4. **1:30–2:00** Same pipeline, new input, no code change. What is real, what is mocked, and what is next.
 
 ## 12. README must include

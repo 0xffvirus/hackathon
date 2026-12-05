@@ -361,7 +361,7 @@ def apply_replies(items: list[dict], lines_by_id: dict[str, dict], replies: list
             loose.append(note); continue
         linked = False
         for i in live:
-            quote = part_about(r["text"], i)
+            quote = (r["text"] if r["item"] == i["id"] else "") if r.get("item") else part_about(r["text"], i)
             if not quote:
                 continue
             linked = True
@@ -373,6 +373,10 @@ def apply_replies(items: list[dict], lines_by_id: dict[str, dict], replies: list
             if not answer:
                 if i["status"] == "open":
                     i["status"] = "acknowledged"
+                continue
+            if r["channel"] == "call" and verified and i["status"] == "unverified":
+                i["status"] = "answered"  # the client's own words replace the assistant's; still words, never proof
+                i.pop("conflict", None)
                 continue
             answers = [x for x in i["replies"] if x.get("is_answer")]
             senders = {x["who"] for x in answers}
@@ -425,7 +429,16 @@ def contact_of(root: Path, folder: str) -> str:
 
 # ---------- run ----------
 
-def run(root: Path, only: str | None = None, with_replies: bool = True) -> dict:
+def call_replies(items: list[dict], contact: str) -> list[dict]:
+    """What the client said on a call with Wafy (out/calls.json), as replies tied to the item the call was about."""
+    f = docs.CACHE.parent / "calls.json"
+    log = json.loads(f.read_text()) if f.exists() else {}
+    return [{"when": datetime.strptime(k["at"], "%Y-%m-%d %H:%M"), "who": k["by"], "from": k["by"].split()[0].lower(), "channel": "call",
+             "kind": "text", "text": k["said"], "item": i["id"], "source": {"file": "calls.json", "call": i["id"]}}
+            for i in items for k in log.get(i["id"], []) if k.get("role") == "Client" and k.get("said")]
+
+
+def run(root: Path, only: str | None = None, with_replies: bool = True, with_calls: bool = True) -> dict:
     queries = query_list(root)
     clients = {}
     for q in queries:
@@ -441,6 +454,8 @@ def run(root: Path, only: str | None = None, with_replies: bool = True) -> dict:
         since = min((q["sent_on"] for q in c["queries"] if q["sent_on"]), default=None)
         replies = read_replies(root, folder, since, {"Fiona", "Tom"}) if with_replies else []
         contact = contact_of(root, folder)
+        if with_replies and with_calls:  # call answers go through the same checks as every other reply
+            replies = replies + call_replies(items, contact)
         hello, sender = (contact or c["name"]).split()[0], c["queries"][0]["sent_by"].split()[0]
         before = draft(hello, items, sender)
         loose = apply_replies(items, lines_by_id, replies, contact)

@@ -63,7 +63,7 @@ class Demo(unittest.TestCase):
         self.assertEqual(html.count("Not booked. Fiona decides."), len(conflicts))
         self.assertEqual(html.count("<article class='d'"), len(conflicts) + sum(i["status"] == "needs_fiona" for i in c["items"]))
         # the demo pack with everything delivered gives the same statuses as the pack itself
-        real = chase.run(PACK, FOLDER)["clients"][0]
+        real = chase.run(PACK, FOLDER, with_calls=False)["clients"][0]
         demo.deliver(PACK, FOLDER, "bank")
         c, ctx = demo.live(FOLDER)
         self.assertEqual({i["id"]: i["status"] for i in c["items"]}, {i["id"]: i["status"] for i in real["items"]})

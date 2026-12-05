@@ -98,7 +98,7 @@ def delivered(folder: str, what: str) -> bool:
 
 def live(folder: str) -> tuple[dict, dict | None]:
     """One real run on the demo pack: the client's state and the raw records behind it."""
-    s = chase.run(DEMO, folder)
+    s = chase.run(DEMO, folder, with_calls=False)  # the walkthrough shows the pack's files only
     return s["clients"][0], gaps.load(DEMO, folder)
 
 

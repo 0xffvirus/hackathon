@@ -154,6 +154,8 @@ def page(title: str, body: str, extra_css: str = "", wrap: bool = True) -> bytes
 
 
 def raw_link(src: dict, text: str = "open source") -> str:
+    if src.get("call"):  # said on a call: there is no pack file to open
+        return ""
     q = f"file={quote(src['file'])}"
     if "row" in src:
         q += f"&row={src['row']}"
@@ -266,7 +268,11 @@ def simple(q: dict, user: dict) -> bytes:
     """The everyday page (wafy/ui.py): your decisions, the one message, and the proof behind a click."""
     s = full_state()
     calls = team.calls_for(s, user)
-    title, body = ui.render(s, q.get("client", [None])[0], q.get("msg", [""])[0], team.bar(user, nav(), "chase", len(calls)), raw_link,
+    cur = next((c for c in s["clients"] if c["folder"] == q.get("client", [None])[0]), s["clients"][0])
+    summary = ""
+    if any(r["channel"] == "call" for i in cur["items"] for r in i["replies"]):  # the same run without the call, to show what it changed
+        summary = team.call_summary(cur, chase.run(ROOT, cur["folder"], with_calls=False)["clients"][0], raw_link)
+    title, body = ui.render(s, q.get("client", [None])[0], q.get("msg", [""])[0], team.bar(user, nav(), "chase", len(calls)) + summary, raw_link,
                             bool(os.environ.get("WAFY_SEND_WEBHOOK")) and team.can(user, "send"),
                             team.can(user, "decide"), team.call_layer(user, calls))
     return page(title, body, ui.CSS + team.CSS)
@@ -274,9 +280,11 @@ def simple(q: dict, user: dict) -> bytes:
 
 def client_page(user: dict) -> bytes:
     """The client's one page (ui.client_view): the questions and the answers, nothing to act on."""
-    title, body = ui.client_view(next((c for c in full_state()["clients"] if c["name"] == user["name"]), None),
-                                 team.bar(user, nav(), "", 0))
-    return page(title, body, ui.CSS + team.CSS)
+    s = full_state()
+    calls = team.calls_for(s, user)
+    title, body = ui.client_view(next((c for c in s["clients"] if c["name"] == user["name"]), None),
+                                 team.bar(user, nav(), "", len(calls)))
+    return page(title, body + team.call_layer(user, calls), ui.CSS + team.CSS)
 
 
 def demo_page(q: dict, user: dict) -> bytes:
@@ -486,7 +494,7 @@ class Handler(BaseHTTPRequestHandler):
         user = team.who(self.headers.get("Cookie"))
         if not user:
             return self._send(json.dumps({"ok": False, "msg": "Sign in first."}).encode(), "application/json", code=401)
-        if user["role"] == "client":
+        if self.path != "/call" and user["role"] == "client" or self.path == "/call" and not team.can(user, "call"):
             return self._send(json.dumps({"ok": False, "msg": "Your role cannot do that."}).encode(), "application/json", code=403)
         if self.path == "/call":
             try:
